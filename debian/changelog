@@ -1,3 +1,9 @@
+steamrt (0.1+steamrt2) scout; urgency=low
+
+  * Remove dummygl-dev as a dependency 
+
+ -- Scott Ludwig <scottlu@valvesoftware.com>  Thu, 01 May 2014 15:28:37 -0700
+
 steamrt (0.1+steamrt1) scout; urgency=low
 
   * Fix Typo.
