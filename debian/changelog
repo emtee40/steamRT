@@ -1,3 +1,9 @@
+steamrt (0.1+steamrt3) scout; urgency=medium
+
+  * Replace libjack-dev with libjack-jackd2-dev 
+
+ -- Scott Ludwig <scottlu@valvesoftware.com>  Mon, 19 May 2014 13:42:17 -0700
+
 steamrt (0.1+steamrt2) scout; urgency=low
 
   * Remove dummygl-dev as a dependency 
