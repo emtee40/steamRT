@@ -3,8 +3,14 @@ steamrt (0.1+steamrt4) UNRELEASED; urgency=medium
   * Remove empty debian/docs
   * Normalize packaging with wrap-and-sort -abst
   * d/gbp.conf: Add
+  * Update package list for GNUTLS 3.4
+    - Replace libgnutls-dev with libgnutls28-dev
+    - Replace libtasn1-3-dev with libtasn1-6-dev
+    - Add nettle-dev (which is depended on by libgnutls28-dev anyway, but
+      adding it explicitly avoids it vanishing if a later GNUTLS stops
+      using nettle)
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 23 Oct 2018 18:57:42 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 23 Oct 2018 18:59:08 +0100
 
 steamrt (0.1+steamrt3) scout; urgency=medium
 
