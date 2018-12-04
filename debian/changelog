@@ -1,4 +1,4 @@
-steamrt (0.1+steamrt4) UNRELEASED; urgency=medium
+steamrt (0.1+steamrt4) scout; urgency=medium
 
   * Remove empty debian/docs
   * Normalize packaging with wrap-and-sort -abst
@@ -10,7 +10,7 @@ steamrt (0.1+steamrt4) UNRELEASED; urgency=medium
       adding it explicitly avoids it vanishing if a later GNUTLS stops
       using nettle)
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 23 Oct 2018 18:59:08 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 04 Dec 2018 20:12:42 +0000
 
 steamrt (0.1+steamrt3) scout; urgency=medium
 
