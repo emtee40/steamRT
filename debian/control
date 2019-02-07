@@ -30,6 +30,7 @@ Depends:
  libcanberra-dev,
  libcanberra-gtk-dev,
  libcap-dev,
+ libcasefold-dev [amd64],
  libcups2-dev,
  libcurl4-gnutls-dev,
  libdbus-1-dev,
