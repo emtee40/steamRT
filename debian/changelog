@@ -1,3 +1,9 @@
+steamrt (2.20190207.0) UNRELEASED; urgency=medium
+
+  * Switch to 2.x branch for Steam Runtime 2 'spy'
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 07 Feb 2019 18:24:24 +0000
+
 steamrt (0.1+steamrt6) UNRELEASED; urgency=medium
 
   * Add metapackages that pull in Steam Runtime libraries.
