@@ -1,8 +1,8 @@
-steamrt (0.1+steamrt5) UNRELEASED; urgency=medium
+steamrt (0.1+steamrt5) scout; urgency=medium
 
   * Include libcasefold, for amd64 only
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 07 Feb 2019 18:56:16 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 11 Feb 2019 18:26:26 +0000
 
 steamrt (0.1+steamrt4) scout; urgency=medium
 
