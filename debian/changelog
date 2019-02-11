@@ -1,6 +1,121 @@
 steamrt (2.20190207.0) UNRELEASED; urgency=medium
 
   * Switch to 2.x branch for Steam Runtime 2 'spy'
+  * steamrt-container:
+    - Drop pciutils, not really needed and would pull in libkmod2
+    - Drop realpath, superseded by coreutils
+    - Drop zenity, no replacement
+  * steamrt-libs:
+    - Update SONAMEs where libraries have broken ABI:
+      + libcurl3 -> libcurl4
+      + libgcrypt11 -> libgcrypt20
+      + libglew1.6, libglew1.10 -> libglew2.0
+      + libidn11 -> libidn2-0
+      + libpango1.0-0 -> libpango-1.0-0, libpangocairo-1.0-0,
+        libpangoft2-1.0-0, libpangoxft-1.0-0 (dropping deprecated Core X
+        backend)
+      + libpcrecpp0 -> libpcrecpp0v5
+      + libpng12-0 -> libpng16-16
+      + libssl1.0.0 -> libssl1.1
+      + libtiff4 -> libtiff5
+      + libudev0 -> libudev1
+      + libva1 -> libva2
+    - Update library names for Debian packaging of SDL2
+    - Drop gtk2-engines*, superseded by built-in Adwaita engine
+    - Drop deprecated Unity-related libraries:
+      + libappindicator1
+      + libindicator1
+    - Drop unnecessary Kerberos-related libraries:
+      + libasn1-8-heimdal
+      + libcomerr2
+      + libgssapi*
+      + libk5crypto3
+      + libkeyutils1
+      + libkrb*
+      + libroken18-heimdal
+      + libwind0-heimdal
+    - Drop FFmpeg and GStreamer multimedia libraries:
+      + libavcodec53
+      + libavfilter2
+      + libavformat53
+      + libavutil51
+      + libgstreamer*
+      + liborc-0.4-0
+      + libswscale2
+    - Drop libraries related to GTK event sounds:
+      + libcanberra-gtk-module
+      + libcanberra-gtk0
+      + libcanberra0
+      + libtdb1
+    - Drop libraries related to printing:
+      + libavahi-client3
+      + libavahi-common3
+      + libcups2
+      + liblcms2-2
+      + libxcb-xprint0
+    - Drop SDL 1.2:
+      + libsdl-*1.2
+      + libsdl1.2debian
+      + libsdl-ttf2.0-0
+    - Drop miscellaneous deprecated libraries:
+      + libdbus-glib-1-2
+      + libgconf-2-4
+      + libgnutls26
+      + libnm-*
+      + libtasn1-3
+      + libxcb-xevie0
+    - Drop miscellanous unnecessary libraries:
+      + libcap2
+      + libexif12
+      + libjson0
+      + libldap-2.4-2
+      + libltdl7
+      + libmikmod2
+      + libnspr4
+      + libnss3
+      + librtmp0
+      + libtxc-dxtn-s2tc0
+      + libxcb-xtest0
+      + libxtst6
+    - Drop other libraries we haven't decided about yet (TODO):
+      + libcg
+      + libcggl
+      + libfltk1.1
+      + libva-glx1
+      + libva-x11-1
+      + libvpx1
+  * steamrt-dev:
+    - Drop development headers for the libraries removed from
+      steamrt-libs
+    - Drop experimental libcasefold package for now
+    - Drop development headers for rarely-used libraries that are
+      only here as implementation details of other libraries:
+      + libselinux1-dev
+      + libxaw-dev
+    - Add more development headers:
+      + libvulkan-dev
+    - Add gcc compilers: {g++,gcc}{,-7,-8}-multilib
+      + Drop libstdc++*-dev, pulled in via the C++ compiler
+    - Add LLVM compilers: clang-6.0, clang-7
+    - Add some useful debugging and tracing tools
+      + binutils
+      + gdb
+      + ltrace
+      + strace
+    - Add some useful build tools
+      + cmake
+      + dpkg-dev
+      + make
+      + meson
+      + ninja-build
+      + pkg-config
+    - Add some other miscellaneous tools
+      + apt-utils
+      + bzip2
+      + less
+      + procps
+      + python3
+      + time
 
  -- Simon McVittie <smcv@collabora.com>  Thu, 07 Feb 2019 18:24:24 +0000
 
