@@ -1,3 +1,10 @@
+steamrt (0.1+steamrt6) UNRELEASED; urgency=medium
+
+  * Add metapackages that pull in Steam Runtime libraries.
+    This should mean that we don't need to list them all individually.
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 11 Feb 2019 19:00:21 +0000
+
 steamrt (0.1+steamrt5) scout; urgency=medium
 
   * Include libcasefold, for amd64 only
