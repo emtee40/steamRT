@@ -78,8 +78,6 @@ steamrt (2.20190207.0) UNRELEASED; urgency=medium
       + libxcb-xtest0
       + libxtst6
     - Drop other libraries we haven't decided about yet (TODO):
-      + libcg
-      + libcggl
       + libfltk1.1
       + libva-glx1
       + libva-x11-1
