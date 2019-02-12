@@ -92,6 +92,8 @@ steamrt (2.20190207.0) UNRELEASED; urgency=medium
       only here as implementation details of other libraries:
       + libselinux1-dev
       + libxaw-dev
+    - Move most development headers to steamrt-libdevel so we get
+      both amd64 and i386 versions installed
     - Add more development headers:
       + libvulkan-dev
     - Add gcc compilers: {g++,gcc}{,-7,-8}-multilib
