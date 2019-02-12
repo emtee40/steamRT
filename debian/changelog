@@ -67,6 +67,7 @@ steamrt (2.20190207.0) UNRELEASED; urgency=medium
     - Drop miscellanous unnecessary libraries:
       + libcap2
       + libexif12
+      + libfltk1.1
       + libjson0
       + libldap-2.4-2
       + libltdl7
@@ -75,13 +76,9 @@ steamrt (2.20190207.0) UNRELEASED; urgency=medium
       + libnss3
       + librtmp0
       + libtxc-dxtn-s2tc0
+      + libvpx1
       + libxcb-xtest0
       + libxtst6
-    - Drop other libraries we haven't decided about yet (TODO):
-      + libfltk1.1
-      + libva-glx1
-      + libva-x11-1
-      + libvpx1
   * steamrt-dev:
     - Drop development headers for the libraries removed from
       steamrt-libs
