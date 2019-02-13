@@ -155,6 +155,7 @@ Depends:
  libasound2-dev,
  libattr1-dev,
  libbz2-dev,
+ libc6-dev,
  libcanberra-dev,
  libcap-dev,
  libffi-dev,
@@ -212,6 +213,7 @@ Depends:
  libxcb1-dev,
  libxdmcp-dev,
  libxpm-dev,
+ linux-libc-dev,
  zlib1g-dev,
 Description: Development metapackage for steam-runtime - multiarch
  This metapackage provides development files to build games against

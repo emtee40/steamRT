@@ -3,6 +3,8 @@ steamrt (0.1+steamrt7) UNRELEASED; urgency=medium
   * steamrt-dev: Move some multiarch packages to steamrt-libdevel.
     This makes it easier for a "biarch" amd64/i386 container or chroot
     to pull in their i386 counterparts by installing steamrt-libdevel:i386.
+  * steamrt-libdevel: Explicitly pull in Standard C library and kernel
+    headers (for both architectures, if steamrt-libdevel:i386 is added).
 
  -- Simon McVittie <smcv@collabora.com>  Wed, 13 Feb 2019 19:33:37 +0000
 
