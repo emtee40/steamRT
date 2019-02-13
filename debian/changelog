@@ -116,12 +116,13 @@ steamrt (2.20190207.0) UNRELEASED; urgency=medium
 
  -- Simon McVittie <smcv@collabora.com>  Thu, 07 Feb 2019 18:24:24 +0000
 
-steamrt (0.1+steamrt6) UNRELEASED; urgency=medium
+steamrt (0.1+steamrt6) scout; urgency=medium
 
   * Add metapackages that pull in Steam Runtime libraries.
-    This should mean that we don't need to list them all individually.
+    This should mean that we don't need to list them all individually
+    when building containers.
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 11 Feb 2019 19:00:21 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 13 Feb 2019 17:26:25 +0000
 
 steamrt (0.1+steamrt5) scout; urgency=medium
 
