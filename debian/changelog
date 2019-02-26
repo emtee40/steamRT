@@ -16,6 +16,9 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
   * steamrt-dev: Add cmake.
     This is a popular build system, and is installed explicitly by
     bootstrap-runtime.sh.
+  * steamrt-dev: Add gdb.
+    This is necessary for debugging, and is installed explicitly by
+    bootstrap-runtime.sh.
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 26 Feb 2019 16:59:54 +0000
 
