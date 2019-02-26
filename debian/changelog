@@ -7,6 +7,9 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
   * steamrt-dev: Add pkg-config.
     This is frequently used to find libraries, and is installed explicitly
     by bootstrap-runtime.sh.
+  * steamrt-dev: Add time.
+    This is frequently assumed to be present (when not a shell builtin),
+    and is installed explicitly by bootstrap-runtime.sh.
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 26 Feb 2019 16:59:54 +0000
 

@@ -187,6 +187,7 @@ Depends:
  network-manager-dev,
  perl,
  pkg-config,
+ time,
  uuid-dev,
  x11proto-composite-dev,
  x11proto-core-dev,
