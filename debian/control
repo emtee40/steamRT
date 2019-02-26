@@ -64,6 +64,7 @@ Depends:
  meson,
  ninja-build,
  nvidia-cg-toolkit,
+ perl,
  pkg-config,
  procps,
  python3,
