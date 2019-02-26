@@ -28,6 +28,7 @@ Description: Executables for Steam Runtime containers
 Package: steamrt-dev
 Architecture: any
 Depends:
+ cmake,
  comerr-dev,
  freeglut3-dev,
  krb5-multidev,
