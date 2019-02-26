@@ -4,6 +4,9 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
   * steamrt-dev: Explicitly include perl in the SDK.
     This is useful as a scripting language and to run tests with prove(1).
     It has historically been pulled in by libva-dev anyway.
+  * steamrt-dev: Add pkg-config.
+    This is frequently used to find libraries, and is installed explicitly
+    by bootstrap-runtime.sh.
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 26 Feb 2019 16:59:54 +0000
 

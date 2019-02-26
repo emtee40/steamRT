@@ -186,6 +186,7 @@ Depends:
  nettle-dev,
  network-manager-dev,
  perl,
+ pkg-config,
  uuid-dev,
  x11proto-composite-dev,
  x11proto-core-dev,
