@@ -1,0 +1,27 @@
+#!/bin/bash
+# Copyright © 2019 Collabora Ltd.
+# SPDX-License-Identifier: BSD-3-Clause
+# (See debian/copyright)
+
+set -e
+set -u
+set -x
+
+# Test that we can compile a simple SDL2 project using meson and ninja.
+
+echo "1..1"
+
+tmpdir="$(mktemp -d)"
+cleanup () {
+    rm -fr "$tmpdir"
+}
+trap cleanup 0 INT QUIT ABRT PIPE TERM
+
+meson "$tmpdir" "$(pwd)/examples/meson"
+ninja -v -C "$tmpdir"
+"$tmpdir/hello"
+ninja -v -C "$tmpdir" clean
+
+echo "ok 1"
+
+# vim:set sw=4 sts=4 et ft=sh:

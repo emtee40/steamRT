@@ -1,0 +1,4 @@
+Tests: cmake.t gdb.t hello.t make.t meson.t
+Tests-Directory: tests/sdk
+Depends: steamrt-dev
+Restrictions: allow-stderr
