@@ -4,6 +4,8 @@ steamrt (2.20190213.1) UNRELEASED; urgency=medium
     This is useful as a scripting language and to run tests with prove(1).
     In the Steam Runtime version 1, it was pulled in by libva-dev anyway.
   * Install libgl1 and libglx-mesa0 instead of transitional libgl1-mesa-glx
+  * Add steamrt-libdebug metapackage.
+    This depends on the detached debug symbols corresponding to steamrt-libs.
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 26 Feb 2019 16:55:30 +0000
 
