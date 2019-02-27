@@ -1,4 +1,4 @@
-steamrt (2.20190213.1) UNRELEASED; urgency=medium
+steamrt (2.20190227.0) spy; urgency=medium
 
   * Explicitly include perl in the SDK.
     This is useful as a scripting language and to run tests with prove(1).
@@ -12,7 +12,7 @@ steamrt (2.20190213.1) UNRELEASED; urgency=medium
     This provides minimal versions of an assortment of tools that are
     often assumed, including wget, vi and xxd.
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 26 Feb 2019 16:55:30 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 27 Feb 2019 18:49:00 +0000
 
 steamrt (2.20190213.0) spy; urgency=medium
 
