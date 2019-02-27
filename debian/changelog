@@ -5,7 +5,9 @@ steamrt (2.20190213.1) UNRELEASED; urgency=medium
     In the Steam Runtime version 1, it was pulled in by libva-dev anyway.
   * Install libgl1 and libglx-mesa0 instead of transitional libgl1-mesa-glx
   * Add steamrt-libdebug metapackage.
-    This depends on the detached debug symbols corresponding to steamrt-libs.
+    This should depend on the detached debug symbols corresponding to
+    steamrt-libs, but for the moment only has a few, because OBS isn't
+    publishing ddebs yet.
   * steamrt-dev: Add busybox.
     This provides minimal versions of an assortment of tools that are
     often assumed, including wget, vi and xxd.
