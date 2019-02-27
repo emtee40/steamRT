@@ -27,6 +27,7 @@ Architecture: any
 Depends:
  apt-utils,
  binutils,
+ busybox,
  bzip2,
  clang-6.0,
  clang-7,

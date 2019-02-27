@@ -6,6 +6,9 @@ steamrt (2.20190213.1) UNRELEASED; urgency=medium
   * Install libgl1 and libglx-mesa0 instead of transitional libgl1-mesa-glx
   * Add steamrt-libdebug metapackage.
     This depends on the detached debug symbols corresponding to steamrt-libs.
+  * steamrt-dev: Add busybox.
+    This provides minimal versions of an assortment of tools that are
+    often assumed, including wget, vi and xxd.
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 26 Feb 2019 16:55:30 +0000
 
