@@ -25,6 +25,10 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
   * steamrt-dev: Split out steamrt-libdevel-non-multiarch
   * Install metapackages with a lockstep version number
   * steamrt-dev: Include steamrt-container
+  * examples, tests/sdk, debian/tests: Add simple autopkgtests for the SDK.
+    We can run these inside a SDK schroot or container with
+    autopkgtest(1), sadt(1) or prove(1) as an acceptance test to demonstrate
+    that a new SDK build works.
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 26 Feb 2019 16:59:54 +0000
 
