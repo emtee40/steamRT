@@ -1,0 +1,6 @@
+break SDL_Init
+commands 1
+bt
+cont
+end
+run
