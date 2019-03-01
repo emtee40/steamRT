@@ -11,6 +11,8 @@ Package: steamrt-container
 Architecture: any
 Section: misc
 Depends:
+ curl,
+ file,
  steamrt-libs,
  xterm,
 Description: Executables for Steam Runtime containers
@@ -20,14 +22,36 @@ Description: Executables for Steam Runtime containers
 Package: steamrt-dev
 Architecture: any
 Depends:
+ apt-utils,
+ binutils,
  bison,
+ build-essential,
+ busybox,
+ bzip2,
  ca-certificates-java,
+ cmake,
+ dpkg-dev,
+ fakeroot,
+ gcc,
+ gdb,
  gir1.2-glib-2.0,
  git,
  gperf,
+ less,
+ ltrace,
+ make,
+ meson,
+ ninja-build,
  openjdk-8-jre,
+ perl,
+ pkg-config,
+ procps,
  python,
+ python3,
+ rsync,
  steamrt-libdevel,
+ strace,
+ time,
  ${misc:Depends},
  ${shlibs:Depends},
 Suggests:
