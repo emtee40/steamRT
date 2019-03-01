@@ -1,9 +1,9 @@
-steamrt (1.h.20190301.1) UNRELEASED; urgency=medium
+steamrt (1.h.20190301.1) heavy; urgency=medium
 
   * steamrt-container: Add curl and file
   * steamrt-dev: Add a somewhat more complete development environment
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 01 Mar 2019 18:34:40 +0000
+ -- Simon McVittie <smcv@collabora.com>  Fri, 01 Mar 2019 18:35:15 +0000
 
 steamrt (1.h.20190301.0) heavy; urgency=medium
 
