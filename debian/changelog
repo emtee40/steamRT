@@ -1,6 +1,6 @@
-steamrt (1.20190226.0) UNRELEASED; urgency=medium
+steamrt (1h.20190301.0) UNRELEASED; urgency=medium
 
-  * Use a branch- and date-based versioning scheme
+  * Switch branch for SteamRT 1½ 'heavy'
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 26 Feb 2019 16:59:54 +0000
 
