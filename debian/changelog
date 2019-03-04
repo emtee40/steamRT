@@ -1,3 +1,10 @@
+steamrt (1.h.20190304.3) UNRELEASED; urgency=medium
+
+  * chmod all tests +x
+  * tests/sdk: Assert that default Java is Java 8
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 04 Mar 2019 17:52:57 +0000
+
 steamrt (1.h.20190304.2) heavy; urgency=medium
 
   * steamrt-dev: Install devscripts and python3-debian.
