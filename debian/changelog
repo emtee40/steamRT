@@ -1,12 +1,13 @@
-steamrt (1.h.20190301.2) UNRELEASED; urgency=medium
+steamrt (1.h.20190304.0) heavy; urgency=medium
 
   * steamrt-dev: Add aptitude, fish, flip, steamrt-container
   * steamrt-dev: Add Autotools build system
   * steamrt-dev: Add more compilers (g++ and clang)
   * steamrt-dev: Add minimal multiarch development support
   * Install metapackages in lockstep
+  * steamrt-dev: Add some miscellaneous Priority: important packages
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 04 Mar 2019 12:19:04 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 04 Mar 2019 13:30:37 +0000
 
 steamrt (1.h.20190301.1) heavy; urgency=medium
 
