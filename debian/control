@@ -51,6 +51,7 @@ Depends:
  gperf,
  less,
  libtool,
+ libtool-bin,
  ltrace,
  make,
  meson,

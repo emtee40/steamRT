@@ -3,6 +3,7 @@ steamrt (1.h.20190304.1) UNRELEASED; urgency=medium
   * steamrt-libdevel: Add ncurses development files.
     The development headers for libtinfo are actually there, and not in
     libtinfo-dev.
+  * steamrt-dev: Add libtool-bin, which contains /usr/bin/libtool
 
  -- Simon McVittie <smcv@collabora.com>  Mon, 04 Mar 2019 15:22:04 +0000
 
