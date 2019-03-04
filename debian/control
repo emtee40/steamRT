@@ -40,7 +40,9 @@ Depends:
  fish,
  flip,
  g++,
+ g++-multilib,
  gcc,
+ gcc-multilib,
  gdb,
  gir1.2-glib-2.0,
  git,
@@ -60,6 +62,7 @@ Depends:
  rsync,
  steamrt-container,
  steamrt-libdevel,
+ steamrt-libdevel-non-multiarch,
  strace,
  time,
  ${misc:Depends},
@@ -80,7 +83,7 @@ Description: Library debug symbols metapackage for Steam Runtime
  This metapackage provides detached debug symbols for the libraries and
  plugins available to games in the Steam Runtime.
 
-Package: steamrt-libdevel
+Package: steamrt-libdevel-non-multiarch
 Architecture: any
 Depends:
  libasound2-dev,
@@ -95,9 +98,28 @@ Depends:
  libpci-dev,
  libpulse-dev,
  libxss-dev,
+Description: Development metapackage for steam-runtime - non-multiarch
+ This metapackage provides development files to build games against
+ libraries in the Steam Runtime.
+ .
+ The packages depended on by this package are only available for the
+ primary architecture, normally amd64.
+
+Package: steamrt-libdevel
+Architecture: any
+Multi-Arch: same
+Depends:
+ libc6-dev,
+ libstdc++6,
+ libtinfo-dev,
+ libtinfo5,
+ uuid-dev,
 Description: Development metapackage for steam-runtime - multiarch
  This metapackage provides development files to build games against
  libraries in the Steam Runtime.
+ .
+ The packages depended on by this package are available for all
+ supported architectures in parallel.
 
 Package: steamrt-libs
 Multi-Arch: same
