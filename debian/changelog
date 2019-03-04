@@ -1,9 +1,10 @@
-steamrt (1.h.20190304.2) UNRELEASED; urgency=medium
+steamrt (1.h.20190304.2) heavy; urgency=medium
 
   * steamrt-dev: Install devscripts and python3-debian.
     This is enough to run autopkgtests with sadt(1).
+  * Add autopkgtests for the SDK
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 04 Mar 2019 15:49:27 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 04 Mar 2019 16:37:31 +0000
 
 steamrt (1.h.20190304.1) heavy; urgency=medium
 
