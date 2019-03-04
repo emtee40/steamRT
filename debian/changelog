@@ -1,3 +1,11 @@
+steamrt (2.20190304.0) spy; urgency=medium
+
+  * steamrt-dev: Split out steamrt-libdevel-non-multiarch
+  * Install metapackages with a lockstep version number
+  * steamrt-dev: Include steamrt-container
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 04 Mar 2019 13:37:03 +0000
+
 steamrt (2.20190227.0) spy; urgency=medium
 
   * Explicitly include perl in the SDK.
