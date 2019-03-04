@@ -12,11 +12,11 @@ set -x
 echo "1..1"
 
 case "$(java -version 2>&1)" in
-    (*version \"1.8.*)
+    (*version\ \"1.8.*)
         # OK
         ;;
 
-    (*version \"1.7.*)
+    (*version\ \"1.7.*)
         echo "not ok 1 - Unsupported Java version"
         java -version
         exit 1
