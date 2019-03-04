@@ -1,3 +1,11 @@
+steamrt (1.h.20190304.1) UNRELEASED; urgency=medium
+
+  * steamrt-libdevel: Add ncurses development files.
+    The development headers for libtinfo are actually there, and not in
+    libtinfo-dev.
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 04 Mar 2019 15:22:04 +0000
+
 steamrt (1.h.20190304.0) heavy; urgency=medium
 
   * steamrt-dev: Add aptitude, fish, flip, steamrt-container
