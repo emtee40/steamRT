@@ -24,6 +24,9 @@ Architecture: any
 Depends:
  apt-utils,
  aptitude,
+ autoconf,
+ automake,
+ autopoint,
  binutils,
  bison,
  build-essential,
@@ -41,6 +44,7 @@ Depends:
  git,
  gperf,
  less,
+ libtool,
  ltrace,
  make,
  meson,
