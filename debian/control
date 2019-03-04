@@ -13,7 +13,7 @@ Section: misc
 Depends:
  curl,
  file,
- steamrt-libs,
+ steamrt-libs (= ${binary:Version}),
  xterm,
 Description: Executables for Steam Runtime containers
  This metapackage installs the executables that should be available in
@@ -60,9 +60,9 @@ Depends:
  python,
  python3,
  rsync,
- steamrt-container,
- steamrt-libdevel,
- steamrt-libdevel-non-multiarch,
+ steamrt-container (= ${binary:Version}),
+ steamrt-libdevel (= ${binary:Version}),
+ steamrt-libdevel-non-multiarch (= ${binary:Version}),
  strace,
  time,
  ${misc:Depends},
