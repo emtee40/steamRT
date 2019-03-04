@@ -41,6 +41,42 @@ Depends:
  gcc-multilib,
  gdb,
  less,
+ ltrace,
+ make,
+ meson,
+ ninja-build,
+ nvidia-cg-toolkit,
+ perl,
+ pkg-config,
+ procps,
+ python3,
+ steamrt-libdebug,
+ steamrt-libdevel,
+ steamrt-libdevel-non-multiarch (= ${binary:Version}),
+ strace,
+ time,
+ ${misc:Depends},
+ ${shlibs:Depends},
+Description: Development metapackage for steam-runtime.
+ This metapackage provides development tools to build games against
+ the Steam Runtime, and library development files for libraries that
+ are only available for the primary architecture.
+
+Package: steamrt-libdebug
+Multi-Arch: same
+Architecture: any
+Section: debug
+Depends:
+ libc6-dbg,
+ libffi6-dbg,
+ libgcc1-dbg,
+Description: Library debug symbols metapackage for Steam Runtime
+ This metapackage provides detached debug symbols for the libraries and
+ plugins available to games in the Steam Runtime.
+
+Package: steamrt-libdevel-non-multiarch
+Architecture: any
+Depends:
  libacl1-dev,
  libasyncns-dev,
  libgcrypt20-dev,
@@ -60,39 +96,11 @@ Depends:
  libsndfile1-dev,
  libtiff-dev,
  libxml2-dev,
- ltrace,
- make,
- meson,
- ninja-build,
- nvidia-cg-toolkit,
- perl,
- pkg-config,
- procps,
- python3,
- steamrt-libdebug,
- steamrt-libdevel,
- strace,
- time,
- x11proto-dev,
- xtrans-dev,
- ${misc:Depends},
- ${shlibs:Depends},
-Description: Development metapackage for steam-runtime.
- This metapackage provides development tools to build games against
- the Steam Runtime, and library development files for libraries that
- are only available for the primary architecture.
-
-Package: steamrt-libdebug
-Multi-Arch: same
-Architecture: any
-Section: debug
-Depends:
- libc6-dbg,
- libffi6-dbg,
- libgcc1-dbg,
-Description: Library debug symbols metapackage for Steam Runtime
- This metapackage provides detached debug symbols for the libraries and
- plugins available to games in the Steam Runtime.
+Description: Development metapackage for steam-runtime - non-multiarch
+ This metapackage provides development files to build games against
+ libraries in the Steam Runtime. The libraries depended on by this
+ package are not available for "multiarch" installation, and are only
+ provided for the primary architecture, usually amd64.
 
 Package: steamrt-libdevel
 Multi-Arch: same
@@ -194,6 +202,8 @@ Depends:
  nettle-dev,
  nvidia-cg-dev,
  uuid-dev,
+ x11proto-dev,
+ xtrans-dev,
  zlib1g-dev,
 Description: Development metapackage for steam-runtime - multiarch
  This metapackage provides development files to build games against
