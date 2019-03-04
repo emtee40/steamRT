@@ -23,6 +23,7 @@ Package: steamrt-dev
 Architecture: any
 Depends:
  apt-utils,
+ aptitude,
  binutils,
  bison,
  build-essential,
@@ -32,6 +33,8 @@ Depends:
  cmake,
  dpkg-dev,
  fakeroot,
+ fish,
+ flip,
  gcc,
  gdb,
  gir1.2-glib-2.0,
@@ -49,6 +52,7 @@ Depends:
  python,
  python3,
  rsync,
+ steamrt-container,
  steamrt-libdevel,
  strace,
  time,
