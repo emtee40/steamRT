@@ -50,6 +50,7 @@ Depends:
  pkg-config,
  procps,
  python3,
+ steamrt-container (= ${binary:Version}),
  steamrt-libdebug (= ${binary:Version}),
  steamrt-libdevel (= ${binary:Version}),
  steamrt-libdevel-non-multiarch (= ${binary:Version}),
