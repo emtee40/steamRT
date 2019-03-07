@@ -1,9 +1,10 @@
-steamrt (1.h.20190304.3) UNRELEASED; urgency=medium
+steamrt (1.h.20190307.0) heavy; urgency=medium
 
   * chmod all tests +x
   * tests/sdk: Assert that default Java is Java 8
+  * gdb-script: Make breakpoint more reliable
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 04 Mar 2019 17:52:57 +0000
+ -- Simon McVittie <smcv@collabora.com>  Thu, 07 Mar 2019 19:28:06 +0000
 
 steamrt (1.h.20190304.2) heavy; urgency=medium
 
