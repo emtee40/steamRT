@@ -1,3 +1,9 @@
+steamrt (2.20190307.0) spy; urgency=medium
+
+  * Add autopkgtests for the SDK
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 07 Mar 2019 19:37:44 +0000
+
 steamrt (2.20190304.0) spy; urgency=medium
 
   * steamrt-dev: Split out steamrt-libdevel-non-multiarch
