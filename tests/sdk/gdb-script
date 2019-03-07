@@ -1,3 +1,4 @@
+set breakpoint pending on
 break SDL_Init
 commands 1
 bt
