@@ -1,3 +1,9 @@
+steamrt (2.20190307.1) spy; urgency=medium
+
+  * gdb-script: Make breakpoint more reliable
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 07 Mar 2019 19:42:18 +0000
+
 steamrt (2.20190307.0) spy; urgency=medium
 
   * Add autopkgtests for the SDK
