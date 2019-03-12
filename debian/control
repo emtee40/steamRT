@@ -256,7 +256,6 @@ Depends:
  libcanberra0,
  libcap2,
  libcg,
- libcggl,
  libcomerr2,
  libcups2,
  libcurl3,

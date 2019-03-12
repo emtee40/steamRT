@@ -19,6 +19,9 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
   * steamrt-dev: Add gdb.
     This is necessary for debugging, and is installed explicitly by
     bootstrap-runtime.sh.
+  * steamrt-libs: Drop libcggl.
+    This is a virtual package provided by libcg rather than a separate
+    package.
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 26 Feb 2019 16:59:54 +0000
 
