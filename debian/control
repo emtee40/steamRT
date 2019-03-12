@@ -34,6 +34,7 @@ Depends:
  pkg-config,
  time,
  wget,
+ steamrt-container (= ${binary:Version}),
  steamrt-libdevel (= ${binary:Version}),
  steamrt-libdevel-non-multiarch (= ${binary:Version}),
  ${misc:Depends},

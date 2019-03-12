@@ -24,6 +24,7 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
     package.
   * steamrt-dev: Split out steamrt-libdevel-non-multiarch
   * Install metapackages with a lockstep version number
+  * steamrt-dev: Include steamrt-container
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 26 Feb 2019 16:59:54 +0000
 
