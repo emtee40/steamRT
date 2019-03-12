@@ -23,6 +23,7 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
     This is a virtual package provided by libcg rather than a separate
     package.
   * steamrt-dev: Split out steamrt-libdevel-non-multiarch
+  * Install metapackages with a lockstep version number
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 26 Feb 2019 16:59:54 +0000
 
