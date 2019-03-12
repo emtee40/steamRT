@@ -29,9 +29,24 @@ Package: steamrt-dev
 Architecture: any
 Depends:
  cmake,
+ gdb,
+ perl,
+ pkg-config,
+ time,
+ wget,
+ steamrt-libdevel,
+ steamrt-libdevel-non-multiarch (= ${binary:Version}),
+ ${misc:Depends},
+ ${shlibs:Depends},
+Description: Development metapackage for steam-runtime.
+ This meta-package provides development tools building against
+ the steam-runtime.
+
+Package: steamrt-libdevel-non-multiarch
+Architecture: any
+Depends:
  comerr-dev,
  freeglut3-dev,
- gdb,
  krb5-multidev,
  libacl1-dev,
  libappindicator-dev,
@@ -187,11 +202,7 @@ Depends:
  libxxf86vm-dev,
  nettle-dev,
  network-manager-dev,
- perl,
- pkg-config,
- time,
  uuid-dev,
- wget,
  x11proto-composite-dev,
  x11proto-core-dev,
  x11proto-damage-dev,
@@ -206,12 +217,13 @@ Depends:
  x11proto-xinerama-dev,
  xtrans-dev,
  zlib1g-dev,
- steamrt-libdevel,
  ${misc:Depends},
  ${shlibs:Depends},
-Description: Development metapackage for steam-runtime.
- This meta-package provides development tools building against
- the steam-runtime.
+Description: Development metapackage for steam-runtime - non-multiarch
+ This metapackage provides development files to build games against
+ libraries in the Steam Runtime. The libraries depended on by this
+ package are not available for "multiarch" installation, and are only
+ provided for the primary architecture.
 
 Package: steamrt-libdevel
 Multi-Arch: same
