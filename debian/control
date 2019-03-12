@@ -86,7 +86,7 @@ Depends:
  libglib2.0-dev,
  libglu1-mesa-dev,
  libgmp-dev,
- libgnutls28-dev,
+ libgnutls-dev (>= 3.4),
  libgpg-error-dev,
  libgstreamer-plugins-base0.10-dev,
  libgstreamer0.10-dev,

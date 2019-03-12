@@ -27,6 +27,8 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
   * steamrt-dev: Include steamrt-container
   * steamrt-libdevel-non-multiarch: Add fcitx-libs-dev, libmpg123-dev,
     libvulkan-dev for parity with -debug Steam Runtime tarball
+  * steamrt-libdevel-non-multiarch: Depend on libgnutls-dev (>= 3.4)
+    instead of transitional libgnutls28-dev
   * examples, tests/sdk, debian/tests: Add simple autopkgtests for the SDK.
     We can run these inside a SDK schroot or container with
     autopkgtest(1), sadt(1) or prove(1) as an acceptance test to demonstrate
