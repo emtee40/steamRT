@@ -1,3 +1,9 @@
+steamrt (1.h.20190313.0) UNRELEASED; urgency=medium
+
+  * d/.gitignore: Add
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 13 Mar 2019 16:46:19 +0000
+
 steamrt (1.h.20190307.0) heavy; urgency=medium
 
   * chmod all tests +x
