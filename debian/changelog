@@ -29,6 +29,8 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
     libvulkan-dev for parity with -debug Steam Runtime tarball
   * steamrt-libdevel-non-multiarch: Depend on libgnutls-dev (>= 3.4)
     instead of transitional libgnutls28-dev
+  * steamrt-legacy: Add new metapackage encapsulating miscellaneous
+    packages that go in Steam Runtime tarballs
   * examples, tests/sdk, debian/tests: Add simple autopkgtests for the SDK.
     We can run these inside a SDK schroot or container with
     autopkgtest(1), sadt(1) or prove(1) as an acceptance test to demonstrate
