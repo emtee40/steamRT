@@ -1,3 +1,9 @@
+steamrt (2.20190313.0) UNRELEASED; urgency=medium
+
+  * d/.gitignore: Add
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 13 Mar 2019 16:46:19 +0000
+
 steamrt (2.20190307.1) spy; urgency=medium
 
   * gdb-script: Make breakpoint more reliable

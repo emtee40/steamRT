@@ -1,0 +1,10 @@
+/*.debhelper.log
+/*.substvars
+/.debhelper/
+/files
+/steamrt-container/
+/steamrt-dev/
+/steamrt-libdebug/
+/steamrt-libdevel-non-multiarch/
+/steamrt-libdevel/
+/steamrt-libs/
