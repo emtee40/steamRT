@@ -35,6 +35,7 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
     We can run these inside a SDK schroot or container with
     autopkgtest(1), sadt(1) or prove(1) as an acceptance test to demonstrate
     that a new SDK build works.
+  * d/.gitignore: Add
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 26 Feb 2019 16:59:54 +0000
 
