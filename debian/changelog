@@ -19,6 +19,9 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
   * steamrt-dev: Add gdb.
     This is necessary for debugging, and is installed explicitly by
     bootstrap-runtime.sh.
+  * steamrt-dev: Add gcc-4.8 and g++-4.8.
+    These have been announced to be the default C and C++ compilers for
+    games targeting the Steam Runtime environment.
   * steamrt-libs: Drop libcggl.
     This is a virtual package provided by libcg rather than a separate
     package.
