@@ -22,6 +22,9 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
   * steamrt-dev: Add gcc-4.8 and g++-4.8.
     These have been announced to be the default C and C++ compilers for
     games targeting the Steam Runtime environment.
+  * steamrt-dev: Add make.
+    cmake doesn't pull this in as a hard dependency, but we'd better
+    have it.
   * steamrt-libs: Drop libcggl.
     This is a virtual package provided by libcg rather than a separate
     package.
