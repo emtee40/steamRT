@@ -29,6 +29,8 @@ Package: steamrt-dev
 Architecture: any
 Depends:
  cmake,
+ g++-4.6,
+ gcc-4.6,
  g++-4.8,
  gcc-4.8,
  gdb,
