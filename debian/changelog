@@ -30,6 +30,9 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
     have it.
   * steamrt-dev: Add build-essential.
     This is installed explicitly by bootstrap-runtime.sh.
+  * steamrt-dev: Add gdbserver, libcc1-0, libtool.
+    In the schroot these have historically been pulled in by Recommends,
+    but we don't install Recommends in container-based environments.
   * steamrt-libs: Drop libcggl.
     This is a virtual package provided by libcg rather than a separate
     package.
