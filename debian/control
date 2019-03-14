@@ -29,6 +29,8 @@ Package: steamrt-dev
 Architecture: any
 Depends:
  build-essential,
+ clang-3.4,
+ clang-3.6,
  cmake,
  g++-4.6,
  gcc-4.6,

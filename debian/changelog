@@ -25,6 +25,8 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
   * steamrt-dev: Explicitly include gcc-4.6 and g++-4.6.
     These were the default C and C++ compilers in Ubuntu 12.04, and are
     used to compile most packages in the Steam Runtime itself.
+  * steamrt-dev: Add clang-3.4 and clang-3.6.
+    These are provided as alternative C and C++ compilers.
   * steamrt-dev: Add make.
     cmake doesn't pull this in as a hard dependency, but we'd better
     have it.
