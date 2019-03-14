@@ -40,6 +40,7 @@ Depends:
  gdbserver,
  libcc1-0,
  libtool,
+ lldb-3.6,
  make,
  perl,
  pkg-config,
