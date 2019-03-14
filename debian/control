@@ -28,6 +28,7 @@ Description: Executables for Steam Runtime containers
 Package: steamrt-dev
 Architecture: any
 Depends:
+ build-essential,
  cmake,
  g++-4.6,
  gcc-4.6,

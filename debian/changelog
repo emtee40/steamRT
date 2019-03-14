@@ -28,6 +28,8 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
   * steamrt-dev: Add make.
     cmake doesn't pull this in as a hard dependency, but we'd better
     have it.
+  * steamrt-dev: Add build-essential.
+    This is installed explicitly by bootstrap-runtime.sh.
   * steamrt-libs: Drop libcggl.
     This is a virtual package provided by libcg rather than a separate
     package.
