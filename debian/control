@@ -17,7 +17,7 @@ Depends:
  libx11-data,
  pciutils,
  realpath,
- steamrt-libs,
+ steamrt-libs (= ${binary:Version}),
  xterm,
  xz-utils,
  zenity,
@@ -28,7 +28,40 @@ Description: Executables for Steam Runtime containers
 Package: steamrt-dev
 Architecture: any
 Depends:
+ cmake,
+ gdb,
+ perl,
+ pkg-config,
+ time,
+ wget,
+ steamrt-container (= ${binary:Version}),
+ steamrt-libdevel (= ${binary:Version}),
+ steamrt-libdevel-non-multiarch (= ${binary:Version}),
+ ${misc:Depends},
+ ${shlibs:Depends},
+Description: Development metapackage for steam-runtime.
+ This meta-package provides development tools building against
+ the steam-runtime.
+
+Package: steamrt-legacy
+Architecture: any
+Section: misc
+Depends:
+ gcc-4.6-base,
+ gcc-5-base,
+ libstdc++6-4.6-pic,
+ nvidia-cg-toolkit,
+ steamrt-libs (= ${binary:Version}),
+ zenity,
+Description: Packages for Steam Runtime tarball
+ This metapackage installs packages that are available in the Steam
+ Runtime LD_LIBRARY_PATH tarball for historical reasons.
+
+Package: steamrt-libdevel-non-multiarch
+Architecture: any
+Depends:
  comerr-dev,
+ fcitx-libs-dev,
  freeglut3-dev,
  krb5-multidev,
  libacl1-dev,
@@ -67,7 +100,7 @@ Depends:
  libglib2.0-dev,
  libglu1-mesa-dev,
  libgmp-dev,
- libgnutls28-dev,
+ libgnutls-dev (>= 3.4),
  libgpg-error-dev,
  libgstreamer-plugins-base0.10-dev,
  libgstreamer0.10-dev,
@@ -84,6 +117,7 @@ Depends:
  liblcms2-dev,
  libldap2-dev,
  libltdl-dev,
+ libmpg123-dev,
  libmikmod2-dev,
  libncurses5-dev,
  libncursesw5-dev,
@@ -135,6 +169,7 @@ Depends:
  libvdpau-dev,
  libvorbis-dev,
  libvpx-dev,
+ libvulkan-dev,
  libwrap0-dev,
  libx11-dev,
  libx11-xcb-dev,
@@ -200,12 +235,13 @@ Depends:
  x11proto-xinerama-dev,
  xtrans-dev,
  zlib1g-dev,
- steamrt-libdevel,
  ${misc:Depends},
  ${shlibs:Depends},
-Description: Development metapackage for steam-runtime.
- This meta-package provides development tools building against
- the steam-runtime.
+Description: Development metapackage for steam-runtime - non-multiarch
+ This metapackage provides development files to build games against
+ libraries in the Steam Runtime. The libraries depended on by this
+ package are not available for "multiarch" installation, and are only
+ provided for the primary architecture.
 
 Package: steamrt-libdevel
 Multi-Arch: same
@@ -250,7 +286,6 @@ Depends:
  libcanberra0,
  libcap2,
  libcg,
- libcggl,
  libcomerr2,
  libcups2,
  libcurl3,

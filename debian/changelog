@@ -1,3 +1,44 @@
+steamrt (1.20190226.0) UNRELEASED; urgency=medium
+
+  * Use a branch- and date-based versioning scheme
+  * steamrt-dev: Explicitly include perl in the SDK.
+    This is useful as a scripting language and to run tests with prove(1).
+    It has historically been pulled in by libva-dev anyway.
+  * steamrt-dev: Add pkg-config.
+    This is frequently used to find libraries, and is installed explicitly
+    by bootstrap-runtime.sh.
+  * steamrt-dev: Add time.
+    This is frequently assumed to be present (when not a shell builtin),
+    and is installed explicitly by bootstrap-runtime.sh.
+  * steamrt-dev: Add wget.
+    This is commonly used to download dependencies, and is installed
+    explicitly by bootstrap-runtime.sh.
+  * steamrt-dev: Add cmake.
+    This is a popular build system, and is installed explicitly by
+    bootstrap-runtime.sh.
+  * steamrt-dev: Add gdb.
+    This is necessary for debugging, and is installed explicitly by
+    bootstrap-runtime.sh.
+  * steamrt-libs: Drop libcggl.
+    This is a virtual package provided by libcg rather than a separate
+    package.
+  * steamrt-dev: Split out steamrt-libdevel-non-multiarch
+  * Install metapackages with a lockstep version number
+  * steamrt-dev: Include steamrt-container
+  * steamrt-libdevel-non-multiarch: Add fcitx-libs-dev, libmpg123-dev,
+    libvulkan-dev for parity with -debug Steam Runtime tarball
+  * steamrt-libdevel-non-multiarch: Depend on libgnutls-dev (>= 3.4)
+    instead of transitional libgnutls28-dev
+  * steamrt-legacy: Add new metapackage encapsulating miscellaneous
+    packages that go in Steam Runtime tarballs
+  * examples, tests/sdk, debian/tests: Add simple autopkgtests for the SDK.
+    We can run these inside a SDK schroot or container with
+    autopkgtest(1), sadt(1) or prove(1) as an acceptance test to demonstrate
+    that a new SDK build works.
+  * d/.gitignore: Add
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 26 Feb 2019 16:59:54 +0000
+
 steamrt (0.1+steamrt6) scout; urgency=medium
 
   * Add metapackages that pull in Steam Runtime libraries.
