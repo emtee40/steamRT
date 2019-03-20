@@ -1,11 +1,11 @@
-steamrt (1.h.20190313.0) UNRELEASED; urgency=medium
+steamrt (1.h.20190320.0) heavy; urgency=medium
 
   * d/.gitignore: Add
   * steamrt-libs: Add libsqlite3-0.
     This is transitively part of the ABI of 'heavy', via libnss3.
   * steamrt-libdevel: Correspondingly, add libsqlite3-dev.
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 13 Mar 2019 16:46:19 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 20 Mar 2019 13:09:30 +0000
 
 steamrt (1.h.20190307.0) heavy; urgency=medium
 
