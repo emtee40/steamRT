@@ -1,4 +1,4 @@
-steamrt (1.20190226.0) UNRELEASED; urgency=medium
+steamrt (1.20190320.0) scout; urgency=medium
 
   * Use a branch- and date-based versioning scheme
   * steamrt-dev: Explicitly include perl in the SDK.
@@ -37,7 +37,7 @@ steamrt (1.20190226.0) UNRELEASED; urgency=medium
     that a new SDK build works.
   * d/.gitignore: Add
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 26 Feb 2019 16:59:54 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 20 Mar 2019 13:06:22 +0000
 
 steamrt (0.1+steamrt6) scout; urgency=medium
 
