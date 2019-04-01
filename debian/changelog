@@ -1,3 +1,10 @@
+steamrt (1.h.20190320.1) UNRELEASED; urgency=medium
+
+  * steamrt-libdebug: Add debug symbols for as many libraries as possible
+    without modification
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 01 Apr 2019 15:59:19 +0100
+
 steamrt (1.h.20190320.0) heavy; urgency=medium
 
   * d/.gitignore: Add

@@ -84,8 +84,104 @@ Package: steamrt-libdebug
 Multi-Arch: same
 Architecture: any
 Section: debug
+# Missing:
+#
+# libacl1
+# libapt-pkg4.12
+# libattr1
+# libaudit1
+# libblkid1
+# libbz2-1.0
+# libcryptsetup4
+# libdatrie1
+# libdebconfclient0
+# libdevmapper1.02.1
+# libexpat1
+# libfreetype6
+# libgpg-error0
+# libharfbuzz0b
+# libidn11
+# libkmod2
+# liblzma5
+# libmount1
+# libpam0g
+# libpng12-0
+# libprocps3
+# librtmp1
+# libselinux1
+# libslang2
+# libsmartcols1
+# libthai0
+# libusb-0.1-4
+#
+# Unsuitable:
+#
+# dbus-1-dbg (depends on dbus, dbus-x11, libdbus-glib-1-2)
+# libcap2-dbg (depends on libcap2-dev, libpam-cap)
+# systemd-dbg (depends on systemd, udev)
+#
 Depends:
+ cyrus-sasl2-dbg,
+ e2fslibs-dbg,
+ file-dbg,
+ keyutils-dbg,
+ libasound2-dbg,
+ libatk1.0-dbg,
+ libatk-bridge2.0-0-dbg,
+ libatspi2.0-0-dbg,
  libc6-dbg,
+ libcairo2-dbg,
+ libcomerr2-dbg,
+ libcurl3-dbg,
+ libffi6-dbg,
+ libfontconfig1-dbg,
+ libgcc1-dbg,
+ libgcrypt20-dbg,
+ libglib2.0-0-dbg,
+ libgnutls28-dbg,
+ libgraphite2-3-dbg,
+ libice6-dbg,
+ libkrb5-dbg,
+ libldap-2.4-2-dbg,
+ libncurses5-dbg,
+ libncursesw5-dbg,
+ libnspr4-dbg,
+ libnss3-dbg,
+ libp11-kit0-dbg,
+ libpango1.0-0-dbg,
+ libpcre3-dbg,
+ libpixman-1-0-dbg,
+ libreadline6-dbg,
+ libsm6-dbg,
+ libsqlite3-0-dbg,
+ libssh2-1-dbg,
+ libssl1.0.0-dbg,
+ libstdc++6-4.9-dbg,
+ libtasn1-6-dbg,
+ libustr-1.0-1-dbg,
+ libx11-6-dbg,
+ libx11-xcb1-dbg,
+ libxau6-dbg,
+ libxaw7-dbg,
+ libxcb1-dbg,
+ libxcb-render0-dbg,
+ libxcb-shm0-dbg,
+ libxcomposite1-dbg,
+ libxcursor1-dbg,
+ libxdamage1-dbg,
+ libxdmcp6-dbg,
+ libxext6-dbg,
+ libxfixes3-dbg,
+ libxi6-dbg,
+ libxmu6-dbg,
+ libxpm4-dbg,
+ libxrandr2-dbg,
+ libxrender1-dbg,
+ libxss1-dbg,
+ libxt6-dbg,
+ libxtst6-dbg,
+ nettle-dbg,
+ zlib1g-dbg,
 Description: Library debug symbols metapackage for Steam Runtime
  This metapackage provides detached debug symbols for the libraries and
  plugins available to games in the Steam Runtime.
