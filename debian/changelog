@@ -1,6 +1,8 @@
 steamrt (2.20190313.0) UNRELEASED; urgency=medium
 
   * d/.gitignore: Add
+  * steamrt-libdebug: Install as many debug symbols as are readily available
+  * steamrt-libdebug: Split out steamrt-libdebug-non-multiarch
 
  -- Simon McVittie <smcv@collabora.com>  Wed, 13 Mar 2019 16:46:19 +0000
 
