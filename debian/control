@@ -28,8 +28,20 @@ Description: Executables for Steam Runtime containers
 Package: steamrt-dev
 Architecture: any
 Depends:
+ build-essential,
+ clang-3.4,
+ clang-3.6,
  cmake,
+ g++-4.6,
+ gcc-4.6,
+ g++-4.8,
+ gcc-4.8,
  gdb,
+ gdbserver,
+ libcc1-0,
+ libtool,
+ lldb-3.6,
+ make,
  perl,
  pkg-config,
  time,
