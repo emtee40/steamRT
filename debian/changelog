@@ -1,4 +1,4 @@
-steamrt (1.20190403.0) UNRELEASED; urgency=medium
+steamrt (1.20190403.0) scout; urgency=medium
 
   * steamrt-dev: Add gcc-4.8 and g++-4.8.
     These have been announced to be the default C and C++ compilers for
@@ -21,7 +21,7 @@ steamrt (1.20190403.0) UNRELEASED; urgency=medium
     In the schroot these have historically been pulled in by Recommends,
     but we don't install Recommends in container-based environments.
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 03 Apr 2019 13:23:26 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 03 Apr 2019 13:23:57 +0100
 
 steamrt (1.20190320.0) scout; urgency=medium
 
