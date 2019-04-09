@@ -1,4 +1,4 @@
-steamrt (1.20190403.1) UNRELEASED; urgency=medium
+steamrt (1.20190409.0) scout; urgency=medium
 
   * steamrt-dev: Add meson build system, including ninja-build
   * steamrt-dev: Explicitly include python and python3.
@@ -15,7 +15,7 @@ steamrt (1.20190403.1) UNRELEASED; urgency=medium
     notably dos2unix, unix2dos, basic network tools and a cut-down vi
     implementation.
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 09 Apr 2019 14:29:25 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 09 Apr 2019 17:27:55 +0100
 
 steamrt (1.20190403.0) scout; urgency=medium
 
