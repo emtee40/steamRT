@@ -1,4 +1,5 @@
 Tests: cmake-glib.t cmake-sdl.t cxx.t gdb.t hello.t make-glib.t make-sdl.t
 Tests-Directory: tests/sdk
-Depends: steamrt-dev
+Depends:
+ steamrt-dev,
 Restrictions: allow-stderr

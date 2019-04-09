@@ -33,8 +33,8 @@ Depends:
  clang-3.6,
  cmake,
  g++-4.6,
- gcc-4.6,
  g++-4.8,
+ gcc-4.6,
  gcc-4.8,
  gdb,
  gdbserver,
@@ -48,11 +48,11 @@ Depends:
  pkg-config,
  python,
  python3,
- time,
- wget,
  steamrt-container (= ${binary:Version}),
  steamrt-libdevel (= ${binary:Version}),
  steamrt-libdevel-non-multiarch (= ${binary:Version}),
+ time,
+ wget,
  ${misc:Depends},
  ${shlibs:Depends},
 Description: Development metapackage for steam-runtime.
@@ -72,6 +72,20 @@ Depends:
 Description: Packages for Steam Runtime tarball
  This metapackage installs packages that are available in the Steam
  Runtime LD_LIBRARY_PATH tarball for historical reasons.
+
+Package: steamrt-libdevel
+Multi-Arch: same
+Architecture: any
+Depends:
+ libcapsule-dev,
+ libcapsule-tools-relocatable,
+ libopus-dev,
+ libopusfile-dev,
+Description: Development metapackage for steam-runtime - multiarch
+ This metapackage provides development files to build games against
+ libraries in the Steam Runtime. The libraries depended on by this
+ package are available for "multiarch" installation for both amd64 and
+ i386 in the same container or chroot.
 
 Package: steamrt-libdevel-non-multiarch
 Architecture: any
@@ -133,8 +147,8 @@ Depends:
  liblcms2-dev,
  libldap2-dev,
  libltdl-dev,
- libmpg123-dev,
  libmikmod2-dev,
+ libmpg123-dev,
  libncurses5-dev,
  libncursesw5-dev,
  libnm-glib-dev,
@@ -259,20 +273,6 @@ Description: Development metapackage for steam-runtime - non-multiarch
  package are not available for "multiarch" installation, and are only
  provided for the primary architecture.
 
-Package: steamrt-libdevel
-Multi-Arch: same
-Architecture: any
-Depends:
- libcapsule-dev,
- libcapsule-tools-relocatable,
- libopus-dev,
- libopusfile-dev,
-Description: Development metapackage for steam-runtime - multiarch
- This metapackage provides development files to build games against
- libraries in the Steam Runtime. The libraries depended on by this
- package are available for "multiarch" installation for both amd64 and
- i386 in the same container or chroot.
-
 Package: steamrt-libs
 Multi-Arch: same
 Architecture: any
@@ -286,8 +286,8 @@ Depends:
  libacl1,
  libappindicator1,
  libasn1-8-heimdal,
- libasound2-plugins,
  libasound2,
+ libasound2-plugins,
  libasyncns0,
  libatk1.0-0,
  libattr1,
@@ -323,10 +323,10 @@ Depends:
  libgconf-2-4,
  libgcrypt11,
  libgdk-pixbuf2.0-0,
- libglew1.10,
- libglew1.6,
  libgl1-mesa-dri,
  libgl1-mesa-glx,
+ libglew1.10,
+ libglew1.6,
  libglib2.0-0,
  libglu1-mesa,
  libgmp10,
