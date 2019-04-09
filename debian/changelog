@@ -1,6 +1,9 @@
 steamrt (1.20190403.1) UNRELEASED; urgency=medium
 
   * steamrt-dev: Add meson build system, including ninja-build
+  * steamrt-dev: Explicitly include python and python3
+    These would be pulled in by lldb-3.6 and Meson respectively but seem
+    worthwhile to be guaranteed to be available.
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 09 Apr 2019 14:29:25 +0100
 

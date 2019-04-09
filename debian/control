@@ -46,6 +46,8 @@ Depends:
  ninja-build,
  perl,
  pkg-config,
+ python,
+ python3,
  time,
  wget,
  steamrt-container (= ${binary:Version}),
