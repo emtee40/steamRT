@@ -263,6 +263,8 @@ Package: steamrt-libdevel
 Multi-Arch: same
 Architecture: any
 Depends:
+ libcapsule-dev,
+ libcapsule-tools-relocatable,
  libopus-dev,
  libopusfile-dev,
 Description: Development metapackage for steam-runtime - multiarch
