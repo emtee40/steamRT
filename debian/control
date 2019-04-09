@@ -42,6 +42,8 @@ Depends:
  libtool,
  lldb-3.6,
  make,
+ meson,
+ ninja-build,
  perl,
  pkg-config,
  time,

@@ -1,3 +1,9 @@
+steamrt (1.20190403.1) UNRELEASED; urgency=medium
+
+  * steamrt-dev: Add meson build system, including ninja-build
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 09 Apr 2019 14:29:25 +0100
+
 steamrt (1.20190403.0) scout; urgency=medium
 
   * steamrt-dev: Add gcc-4.8 and g++-4.8.
