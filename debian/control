@@ -29,6 +29,7 @@ Package: steamrt-dev
 Architecture: any
 Depends:
  build-essential,
+ busybox,
  clang-3.4,
  clang-3.6,
  cmake,

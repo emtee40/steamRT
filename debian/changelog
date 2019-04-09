@@ -10,6 +10,10 @@ steamrt (1.20190403.1) UNRELEASED; urgency=medium
   * Add test coverage for Meson build system
   * steamrt-dev: Add less.
     A pager is a useful tool to have in the SDK.
+  * steamrt-dev: Add busybox.
+    This gives us lightweight versions of various common/basic tools,
+    notably dos2unix, unix2dos, basic network tools and a cut-down vi
+    implementation.
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 09 Apr 2019 14:29:25 +0100
 
