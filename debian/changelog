@@ -1,3 +1,12 @@
+steamrt (2.20190401.1) UNRELEASED; urgency=medium
+
+  * steamrt-dev: Don't depend on steamrt-libdebug.
+    We probably want to be able to build a SDK image without debug symbols,
+    and the flatdeb-steam runtime recipe explicitly includes both -libdebug
+    and -libdebug-non-multiarch.
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 09 Apr 2019 16:25:30 +0100
+
 steamrt (2.20190401.0) spy; urgency=medium
 
   * d/.gitignore: Add

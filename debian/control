@@ -51,13 +51,15 @@ Depends:
  procps,
  python3,
  steamrt-container (= ${binary:Version}),
- steamrt-libdebug (= ${binary:Version}),
  steamrt-libdevel (= ${binary:Version}),
  steamrt-libdevel-non-multiarch (= ${binary:Version}),
  strace,
  time,
  ${misc:Depends},
  ${shlibs:Depends},
+Suggests:
+ steamrt-libdebug (= ${binary:Version}),
+ steamrt-libdebug-non-multiarch (= ${binary:Version}),
 Description: Development metapackage for steam-runtime.
  This metapackage provides development tools to build games against
  the Steam Runtime, and library development files for libraries that
