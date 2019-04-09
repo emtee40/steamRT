@@ -5,6 +5,8 @@
 /steamrt-container/
 /steamrt-dev/
 /steamrt-legacy/
+/steamrt-libdebug/
+/steamrt-libdebug-non-multiarch/
 /steamrt-libdevel-non-multiarch/
 /steamrt-libdevel/
 /steamrt-libs/
