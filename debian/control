@@ -38,6 +38,7 @@ Depends:
  gcc-4.8,
  gdb,
  gdbserver,
+ less,
  libcc1-0,
  libtool,
  lldb-3.6,

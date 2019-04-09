@@ -1,13 +1,15 @@
 steamrt (1.20190403.1) UNRELEASED; urgency=medium
 
   * steamrt-dev: Add meson build system, including ninja-build
-  * steamrt-dev: Explicitly include python and python3
+  * steamrt-dev: Explicitly include python and python3.
     These would be pulled in by lldb-3.6 and Meson respectively but seem
     worthwhile to be guaranteed to be available.
   * steamrt-libdevel: Add libcapsule-dev and libcapsule-tools-relocatable
   * Normalize dependency lists with `wrap-and-sort -abst`
   * Add steamrt-libdebug, steamrt-libdebug-non-multiarch packages
   * Add test coverage for Meson build system
+  * steamrt-dev: Add less.
+    A pager is a useful tool to have in the SDK.
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 09 Apr 2019 14:29:25 +0100
 
