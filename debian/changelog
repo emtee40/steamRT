@@ -4,6 +4,7 @@ steamrt (2.20190401.1) UNRELEASED; urgency=medium
     We probably want to be able to build a SDK image without debug symbols,
     and the flatdeb-steam runtime recipe explicitly includes both -libdebug
     and -libdebug-non-multiarch.
+  * Add a test to assert that python3 works
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 09 Apr 2019 16:25:30 +0100
 
