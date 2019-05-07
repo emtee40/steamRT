@@ -49,6 +49,7 @@ Depends:
  perl,
  pkg-config,
  procps,
+ psmisc,
  python3,
  steamrt-container (= ${binary:Version}),
  steamrt-libdevel (= ${binary:Version}),
