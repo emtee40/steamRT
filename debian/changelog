@@ -1,3 +1,9 @@
+steamrt (1.20190409.1) UNRELEASED; urgency=medium
+
+  * Add a test to assert that the SDK contains psmisc (pstree)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 07 May 2019 14:23:14 +0100
+
 steamrt (1.20190409.0) scout; urgency=medium
 
   * steamrt-dev: Add meson build system, including ninja-build
