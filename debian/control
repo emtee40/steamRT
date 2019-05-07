@@ -62,6 +62,7 @@ Depends:
  perl,
  pkg-config,
  procps,
+ psmisc,
  python,
  python3,
  python3-debian,

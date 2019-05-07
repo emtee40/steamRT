@@ -1,5 +1,6 @@
 steamrt (1.h.20190320.1) UNRELEASED; urgency=medium
 
+  * steamrt-dev: Add psmisc
   * Add basic test coverage for the fish shell
   * Add tests asserting that python and python3 work in the SDK
 
