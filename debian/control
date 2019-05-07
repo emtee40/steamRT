@@ -33,6 +33,7 @@ Depends:
  clang-7,
  cmake,
  dpkg-dev,
+ fish,
  g++-5-multilib,
  g++-7-multilib,
  g++-8-multilib,
