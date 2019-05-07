@@ -1,5 +1,6 @@
 steamrt (1.20190409.1) UNRELEASED; urgency=medium
 
+  * steamrt-dev: Add fish, an interactive shell
   * Add a test to assert that the SDK contains psmisc (pstree)
   * Add tests to assert that the SDK contains working python and python3
 
