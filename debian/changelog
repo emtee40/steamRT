@@ -11,6 +11,8 @@ steamrt (2.20190401.1) UNRELEASED; urgency=medium
   * steamrt-dev: Add psmisc
     - tests/sdk, d/tests/control: Add a test that runs pstree
   * Add a test to assert that python3 works
+  * steamrt-libs, -libdevel, -libdebug: Add libxtst6.
+    The Source engine uses this.
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 09 Apr 2019 16:25:30 +0100
 

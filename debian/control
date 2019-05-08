@@ -200,6 +200,7 @@ Depends:
  libxrender1-dbgsym,
  libxss1-dbg,
  libxt6-dbg,
+ libxtst6-dbgsym,
  libxxf86vm1-dbg,
 Description: Library debug symbols metapackage for Steam Runtime
  This metapackage provides detached debug symbols for the libraries and
@@ -345,6 +346,7 @@ Depends:
  libxrender-dev,
  libxss-dev,
  libxt-dev,
+ libxtst-dev,
  libxxf86vm-dev,
  nettle-dev,
  nvidia-cg-dev,
@@ -502,6 +504,7 @@ Depends:
  libxrender1,
  libxss1,
  libxt6,
+ libxtst6,
  libxxf86vm1,
  zlib1g,
 Description: Library metapackage for Steam Runtime
