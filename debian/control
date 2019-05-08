@@ -222,34 +222,6 @@ Description: Library debug symbols metapackage for Steam Runtime - non-multiarch
  plugins available to games in the Steam Runtime. These libraries do not
  have co-installable amd64 and i386 debug symbols.
 
-Package: steamrt-libdevel-non-multiarch
-Architecture: any
-Depends:
- libacl1-dev,
- libasyncns-dev,
- libgcrypt20-dev,
- libgdk-pixbuf2.0-dev,
- libgnutls28-dev,
- libgpg-error-dev,
- libgtk2.0-dev,
- libicu-dev,
- libnotify-dev,
- libpango1.0-dev,
- libpci-dev,
- libsdl2-dev,
- libsdl2-image-dev,
- libsdl2-mixer-dev,
- libsdl2-net-dev,
- libsdl2-ttf-dev,
- libsndfile1-dev,
- libtiff-dev,
- libxml2-dev,
-Description: Development metapackage for steam-runtime - non-multiarch
- This metapackage provides development files to build games against
- libraries in the Steam Runtime. The libraries depended on by this
- package are not available for "multiarch" installation, and are only
- provided for the primary architecture, usually amd64.
-
 Package: steamrt-libdevel
 Multi-Arch: same
 Architecture: any
@@ -359,6 +331,34 @@ Description: Development metapackage for steam-runtime - multiarch
  libraries in the Steam Runtime. The libraries depended on by this
  package are available for "multiarch" installation for both amd64 and
  i386 in the same container or chroot.
+
+Package: steamrt-libdevel-non-multiarch
+Architecture: any
+Depends:
+ libacl1-dev,
+ libasyncns-dev,
+ libgcrypt20-dev,
+ libgdk-pixbuf2.0-dev,
+ libgnutls28-dev,
+ libgpg-error-dev,
+ libgtk2.0-dev,
+ libicu-dev,
+ libnotify-dev,
+ libpango1.0-dev,
+ libpci-dev,
+ libsdl2-dev,
+ libsdl2-image-dev,
+ libsdl2-mixer-dev,
+ libsdl2-net-dev,
+ libsdl2-ttf-dev,
+ libsndfile1-dev,
+ libtiff-dev,
+ libxml2-dev,
+Description: Development metapackage for steam-runtime - non-multiarch
+ This metapackage provides development files to build games against
+ libraries in the Steam Runtime. The libraries depended on by this
+ package are not available for "multiarch" installation, and are only
+ provided for the primary architecture, usually amd64.
 
 Package: steamrt-libs
 Multi-Arch: same
