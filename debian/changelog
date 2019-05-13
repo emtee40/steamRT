@@ -1,8 +1,8 @@
-steamrt (2.20190508.2) UNRELEASED; urgency=medium
+steamrt (2.20190513.0) spy; urgency=medium
 
   * steamrt-dev: Add python (Python 2) and a regression test
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 13 May 2019 17:11:47 +0100
+ -- Simon McVittie <smcv@collabora.com>  Mon, 13 May 2019 19:58:09 +0100
 
 steamrt (2.20190508.1) spy; urgency=medium
 
