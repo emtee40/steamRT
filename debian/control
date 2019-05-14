@@ -72,6 +72,7 @@ Depends:
  steamrt-libdevel-non-multiarch (= ${binary:Version}),
  strace,
  time,
+ vulkan-utils,
  wget,
  ${misc:Depends},
  ${shlibs:Depends},
@@ -124,6 +125,7 @@ Depends:
  libstdc++6,
  libtinfo-dev,
  libtinfo5,
+ libvulkan-dev,
  uuid-dev,
 Description: Development metapackage for steam-runtime - multiarch
  This metapackage provides development files to build games against
@@ -163,6 +165,7 @@ Depends:
  libselinux1,
  libsqlite3-0,
  libthai0,
+ libvulkan1,
  libx11-6,
  libx11-xcb1,
  libxau6,
