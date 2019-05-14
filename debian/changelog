@@ -1,3 +1,15 @@
+steamrt (1.h.20190514.1) UNRELEASED; urgency=medium
+
+  * Add GLEW
+    - steamrt-libdevel-non-multiarch: Add libglew-dev and libglewmx-dev
+      (they are themselves multiarch, but depend on libglu1-mesa-dev which
+      is not)
+    - steamrt-libs: Add libglew1.10 and libglewmx1.10
+    - steamrt-libdebug-non-multiarch: Add new package depending on
+      libglew-dbg and libglewmx-dbg
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 14 May 2019 17:54:41 +0100
+
 steamrt (1.h.20190514.0) heavy; urgency=medium
 
   * Add Vulkan loader

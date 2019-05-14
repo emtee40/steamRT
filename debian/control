@@ -82,6 +82,18 @@ Description: Development metapackage for steam-runtime.
  This metapackage provides development tools to build games against
  the Steam Runtime.
 
+Package: steamrt-libdebug-non-multiarch
+Architecture: any
+Depends:
+ libglew-dbg,
+ libglewmx-dbg,
+Description: Debug symbols for steam-runtime - non-multiarch
+ This metapackage provides detached debug symbols for the libraries and
+ plugins available to games in the Steam Runtime.
+ .
+ The packages depended on by this package are only available for the
+ primary architecture, normally amd64.
+
 Package: steamrt-libdebug
 Multi-Arch: same
 Architecture: any
@@ -99,6 +111,8 @@ Depends:
  libatk-bridge2.0-dev,
  libatspi2.0-dev,
  libcups2-dev,
+ libglew-dev,
+ libglewmx-dev,
  libgnome-keyring-dev,
  libgtk2.0-dev,
  libgtkglext1-dev,
@@ -151,6 +165,8 @@ Depends:
  libfontconfig1,
  libfreetype6,
  libgcc1,
+ libglew1.10,
+ libglewmx1.10,
  libglib2.0-0,
  libgraphite2-3,
  libharfbuzz0b,
