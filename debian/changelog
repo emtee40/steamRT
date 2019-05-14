@@ -1,4 +1,4 @@
-steamrt (1.h.20190514.1) UNRELEASED; urgency=medium
+steamrt (1.h.20190514.1) heavy; urgency=medium
 
   * Add GLEW
     - steamrt-libdevel-non-multiarch: Add libglew-dev and libglewmx-dev
@@ -10,7 +10,7 @@ steamrt (1.h.20190514.1) UNRELEASED; urgency=medium
   * steamrt-libs: Add libstdc++6. libvulkan1 needs this, which makes it part
     of the ABI, and the build-runtime.py consistency check asserts that.
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 14 May 2019 17:54:41 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 14 May 2019 20:02:51 +0100
 
 steamrt (1.h.20190514.0) heavy; urgency=medium
 
