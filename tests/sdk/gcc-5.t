@@ -7,7 +7,7 @@ set -e
 set -u
 set -x
 
-# Test that we can compile a simple project using make.
+# Test that we can compile a simple project using gcc 5.
 
 echo "1..1"
 
@@ -17,11 +17,11 @@ cleanup () {
 }
 trap cleanup 0 INT QUIT ABRT PIPE TERM
 
-cp -a examples/make/* "$tmpdir"
+cp -a examples/make-glib/* "$tmpdir"
 
-make -C "$tmpdir" V=1
+make -C "$tmpdir" V=1 CC=gcc-5
 "$tmpdir/hello"
-make -C "$tmpdir" V=1 clean
+make -C "$tmpdir" V=1 CC=gcc-5 clean
 
 echo "ok 1"
 

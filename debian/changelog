@@ -1,3 +1,9 @@
+steamrt (1.h.20190514.2) UNRELEASED; urgency=medium
+
+  * steamrt-dev: Add gcc-5, g++-5
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 14 May 2019 20:10:43 +0100
+
 steamrt (1.h.20190514.1) heavy; urgency=medium
 
   * Add GLEW

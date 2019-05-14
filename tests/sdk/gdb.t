@@ -26,7 +26,7 @@ if [ -e /.dockerenv ] || grep docker /proc/self/cgroup >/dev/null; then
     exit 0
 fi
 
-cp -a examples/make/* "$tmpdir"
+cp -a examples/make-glib/* "$tmpdir"
 
 make -C "$tmpdir" V=1
 gdb --batch --return-child-result -x tests/sdk/gdb-script --args "$tmpdir/hello"
