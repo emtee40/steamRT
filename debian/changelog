@@ -1,11 +1,11 @@
-steamrt (1.h.20190507.1) UNRELEASED; urgency=medium
+steamrt (1.h.20190514.0) heavy; urgency=medium
 
   * Add Vulkan loader
     - steamrt-dev: Add vulkan-utils
     - steamrt-libdevel: Add libvulkan-dev
     - steamrt-libs: Add libvulkan1
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 14 May 2019 13:43:58 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 14 May 2019 15:32:24 +0100
 
 steamrt (1.h.20190507.0) heavy; urgency=medium
 
