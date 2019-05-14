@@ -7,6 +7,8 @@ steamrt (1.h.20190514.1) UNRELEASED; urgency=medium
     - steamrt-libs: Add libglew1.10 and libglewmx1.10
     - steamrt-libdebug-non-multiarch: Add new package depending on
       libglew-dbg and libglewmx-dbg
+  * steamrt-libs: Add libstdc++6. libvulkan1 needs this, which makes it part
+    of the ABI, and the build-runtime.py consistency check asserts that.
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 14 May 2019 17:54:41 +0100
 
