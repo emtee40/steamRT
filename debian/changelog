@@ -1,3 +1,9 @@
+steamrt (2.20190513.1) UNRELEASED; urgency=medium
+
+  * Normalize test dependency list (wrap-and-sort -abst)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 15 May 2019 11:30:47 +0100
+
 steamrt (2.20190513.0) spy; urgency=medium
 
   * steamrt-dev: Add python (Python 2) and a regression test

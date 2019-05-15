@@ -1,4 +1,5 @@
 Tests: cmake-glib.t cmake-sdl.t cxx.t cxx-m32.t g++-5.t gcc-5.t gdb.t hello.t make-glib.t make-sdl.t meson-glib.t meson-sdl.t psmisc.t python.t python3.t
 Tests-Directory: tests/sdk
-Depends: steamrt-dev
+Depends:
+ steamrt-dev,
 Restrictions: allow-stderr
