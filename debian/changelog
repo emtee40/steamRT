@@ -4,6 +4,7 @@ steamrt (1.20190409.1) UNRELEASED; urgency=medium
   * Add tests to assert that the SDK contains working python and python3
   * Rename meson example/test to meson-glib to be consistent with other
     branches
+  * Add a test for linking to SDL2 using Meson
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 07 May 2019 14:23:14 +0100
 
