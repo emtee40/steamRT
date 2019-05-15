@@ -7,6 +7,7 @@ steamrt (1.h.20190514.3) UNRELEASED; urgency=medium
     the runtime or provided by the host system.
   * Normalize dependency lists (wrap-and-sort -ast)
   * Normalize order of package stanzas (wrap-and-sort -abst)
+  * steamrt-dev: Add Suggests on -libdebug-non-multiarch
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 14 May 2019 20:46:23 +0100
 

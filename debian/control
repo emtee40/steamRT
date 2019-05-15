@@ -80,6 +80,7 @@ Depends:
  ${shlibs:Depends},
 Suggests:
  steamrt-libdebug,
+ steamrt-libdebug-non-multiarch,
 Description: Development metapackage for steam-runtime.
  This metapackage provides development tools to build games against
  the Steam Runtime.
