@@ -155,8 +155,8 @@ Architecture: any
 Section: libs
 Depends:
  libasound2,
- libatk1.0-0,
  libatk-bridge2.0-0,
+ libatk1.0-0,
  libatspi2.0-0,
  libcairo2,
  libdatrie1,
@@ -190,9 +190,9 @@ Depends:
  libx11-6,
  libx11-xcb1,
  libxau6,
- libxcb1,
  libxcb-render0,
  libxcb-shm0,
+ libxcb1,
  libxcomposite1,
  libxcursor1,
  libxdamage1,
