@@ -1,4 +1,4 @@
-steamrt (1.h.20190514.3) UNRELEASED; urgency=medium
+steamrt (1.h.20190515.0) heavy; urgency=medium
 
   * steamrt-libs: Add libice6, libsm6, libuuid1, libxmu6, libxt6, which are
     indirect dependencies of libglew1.10. The build process for the
@@ -9,7 +9,7 @@ steamrt (1.h.20190514.3) UNRELEASED; urgency=medium
   * Normalize order of package stanzas (wrap-and-sort -abst)
   * steamrt-dev: Add Suggests on -libdebug-non-multiarch
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 14 May 2019 20:46:23 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 15 May 2019 11:15:04 +0100
 
 steamrt (1.h.20190514.2) heavy; urgency=medium
 
