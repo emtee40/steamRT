@@ -1,3 +1,13 @@
+steamrt (1.h.20190514.3) UNRELEASED; urgency=medium
+
+  * steamrt-libs: Add libice6, libsm6, libuuid1, libxmu6, libxt6, which are
+    indirect dependencies of libglew1.10. The build process for the
+    LD_LIBRARY_PATH runtime requires that we follow recursive dependencies
+    like this and make a decision whether they're meant to be included in
+    the runtime or provided by the host system.
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 14 May 2019 20:46:23 +0100
+
 steamrt (1.h.20190514.2) heavy; urgency=medium
 
   * steamrt-dev: Add gcc-5, g++-5
