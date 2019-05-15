@@ -84,6 +84,16 @@ Description: Development metapackage for steam-runtime.
  This metapackage provides development tools to build games against
  the Steam Runtime.
 
+Package: steamrt-libdebug
+Multi-Arch: same
+Architecture: any
+Section: debug
+Depends:
+ libc6-dbg,
+Description: Library debug symbols metapackage for Steam Runtime
+ This metapackage provides detached debug symbols for the libraries and
+ plugins available to games in the Steam Runtime.
+
 Package: steamrt-libdebug-non-multiarch
 Architecture: any
 Depends:
@@ -96,15 +106,24 @@ Description: Debug symbols for steam-runtime - non-multiarch
  The packages depended on by this package are only available for the
  primary architecture, normally amd64.
 
-Package: steamrt-libdebug
-Multi-Arch: same
+Package: steamrt-libdevel
 Architecture: any
-Section: debug
+Multi-Arch: same
 Depends:
- libc6-dbg,
-Description: Library debug symbols metapackage for Steam Runtime
- This metapackage provides detached debug symbols for the libraries and
- plugins available to games in the Steam Runtime.
+ libc6-dev,
+ libncurses5-dev,
+ libncursesw5-dev,
+ libsqlite3-dev,
+ libtinfo-dev,
+ libtinfo5,
+ libvulkan-dev,
+ uuid-dev,
+Description: Development metapackage for steam-runtime - multiarch
+ This metapackage provides development files to build games against
+ libraries in the Steam Runtime.
+ .
+ The packages depended on by this package are available for all
+ supported architectures in parallel.
 
 Package: steamrt-libdevel-non-multiarch
 Architecture: any
@@ -129,25 +148,6 @@ Description: Development metapackage for steam-runtime - non-multiarch
  .
  The packages depended on by this package are only available for the
  primary architecture, normally amd64.
-
-Package: steamrt-libdevel
-Architecture: any
-Multi-Arch: same
-Depends:
- libc6-dev,
- libncurses5-dev,
- libncursesw5-dev,
- libsqlite3-dev,
- libtinfo-dev,
- libtinfo5,
- libvulkan-dev,
- uuid-dev,
-Description: Development metapackage for steam-runtime - multiarch
- This metapackage provides development files to build games against
- libraries in the Steam Runtime.
- .
- The packages depended on by this package are available for all
- supported architectures in parallel.
 
 Package: steamrt-libs
 Multi-Arch: same
