@@ -1,4 +1,4 @@
-Tests: autotools.t cmake.t cxx.t cxx-m32.t fish.t g++-5.t gcc-5.t gdb.t hello.t java8.t make-glib.t meson.t psmisc.t python.t python3.t
+Tests: autotools.t cmake-glib.t cxx.t cxx-m32.t fish.t g++-5.t gcc-5.t gdb.t hello.t java8.t make-glib.t meson-glib.t psmisc.t python.t python3.t
 Tests-Directory: tests/sdk
 Depends:
  steamrt-dev,

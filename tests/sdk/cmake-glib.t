@@ -7,7 +7,7 @@ set -e
 set -u
 set -x
 
-# Test that we can compile a simple project using meson and ninja.
+# Test that we can compile a simple project using CMake.
 
 echo "1..1"
 
@@ -17,13 +17,13 @@ cleanup () {
 }
 trap cleanup 0 INT QUIT ABRT PIPE TERM
 
-# Meson wants a real locale
-export LC_ALL=C.UTF-8
-
-meson "$tmpdir" "$(pwd)/examples/meson"
-ninja -v -C "$tmpdir"
+srcdir="$(pwd)"
+cd "$tmpdir"
+cmake "$srcdir/examples/cmake-glib"
+cd "$srcdir"
+make -C "$tmpdir" VERBOSE=1
 "$tmpdir/hello"
-ninja -v -C "$tmpdir" clean
+make -C "$tmpdir" VERBOSE=1 clean
 
 echo "ok 1"
 
