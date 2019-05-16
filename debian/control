@@ -35,6 +35,7 @@ Depends:
  bzip2,
  ca-certificates-java,
  clang,
+ clang-4.0,
  cmake,
  cpio,
  devscripts,
