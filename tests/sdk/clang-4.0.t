@@ -1,0 +1,50 @@
+#!/bin/bash
+# Copyright © 2019 Collabora Ltd.
+# SPDX-License-Identifier: BSD-3-Clause
+# (See debian/copyright)
+
+set -e
+set -u
+set -x
+
+# Test that we can compile a simple project using clang.
+
+echo "1..2"
+
+tmpdir="$(mktemp -d)"
+cleanup () {
+    rm -fr "$tmpdir"
+}
+trap cleanup 0 INT QUIT ABRT PIPE TERM
+
+cp -a examples/make-glib/* "$tmpdir"
+
+make -C "$tmpdir" V=1 CC=clang-4.0
+"$tmpdir/hello"
+make -C "$tmpdir" V=1 CC=clang-4.0 clean
+
+echo "ok 1"
+
+# Also check that clang-4.0 is the default.
+
+case "$(clang --version 2>&1)" in
+    (*version\ 4.*)
+        # OK
+        ;;
+
+    (*version\ [1-35-9].*)
+        echo "not ok 2 - Unsupported clang version"
+        clang --version
+        exit 1
+        ;;
+
+    (*)
+        echo "not ok 2 - Could not parse version"
+        clang --version
+        exit 1
+        ;;
+esac
+
+echo "ok 2"
+
+# vim:set sw=4 sts=4 et ft=sh:

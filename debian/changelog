@@ -3,6 +3,8 @@ steamrt (1.h.20190515.1) UNRELEASED; urgency=medium
   * Rename cmake and meson tests to cmake-glib and meson-glib, to be
     consistent with other branches.
   * steamrt-dev: Install clang-4.0 in addition to clang (3.5)
+  * Add tests to assert that clang-4.0 and clang++-4.0 work, and that
+    they are the default
 
  -- Simon McVittie <smcv@collabora.com>  Wed, 15 May 2019 11:28:25 +0100
 
