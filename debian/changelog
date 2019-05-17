@@ -1,4 +1,4 @@
-steamrt (1.h.20190515.1) UNRELEASED; urgency=medium
+steamrt (1.h.20190517.0) heavy; urgency=medium
 
   * Rename cmake and meson tests to cmake-glib and meson-glib, to be
     consistent with other branches.
@@ -6,7 +6,7 @@ steamrt (1.h.20190515.1) UNRELEASED; urgency=medium
   * Add tests to assert that clang-4.0 and clang++-4.0 work, and that
     they are the default
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 15 May 2019 11:28:25 +0100
+ -- Simon McVittie <smcv@collabora.com>  Fri, 17 May 2019 09:33:30 +0100
 
 steamrt (1.h.20190515.0) heavy; urgency=medium
 
