@@ -1,3 +1,9 @@
+steamrt (1.20190603.0) UNRELEASED; urgency=medium
+
+  * Add a build-time syntax check for shell scripts
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 03 Jun 2019 14:28:43 +0100
+
 steamrt (1.20190515.0) scout; urgency=medium
 
   * Add a test to assert that the SDK contains psmisc (pstree)
