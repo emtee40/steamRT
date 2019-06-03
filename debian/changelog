@@ -1,5 +1,6 @@
 steamrt (2.20190513.1) UNRELEASED; urgency=medium
 
+  * Add a build-time syntax check for shell scripts
   * Normalize test dependency list (wrap-and-sort -abst)
 
  -- Simon McVittie <smcv@collabora.com>  Wed, 15 May 2019 11:30:47 +0100
