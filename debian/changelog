@@ -1,3 +1,10 @@
+steamrt (1.h.20190517.1) UNRELEASED; urgency=medium
+
+  * tests: Only assert that clang-4.0, clang++-4.0, Java 8 are the default
+    if we are in a SDK image. An ordinary chroot does not have that setting.
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 03 Jun 2019 14:28:43 +0100
+
 steamrt (1.h.20190517.0) heavy; urgency=medium
 
   * Rename cmake and meson tests to cmake-glib and meson-glib, to be

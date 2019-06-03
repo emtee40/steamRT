@@ -25,26 +25,28 @@ make -C "$tmpdir" V=1 CC=clang-4.0 CXX=clang++-4.0 clean
 
 echo "ok 1"
 
-# Also check that clang-4.0 is the default.
+# If this is the official SDK image, check that clang-4.0 is the default.
 
-case "$(clang++ --version 2>&1)" in
-    (*version\ 4.*)
-        # OK
-        ;;
+if grep -q '^VARIANT="\?SDK"\?$' /usr/lib/os-release; then
+    case "$(clang++ --version 2>&1)" in
+        (*version\ 4.*)
+            echo "ok 2"
+            ;;
 
-    (*version\ [1-35-9].*)
-        echo "not ok 2 - Unsupported clang version"
-        clang++ --version
-        exit 1
-        ;;
+        (*version\ [1-35-9].*)
+            echo "not ok 2 - Unsupported clang version"
+            clang++ --version
+            exit 1
+            ;;
 
-    (*)
-        echo "not ok 2 - Could not parse version"
-        clang++ --version
-        exit 1
-        ;;
-esac
-
-echo "ok 2"
+        (*)
+            echo "not ok 2 - Could not parse version"
+            clang++ --version
+            exit 1
+            ;;
+    esac
+else
+    echo "ok 2 # SKIP this does not appear to be a SDK image"
+fi
 
 # vim:set sw=4 sts=4 et ft=sh:
