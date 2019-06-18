@@ -1,6 +1,16 @@
 steamrt (1.20190603.0) UNRELEASED; urgency=medium
 
   * Add a build-time syntax check for shell scripts
+  * steamrt-dev: Add gcc-5 and g++-5.
+    These have been available in the apt repositories for a while, but
+    were not preinstalled in SDKs until now. gcc-4.8 is still the default
+    compiler.
+  * steamrt-dev: Add clang-3.8.
+    As with gcc 5, this has been available in the apt repositories for a
+    while, but wasn't preinstalled in SDK environments. lldb-3.6 continues
+    to be the only LLVM-based debugger installed.
+  * Add test coverage for compiling with clang and clang++, with the
+    default clang version and all alternative versions.
 
  -- Simon McVittie <smcv@collabora.com>  Mon, 03 Jun 2019 14:28:43 +0100
 
