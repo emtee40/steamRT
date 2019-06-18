@@ -1,4 +1,4 @@
-steamrt (1.20190603.0) UNRELEASED; urgency=medium
+steamrt (1.20190618.0) scout; urgency=medium
 
   * Add a build-time syntax check for shell scripts
   * steamrt-dev: Add gcc-5 and g++-5.
@@ -12,7 +12,7 @@ steamrt (1.20190603.0) UNRELEASED; urgency=medium
   * Add test coverage for compiling with clang and clang++, with the
     default clang version and all alternative versions.
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 03 Jun 2019 14:28:43 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 18 Jun 2019 19:56:56 +0100
 
 steamrt (1.20190515.0) scout; urgency=medium
 
