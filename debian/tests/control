@@ -1,4 +1,4 @@
-Tests: cmake-glib.t cmake-sdl.t cxx.t g++-5.t gcc-5.t gdb.t hello.t make-glib.t make-sdl.t meson-glib.t meson-sdl.t psmisc.t python.t python3.t
+Tests: clang++-3.4.t clang++-3.6.t clang++-3.8.t clang++.t clang-3.4.t clang-3.6.t clang-3.8.t clang.t cmake-glib.t cmake-sdl.t cxx.t g++-5.t gcc-5.t gdb.t hello.t make-glib.t make-sdl.t meson-glib.t meson-sdl.t psmisc.t python.t python3.t
 Tests-Directory: tests/sdk
 Depends:
  steamrt-dev,

@@ -32,6 +32,7 @@ Depends:
  busybox,
  clang-3.4,
  clang-3.6,
+ clang-3.8,
  cmake,
  g++-4.6,
  g++-4.8,
