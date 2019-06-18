@@ -1,6 +1,10 @@
 steamrt (1.20190603.0) UNRELEASED; urgency=medium
 
   * Add a build-time syntax check for shell scripts
+  * steamrt-dev: Add gcc-5 and g++-5.
+    These have been available in the apt repositories for a while, but
+    were not preinstalled in SDKs until now. gcc-4.8 is still the default
+    compiler.
 
  -- Simon McVittie <smcv@collabora.com>  Mon, 03 Jun 2019 14:28:43 +0100
 
