@@ -299,6 +299,7 @@ Architecture: any
 Depends:
  libcapsule-dev,
  libcapsule-tools-relocatable,
+ libcasefold-dev,
  libopus-dev,
  libopusfile-dev,
 Description: Development metapackage for steam-runtime - multiarch
@@ -331,7 +332,6 @@ Depends:
  libcanberra-dev,
  libcanberra-gtk-dev,
  libcap-dev,
- libcasefold-dev [amd64],
  libcups2-dev,
  libcurl4-gnutls-dev,
  libdbus-1-dev,

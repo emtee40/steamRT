@@ -1,3 +1,11 @@
+steamrt (1.20190618.1) UNRELEASED; urgency=medium
+
+  * steamrt-libdevel: Add libcasefold-dev on both architectures
+    - steamrt-libdevel-non-multiarch: Drop libcasefold-dev [amd64],
+      superseded by the above
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 21 Jun 2019 16:50:32 +0100
+
 steamrt (1.20190618.0) scout; urgency=medium
 
   * Add a build-time syntax check for shell scripts
