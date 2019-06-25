@@ -1,10 +1,10 @@
-steamrt (2.20190513.1) UNRELEASED; urgency=medium
+steamrt (2.20190625.0) spy; urgency=medium
 
   * Add a build-time syntax check for shell scripts
   * Normalize test dependency list (wrap-and-sort -abst)
   * steamrt-libs, -libdevel, -libdebug: Add libcasefold0
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 15 May 2019 11:30:47 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 25 Jun 2019 15:24:36 +0100
 
 steamrt (2.20190513.0) spy; urgency=medium
 
