@@ -1,9 +1,11 @@
 include:
     - project: 'steam/steam-ci-pipeline'
       file: '/steam-gitlab-ci-common.yml'
+      ref: 'wip/smcv/misc'
 
     - project: 'steam/steam-ci-pipeline'
       file: '/steam-gitlab-ci-pipeline.yml'
+      ref: 'wip/smcv/misc'
 
 variables:
     BUILD_IMAGE: docker.internal.steamos.cloud/steamrt/sdk:heavy-latest
