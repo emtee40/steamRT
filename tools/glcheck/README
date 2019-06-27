@@ -1,0 +1,20 @@
+The purpose of glcheck is to see which of the following are installed and
+completely functional on the current system so Steam can warn users or
+otherwise display/install some additional requirements as needed:
+
+OpenGL
+GLes
+Vulkan
+
+All of the above are checked in both 32 bit and 64 bit modes.
+
+Once tested a json file of the results is written with the following format:
+
+{ "OpenGL", "version", "wordmode", 1 }
+{ "GLes", "version", "wordmode", 0 }
+{ "Vulkan", "version", "wordmode", 1 }
+
+First in each list is the test OpenGL, GLes or Vulkan, next is the version,
+then the wordmode is either 32bit or 64bit, then 1 if it's completely working
+or 0 if not working.
+
