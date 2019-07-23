@@ -1,5 +1,4 @@
-Tests: autotools.t clang.t clang++.t clang-4.0.t clang++-4.0.t cmake-glib.t cxx.t cxx-m32.t fish.t g++-5.t gcc-5.t gdb.t hello.t java8.t make-glib.t meson-glib.t psmisc.t python.t python3.t
-Tests-Directory: tests/sdk
+Tests: sdk
 Depends:
  steamrt-dev,
 Restrictions: allow-stderr
