@@ -7,4 +7,7 @@ set -e
 set -u
 set -x
 
-exec prove -v tests/sdk/*.t
+prove -v tests/sdk/*.t
+
+make
+python3 ./abi/have-all-libraries.py
