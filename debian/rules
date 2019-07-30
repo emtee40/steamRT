@@ -11,3 +11,7 @@
 
 %:
 	dh $@ 
+
+override_dh_gencontrol:
+	python3 abi/generate-dependencies.py
+	dh_gencontrol
