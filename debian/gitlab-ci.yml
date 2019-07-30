@@ -7,3 +7,6 @@ include:
 
 variables:
     BUILD_IMAGE: docker.internal.steamos.cloud/steamrt/sdk:heavy-latest
+    STEAM_CI_DEPENDENCIES: >-
+        debhelper
+        python3-yaml

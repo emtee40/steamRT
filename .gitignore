@@ -1,0 +1,3 @@
+/.mypy_cache/
+/abi/steam-runtime-abi.json
+__pycache__/

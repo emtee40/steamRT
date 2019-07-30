@@ -1,0 +1,123 @@
+---
+# This file describes the ABI of the Steam Runtime 1½ 'heavy'.
+# See steamrt_abi.py for information on parsing it.
+
+shared_libraries:
+  - libasound.so.2
+  - libatk-bridge-2.0.so.0:
+      deb: libatk-bridge2.0-0
+  - libatk-1.0.so.0:
+      deb: libatk1.0-0
+  - libatspi.so.0:
+      deb: libatspi2.0-0
+  - libcairo.so.2
+  - libc.so.6: &libc6
+      package: libc6
+      from_host_system: true
+      generate_dependency: false
+  - libBrokenLocale.so.1: *libc6
+  - libanl.so.1: *libc6
+  - libcidn.so.1: *libc6
+  - libcrypt.so.1: *libc6
+  - libdl.so.2: *libc6
+  - libm.so.6: *libc6
+  - libnsl.so.1: *libc6
+  - libpthread.so.0: *libc6
+  - libresolv.so.2: *libc6
+  - librt.so.1: *libc6
+  - libthread_db.so.1:
+      package: libc6
+      # http://timetobleed.com/notes-about-an-odd-esoteric-yet-incredibly-useful-library-libthread_db/
+      check_loadable: false
+      from_host_system: true
+      generate_dependency: false
+  - libutil.so.1: *libc6
+  - libdatrie.so.1
+  - libdbus-1.so.3
+  - libexpat.so.1
+  - libexpatw.so.1:
+      deb: libexpat1
+  - libffi.so.6
+  - libfontconfig.so.1
+  - libfreetype.so.6
+  - libgcc_s.so.1:
+      deb: libgcc1
+  - libGLEW.so.1.10
+  - libGLEWmx.so.1.10
+  - libgio-2.0.so.0:
+      deb: libglib2.0-0
+  - libglib-2.0.so.0:
+      deb: libglib2.0-0
+  - libgmodule-2.0.so.0:
+      deb: libglib2.0-0
+  - libgobject-2.0.so.0:
+      deb: libglib2.0-0
+  - libgthread-2.0.so.0:
+      deb: libglib2.0-0
+  - libgraphite2.so.3
+  - libharfbuzz.so.0:
+      deb: libharfbuzz0b
+  - libICE.so.6
+  - libplc4.so:
+      deb: libnspr4
+  - libplds4.so:
+      deb: libnspr4
+  - libnspr4.so
+  - libnss3.so
+  - libssl3.so:
+      deb: libnss3
+  - libsmime3.so:
+      deb: libnss3
+  - libnssutil3.so:
+      deb: libnss3
+  - libpango-1.0.so.0
+  - libpangocairo-1.0.so.0
+  - libpangoft2-1.0.so.0
+  - libpcre.so.3
+  - libpcreposix.so.3:
+      deb: libpcre3
+  - libpixman-1.so.0
+  - libpng12.so.0
+  - libselinux.so.1
+  - libSM.so.6
+  - libsqlite3.so.0
+  - libstdc++.so.6
+  - libthai.so.0
+  - libuuid.so.1
+  - libvulkan.so.1
+  - libX11.so.6
+  - libX11-xcb.so.1
+  - libXau.so.6
+  - libxcb-render.so.0
+  - libxcb-shm.so.0
+  - libxcb.so.1
+  - libXcomposite.so.1
+  - libXcursor.so.1
+  - libXdamage.so.1
+  - libXdmcp.so.6
+  - libXext.so.6
+  - libXfixes.so.3
+  - libXi.so.6
+  - libXmu.so.6
+  - libXrandr.so.2
+  - libXrender.so.1
+  - libXss.so.1
+  - libXt.so.6
+  - libXtst.so.6
+  - libz.so.1:
+      deb: zlib1g
+
+extra_debs:
+  libs: []
+
+private_libraries:
+  - libVkLayer_*.so:
+      deb: libvulkan1
+  - libpulsecommon-*.so:
+      deb: libpulse0
+  - libtxc_dxtn_s2tc.so.0:
+      deb: libtxc-dxtn-s2tc0
+  - libnss_*.so.2:
+      deb: libc6
+
+...
