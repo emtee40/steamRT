@@ -2,12 +2,12 @@ Format: http://dep.debian.net/deps/dep5
 Upstream-Name: steamrt
 Source: <url://example.com>
 
-Files: *
-Copyright: 2014 Valve Software LLC
-License: BSD-3-Clause
-
-Files: debian/*
-Copyright: 2014 Valve Software LLC
+Files:
+ *
+ debian/*
+Copyright:
+ 2014 Valve Software LLC
+ 2018-2019 Collabora Ltd.
 License: BSD-3-Clause
 
 License: BSD-3-Clause
