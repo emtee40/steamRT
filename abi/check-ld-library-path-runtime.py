@@ -23,26 +23,18 @@ from steamrt_abi import AbiData
 logger = logging.getLogger('check-ld-library-path-runtime')
 
 
-DEBIAN_ARCHS = {
-    'amd64': 'x86_64-linux-gnu',
-    'i386': 'i386-linux-gnu',
-}
-
-
 def main() -> None:
     abi = AbiData()
     failed = False
 
     runtime = sys.argv[1]
-
-    multiarchs = sys.argv[2:] or [
-        'i386-linux-gnu',
-        'x86_64-linux-gnu',
-    ]
-
+    multiarchs = sys.argv[2:] or abi.architectures.keys()
     expected_sonames = set()    # type: Set[str]
 
-    for arch, multiarch in DEBIAN_ARCHS.items():
+    for obj in abi.architectures.values():
+        multiarch = obj.multiarch_tuple
+        arch = obj.dpkg_name
+
         if multiarch not in multiarchs:
             continue
 
@@ -76,7 +68,10 @@ def main() -> None:
 
     libdirs = []    # type: List[str]
 
-    for arch, multiarch in DEBIAN_ARCHS.items():
+    for obj in abi.architectures.values():
+        multiarch = obj.multiarch_tuple
+        arch = obj.dpkg_name
+
         if multiarch in multiarchs:
             for prefix in (
                 os.path.join(runtime, arch, 'lib'),

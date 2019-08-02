@@ -2,6 +2,12 @@
 # This file describes the ABI of the Steam Runtime.
 # See steamrt_abi.py for information on parsing it.
 
+architectures:
+  x86_64-linux-gnu:
+    dpkg_name: amd64
+  i386-linux-gnu:
+    dpkg_name: i386
+
 shared_libraries:
   - libglut.so.3:
       deb: freeglut3
