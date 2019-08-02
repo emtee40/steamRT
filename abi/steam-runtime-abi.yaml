@@ -180,6 +180,7 @@ shared_libraries:
   - libjpeg.so.8:
       deb: libjpeg-turbo8
   - libjpeg.so.62
+  - libjson-glib-1.0.so.0
   - libjson.so.0
   - libk5crypto.so.3
   - libkeyutils.so.1
