@@ -93,7 +93,7 @@ class AbiData:
     The ABI of the Steam Runtime.
     """
     def __init__(self) -> None:
-        self.shared_libraries = []      # type: List[Library]
+        self.shared_libraries = {}      # type: Mapping[str, Library]
         self.architectures = {}         # type: Mapping[str, Architecture]
 
         filename = os.path.join(
@@ -108,4 +108,6 @@ class AbiData:
             self.architectures[arch] = Architecture(arch, data)
 
         for item in self.data['shared_libraries']:
-            self.shared_libraries.append(Library(item))
+            lib = Library(item)
+            assert lib.soname not in self.shared_libraries
+            self.shared_libraries[lib.soname] = lib

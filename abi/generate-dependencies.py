@@ -18,7 +18,7 @@ def main() -> None:
 
     debs = set()    # type: Set[str]
 
-    for lib in abi.shared_libraries:
+    for lib in abi.shared_libraries.values():
         if lib.generate_dependency:
             debs.add(lib.deb)
 
