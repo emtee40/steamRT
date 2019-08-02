@@ -7,6 +7,7 @@ try:
     from typing import (
         Any,
         List,
+        Mapping,
     )
 except ImportError:
     pass
@@ -69,12 +70,31 @@ class Library:
             self.deb = self.deb.lower().replace('_', '-')
 
 
+class Architecture:
+    """
+    An architecture.
+    """
+    def __init__(
+        self,
+        multiarch_tuple: str,
+        data                    # type: Any
+    ):
+        assert isinstance(data, dict)
+
+        self.multiarch_tuple = multiarch_tuple
+        self.dpkg_name = data.get(
+            'dpkg_name',
+            multiarch_tuple.split('-')[0]
+        )   # type: str
+
+
 class AbiData:
     """
     The ABI of the Steam Runtime.
     """
     def __init__(self) -> None:
         self.shared_libraries = []      # type: List[Library]
+        self.architectures = {}         # type: Mapping[str, Architecture]
 
         filename = os.path.join(
             os.path.dirname(__file__),
@@ -83,6 +103,9 @@ class AbiData:
 
         with open(filename, 'r') as reader:
             self.data = json.load(reader)   # type: Any
+
+        for arch, data in self.data['architectures'].items():
+            self.architectures[arch] = Architecture(arch, data)
 
         for item in self.data['shared_libraries']:
             self.shared_libraries.append(Library(item))
