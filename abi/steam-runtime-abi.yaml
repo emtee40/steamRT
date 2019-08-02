@@ -290,6 +290,7 @@ shared_libraries:
       deb: libssl1.0.0
   - libssl.so.1.0.0
   - libstdc++.so.6
+  - libsteam-runtime-tools-0.so.0
   - libswscale.so.2
   - libtasn1.so.3
   - libtasn1.so.6
@@ -390,6 +391,7 @@ extra_debs:
     - libcanberra-gtk-module
     - libgl1-mesa-dri
     - libgtk2.0-common
+    - libsteam-runtime-tools-0-helpers
     - libtxc-dxtn-s2tc0
     - waffle-utils-multiarch
 
