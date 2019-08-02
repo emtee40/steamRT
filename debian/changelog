@@ -1,3 +1,63 @@
+steamrt (1.20190805.0) UNRELEASED; urgency=medium
+
+  * New dependencies:
+    - steamrt-libs: Add libwaffle-1.so.0
+    - steamrt-libs: Add libjson-glib-1.0.so.0
+    - steamrt-libs: Add waffle-utils-multiarch.
+      Installing this for both amd64 and i386 is useful as a way to probe for
+      working or non-working GL stacks with various window-system interfaces
+      and rendering interfaces.
+      Also add the non-architecture-prefixed version to steamrt-container,
+      for better command-line convenience.
+    - steamrt-libs: Add libsteam-runtime-tools-0.so.0.
+      This Steam-specific library provides various bits of system
+      information. It should not be used by games and applications (yet).
+    - steamrt-dev: Explicitly depend on steamrt-libs.
+      Otherwise we can't necessarily guarantee that the SDK has everything
+      that the Platform does, or everything that the LD_LIBRARY_PATH runtime
+      does.
+  * Generate dependencies of steamrt-libs from a YAML file.
+    This partially decouples the definition of what's in the Steam Runtime
+    from the package names: what actually matters for our ABI is their
+    SONAMEs. The Debian package name can be machine-generated from the
+    SONAME in most cases. Where it can't, we can list exceptions.
+    - steamrt-dev: Add python3-yaml.
+      This is now a build-dependency for steamrt itself. Including it in the
+      SDK helps to keep the SDK self-contained.
+    - Install SteamRT ABI descriptions in the steamrt-libs binary package,
+      including a JSON form of the YAML source.
+      This will let us use them later to check that the libraries we have
+      (including any LD_LIBRARY_PATH or LD_PRELOAD overrides) are
+      binary-compatible with the libraries that games rely on.
+      JSON is easier to process in a constrained environment than YAML, and
+      in particular is understood by json-glib, json-c and the Python 2.7
+      standard library.
+    - tests: Assert that the SDK contains all the libraries we want.
+      This acts as an assertion that the SDK has at least the same ABI as
+      the LD_LIBRARY_PATH Steam Runtime.
+    - Add a script to detect unexpected libraries in LD_LIBRARY_PATH runtime.
+      This effectively asserts that we have not added libraries to the
+      traditional LD_LIBRARY_PATH Steam Runtime without also adding them
+      to the machine-readable ABI definition.
+  * Add a script to generate symbols files for steam-runtime-tools.
+    These are committed to git so that we can handle updated and newly-added
+    libraries as something that goes through code review if desired:
+    editing these files effectively means we are expanding the ABI of
+    the Steam Runtime.
+  * CI:
+    - Combine all SDK tests into one big test script.
+      autopkgtest spends a long time running apt to set up the container for
+      each autopkgtest-level test, so it's advantageous to combine tests with
+      the same dependencies into one big test.
+    - debian/gitlab-ci.yml: use steam-ci-pipeline.
+      Because scout is so old, its SDK environment is too old to run
+      deb-build-snapshot. Instead, we do that step in a Debian 10 'buster'
+      environment, and hand over the artifacts from that to the autopkgtest
+      step.
+  * d/copyright: Update
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 05 Aug 2019 14:58:24 +0100
+
 steamrt (1.20190624.0) scout; urgency=medium
 
   * steamrt-libdevel: Add libcasefold-dev on both architectures
