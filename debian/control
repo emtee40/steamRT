@@ -20,6 +20,7 @@ Depends:
  pciutils,
  realpath,
  steamrt-libs (= ${binary:Version}),
+ waffle-utils,
  xterm,
  xz-utils,
  zenity,
