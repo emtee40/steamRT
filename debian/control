@@ -225,6 +225,7 @@ Depends:
  libvorbisfile3-dbgsym,
  libvpx1-dbgsym,
  libvulkan1-dbgsym,
+ libwaffle-1-0-dbgsym,
  libwind0-heimdal-dbgsym,
  libx11-6-dbgsym,
  libx11-xcb1-dbgsym,
@@ -306,6 +307,7 @@ Depends:
  libcasefold-dev,
  libopus-dev,
  libopusfile-dev,
+ libwaffle-dev,
 Description: Development metapackage for steam-runtime - multiarch
  This metapackage provides development files to build games against
  libraries in the Steam Runtime. The libraries depended on by this
