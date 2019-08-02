@@ -38,7 +38,7 @@ def main() -> None:
         if multiarch not in multiarchs:
             continue
 
-        for lib in abi.shared_libraries:
+        for lib in abi.shared_libraries.values():
             expected_sonames.add(lib.soname)
 
             for libdir in (

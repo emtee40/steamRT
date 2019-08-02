@@ -23,7 +23,7 @@ def main() -> None:
     ], universal_newlines=True).strip('\n')]
 
     for multiarch in multiarchs:
-        for lib in abi.shared_libraries:
+        for lib in abi.shared_libraries.values():
             for libdir in (
                 os.path.join('/lib', multiarch),
                 os.path.join('/usr/lib', multiarch),
