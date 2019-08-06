@@ -32,7 +32,7 @@ def main() -> None:
 
         try:
             shutil.rmtree(output_dir)
-        except FileNotFoundError:
+        except OSError:
             pass
 
         os.makedirs(output_dir)
