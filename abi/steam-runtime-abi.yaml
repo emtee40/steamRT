@@ -51,7 +51,12 @@ shared_libraries:
   - libpthread.so.0: *libc6
   - libresolv.so.2: *libc6
   - librt.so.1: *libc6
-  - libthread_db.so.1: *libc6
+  - libthread_db.so.1:
+      package: libc6
+      # http://timetobleed.com/notes-about-an-odd-esoteric-yet-incredibly-useful-library-libthread_db/
+      check_loadable: false
+      from_host_system: true
+      generate_dependency: false
   - libutil.so.1: *libc6
   - libcom_err.so.2:
       deb: libcomerr2
