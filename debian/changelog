@@ -1,4 +1,4 @@
-steamrt (1.20190805.0) UNRELEASED; urgency=medium
+steamrt (1.20190806.0) scout; urgency=medium
 
   * New dependencies:
     - steamrt-libs: Add libwaffle-1.so.0
@@ -56,7 +56,7 @@ steamrt (1.20190805.0) UNRELEASED; urgency=medium
       step.
   * d/copyright: Update
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 05 Aug 2019 14:58:24 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 06 Aug 2019 13:37:06 +0100
 
 steamrt (1.20190624.0) scout; urgency=medium
 
