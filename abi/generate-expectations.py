@@ -41,17 +41,27 @@ def main() -> None:
             packages.setdefault(lib.deb, set()).add(lib.soname)
 
         for package, sonames in packages.items():
+            for soname in sonames:
+                lib = abi.shared_libraries[soname]
+
+                if lib.check_loadable:
+                    break
+            else:   # didn't break
+                continue
+
             with open(
                 os.path.join(output_dir, package + '.symbols'),
                 'w'
             ) as writer:
                 for soname in sorted(sonames):
                     lib = abi.shared_libraries[soname]
-                    writer.write('{} {} #MINVER#\n'.format(
-                        soname,
-                        package,
-                    ))
-                    writer.write('# No symbols listed here yet\n')
+
+                    if lib.check_loadable:
+                        writer.write('{} {} #MINVER#\n'.format(
+                            soname,
+                            package,
+                        ))
+                        writer.write('# No symbols listed here yet\n')
 
 
 if __name__ == '__main__':
