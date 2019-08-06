@@ -37,6 +37,7 @@ shared_libraries:
   - libCg.so
   - libCgGL.so:
       deb: libcg
+      check_loadable: false
   - libc.so.6: &libc6
       package: libc6
       from_host_system: true
