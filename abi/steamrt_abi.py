@@ -45,6 +45,8 @@ class Library:
             self.soname = k                         # type: str
             self.deb = v.get('deb', '')             # type: str
             self.aliases = v.get('aliases', [])     # type: List[str]
+            self.check_loadable = v.get(
+                'check_loadable', True)             # type: bool
             self.from_host_system = v.get(
                 'from_host_system', False)          # type: bool
             self.generate_dependency = v.get(
