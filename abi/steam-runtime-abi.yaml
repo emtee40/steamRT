@@ -39,7 +39,7 @@ shared_libraries:
       deb: libcg
       check_loadable: false
   - libc.so.6: &libc6
-      package: libc6
+      deb: libc6
       from_host_system: true
       generate_dependency: false
   - libBrokenLocale.so.1: *libc6
@@ -53,7 +53,7 @@ shared_libraries:
   - libresolv.so.2: *libc6
   - librt.so.1: *libc6
   - libthread_db.so.1:
-      package: libc6
+      deb: libc6
       # http://timetobleed.com/notes-about-an-odd-esoteric-yet-incredibly-useful-library-libthread_db/
       check_loadable: false
       from_host_system: true
