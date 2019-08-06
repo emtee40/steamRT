@@ -305,6 +305,8 @@ shared_libraries:
       deb: libtheora0
   - libtheoraenc.so.1:
       deb: libtheora0
+      # https://bugs.debian.org/923940
+      check_loadable: false
   - libtiff.so.4
   - libtinfo.so.5
   - libtic.so.5:
