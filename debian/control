@@ -19,6 +19,7 @@ Depends:
  libx11-data,
  pciutils,
  realpath,
+ steam-runtime-tools-bin,
  steamrt-libs (= ${binary:Version}),
  waffle-utils,
  xterm,
@@ -81,6 +82,7 @@ Depends:
  gcc-5-base,
  libstdc++6-4.6-pic,
  nvidia-cg-toolkit,
+ steam-runtime-tools-bin,
  steamrt-libs (= ${binary:Version}),
  zenity,
 Description: Packages for Steam Runtime tarball
