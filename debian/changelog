@@ -1,3 +1,33 @@
+steamrt (1.20190806.1) UNRELEASED; urgency=medium
+
+  * steamrt-container, steamrt-legacy: Add steam-runtime-tools-bin.
+    This provides the steam-runtime-system-info CLI driver for
+    libsteam-runtime-tools, which is hopefully a useful diagnostic tool.
+  * generate-expectations: Be more Python-3.2-friendly.
+    The default python3 on scout doesn't have FileNotFoundError.
+  * abi: Add the concept of libraries whose ABI we don't check.
+    - Don't check libtheoraenc.so.1.
+      libtheoraenc.so.1 has an undefined symbol th_comment_query_count
+      which appears to be provided by libtheoradec.so.1, so in principle
+      it ought to be linked to (have a DT_NEEDED dependency on)
+      libtheoradec.so.1, but this doesn't seem particularly important for
+      the Steam Runtime's purposes.
+    - Don't check libthread_db.so.1.
+      libthread_db.so.1 is used by debuggers like gdb, and expects the
+      debugger to export some magic symbols. The generic check for shared
+      library functionality in steam-runtime-tools can't be expected to do
+      this; if we want to verify that this library is working as intended,
+      the way to do that would be to test that gdb is working, which we
+      already do in tests/sdk/gdb.t. (A useful reference:
+      <http://timetobleed.com/notes-about-an-odd-esoteric-yet-incredibly-useful-library-libthread_db/>)
+    - Don't check libCgGL.so
+      libCgGL.so has an undefined reference to glTexCoordPointer that is
+      not satisfied by any of its DT_NEEDED dependencies, and we cannot
+      relink it against libGL because it is a binary-only library from NVIDIA.
+  * abi: Combine libc6 symbols files into one big file as intended.
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 06 Aug 2019 19:38:14 +0100
+
 steamrt (1.20190806.0) scout; urgency=medium
 
   * New dependencies:
