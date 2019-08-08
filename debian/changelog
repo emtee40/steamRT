@@ -1,4 +1,4 @@
-steamrt (1.20190806.1) UNRELEASED; urgency=medium
+steamrt (1.20190808.0) scout; urgency=medium
 
   * steamrt-container, steamrt-legacy: Add steam-runtime-tools-bin.
     This provides the steam-runtime-system-info CLI driver for
@@ -26,7 +26,7 @@ steamrt (1.20190806.1) UNRELEASED; urgency=medium
       relink it against libGL because it is a binary-only library from NVIDIA.
   * abi: Combine libc6 symbols files into one big file as intended.
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 06 Aug 2019 19:38:14 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 08 Aug 2019 15:58:12 +0100
 
 steamrt (1.20190806.0) scout; urgency=medium
 
