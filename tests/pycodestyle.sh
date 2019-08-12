@@ -12,6 +12,7 @@ if [ "x${PYCODESTYLE:=pycodestyle}" = xfalse ] || \
 elif "${PYCODESTYLE}" \
     abi/*.py \
     tests/*.py \
+    tests/sdk/*.py \
     >&2; then
     echo "1..1"
     echo "ok 1 - $PYCODESTYLE reported no issues"
