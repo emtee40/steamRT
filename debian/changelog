@@ -1,3 +1,11 @@
+steamrt (1.20190812.0) UNRELEASED; urgency=medium
+
+  * steamrt-dev: Add bear, a compilation database that stores build commands
+  * tests/sdk: Add a smoke-test for bear
+  * tests: Include tests/sdk/*.py in Python checks
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 12 Aug 2019 13:21:39 +0100
+
 steamrt (1.20190808.0) scout; urgency=medium
 
   * steamrt-container, steamrt-legacy: Add steam-runtime-tools-bin.
