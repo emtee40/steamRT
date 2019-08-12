@@ -8,6 +8,7 @@ set -u
 set -x
 
 prove -v tests/sdk/*.t
+prove --exec=python3 -v tests/sdk/*.py
 
 make
 python3 ./abi/have-all-libraries.py
