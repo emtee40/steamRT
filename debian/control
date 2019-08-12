@@ -18,7 +18,6 @@ Depends:
  flatpak-xdg-utils,
  libx11-data,
  pciutils,
- realpath,
  steam-runtime-tools-bin,
  steamrt-libs (= ${binary:Version}),
  waffle-utils,
