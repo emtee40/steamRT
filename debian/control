@@ -29,6 +29,7 @@ Depends:
  autoconf,
  automake,
  autopoint,
+ bear,
  binutils,
  bison,
  bsdmainutils,
@@ -117,6 +118,7 @@ Architecture: any
 Multi-Arch: same
 Depends:
  libc6-dev,
+ libear,
  libncurses5-dev,
  libncursesw5-dev,
  libsqlite3-dev,
