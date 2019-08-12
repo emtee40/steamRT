@@ -1,3 +1,9 @@
+steamrt (2.20190808.1) UNRELEASED; urgency=medium
+
+  * Switch branch for SteamRT 2 'soldier', based on Debian 10 'buster'
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 12 Aug 2019 14:27:10 +0100
+
 steamrt (1.20190813.0) scout; urgency=medium
 
   * steamrt-dev: Add bear, a compilation database that stores build commands
