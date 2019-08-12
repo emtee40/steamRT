@@ -19,7 +19,6 @@ Depends:
  libx11-data,
  locales,
  pciutils,
- realpath,
  steam-runtime-tools-bin,
  steamrt-libs (= ${binary:Version}),
  vainfo,
