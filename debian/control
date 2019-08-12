@@ -32,6 +32,7 @@ Description: Executables for Steam Runtime containers
 Package: steamrt-dev
 Architecture: any
 Depends:
+ bear,
  build-essential,
  busybox,
  clang-3.4,
@@ -308,6 +309,7 @@ Package: steamrt-libdevel
 Multi-Arch: same
 Architecture: any
 Depends:
+ libear,
  libcapsule-dev,
  libcapsule-tools-relocatable,
  libcasefold-dev,
