@@ -178,9 +178,9 @@ shared_libraries:
   - libspeex.so.1
   - libspeexdsp.so.1
   - libsqlite3.so.0
-  - libcrypto.so.1.0.0:
-      deb: libssl1.0.0
-  - libssl.so.1.0.0
+  - libcrypto.so.1.1:
+      deb: libssl1.1
+  - libssl.so.1.1
   - libstdc++.so.6
   - libsteam-runtime-tools-0.so.0
   - libtasn1.so.6

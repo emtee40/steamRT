@@ -155,7 +155,7 @@ Depends:
  libsndfile1-dbgsym,
  libspeex1-dbgsym,
  libspeexdsp1-dbgsym,
- libssl1.0.0-dbgsym,
+ libssl1.1-dbgsym,
  libstdc++6-dbgsym,
  libsteam-runtime-tools-0-0-dbgsym,
  libtasn1-6-dbgsym,
