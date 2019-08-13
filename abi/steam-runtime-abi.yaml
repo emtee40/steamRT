@@ -185,7 +185,6 @@ shared_libraries:
   - libssl.so.1.0.0
   - libstdc++.so.6
   - libsteam-runtime-tools-0.so.0
-  - libtasn1.so.3
   - libtasn1.so.6
   - libtbb.so.2
   - libtbbmalloc.so.2:
