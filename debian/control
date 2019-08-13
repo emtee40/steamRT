@@ -61,6 +61,7 @@ Depends:
  python,
  python3,
  python3-yaml,
+ scons,
  steamrt-container (= ${binary:Version}),
  steamrt-libdevel (= ${binary:Version}),
  steamrt-libdevel-non-multiarch (= ${binary:Version}),
