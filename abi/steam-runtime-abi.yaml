@@ -146,16 +146,10 @@ shared_libraries:
   - libopusurl.so.0:
       deb: libopusfile0
   - libp11-kit.so.0
-  - libpango-1.0.so.0:
-      deb: libpango1.0-0
-  - libpangocairo-1.0.so.0:
-      deb: libpango1.0-0
-  - libpangoft2-1.0.so.0:
-      deb: libpango1.0-0
-  - libpangox-1.0.so.0:
-      deb: libpango1.0-0
-  - libpangoxft-1.0.so.0:
-      deb: libpango1.0-0
+  - libpango-1.0.so.0
+  - libpangocairo-1.0.so.0
+  - libpangoft2-1.0.so.0
+  - libpangoxft-1.0.so.0
   - libpci.so.3
   - libpcre.so.3
   - libpcreposix.so.3:
