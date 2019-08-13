@@ -189,7 +189,6 @@ Depends:
  libcups2-dev,
  libcurl4-gnutls-dev,
  libdbus-1-dev,
- libdbus-glib-1-dev,
  libexif-dev,
  libexpat1-dev,
  libffi-dev,
