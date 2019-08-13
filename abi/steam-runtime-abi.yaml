@@ -207,9 +207,11 @@ shared_libraries:
   - libudev.so.0
   - libusb-1.0.so.0
   - libuuid.so.1
-  - libva-glx.so.1
-  - libva-x11.so.1
-  - libva.so.1
+  - libva-drm.so.2
+  - libva-glx.so.2
+  - libva-x11.so.2
+  - libva-wayland.so.2
+  - libva.so.2
   - libvdpau.so.1
   - libvorbis.so.0:
       deb: libvorbis0a
