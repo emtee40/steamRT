@@ -125,9 +125,8 @@ shared_libraries:
       deb: libjack-jackd2-0
   - libjacknet.so.0:
       deb: libjack-jackd2-0
-  - libjpeg.so.8:
-      deb: libjpeg-turbo8
-  - libjpeg.so.62
+  - libjpeg.so.62:
+      deb: libjpeg62-turbo
   - libjson-glib-1.0.so.0
   - libjson.so.0
   - libkeyutils.so.1
