@@ -11,5 +11,9 @@ variables:
     DEB_BUILD_SNAPSHOT_INSTALL: '--install-all'
 
     STEAM_CI_EXTRA_APT_SOURCES: |
+      deb http://deb.debian.org/debian buster contrib non-free
+      deb-src http://deb.debian.org/debian buster contrib non-free
+      deb http://deb.debian.org/debian-security buster/updates contrib non-free
+      deb-src http://deb.debian.org/debian-security buster/updates contrib non-free
       deb [trusted=yes] http://build.internal.steamos.cloud/home:/smcv:/branches:/steamrt:/soldier:/main/main ./
       deb-src [trusted=yes] http://build.internal.steamos.cloud/home:/smcv:/branches:/steamrt:/soldier:/main/main ./
