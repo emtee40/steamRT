@@ -187,14 +187,6 @@ shared_libraries:
   - libpulse-simple.so.0:
       deb: libpulse0
   - libsamplerate.so.0
-  - libSDL_image-1.2.so.0:
-      deb: libsdl-image1.2
-  - libSDL_mixer-1.2.so.0:
-      deb: libsdl-mixer1.2
-  - libSDL_ttf-2.0.so.0:
-      deb: libsdl-ttf2.0-0
-  - libSDL-1.2.so.0:
-      deb: libsdl1.2debian
   - libSDL2-2.0.so.0:
       deb: libsdl2
   - libSDL2_image-2.0.so.0:
