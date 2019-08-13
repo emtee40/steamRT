@@ -82,8 +82,10 @@ Depends:
  steamrt-libs (= ${binary:Version}),
  strace,
  time,
+ vdpauinfo,
  vulkan-utils,
  wget,
+ x11-utils,
  ${misc:Depends},
  ${shlibs:Depends},
 Suggests:
