@@ -201,7 +201,7 @@ shared_libraries:
       deb: libtheora0
       # https://bugs.debian.org/923940
       check_loadable: false
-  - libtiff.so.4
+  - libtiff.so.5
   - libtinfo.so.5
   - libtic.so.5:
       deb: libtinfo5
