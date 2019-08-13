@@ -13,8 +13,6 @@ shared_libraries:
       deb: freeglut3
   - libacl.so.1
   - libappindicator.so.1
-  - libasn1.so.8:
-      deb: libasn1-8-heimdal
   - libasound.so.2
   - libasyncns.so.0
   - libatk-1.0.so.0:
@@ -121,9 +119,6 @@ shared_libraries:
   - libgnutls.so.30
   - libgomp.so.1
   - libgpg-error.so.0
-  - libgssapi_krb5.so.2
-  - libgssapi.so.3:
-      deb: libgssapi3-heimdal
   - libgstapp-0.10.so.0:
       deb: libgstreamer-plugins-base0.10-0
   - libgstaudio-0.10.so.0:
@@ -167,15 +162,7 @@ shared_libraries:
   - libgtk-x11-2.0.so.0:
       deb: libgtk2.0-0
   - libgudev-1.0.so.0
-  - libhcrypto.so.4:
-      deb: libhcrypto4-heimdal
-  - libheimbase.so.1:
-      deb: libheimbase1-heimdal
-  - libheimntlm.so.0:
-      deb: libheimntlm0-heimdal
   - libhogweed.so.4
-  - libhx509.so.5:
-      deb: libhx509-5-heimdal
   - libICE.so.6
   - libidn.so.11
   - libindicator.so.7
@@ -188,12 +175,7 @@ shared_libraries:
   - libjpeg.so.62
   - libjson-glib-1.0.so.0
   - libjson.so.0
-  - libk5crypto.so.3
   - libkeyutils.so.1
-  - libkrb5.so.26:
-      deb: libkrb5-26-heimdal
-  - libkrb5.so.3
-  - libkrb5support.so.0
   - liblcms2.so.2
   - liblber-2.4.so.2:
       deb: libldap-2.4-2
@@ -263,8 +245,6 @@ shared_libraries:
   - libpulse.so.0
   - libpulse-simple.so.0:
       deb: libpulse0
-  - libroken.so.18:
-      deb: libroken18-heimdal
   - librtmp.so.0
   - libsamplerate.so.0
   - libsasl2.so.2
@@ -333,8 +313,6 @@ shared_libraries:
         - libvpx.so.1.0
   - libvulkan.so.1
   - libwaffle-1.so.0
-  - libwind.so.0:
-      deb: libwind0-heimdal
   - libwrap.so.0
   - libX11.so.6
   - libX11-xcb.so.1
