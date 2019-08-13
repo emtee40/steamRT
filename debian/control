@@ -131,7 +131,6 @@ Package: steamrt-libdebug-non-multiarch
 Architecture: any
 Section: debug
 Depends:
- libcomerr2-dbg,
  libnss3-dbg,
  libsqlite3-0-dbg,
  libtdb1-dbg,
@@ -165,7 +164,6 @@ Description: Development metapackage for steam-runtime - multiarch
 Package: steamrt-libdevel-non-multiarch
 Architecture: any
 Depends:
- comerr-dev,
  fcitx-libs-dev,
  freeglut3-dev,
  libacl1-dev,
