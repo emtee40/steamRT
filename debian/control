@@ -132,7 +132,6 @@ Architecture: any
 Section: debug
 Depends:
  libcomerr2-dbg,
- libjpeg-turbo8-dbg,
  libnss3-dbg,
  libsqlite3-0-dbg,
  libtdb1-dbg,
@@ -211,7 +210,7 @@ Depends:
  libidn11-dev,
  libindicator-dev,
  libjack-jackd2-dev,
- libjpeg-turbo8-dev,
+ libjpeg62-turbo-dev,
  libjson-glib-dev,
  libjson0-dev,
  libkeyutils-dev,
