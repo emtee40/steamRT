@@ -157,7 +157,6 @@ Depends:
  libssl1.0.0-dbgsym,
  libstdc++6-dbgsym,
  libsteam-runtime-tools-0-0-dbgsym,
- libtasn1-3-dbgsym,
  libtasn1-6-dbgsym,
  libtbb2-dbg,
  libtheora0-dbgsym,
