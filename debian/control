@@ -188,7 +188,7 @@ Depends:
  libfontconfig1-dev,
  libfreetype6-dev,
  libgconf2-dev,
- libgcrypt11-dev,
+ libgcrypt20-dev,
  libgdk-pixbuf2.0-dev,
  libglew-dev,
  libglib2.0-dev,
