@@ -118,7 +118,7 @@ shared_libraries:
   - libkeyutils.so.1
   - liblcms2.so.2
   - libltdl.so.7
-  - libmikmod.so.2
+  - libmikmod.so.3
   - libmpg123.so.0
   - libncurses.so.5
   - libform.so.5:

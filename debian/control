@@ -199,7 +199,7 @@ Depends:
  libkeyutils-dev,
  liblcms2-dev,
  libltdl-dev,
- libmikmod2-dev,
+ libmikmod-dev,
  libmpg123-dev,
  libncurses5-dev,
  libncursesw5-dev,
