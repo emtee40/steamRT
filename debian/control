@@ -140,29 +140,9 @@ Package: steamrt-libdevel
 Multi-Arch: same
 Architecture: any
 Depends:
- glslang-dev,
- libear,
- libcapsule-dev,
- libcapsule-tools-relocatable,
- libcasefold-dev,
- libopus-dev,
- libopusfile-dev,
- libva-dev,
- libwaffle-dev,
-Description: Development metapackage for steam-runtime - multiarch
- This metapackage provides development files to build games against
- libraries in the Steam Runtime. The libraries depended on by this
- package are available for "multiarch" installation for both amd64 and
- i386 in the same container or chroot.
-
-Package: steamrt-libdevel-non-multiarch
-Architecture: any
-Depends:
- fcitx-libs-dev,
  freeglut3-dev,
  libacl1-dev,
  libasound2-dev,
- libasyncns-dev,
  libatk1.0-dev,
  libattr1-dev,
  libavahi-client-dev,
@@ -172,23 +152,23 @@ Depends:
  libcanberra-dev,
  libcanberra-gtk-dev,
  libcap-dev,
+ libcapsule-dev,
+ libcasefold-dev,
  libcurl4-gnutls-dev,
  libdbus-1-dev,
+ libear,
  libexif-dev,
  libexpat1-dev,
  libffi-dev,
  libflac-dev,
- libfltk1.1-dev,
  libfontconfig1-dev,
  libfreetype6-dev,
- libgcrypt20-dev,
  libgdk-pixbuf2.0-dev,
  libglew-dev,
  libglib2.0-dev,
  libglu1-mesa-dev,
  libgmp-dev,
  libgnutls28-dev,
- libgpg-error-dev,
  libgtk2.0-dev,
  libgudev-1.0-dev,
  libice-dev,
@@ -206,22 +186,17 @@ Depends:
  libnotify-dev,
  libogg-dev,
  libopenal-dev,
+ libopus-dev,
+ libopusfile-dev,
  libp11-kit-dev,
  libpango1.0-dev,
- libpci-dev,
  libpcre3-dev,
  libpixman-1-dev,
  libpng-dev,
  libpulse-dev,
  libsamplerate0-dev,
- libsdl2-dev,
- libsdl2-image-dev,
- libsdl2-mixer-dev,
- libsdl2-net-dev,
- libsdl2-ttf-dev,
  libselinux1-dev,
  libsm-dev,
- libsndfile1-dev,
  libspeex-dev,
  libspeexdsp-dev,
  libsqlite3-dev,
@@ -235,9 +210,11 @@ Depends:
  libtinfo-dev,
  libudev-dev,
  libusb-1.0-0-dev,
+ libva-dev,
  libvdpau-dev,
  libvorbis-dev,
  libvulkan-dev,
+ libwaffle-dev,
  libwrap0-dev,
  libx11-dev,
  libx11-xcb-dev,
@@ -301,6 +278,29 @@ Depends:
  x11proto-xinerama-dev,
  xtrans-dev,
  zlib1g-dev,
+Description: Development metapackage for steam-runtime - multiarch
+ This metapackage provides development files to build games against
+ libraries in the Steam Runtime. The libraries depended on by this
+ package are available for "multiarch" installation for both amd64 and
+ i386 in the same container or chroot.
+
+Package: steamrt-libdevel-non-multiarch
+Architecture: any
+Depends:
+ fcitx-libs-dev,
+ glslang-dev,
+ libasyncns-dev,
+ libcapsule-tools-relocatable,
+ libfltk1.1-dev,
+ libgcrypt20-dev,
+ libgpg-error-dev,
+ libpci-dev,
+ libsdl2-dev,
+ libsdl2-image-dev,
+ libsdl2-mixer-dev,
+ libsdl2-net-dev,
+ libsdl2-ttf-dev,
+ libsndfile1-dev,
  ${misc:Depends},
  ${shlibs:Depends},
 Description: Development metapackage for steam-runtime - non-multiarch
