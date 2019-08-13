@@ -236,7 +236,7 @@ Depends:
  libtbb-dev,
  libtdb-dev,
  libtheora-dev,
- libtiff4-dev,
+ libtiff-dev,
  libtinfo-dev,
  libudev-dev,
  libusb-1.0-0-dev,

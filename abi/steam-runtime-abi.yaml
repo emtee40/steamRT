@@ -202,7 +202,7 @@ shared_libraries:
       # https://bugs.debian.org/923940
       hidden_dependencies:
         - libtheoradec.so.1
-  - libtiff.so.4
+  - libtiff.so.5
   - libtinfo.so.5
   - libtic.so.5:
       deb: libtinfo5
