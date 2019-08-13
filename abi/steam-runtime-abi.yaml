@@ -161,7 +161,6 @@ shared_libraries:
   - libpcre.so.3
   - libpcreposix.so.3:
       deb: libpcre3
-  - libpcrecpp.so.0
   - libpixman-1.so.0
   - libpng16.so.16
   - libpulse.so.0
