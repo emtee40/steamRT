@@ -83,8 +83,7 @@ shared_libraries:
   - libGL.so.1:
       deb: libgl1-mesa-glx
       from_host_system: true
-  - libGLEW.so.1.10
-  - libGLEW.so.1.6
+  - libGLEW.so.2.1
   - libgio-2.0.so.0:
       deb: libglib2.0-0
   - libglib-2.0.so.0:
