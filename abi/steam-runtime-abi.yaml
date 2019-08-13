@@ -29,7 +29,6 @@ shared_libraries:
   - libcap.so.2
   - libCg.so
   - libCgGL.so:
-      deb: libcg
       hidden_dependencies:
         - libGL.so.1
   - libc.so.6: &libc6
