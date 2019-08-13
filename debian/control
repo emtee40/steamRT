@@ -88,7 +88,6 @@ Section: debug
 Depends:
  libc6-dbg,
  libjpeg62-dbg,
- libnspr4-dbg,
  libtbb2-dbg,
  libxcb-composite0-dbg,
  libxcb-damage0-dbg,
@@ -131,7 +130,6 @@ Package: steamrt-libdebug-non-multiarch
 Architecture: any
 Section: debug
 Depends:
- libnss3-dbg,
  libsqlite3-0-dbg,
  libtdb1-dbg,
  zlib1g-dbg,
@@ -216,8 +214,6 @@ Depends:
  libnm-glib-dev,
  libnm-util-dev,
  libnotify-dev,
- libnspr4-dev,
- libnss3-dev,
  libogg-dev,
  libopenal-dev,
  libp11-kit-dev,
