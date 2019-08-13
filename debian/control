@@ -176,7 +176,6 @@ Depends:
  libcanberra-dev,
  libcanberra-gtk-dev,
  libcap-dev,
- libcups2-dev,
  libcurl4-gnutls-dev,
  libdbus-1-dev,
  libexif-dev,
