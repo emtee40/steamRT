@@ -218,9 +218,6 @@ shared_libraries:
       deb: libvorbis0a
   - libvorbisenc.so.2
   - libvorbisfile.so.3
-  - libvpx.so.1:
-      aliases:
-        - libvpx.so.1.0
   - libvulkan.so.1
   - libwaffle-1.so.0
   - libwrap.so.0

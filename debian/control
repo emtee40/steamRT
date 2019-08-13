@@ -239,7 +239,6 @@ Depends:
  libusb-1.0-0-dev,
  libvdpau-dev,
  libvorbis-dev,
- libvpx-dev,
  libvulkan-dev,
  libwrap0-dev,
  libx11-dev,
