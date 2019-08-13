@@ -204,7 +204,7 @@ shared_libraries:
   - libtinfo.so.5
   - libtic.so.5:
       deb: libtinfo5
-  - libudev.so.0
+  - libudev.so.1
   - libusb-1.0.so.0
   - libuuid.so.1
   - libva-drm.so.2

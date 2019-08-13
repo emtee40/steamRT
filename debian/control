@@ -163,7 +163,7 @@ Depends:
  libtheora0-dbgsym,
  libtiff5-dbgsym,
  libtinfo5-dbgsym,
- libudev0-dbgsym,
+ libudev1-dbgsym,
  libusb-1.0-0-dbgsym,
  libuuid1-dbgsym,
  libva-drm2-dbgsym,
