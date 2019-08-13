@@ -87,7 +87,6 @@ Architecture: any
 Section: debug
 Depends:
  libc6-dbg,
- libcurl3-dbg,
  libjpeg62-dbg,
  libnspr4-dbg,
  libtbb2-dbg,
