@@ -1,4 +1,4 @@
-steamrt (1.20190812.0) UNRELEASED; urgency=medium
+steamrt (1.20190813.0) scout; urgency=medium
 
   * steamrt-dev: Add bear, a compilation database that stores build commands
   * steamrt-dev: Add ccache
@@ -11,7 +11,7 @@ steamrt (1.20190812.0) UNRELEASED; urgency=medium
   * tests/sdk: Add smoke-tests for bear, ccache, ltrace, strace
   * tests: Include tests/sdk/*.py in Python checks
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 13 Aug 2019 15:02:42 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 13 Aug 2019 18:51:53 +0100
 
 steamrt (1.20190808.0) scout; urgency=medium
 
