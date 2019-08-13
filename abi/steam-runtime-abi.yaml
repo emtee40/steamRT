@@ -286,7 +286,6 @@ extra_debs:
     - libgl1-mesa-dri
     - libgtk2.0-common
     - libsteam-runtime-tools-0-helpers
-    - libtxc-dxtn-s2tc0
     - waffle-utils-multiarch
 
 private_libraries:
@@ -294,8 +293,6 @@ private_libraries:
       deb: libvulkan1
   - libpulsecommon-*.so:
       deb: libpulse0
-  - libtxc_dxtn_s2tc.so.0:
-      deb: libtxc-dxtn-s2tc0
   - libnss_*.so.2:
       deb: libc6
 

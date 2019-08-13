@@ -164,7 +164,6 @@ Depends:
  libtheora0-dbgsym,
  libtiff5-dbgsym,
  libtinfo5-dbgsym,
- libtxc-dxtn-s2tc0-dbgsym,
  libudev0-dbgsym,
  libusb-1.0-0-dbgsym,
  libuuid1-dbgsym,
