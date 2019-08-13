@@ -72,21 +72,6 @@ Description: Development metapackage for steam-runtime.
  This meta-package provides development tools building against
  the steam-runtime.
 
-Package: steamrt-legacy
-Architecture: any
-Section: misc
-Depends:
- gcc-4.6-base,
- gcc-5-base,
- libstdc++6-4.6-pic,
- nvidia-cg-toolkit,
- steam-runtime-tools-bin,
- steamrt-libs (= ${binary:Version}),
- zenity,
-Description: Packages for Steam Runtime tarball
- This metapackage installs packages that are available in the Steam
- Runtime LD_LIBRARY_PATH tarball for historical reasons.
-
 Package: steamrt-libdebug
 Multi-Arch: same
 Architecture: any
