@@ -188,7 +188,6 @@ shared_libraries:
       deb: libpulse0
   - librtmp.so.0
   - libsamplerate.so.0
-  - libsasl2.so.2
   - libSDL_image-1.2.so.0:
       deb: libsdl-image1.2
   - libSDL_mixer-1.2.so.0:
