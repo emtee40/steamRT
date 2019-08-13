@@ -229,7 +229,6 @@ Depends:
  libpixman-1-dev,
  libpng12-dev,
  libpulse-dev,
- librtmp-dev,
  libsamplerate0-dev,
  libsdl-image1.2-dev,
  libsdl-mixer1.2-dev,
