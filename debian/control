@@ -214,7 +214,6 @@ Depends:
  libjson-glib-dev,
  libkeyutils-dev,
  liblcms2-dev,
- libldap2-dev,
  libltdl-dev,
  libmikmod2-dev,
  libmpg123-dev,
