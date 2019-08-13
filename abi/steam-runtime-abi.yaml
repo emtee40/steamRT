@@ -275,7 +275,6 @@ extra_debs:
     - gtk2-engines
     - gtk2-engines-murrine
     - gtk2-engines-pixbuf
-    - libasound2-plugins
     - libcanberra-gtk-module
     - libgl1-mesa-dri
     - libgtk2.0-common
