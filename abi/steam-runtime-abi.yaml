@@ -169,9 +169,6 @@ shared_libraries:
   - libopusfile.so.0
   - libopusurl.so.0:
       deb: libopusfile0
-  - liborc-0.4.so.0
-  - liborc-test-0.4.so.0:
-      deb: liborc-0.4-0
   - libp11-kit.so.0
   - libpango-1.0.so.0:
       deb: libpango1.0-0

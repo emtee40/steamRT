@@ -226,7 +226,6 @@ Depends:
  libnss3-dev,
  libogg-dev,
  libopenal-dev,
- liborc-0.4-dev,
  libp11-kit-dev,
  libpango1.0-dev,
  libpci-dev,
