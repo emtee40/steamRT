@@ -8,7 +8,7 @@ steamrt (1.20190812.0) UNRELEASED; urgency=medium
     - strace
     - vdpauinfo
     - x11-utils (mainly for xprop)
-  * tests/sdk: Add smoke-tests for bear and ccache
+  * tests/sdk: Add smoke-tests for bear, ccache, ltrace, strace
   * tests: Include tests/sdk/*.py in Python checks
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 13 Aug 2019 15:02:42 +0100
