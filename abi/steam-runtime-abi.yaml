@@ -66,7 +66,6 @@ shared_libraries:
       aliases:
         - libcurl-gnutls.so.3
   - libdbus-1.so.3
-  - libdbus-glib-1.so.2
   - libdbusmenu-glib.so.4
   - libdbusmenu-gtk.so.4
   - libexif.so.12
