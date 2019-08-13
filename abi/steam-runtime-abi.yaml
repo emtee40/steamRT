@@ -60,10 +60,7 @@ shared_libraries:
   - libcom_err.so.2:
       deb: libcomerr2
   - libcups.so.2
-  - libcurl.so.4:
-      deb: libcurl3
-      aliases:
-        - libcurl.so.3
+  - libcurl.so.4
   - libcurl-gnutls.so.4:
       deb: libcurl3-gnutls
       aliases:
