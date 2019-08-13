@@ -212,7 +212,6 @@ Depends:
  libjack-jackd2-dev,
  libjpeg62-turbo-dev,
  libjson-glib-dev,
- libjson0-dev,
  libkeyutils-dev,
  liblcms2-dev,
  libldap2-dev,

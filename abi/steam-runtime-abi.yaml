@@ -128,7 +128,6 @@ shared_libraries:
   - libjpeg.so.62:
       deb: libjpeg62-turbo
   - libjson-glib-1.0.so.0
-  - libjson.so.0
   - libkeyutils.so.1
   - liblcms2.so.2
   - liblber-2.4.so.2:
