@@ -9,3 +9,7 @@ variables:
     BUILD_IMAGE: docker.internal.steamos.cloud/steamos/package-builder:buster
     DEB_BUILD_SNAPSHOT_MODE: '--packaging'
     DEB_BUILD_SNAPSHOT_INSTALL: '--install-all'
+
+    STEAM_CI_EXTRA_APT_SOURCES: |
+      deb [trusted=yes] http://build.internal.steamos.cloud/home:/smcv:/branches:/steamrt:/soldier:/main/main ./
+      deb-src [trusted=yes] http://build.internal.steamos.cloud/home:/smcv:/branches:/steamrt:/soldier:/main/main ./
