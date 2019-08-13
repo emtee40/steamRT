@@ -113,9 +113,6 @@ shared_libraries:
   - libGLU.so.1:
       deb: libglu1-mesa
   - libgmp.so.10
-  - libgnutls.so.26
-  - libgnutls-extra.so.26:
-      deb: libgnutls26
   - libgnutls.so.30
   - libgomp.so.1
   - libgpg-error.so.0
