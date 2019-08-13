@@ -37,6 +37,7 @@ Depends:
  busybox,
  bzip2,
  ca-certificates-java,
+ ccache,
  clang,
  clang-4.0,
  cmake,
