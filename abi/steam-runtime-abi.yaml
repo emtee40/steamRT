@@ -53,8 +53,6 @@ shared_libraries:
       from_host_system: true
       generate_dependency: false
   - libutil.so.1: *libc6
-  - libcom_err.so.2:
-      deb: libcomerr2
   - libcups.so.2
   - libcurl.so.4
   - libcurl-gnutls.so.4:
