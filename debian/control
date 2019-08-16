@@ -33,6 +33,7 @@ Package: steamrt-dev
 Architecture: any
 Depends:
  bear,
+ bubblewrap,
  build-essential,
  busybox,
  ccache,
@@ -59,6 +60,7 @@ Depends:
  ninja-build,
  perl,
  pkg-config,
+ pressure-vessel-relocatable,
  python,
  python3,
  python3-yaml,
