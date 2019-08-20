@@ -1,8 +1,8 @@
-steamrt (1.20190813.1) UNRELEASED; urgency=medium
+steamrt (1.20190820.0) scout; urgency=medium
 
   * steamrt-dev: Add pressure-vessel and bubblewrap
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 16 Aug 2019 15:46:48 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 20 Aug 2019 18:47:51 +0100
 
 steamrt (1.20190813.0) scout; urgency=medium
 
