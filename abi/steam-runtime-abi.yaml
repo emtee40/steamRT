@@ -5,8 +5,6 @@
 architectures:
   x86_64-linux-gnu:
     dpkg_name: amd64
-  i386-linux-gnu:
-    dpkg_name: i386
 
 shared_libraries:
   - libasound.so.2
