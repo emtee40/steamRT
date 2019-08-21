@@ -1,5 +1,5 @@
 ---
-# This file describes the ABI of the Steam Runtime 1½ 'heavy'.
+# This file describes the ABI of the Steam Runtime 1.5 'heavy'.
 # See steamrt_abi.py for information on parsing it.
 
 architectures:
