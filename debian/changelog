@@ -1,3 +1,39 @@
+steamrt (1.h.20190821.0) UNRELEASED; urgency=medium
+
+  [ Lucas Kanashiro ]
+  * Add Gitlab-CI pipeline
+
+  [ Simon McVittie ]
+  * d/copyright: Update
+  * Combine all SDK tests into one big test script.
+    autopkgtest spends a long time running apt to set up the container for
+    each autopkgtest-level test, so it's advantageous to combine tests with
+    the same dependencies into one big test.
+  * steamrt-dev: Explicitly depend on steamrt-libs
+    Otherwise we can't necessarily guarantee that the SDK has everything
+    that the Platform does, or everything that the LD_LIBRARY_PATH runtime
+    does.
+  * Generate dependencies of steamrt-libs from a YAML file
+  * tests: Assert that the SDK contains all the libraries we want.
+    This acts as an assertion that the SDK has all the same ABI as the
+    LD_LIBRARY_PATH Steam Runtime.
+  * Add a script to detect unexpected libraries in LD_LIBRARY_PATH runtime.
+    This effectively asserts that we have not added libraries to the
+    traditional LD_LIBRARY_PATH Steam Runtime without also adding them
+    to the machine-readable ABI definition.
+  * Add initial library expectations for heavy
+  * steamrt-dev: Add bear
+    - steamrt-libdevel: Add libear for both word sizes
+  * tests/sdk: Add a smoke-test for bear
+  * tests: Include tests/sdk/*.py in Python checks
+  * Add ccache to SDK
+  * Add scons to SDK
+  * Add vdpauinfo, x11-utils (for xprop).
+    These are generically useful diagnostic/debugging tools.
+  * Add smoke-tests for ltrace, strace
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 21 Aug 2019 16:39:15 +0100
+
 steamrt (1.h.20190603.0) heavy; urgency=medium
 
   * Add a build-time syntax check for shell scripts
