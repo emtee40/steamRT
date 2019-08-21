@@ -1,3 +1,13 @@
+steamrt (2.20190821.0) spy; urgency=medium
+
+  [ Lucas Kanashiro ]
+  * debian/.gitlab-ci.yml: use steam-ci-pipeline
+
+  [ Simon McVittie ]
+  * Combine all SDK tests into one big test script
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 21 Aug 2019 17:33:52 +0100
+
 steamrt (2.20190625.0) spy; urgency=medium
 
   * Add a build-time syntax check for shell scripts
