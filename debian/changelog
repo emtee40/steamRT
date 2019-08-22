@@ -1,10 +1,10 @@
-steamrt (1.20190822.0) UNRELEASED; urgency=medium
+steamrt (1.20190822.0) scout; urgency=medium
 
   * steamrt-libs: Add vulkan-utils-multiarch, for *-vulkaninfo
   * steamrt-container, steamrt-legacy: Add vulkan-utils, for vulkaninfo
   * steamrt-legacy: Add waffle-utils, for parity with steamrt-container
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 22 Aug 2019 18:31:55 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 22 Aug 2019 18:38:47 +0100
 
 steamrt (1.20190820.0) scout; urgency=medium
 
