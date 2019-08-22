@@ -1,4 +1,4 @@
-steamrt (1.h.20190821.0) UNRELEASED; urgency=medium
+steamrt (1.h.20190822.0) heavy; urgency=medium
 
   [ Lucas Kanashiro ]
   * Add Gitlab-CI pipeline
@@ -21,7 +21,11 @@ steamrt (1.h.20190821.0) UNRELEASED; urgency=medium
     This effectively asserts that we have not added libraries to the
     traditional LD_LIBRARY_PATH Steam Runtime without also adding them
     to the machine-readable ABI definition.
-  * Add initial library expectations for heavy
+  * Add initial library expectations for heavy.
+    Unlike scout, this only covers x86_64 for heavy, because we do not
+    install most i386 libraries in the LD_LIBRARY_PATH runtime, the Platform
+    container or the SDK container for heavy: it is specifically intended
+    to run the steamwebhelper, which is x86_64-only.
   * steamrt-dev: Add bear
     - steamrt-libdevel: Add libear for both word sizes
   * tests/sdk: Add a smoke-test for bear
@@ -32,7 +36,7 @@ steamrt (1.h.20190821.0) UNRELEASED; urgency=medium
     These are generically useful diagnostic/debugging tools.
   * Add smoke-tests for ltrace, strace
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 21 Aug 2019 16:39:15 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 22 Aug 2019 12:41:42 +0100
 
 steamrt (1.h.20190603.0) heavy; urgency=medium
 
