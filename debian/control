@@ -21,6 +21,7 @@ Depends:
  realpath,
  steam-runtime-tools-bin,
  steamrt-libs (= ${binary:Version}),
+ vulkan-utils,
  waffle-utils,
  xterm,
  xz-utils,
@@ -93,6 +94,8 @@ Depends:
  nvidia-cg-toolkit,
  steam-runtime-tools-bin,
  steamrt-libs (= ${binary:Version}),
+ vulkan-utils,
+ waffle-utils,
  zenity,
 Description: Packages for Steam Runtime tarball
  This metapackage installs packages that are available in the Steam
