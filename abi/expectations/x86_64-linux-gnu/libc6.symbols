@@ -4,8 +4,6 @@ libanl.so.1 libc6 #MINVER#
 # No symbols listed here yet
 libc.so.6 libc6 #MINVER#
 # No symbols listed here yet
-libcidn.so.1 libc6 #MINVER#
-# No symbols listed here yet
 libcrypt.so.1 libc6 #MINVER#
 # No symbols listed here yet
 libdl.so.2 libc6 #MINVER#
