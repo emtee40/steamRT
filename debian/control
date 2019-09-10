@@ -17,6 +17,7 @@ Depends:
  file,
  flatpak-xdg-utils,
  libx11-data,
+ locales,
  pciutils,
  realpath,
  steam-runtime-tools-bin,
