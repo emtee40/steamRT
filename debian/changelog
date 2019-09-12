@@ -1,4 +1,4 @@
-steamrt (1.20190822.1) UNRELEASED; urgency=medium
+steamrt (1.20190912.0) scout; urgency=medium
 
   * steamrt-container: Add locales (glibc locale source data).
     This allows us to generate binary locale data on-demand, for example
@@ -9,7 +9,7 @@ steamrt (1.20190822.1) UNRELEASED; urgency=medium
     so it is not really part of the ABI of the Steam Runtime. In newer
     versions of glibc, libidn2.so.0 is dlopened instead.
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 29 Aug 2019 16:09:12 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 12 Sep 2019 14:59:03 +0100
 
 steamrt (1.20190822.0) scout; urgency=medium
 
