@@ -1,3 +1,10 @@
+steamrt (1.20190912.1) UNRELEASED; urgency=medium
+
+  * steamrt-dev: Add glslang-tools (glslangValidator and spirv-remap)
+  * steamrt-libdevel: Add glslang-dev
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 16 Sep 2019 12:49:40 +0100
+
 steamrt (1.20190912.0) scout; urgency=medium
 
   * steamrt-container: Add locales (glibc locale source data).

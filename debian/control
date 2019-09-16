@@ -51,6 +51,7 @@ Depends:
  gcc-5,
  gdb,
  gdbserver,
+ glslang-tools,
  less,
  libcc1-0,
  libsteam-runtime-tools-0-tests,
@@ -321,6 +322,7 @@ Package: steamrt-libdevel
 Multi-Arch: same
 Architecture: any
 Depends:
+ glslang-dev,
  libear,
  libcapsule-dev,
  libcapsule-tools-relocatable,
