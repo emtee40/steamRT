@@ -2,6 +2,9 @@ steamrt (1.20190912.1) UNRELEASED; urgency=medium
 
   * steamrt-dev: Add glslang-tools (glslangValidator and spirv-remap)
   * steamrt-libdevel: Add glslang-dev
+  * Use non-transitional names for libsdl2*
+    These libraries have been renamed to their Debian Policy §8.1 names
+    libsdl2*-2.0-0 to reflect their actual SONAMEs.
 
  -- Simon McVittie <smcv@collabora.com>  Mon, 16 Sep 2019 12:49:40 +0100
 

@@ -275,16 +275,11 @@ shared_libraries:
       deb: libsdl-ttf2.0-0
   - libSDL-1.2.so.0:
       deb: libsdl1.2debian
-  - libSDL2-2.0.so.0:
-      deb: libsdl2
-  - libSDL2_image-2.0.so.0:
-      deb: libsdl2-image
-  - libSDL2_mixer-2.0.so.0:
-      deb: libsdl2-mixer
-  - libSDL2_net-2.0.so.0:
-      deb: libsdl2-net
-  - libSDL2_ttf-2.0.so.0:
-      deb: libsdl2-ttf
+  - libSDL2-2.0.so.0
+  - libSDL2_image-2.0.so.0
+  - libSDL2_mixer-2.0.so.0
+  - libSDL2_net-2.0.so.0
+  - libSDL2_ttf-2.0.so.0
   - libselinux.so.1
   - libSM.so.6
   - libsndfile.so.1
