@@ -1,4 +1,4 @@
-steamrt (1.20190912.1) UNRELEASED; urgency=medium
+steamrt (1.20190924.0) scout; urgency=medium
 
   * steamrt-dev: Add glslang-tools (glslangValidator and spirv-remap)
   * steamrt-libdevel: Add glslang-dev
@@ -6,7 +6,7 @@ steamrt (1.20190912.1) UNRELEASED; urgency=medium
     These libraries have been renamed to their Debian Policy §8.1 names
     libsdl2*-2.0-0 to reflect their actual SONAMEs.
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 16 Sep 2019 12:49:40 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 24 Sep 2019 16:59:08 +0100
 
 steamrt (1.20190912.0) scout; urgency=medium
 
