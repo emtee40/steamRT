@@ -1,3 +1,9 @@
+steamrt (1.20190924.1) scout; urgency=medium
+
+  * Update names of libsdl2* detached debug symbols
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 24 Sep 2019 18:07:17 +0100
+
 steamrt (1.20190924.0) scout; urgency=medium
 
   * steamrt-dev: Add glslang-tools (glslangValidator and spirv-remap)
