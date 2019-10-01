@@ -1,8 +1,63 @@
 steamrt (2.20190808.1) UNRELEASED; urgency=medium
 
   * Switch branch for SteamRT 2 'soldier', based on Debian 10 'buster'
+  * Remove old/deprecated packages:
+    - steamrt-container: Drop realpath, provided by coreutils now
+    - Remove old clang versions in favour of the default clang 7
+    - Remove old gcc versions in favour of the default gcc 8
+    - Remove Python 2, superseded by Python 3
+    - Remove steamrt-legacy metapackage
+    - Remove libgnutls.so.26, superseded by libgnutls.so.30
+    - Replace libcurl3 with libcurl4
+    - Remove dbus-glib, superseded by GDBus
+    - Remove libjson0, no longer available
+    - Remove obsolete SDL 1.2 libraries
+    - Replace libgcrypt11 with libgcrypt20
+    - Remove the obsolete GConf library
+    - Replace libtiff4 with libtiff5
+    - Replace libpng 1.2 with 1.6
+    - Remove s2tc, no longer required for S3TC with recent Mesa versions
+    - Replace libva1 with libva2
+    - Replace libudev.so.0 with libudev.so.1
+    - Drop libtasn-1-3, superseded by libtasn-1-6
+    - Replace libglew1.6 and libglew1.10 with libglew2.1
+    - Replace libmikmod.so.2 with libmikmod.so.3
+      (TODO: do we need this at all?)
+    - Replace libssl.so.1.0.0 with libssl.so.1.1
+    - Use non-deprecated Pango packages
+  * Remove unnecessary libraries:
+    - Remove Heimdal and Kerberos libraries
+    - Remove GStreamer
+    - Remove LDAP libraries
+    - Remove liborc
+    - Remove FFMPEG libraries
+    - Remove SASL libraries
+    - Remove RTMP library
+    - Remove libcom_err
+    - Remove Mozilla NSPR and NSS libraries
+    - Remove the Ubuntu appindicator/dbusmenu libraries
+    - Remove NetworkManager libraries
+    - Remove CUPS printing libraries
+    - Drop libvpx
+    - Drop Xevie and Xprint bindings
+    - Drop libpcrecpp0
+  * Adjust to being a Debian derivative rather than an Ubuntu derivative:
+    - Replace libjpeg-turbo8 and libjpeg62 with libjpeg62-turbo
+  * Remove packages whose dependencies have not been pruned yet
+    (TODO: these will need to be revisited)
+    - Drop ALSA plugins for now
+    - Drop zenity for now
+  * Remove pressure-vessel-relocatable from SDK.
+    pressure-vessel is built on SteamRT 1 'scout' as a way to get binaries
+    that will work on any host OS at least as new as scout itself. It is not
+    useful to include it in newer runtime branches unless we increase the
+    minimal dependency for Steam.
+  * steamrt-dev: Explicitly depend on psmisc
+  * libCgGL is now in its own binary package
+  * Use Debian buster package-builder image for build-tests
+  * Move most packages from libdevel-non-multiarch to libdevel
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 12 Aug 2019 14:27:10 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 01 Oct 2019 13:30:03 +0100
 
 steamrt (1.20191120.0) scout; urgency=medium
 
