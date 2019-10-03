@@ -346,6 +346,7 @@ Depends:
  libxss-dev,
  libxt-dev,
  libxtst-dev,
+ libxxf86dga-dev,
  libxxf86vm-dev,
  nettle-dev,
  network-manager-dev,

@@ -4,6 +4,9 @@ steamrt (1.20190924.2) UNRELEASED; urgency=medium
     We can install those packages in a more scalable way by automatically
     trying to install the -dbgsym equivalent of each package installed
     in the Platform runtime.
+  * steamrt-libdevel, -libs: Add libXxf86dga.so.1.
+    DGA is obsolete, but the library is a dependency for xdpyinfo in
+    x11-utils.
 
  -- Simon McVittie <smcv@collabora.com>  Wed, 02 Oct 2019 19:42:40 +0100
 
