@@ -1,3 +1,12 @@
+steamrt (1.20190924.2) UNRELEASED; urgency=medium
+
+  * steamrt-libdebug: Don't include automatic detached debug symbols.
+    We can install those packages in a more scalable way by automatically
+    trying to install the -dbgsym equivalent of each package installed
+    in the Platform runtime.
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 02 Oct 2019 19:42:40 +0100
+
 steamrt (1.20190924.1) scout; urgency=medium
 
   * Update names of libsdl2* detached debug symbols
