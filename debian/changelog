@@ -4,6 +4,7 @@ steamrt (1.h.20191004.0) UNRELEASED; urgency=medium
     - abi: Drop libcidn.so.1, which is an implementation detail of glibc
     - steamrt-container: Add locales, vulkan-utils, waffle-utils
     - steamrt-dev: Add bubblewrap
+    - tests/sdk/clang{,++}.t: Output the clang version number
   * Deliberately don't merge:
     - Addition of libXxf86dga.so.1
     - Addition of glslang-dev, glslang-tools (not built for heavy yet)

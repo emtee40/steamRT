@@ -19,6 +19,8 @@ trap cleanup 0 INT QUIT ABRT PIPE TERM
 
 cp -a examples/make-glib/* "$tmpdir"
 
+clang --version >&2
+
 make -C "$tmpdir" V=1 CC=clang
 "$tmpdir/hello"
 make -C "$tmpdir" V=1 CC=clang clean
