@@ -1,11 +1,11 @@
-steamrt (1.20191003.1) UNRELEASED; urgency=medium
+steamrt (1.20191004.0) scout; urgency=medium
 
-  * Remove libXxf86dga.so.1 from runtime ABI guarantees.
+  * Remove libXxf86dga.so.1 from runtime ABI guarantees and -libdevel again.
     It's pulled into the SDK, but not officially part of the runtime or
     Platform. As a result, we don't want to encourage third party developers
     to compile against it.
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 04 Oct 2019 14:10:59 +0100
+ -- Simon McVittie <smcv@collabora.com>  Fri, 04 Oct 2019 14:30:28 +0100
 
 steamrt (1.20191003.0) scout; urgency=medium
 
