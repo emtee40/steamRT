@@ -15,7 +15,7 @@ steamrt (1.h.20191004.0) UNRELEASED; urgency=medium
     - SDL2 tests and library name changes (SDL2 is not included in heavy)
     - Addition of gcc versions older than 5
     - Addition of clang versions older than 4
-  * Add libgdk-3.so.0, libgtk-3.so.0
+  * Add libgdk-3.so.0, libgtk-3.so.0 and their dependencies
 
  -- Simon McVittie <smcv@collabora.com>  Fri, 04 Oct 2019 13:37:12 +0100
 

@@ -15,6 +15,7 @@ shared_libraries:
   - libatspi.so.0:
       deb: libatspi2.0-0
   - libcairo.so.2
+  - libcairo-gobject.so.2
   - libc.so.6: &libc6
       deb: libc6
       from_host_system: true
@@ -36,6 +37,7 @@ shared_libraries:
       generate_dependency: false
   - libutil.so.1: *libc6
   - libdatrie.so.1
+  - libdconf.so.1
   - libdbus-1.so.3
   - libexpat.so.1
   - libexpatw.so.1:
@@ -49,6 +51,10 @@ shared_libraries:
   - libGLEWmx.so.1.10
   - libgdk-3.so.0:
       deb: libgtk-3-0
+  - libgdk_pixbuf-2.0.so.0:
+      deb: libgdk-pixbuf2.0-0
+  - libgdk_pixbuf_xlib-2.0.so.0:
+      deb: libgdk-pixbuf2.0-0
   - libgio-2.0.so.0:
       deb: libglib2.0-0
   - libglib-2.0.so.0:
@@ -64,6 +70,9 @@ shared_libraries:
   - libharfbuzz.so.0:
       deb: libharfbuzz0b
   - libICE.so.6
+  - libjpeg.so.62:
+      deb: libjpeg62-turbo
+  - liblzma.so.5
   - libplc4.so:
       deb: libnspr4
   - libplds4.so:
@@ -89,8 +98,11 @@ shared_libraries:
   - libsqlite3.so.0
   - libstdc++.so.6
   - libthai.so.0
+  - libtiff.so.5
   - libuuid.so.1
   - libvulkan.so.1
+  - libwayland-client.so.0
+  - libwayland-cursor.so.0
   - libX11.so.6
   - libX11-xcb.so.1
   - libXau.so.6
@@ -104,7 +116,11 @@ shared_libraries:
   - libXext.so.6
   - libXfixes.so.3
   - libXi.so.6
+  - libXinerama.so.1
+  - libxkbcommon.so.0
   - libXmu.so.6
+  - libxml2.so.2:
+      deb: libxml2
   - libXrandr.so.2
   - libXrender.so.1
   - libXss.so.1
@@ -114,7 +130,10 @@ shared_libraries:
       deb: zlib1g
 
 extra_debs:
-  libs: []
+  libs:
+    - dconf-gsettings-backend
+    - libgtk-3-common
+    - xkb-data
 
 private_libraries:
   - libVkLayer_*.so:
