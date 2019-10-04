@@ -158,6 +158,8 @@ Depends:
  libpci-dev,
  libpulse-dev,
  libxss-dev,
+ ${misc:Depends},
+ ${shlibs:Depends},
 Description: Development metapackage for steam-runtime - non-multiarch
  This metapackage provides development files to build games against
  libraries in the Steam Runtime.
