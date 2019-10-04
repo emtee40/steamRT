@@ -15,7 +15,10 @@ Section: misc
 Depends:
  curl,
  file,
+ locales,
  steamrt-libs (= ${binary:Version}),
+ vulkan-utils,
+ waffle-utils,
  xterm,
 Description: Executables for Steam Runtime containers
  This metapackage installs the executables that should be available in
@@ -33,6 +36,7 @@ Depends:
  binutils,
  bison,
  bsdmainutils,
+ bubblewrap,
  build-essential,
  busybox,
  bzip2,
@@ -83,7 +87,6 @@ Depends:
  strace,
  time,
  vdpauinfo,
- vulkan-utils,
  wget,
  x11-utils,
  ${misc:Depends},
