@@ -47,6 +47,8 @@ shared_libraries:
       deb: libgcc1
   - libGLEW.so.1.10
   - libGLEWmx.so.1.10
+  - libgdk-3.so.0:
+      deb: libgtk-3-0
   - libgio-2.0.so.0:
       deb: libglib2.0-0
   - libglib-2.0.so.0:
@@ -57,6 +59,7 @@ shared_libraries:
       deb: libglib2.0-0
   - libgthread-2.0.so.0:
       deb: libglib2.0-0
+  - libgtk-3.so.0
   - libgraphite2.so.3
   - libharfbuzz.so.0:
       deb: libharfbuzz0b
