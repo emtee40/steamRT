@@ -1,4 +1,4 @@
-steamrt (1.h.20191004.0) UNRELEASED; urgency=medium
+steamrt (1.h.20191007.0) heavy; urgency=medium
 
   * Merge some of the packaging changes from scout
     - abi: Drop libcidn.so.1, which is an implementation detail of glibc
@@ -17,7 +17,7 @@ steamrt (1.h.20191004.0) UNRELEASED; urgency=medium
     - Addition of clang versions older than 4
   * Add libgdk-3.so.0, libgtk-3.so.0 and their dependencies
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 04 Oct 2019 13:37:12 +0100
+ -- Simon McVittie <smcv@collabora.com>  Mon, 07 Oct 2019 14:24:11 +0100
 
 steamrt (1.20191004.0) scout; urgency=medium
 
