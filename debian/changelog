@@ -1,3 +1,10 @@
+steamrt (1.20191022.0) UNRELEASED; urgency=medium
+
+  * libs: Add libva.so.2, libva-x11.so.2, libva-glx.so.2 (VA-API 2)
+  * SDK: Add vainfo (VA-API 2 diagnostic) and vainfo-1 (VA-API 1 diagnostic)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 22 Oct 2019 18:55:16 +0100
+
 steamrt (1.20191004.0) scout; urgency=medium
 
   * Remove libXxf86dga.so.1 from runtime ABI guarantees and -libdevel again.
