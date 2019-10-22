@@ -74,6 +74,8 @@ Depends:
  steamrt-libs (= ${binary:Version}),
  strace,
  time,
+ vainfo,
+ vainfo-1,
  vdpauinfo,
  wget,
  x11-utils,
