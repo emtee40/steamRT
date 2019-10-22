@@ -180,6 +180,7 @@ Depends:
  libcasefold-dev,
  libopus-dev,
  libopusfile-dev,
+ libva-dev,
  libwaffle-dev,
 Description: Development metapackage for steam-runtime - multiarch
  This metapackage provides development files to build games against
@@ -296,7 +297,6 @@ Depends:
  libtinfo-dev,
  libudev-dev,
  libusb-1.0-0-dev,
- libva-dev,
  libvdpau-dev,
  libvorbis-dev,
  libvpx-dev,
