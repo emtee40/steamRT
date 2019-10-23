@@ -1,4 +1,4 @@
-steamrt (1.20191022.0) UNRELEASED; urgency=medium
+steamrt (1.20191023.0) scout; urgency=medium
 
   * libs: Add libva{,-drm,-glx,-x11}.so.2 (VA-API 2)
   * libs: Add libva-drm.so.1 (VA-API 1, required for vainfo-1)
@@ -10,7 +10,7 @@ steamrt (1.20191022.0) UNRELEASED; urgency=medium
     With an updated version of libset-scalar-perl it can be co-installed
     for amd64 and i386.
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 22 Oct 2019 18:55:16 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 23 Oct 2019 17:53:25 +0100
 
 steamrt (1.20191004.0) scout; urgency=medium
 
