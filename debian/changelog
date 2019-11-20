@@ -1,8 +1,14 @@
-steamrt (1.20191023.1) UNRELEASED; urgency=medium
+steamrt (1.20191120.0) scout; urgency=medium
 
+  [ Simon McVittie ]
   * d/tests/platform: Add a smoke-test for Platform containers
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 20 Nov 2019 17:45:06 +0000
+  [ Ludovico de Nittis ]
+  * Add hidden_dependencies metadata for libcg and libtheora0.
+    This allows steam-runtime-tools (>= 0.20191112) to check that they
+    can be loaded successfully.
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 20 Nov 2019 18:03:20 +0000
 
 steamrt (1.20191023.0) scout; urgency=medium
 
