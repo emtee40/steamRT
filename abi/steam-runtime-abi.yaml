@@ -170,7 +170,6 @@ shared_libraries:
       deb: libtbb2
   - libtbbmalloc_proxy.so.2:
       deb: libtbb2
-  - libtdb.so.1
   - libtheora.so.0
   - libtheoradec.so.1:
       deb: libtheora0

@@ -188,7 +188,6 @@ Depends:
  libsteam-runtime-tools-0-dev,
  libtasn1-6-dev,
  libtbb-dev,
- libtdb-dev,
  libtheora-dev,
  libtiff-dev,
  libtinfo-dev,

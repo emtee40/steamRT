@@ -39,6 +39,7 @@ steamrt (2.20190808.1) UNRELEASED; urgency=medium
     - Remove CUPS printing libraries
     - Remove Canberra widget sound effect library
     - Remove ltdl dlopen() abstraction
+    - Remove tdb trivial database library
     - Drop libvpx
     - Drop Xevie and Xprint bindings
     - Drop libkeyutils
