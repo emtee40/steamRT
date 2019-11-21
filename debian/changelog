@@ -39,6 +39,7 @@ steamrt (2.20190808.1) UNRELEASED; urgency=medium
     - Remove CUPS printing libraries
     - Drop libvpx
     - Drop Xevie and Xprint bindings
+    - Drop libkeyutils
     - Drop libpcrecpp0
     - Drop libmikmod
   * Adjust to being a Debian derivative rather than an Ubuntu derivative:
