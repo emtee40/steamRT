@@ -37,6 +37,8 @@ steamrt (2.20190808.1) UNRELEASED; urgency=medium
     - Remove the Ubuntu appindicator/dbusmenu libraries
     - Remove NetworkManager libraries
     - Remove CUPS printing libraries
+    - Remove Canberra widget sound effect library
+    - Remove ltdl dlopen() abstraction
     - Drop libvpx
     - Drop Xevie and Xprint bindings
     - Drop libkeyutils

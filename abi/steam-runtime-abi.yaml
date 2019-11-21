@@ -22,8 +22,6 @@ shared_libraries:
       aliases:
         - libbz2.so.1
   - libcairo.so.2
-  - libcanberra-gtk.so.0
-  - libcanberra.so.0
   - libcap.so.2
   - libCg.so
   - libCgGL.so:
@@ -112,7 +110,6 @@ shared_libraries:
   - libjpeg.so.62:
       deb: libjpeg62-turbo
   - libjson-glib-1.0.so.0
-  - libltdl.so.7
   - libmpg123.so.0
   - libncurses.so.5
   - libform.so.5:
@@ -257,7 +254,6 @@ extra_debs:
   libs:
     - dconf-gsettings-backend
     - gtk2-engines-pixbuf
-    - libcanberra-gtk-module
     - libgl1-mesa-dri
     - libgtk2.0-common
     - libsteam-runtime-tools-0-helpers
