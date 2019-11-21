@@ -1,5 +1,6 @@
-steamrt (2.20190808.1) UNRELEASED; urgency=medium
+steamrt (2.20191121.0) soldier; urgency=medium
 
+  * Initial Steam Runtime packaging for SteamRT 2 'soldier'
   * Switch branch for SteamRT 2 'soldier', based on Debian 10 'buster'
   * Remove old/deprecated packages:
     - steamrt-container: Drop realpath, provided by coreutils now
@@ -50,7 +51,7 @@ steamrt (2.20190808.1) UNRELEASED; urgency=medium
   * Adjust to being a Debian derivative rather than an Ubuntu derivative:
     - Replace libjpeg-turbo8 and libjpeg62 with libjpeg62-turbo
   * Remove packages whose dependencies have not been pruned yet
-    (TODO: these will need to be revisited)
+    (these will need to be revisited in later versions)
     - Drop ALSA plugins for now
     - Drop zenity for now
   * Remove pressure-vessel-relocatable from SDK.
@@ -65,7 +66,7 @@ steamrt (2.20190808.1) UNRELEASED; urgency=medium
   * Remove non-standard GTK engines.
     gdk2-engines-pixbuf is sufficient for the standard GTK 2 theme 'Adwaita'.
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 01 Oct 2019 13:30:03 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 21 Nov 2019 13:17:47 +0000
 
 steamrt (1.20191120.0) scout; urgency=medium
 
