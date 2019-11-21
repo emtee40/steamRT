@@ -29,6 +29,8 @@ steamrt (2.20191121.1) UNRELEASED; urgency=medium
     - xz compression utilities
     - zip, unzip archivers
   * CI: Use SteamRT 2 'soldier' container
+  * SDK: Add gcc-5, g++-5
+    - tests: Reinstate gcc-5, g++-5 tests from scout branch
 
  -- Simon McVittie <smcv@collabora.com>  Thu, 21 Nov 2019 18:31:26 +0000
 
