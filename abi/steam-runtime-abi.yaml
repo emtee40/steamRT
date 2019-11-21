@@ -260,8 +260,6 @@ shared_libraries:
 extra_debs:
   libs:
     - dconf-gsettings-backend
-    - gtk2-engines
-    - gtk2-engines-murrine
     - gtk2-engines-pixbuf
     - libcanberra-gtk-module
     - libgl1-mesa-dri

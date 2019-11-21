@@ -55,6 +55,8 @@ steamrt (2.20190808.1) UNRELEASED; urgency=medium
   * libCgGL is now in its own binary package
   * Use Debian buster package-builder image for build-tests
   * Move most packages from libdevel-non-multiarch to libdevel
+  * Remove non-standard GTK engines.
+    gdk2-engines-pixbuf is sufficient for the standard GTK 2 theme 'Adwaita'.
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 01 Oct 2019 13:30:03 +0100
 
