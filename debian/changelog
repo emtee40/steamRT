@@ -23,6 +23,7 @@ steamrt (2.20190808.1) UNRELEASED; urgency=medium
     - Replace libglew1.6 and libglew1.10 with libglew2.1
     - Replace libssl.so.1.0.0 with libssl.so.1.1
     - Use non-deprecated Pango packages
+    - Replace libidn.so.11 with libidn2.so.0
   * Remove unnecessary libraries:
     - Remove Heimdal and Kerberos libraries
     - Remove GStreamer
