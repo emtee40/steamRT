@@ -21,8 +21,6 @@ steamrt (2.20190808.1) UNRELEASED; urgency=medium
     - Replace libudev.so.0 with libudev.so.1
     - Drop libtasn-1-3, superseded by libtasn-1-6
     - Replace libglew1.6 and libglew1.10 with libglew2.1
-    - Replace libmikmod.so.2 with libmikmod.so.3
-      (TODO: do we need this at all?)
     - Replace libssl.so.1.0.0 with libssl.so.1.1
     - Use non-deprecated Pango packages
   * Remove unnecessary libraries:
@@ -41,6 +39,7 @@ steamrt (2.20190808.1) UNRELEASED; urgency=medium
     - Drop libvpx
     - Drop Xevie and Xprint bindings
     - Drop libpcrecpp0
+    - Drop libmikmod
   * Adjust to being a Debian derivative rather than an Ubuntu derivative:
     - Replace libjpeg-turbo8 and libjpeg62 with libjpeg62-turbo
   * Remove packages whose dependencies have not been pruned yet
