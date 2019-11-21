@@ -43,6 +43,7 @@ steamrt (2.20190808.1) UNRELEASED; urgency=medium
     - Drop libpcrecpp0
     - Drop libmikmod
     - Drop liblcms
+    - Drop Avahi mDNS implementation
   * Adjust to being a Debian derivative rather than an Ubuntu derivative:
     - Replace libjpeg-turbo8 and libjpeg62 with libjpeg62-turbo
   * Remove packages whose dependencies have not been pruned yet

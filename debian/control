@@ -137,8 +137,6 @@ Depends:
  libasound2-dev,
  libatk1.0-dev,
  libattr1-dev,
- libavahi-client-dev,
- libavahi-common-dev,
  libbz2-dev,
  libcairo2-dev,
  libcanberra-dev,

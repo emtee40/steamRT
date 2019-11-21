@@ -17,8 +17,6 @@ shared_libraries:
   - libatk-1.0.so.0:
       deb: libatk1.0-0
   - libattr.so.1
-  - libavahi-client.so.3
-  - libavahi-common.so.3
   - libbz2.so.1.0:
       deb: libbz2-1.0
       aliases:
