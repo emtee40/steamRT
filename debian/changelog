@@ -19,7 +19,7 @@ steamrt (2.20190808.1) UNRELEASED; urgency=medium
     - Remove s2tc, no longer required for S3TC with recent Mesa versions
     - Replace libva1 with libva2
     - Replace libudev.so.0 with libudev.so.1
-    - Drop libtasn-1-3, superseded by libtasn-1-6
+    - Remove libtasn-1-3, superseded by libtasn-1-6
     - Replace libglew1.6 and libglew1.10 with libglew2.1
     - Replace libssl.so.1.0.0 with libssl.so.1.1
     - Use non-deprecated Pango packages
@@ -40,13 +40,13 @@ steamrt (2.20190808.1) UNRELEASED; urgency=medium
     - Remove Canberra widget sound effect library
     - Remove ltdl dlopen() abstraction
     - Remove tdb trivial database library
-    - Drop libvpx
-    - Drop Xevie and Xprint bindings
-    - Drop libkeyutils
-    - Drop libpcrecpp0
-    - Drop libmikmod
-    - Drop liblcms
-    - Drop Avahi mDNS implementation
+    - Remove libvpx video codec
+    - Remove Xevie and Xprint bindings
+    - Remove libkeyutils kernel keyring library
+    - Remove libpcrecpp0 C++ Perl-compatible regular expression library
+    - Remove libmikmod module player
+    - Remove liblcms colour space management library
+    - Remove Avahi mDNS implementation
   * Adjust to being a Debian derivative rather than an Ubuntu derivative:
     - Replace libjpeg-turbo8 and libjpeg62 with libjpeg62-turbo
   * Remove packages whose dependencies have not been pruned yet
