@@ -135,10 +135,6 @@ shared_libraries:
       deb: libncursesw5
   - libnettle.so.6
   - libnotify.so.4
-  - libplc4.so:
-      deb: libnspr4
-  - libplds4.so:
-      deb: libnspr4
   - libogg.so.0
   - libopenal.so.1
   - libopus.so.0
