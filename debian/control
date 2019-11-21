@@ -168,7 +168,6 @@ Depends:
  libjack-jackd2-dev,
  libjpeg62-turbo-dev,
  libjson-glib-dev,
- liblcms2-dev,
  libltdl-dev,
  libmpg123-dev,
  libncurses5-dev,
