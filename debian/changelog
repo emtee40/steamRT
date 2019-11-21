@@ -1,3 +1,9 @@
+steamrt (2.20191121.1) UNRELEASED; urgency=medium
+
+  * SDK: Remove NetworkManager development files
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 21 Nov 2019 18:31:26 +0000
+
 steamrt (2.20191121.0) soldier; urgency=medium
 
   * Initial Steam Runtime packaging for SteamRT 2 'soldier'
