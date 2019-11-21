@@ -6,14 +6,5 @@ include:
       file: '/steam-gitlab-ci-pipeline.yml'
 
 variables:
-    BUILD_IMAGE: docker.internal.steamos.cloud/steamos/package-builder:buster
-    DEB_BUILD_SNAPSHOT_MODE: '--packaging'
-    DEB_BUILD_SNAPSHOT_INSTALL: '--install-all'
+    BUILD_IMAGE: docker.internal.steamos.cloud/steamrt/sdk:soldier-latest
     STEAM_CI_USE_BINARIES_FROM: autopkgtest
-
-    STEAM_CI_EXTRA_APT_SOURCES: |
-      deb http://deb.debian.org/debian buster contrib non-free
-      deb-src http://deb.debian.org/debian buster contrib non-free
-      deb http://deb.debian.org/debian-debug buster-debug main contrib non-free
-      deb http://deb.debian.org/debian-security buster/updates contrib non-free
-      deb-src http://deb.debian.org/debian-security buster/updates contrib non-free
