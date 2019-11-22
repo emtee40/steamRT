@@ -44,6 +44,7 @@ Depends:
  clang,
  cmake,
  default-jre-headless,
+ fish,
  g++,
  gcc,
  gdb,
