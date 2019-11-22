@@ -1,6 +1,7 @@
 steamrt (2.20191121.1) UNRELEASED; urgency=medium
 
   * SDK: Remove NetworkManager development files
+  * SDK: Add default-jre-headless
   * CI: Use SteamRT 2 'soldier' container
 
  -- Simon McVittie <smcv@collabora.com>  Thu, 21 Nov 2019 18:31:26 +0000
