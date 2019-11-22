@@ -71,6 +71,7 @@ Depends:
  perl,
  pkg-config,
  psmisc,
+ python,
  python3,
  python3-yaml,
  scons,
