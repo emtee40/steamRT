@@ -33,6 +33,7 @@ Description: Executables for Steam Runtime containers
 Package: steamrt-dev
 Architecture: any
 Depends:
+ apt-utils,
  autoconf,
  automake,
  autopoint,
