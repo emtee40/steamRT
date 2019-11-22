@@ -10,6 +10,7 @@ steamrt (2.20191121.1) UNRELEASED; urgency=medium
   * SDK: add flip, used as an alternative to dos2unix / unix2dos
   * SDK: Add libtool-bin, for /usr/bin/libtool
   * SDK: Add bzip2
+  * SDK: Explicitly include dpkg-dev
   * CI: Use SteamRT 2 'soldier' container
 
  -- Simon McVittie <smcv@collabora.com>  Thu, 21 Nov 2019 18:31:26 +0000

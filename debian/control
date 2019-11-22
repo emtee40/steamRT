@@ -48,6 +48,7 @@ Depends:
  clang,
  cmake,
  default-jre-headless,
+ dpkg-dev,
  fish,
  flip,
  g++,
