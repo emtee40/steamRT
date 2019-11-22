@@ -43,6 +43,7 @@ Depends:
  bubblewrap,
  build-essential,
  busybox,
+ bzip2,
  ccache,
  clang,
  cmake,
