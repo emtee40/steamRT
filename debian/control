@@ -60,6 +60,7 @@ Depends:
  less,
  libsteam-runtime-tools-0-tests,
  libtool,
+ libtool-bin,
  lldb,
  ltrace,
  make,
