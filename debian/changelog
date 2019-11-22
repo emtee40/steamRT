@@ -12,6 +12,7 @@ steamrt (2.20191121.1) UNRELEASED; urgency=medium
   * SDK: Add bzip2
   * SDK: Explicitly include dpkg-dev
   * SDK: Add python (Python 2) for compatibility with older scripts
+  * SDK: Add procps
   * CI: Use SteamRT 2 'soldier' container
 
  -- Simon McVittie <smcv@collabora.com>  Thu, 21 Nov 2019 18:31:26 +0000

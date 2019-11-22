@@ -70,6 +70,7 @@ Depends:
  ninja-build,
  perl,
  pkg-config,
+ procps,
  psmisc,
  python,
  python3,
