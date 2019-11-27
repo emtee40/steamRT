@@ -1,9 +1,9 @@
-steamrt (2.20191127.1) UNRELEASED; urgency=medium
+steamrt (2.20191127.1) soldier; urgency=medium
 
   * SDK: Add gcc-5-multilib, g++-5-multilib
   * SDK: Add a test for cc -m32
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 27 Nov 2019 17:48:06 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 27 Nov 2019 19:20:48 +0000
 
 steamrt (2.20191127.0) soldier; urgency=medium
 
