@@ -37,6 +37,9 @@ steamrt (2.20191121.1) UNRELEASED; urgency=medium
     This was inherited from scout, but it's unclear why/whether it was ever
     needed; it was originally added for parity with the -debug Steam Runtime
     tarball. Removing it means we can remove Qt.
+  * SDK: Remove libasyncns-dev.
+    This appears to be present as an implementation detail of PulseAudio
+    rather than as a library that is necessary in its own right.
 
  -- Simon McVittie <smcv@collabora.com>  Thu, 21 Nov 2019 18:31:26 +0000
 
