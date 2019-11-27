@@ -305,7 +305,6 @@ Description: Development metapackage for steam-runtime - multiarch
 Package: steamrt-libdevel-non-multiarch
 Architecture: any
 Depends:
- fcitx-libs-dev,
  glslang-dev,
  libasyncns-dev,
  libfltk1.1-dev,

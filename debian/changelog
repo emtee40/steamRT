@@ -33,6 +33,10 @@ steamrt (2.20191121.1) UNRELEASED; urgency=medium
   * SDK: Add gcc-5, g++-5
     - tests: Reinstate gcc-5, g++-5 tests from scout branch
   * SDK: Install libcapsule-tools-relocatable for all architectures
+  * SDK: Remove fcitx-libs-dev.
+    This was inherited from scout, but it's unclear why/whether it was ever
+    needed; it was originally added for parity with the -debug Steam Runtime
+    tarball. Removing it means we can remove Qt.
 
  -- Simon McVittie <smcv@collabora.com>  Thu, 21 Nov 2019 18:31:26 +0000
 
