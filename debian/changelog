@@ -11,6 +11,7 @@ steamrt (2.20191121.1) UNRELEASED; urgency=medium
     - bzip2 compression utility
     - cpio archiver
     - curl downloader, as an alternative to wget for scripts
+    - debhelper, required to build nearly all Debian packages
     - devscripts Debian development utilities, for debchange and debuild
     - dpkg-dev
     - fakeroot, for Debian packaging

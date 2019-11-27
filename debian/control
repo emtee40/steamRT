@@ -51,6 +51,7 @@ Depends:
  cmake,
  cpio,
  curl,
+ debhelper,
  default-jre-headless,
  devscripts,
  dpkg-dev,
