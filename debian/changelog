@@ -1,9 +1,10 @@
-steamrt (2.20191121.1) UNRELEASED; urgency=medium
+steamrt (2.20191127.0) soldier; urgency=medium
 
-  * SDK: Remove NetworkManager development files
-  * SDK: Add apt-utils, mainly for apt-ftparchive
+  * SDK: Add gcc-5, g++-5
+    - tests: Reinstate gcc-5, g++-5 tests from scout branch
   * SDK: Add multilib gcc, g++
   * SDK: Add a more complete text-mode development environment
+    - apt-utils, mainly for apt-ftparchive
     - aptitude interactive package manager
     - Autotools build system
     - Bison parser generator
@@ -29,19 +30,19 @@ steamrt (2.20191121.1) UNRELEASED; urgency=medium
     - rsync file synchronization tool
     - xz compression utilities
     - zip, unzip archivers
-  * CI: Use SteamRT 2 'soldier' container
-  * SDK: Add gcc-5, g++-5
-    - tests: Reinstate gcc-5, g++-5 tests from scout branch
   * SDK: Install libcapsule-tools-relocatable for all architectures
-  * SDK: Remove fcitx-libs-dev.
-    This was inherited from scout, but it's unclear why/whether it was ever
-    needed; it was originally added for parity with the -debug Steam Runtime
-    tarball. Removing it means we can remove Qt.
-  * SDK: Remove libasyncns-dev.
-    This appears to be present as an implementation detail of PulseAudio
-    rather than as a library that is necessary in its own right.
+  * SDK: Remove unnecessary packages:
+    - libasyncns-dev.
+      This appears to be present as an implementation detail of PulseAudio
+      rather than as a library that is necessary in its own right.
+    - fcitx-libs-dev.
+      This was inherited from scout, but it's unclear why/whether it was ever
+      needed; it was originally added for parity with the -debug Steam Runtime
+      tarball. Removing it means we can remove Qt.
+    - NetworkManager development files
+  * CI: Use SteamRT 2 'soldier' container
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 21 Nov 2019 18:31:26 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 27 Nov 2019 12:26:04 +0000
 
 steamrt (2.20191121.0) soldier; urgency=medium
 
