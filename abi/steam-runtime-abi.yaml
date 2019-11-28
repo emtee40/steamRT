@@ -14,6 +14,7 @@ shared_libraries:
       deb: libatk1.0-0
   - libatspi.so.0:
       deb: libatspi2.0-0
+  - libbsd.so.0
   - libcairo.so.2
   - libcairo-gobject.so.2
   - libc.so.6: &libc6

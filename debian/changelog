@@ -1,3 +1,11 @@
+steamrt (1.h.20191128.0) heavy; urgency=medium
+
+  * Add libbsd.so.0, which is required by a libice security update.
+    We need to pull this in as an explicit dependency to placate the
+    checks in build-runtime.py.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 28 Nov 2019 13:52:15 +0000
+
 steamrt (1.h.20191007.0) heavy; urgency=medium
 
   * Merge some of the packaging changes from scout
