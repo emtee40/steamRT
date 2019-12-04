@@ -96,6 +96,7 @@ Section: misc
 Depends:
  gcc-4.6-base,
  gcc-5-base,
+ libsteam-runtime-tools-0-relocatable-libs,
  libstdc++6-4.6-pic,
  nvidia-cg-toolkit,
  steam-runtime-tools-bin,
@@ -107,7 +108,9 @@ Depends:
  zenity,
 Description: Packages for Steam Runtime tarball
  This metapackage installs packages that are available in the Steam
- Runtime LD_LIBRARY_PATH tarball for historical reasons.
+ Runtime LD_LIBRARY_PATH tarball for historical reasons, or have been
+ added to the Steam Runtime LD_LIBRARY_PATH tarball but are not desired
+ in containers.
 
 Package: steamrt-libdebug
 Multi-Arch: same
