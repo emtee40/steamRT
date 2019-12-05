@@ -1,3 +1,11 @@
+steamrt (1.20191205.0) scout; urgency=medium
+
+  * legacy: Add libsteam-runtime-tools-0-relocatable-libs.
+    This was separated from libsteam-runtime-tools-0-helpers to avoid a
+    build failure in the SDK environment.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 05 Dec 2019 14:51:35 +0000
+
 steamrt (1.20191120.0) scout; urgency=medium
 
   [ Simon McVittie ]
