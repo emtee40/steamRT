@@ -9,6 +9,15 @@ set -x
 
 # Test that we can compile a simple project using gcc 5 with the -m32 option.
 
+case "$(dpkg --print-architecture)" in
+    (amd64|i386)
+        ;;
+    (*)
+        echo "1..0 # SKIP - not x86"
+        exit 0
+        ;;
+esac
+
 echo "1..1"
 
 tmpdir="$(mktemp -d)"
