@@ -19,7 +19,7 @@ case "$(dpkg --print-architecture)" in
         ;;
 esac
 
-echo "1..1"
+echo "1..2"
 
 tmpdir="$(mktemp -d)"
 cleanup () {
@@ -40,6 +40,17 @@ grep -F /lib/ld-linux.so.2 "$tmpdir/hello"
 "$tmpdir/hello"
 make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG" clean
 
-echo "ok 1"
+echo "ok 1 - gcc"
+
+CC="clang -m32"
+CXX="clang++ -m32"
+
+make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG"
+file "$tmpdir/hello"
+grep -F /lib/ld-linux.so.2 "$tmpdir/hello"
+"$tmpdir/hello"
+make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG" clean
+
+echo "ok 2 - clang"
 
 # vim:set sw=4 sts=4 et ft=sh:
