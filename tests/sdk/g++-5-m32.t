@@ -35,6 +35,8 @@ CXX="g++-5 -m32"
 PKG_CONFIG="${gnu_tuple}-pkg-config"
 
 make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG"
+file "$tmpdir/hello"
+grep -F /lib/ld-linux.so.2 "$tmpdir/hello"
 "$tmpdir/hello"
 make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG" clean
 
