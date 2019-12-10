@@ -7,7 +7,8 @@ set -e
 set -u
 set -x
 
-# Test that we can compile a simple C++ project using make and g++-5.
+# Test that we can compile a simple C++ project using make and g++-5
+# with the -m32 option.
 
 echo "1..1"
 
@@ -19,9 +20,14 @@ trap cleanup 0 INT QUIT ABRT PIPE TERM
 
 cp -a examples/cxx/* "$tmpdir"
 
-make -C "$tmpdir" V=1 CC="gcc-5 -m32" CXX="g++-5 -m32"
+gnu_tuple="$(dpkg-architecture -ai386 -qDEB_HOST_GNU_TYPE 2>/dev/null)"
+CC="gcc-5 -m32"
+CXX="g++-5 -m32"
+PKG_CONFIG="${gnu_tuple}-pkg-config"
+
+make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG"
 "$tmpdir/hello"
-make -C "$tmpdir" V=1 CC="gcc-5 -m32" CXX="g++-5 -m32" clean
+make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG" clean
 
 echo "ok 1"
 

@@ -7,7 +7,8 @@ set -e
 set -u
 set -x
 
-# Test that we can compile a simple C++ project using make.
+# Test that we can compile a simple C++ project using make and the
+# -m32 compiler option.
 
 echo "1..1"
 
@@ -19,11 +20,14 @@ trap cleanup 0 INT QUIT ABRT PIPE TERM
 
 cp -a examples/cxx/* "$tmpdir"
 
+gnu_tuple="$(dpkg-architecture -ai386 -qDEB_HOST_GNU_TYPE 2>/dev/null)"
+CC="cc -m32"
 CXX="c++ -m32"
+PKG_CONFIG="${gnu_tuple}-pkg-config"
 
-make -C "$tmpdir" V=1 CXX="$CXX"
+make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG"
 "$tmpdir/hello"
-make -C "$tmpdir" V=1 CXX="$CXX" clean
+make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG" clean
 
 echo "ok 1"
 
