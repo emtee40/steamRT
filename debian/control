@@ -47,6 +47,7 @@ Depends:
  clang-3.6,
  clang-3.8,
  cmake,
+ devscripts,
  g++-4.6,
  g++-4.8,
  g++-5,
