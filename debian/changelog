@@ -10,6 +10,7 @@ steamrt (1.20191205.1) UNRELEASED; urgency=medium
     libpam-runtime is transitively Essential in Ubuntu 12.04, but is not
     Essential in the Steam Runtime as a result of changes made to minimize
     the Platform container.
+  * SDK: Add rsync file synchronization tool
 
  -- Simon McVittie <smcv@collabora.com>  Wed, 11 Dec 2019 18:38:03 +0000
 
