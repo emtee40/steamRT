@@ -13,6 +13,7 @@ steamrt (1.20191205.1) UNRELEASED; urgency=medium
   * SDK: Add rsync file synchronization tool
   * SDK: Add devscripts, a collection of Debian packaging tools
   * SDK: Add fakeroot, used to compile packages as an ordinary user
+  * SDK: Add dh-autoreconf, necessary to build many packages
 
  -- Simon McVittie <smcv@collabora.com>  Wed, 11 Dec 2019 18:38:03 +0000
 
