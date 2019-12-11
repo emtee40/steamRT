@@ -36,6 +36,8 @@ Description: Executables for Steam Runtime containers
 Package: steamrt-dev
 Architecture: any
 Depends:
+ autoconf,
+ automake-1.15,
  bear,
  bubblewrap,
  build-essential,

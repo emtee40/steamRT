@@ -1,3 +1,11 @@
+steamrt (1.20191205.1) UNRELEASED; urgency=medium
+
+  * SDK: Add Autoconf and Automake 1.15.
+    Import the test case from SteamRT 1½ 'heavy' and adapt it so it
+    tests Automake 1.15.
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 11 Dec 2019 18:38:03 +0000
+
 steamrt (1.20191205.0) scout; urgency=medium
 
   * legacy: Add libsteam-runtime-tools-0-relocatable-libs.
