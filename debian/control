@@ -55,6 +55,7 @@ Depends:
  gcc-5,
  gdb,
  gdbserver,
+ git,
  glslang-tools,
  less,
  libcc1-0,

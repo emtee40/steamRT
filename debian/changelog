@@ -3,6 +3,7 @@ steamrt (1.20191205.1) UNRELEASED; urgency=medium
   * SDK: Add Autoconf and Automake 1.15.
     Import the test case from SteamRT 1½ 'heavy' and adapt it so it
     tests Automake 1.15.
+  * SDK: Add git version control system
 
  -- Simon McVittie <smcv@collabora.com>  Wed, 11 Dec 2019 18:38:03 +0000
 
