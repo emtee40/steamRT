@@ -48,6 +48,7 @@ Depends:
  clang-3.8,
  cmake,
  devscripts,
+ fakeroot,
  g++-4.6,
  g++-4.8,
  g++-5,
