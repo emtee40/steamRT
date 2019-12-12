@@ -85,6 +85,7 @@ Depends:
  steamrt-libdevel-non-multiarch (= ${binary:Version}),
  steamrt-libs (= ${binary:Version}),
  strace,
+ sudo,
  time,
  vdpauinfo,
  wget,
