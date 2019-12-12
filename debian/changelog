@@ -1,4 +1,4 @@
-steamrt (1.h.20191212.0) UNRELEASED; urgency=medium
+steamrt (1.h.20191212.0) heavy; urgency=medium
 
   * SDK: Add sudo.
     This makes it more straightforward to increase and decrease privileges
@@ -7,7 +7,7 @@ steamrt (1.h.20191212.0) UNRELEASED; urgency=medium
     Compiling most Debian source packages requires this.
   * SDK: Add deb-build-snapshot, a tool to build git snapshots of packages
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 12 Dec 2019 18:21:53 +0000
+ -- Simon McVittie <smcv@collabora.com>  Thu, 12 Dec 2019 19:37:11 +0000
 
 steamrt (1.h.20191128.0) heavy; urgency=medium
 
