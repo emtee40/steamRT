@@ -1,3 +1,29 @@
+steamrt (2.20191212.0) UNRELEASED; urgency=medium
+
+  * Use correct cross-pkg-config in -m32 tests.
+    This ensures that we get the correct GLib headers, which in turn avoids
+    assertion failures.
+  * Skip -m32 tests on non-x86 architectures.
+    The Steam Runtime currently only supports x86, but if we had a version
+    that ran on ARM or some other architecture, this test would not be
+    applicable there.
+  * tests: Check that -m32 compilation produces i386 binaries
+  * Install a cross-compiler targeting i386 on amd64.
+    This allows for proper multiarch cross-compilation.
+    To do this, we have to install gcc-8-multilib, g++-8-multilib instead
+    of gcc-multilib and g++-multilib, because the latter conflict with
+    multiarch-style cross compilers.
+  * SDK: Install multiarch libstdc++ development headers.
+    This is necessary if we want clang to be able to cross-compile from
+    amd64 to i386 too.
+  * debian: Install python3 for build architecture
+  * SDK: Add sudo.
+    This makes it more straightforward to increase and decrease privileges
+    in a SDK container.
+  * SDK: Add deb-build-snapshot, a tool to build git snapshots of packages
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 12 Dec 2019 18:18:10 +0000
+
 steamrt (2.20191127.1) soldier; urgency=medium
 
   * SDK: Add gcc-5-multilib, g++-5-multilib
