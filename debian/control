@@ -4,8 +4,8 @@ Priority: extra
 Maintainer: Scott Ludwig <scottlu@valvesoftware.com>
 Build-Depends:
  debhelper (>= 8.0.0),
- python3,
- python3-yaml,
+ python3:native,
+ python3-yaml:native,
 Standards-Version: 3.9.2
 Homepage: https://repo.steampowered.com/
 Vcs-Git: https://gitlab.steamos.cloud/steamrt/steamrt.git
