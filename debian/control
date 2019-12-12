@@ -46,6 +46,7 @@ Depends:
  clang-4.0,
  cmake,
  cpio,
+ deb-build-snapshot,
  debhelper,
  devscripts,
  dpkg-dev,
