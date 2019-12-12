@@ -1,4 +1,4 @@
-steamrt (2.20191212.0) UNRELEASED; urgency=medium
+steamrt (2.20191212.0) soldier; urgency=medium
 
   * Use correct cross-pkg-config in -m32 tests.
     This ensures that we get the correct GLib headers, which in turn avoids
@@ -22,7 +22,7 @@ steamrt (2.20191212.0) UNRELEASED; urgency=medium
     in a SDK container.
   * SDK: Add deb-build-snapshot, a tool to build git snapshots of packages
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 12 Dec 2019 18:18:10 +0000
+ -- Simon McVittie <smcv@collabora.com>  Thu, 12 Dec 2019 19:31:25 +0000
 
 steamrt (2.20191127.1) soldier; urgency=medium
 
