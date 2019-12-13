@@ -1,4 +1,4 @@
-steamrt (1.20191205.1) UNRELEASED; urgency=medium
+steamrt (1.20191213.0) scout; urgency=medium
 
   * SDK: Add Autoconf and Automake 1.15.
     Import the test case from SteamRT 1½ 'heavy' and adapt it so it
@@ -17,7 +17,7 @@ steamrt (1.20191205.1) UNRELEASED; urgency=medium
   * SDK: Add deb-build-snapshot, a tool to build git snapshots of Debian
     packages
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 11 Dec 2019 18:38:03 +0000
+ -- Simon McVittie <smcv@collabora.com>  Fri, 13 Dec 2019 19:14:39 +0000
 
 steamrt (1.20191205.0) scout; urgency=medium
 
