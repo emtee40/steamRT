@@ -7,6 +7,8 @@ try:
     from typing import (
         Set,
     )
+    # placate pyflakes
+    Set
 except ImportError:
     pass
 
