@@ -1,10 +1,12 @@
-steamrt (1.20191213.1) UNRELEASED; urgency=medium
+steamrt (1.20200109.0) scout; urgency=medium
 
   * Platform: Add python3.5.
     Proton's launch script wants Python 3, and we already have a python3.5
     backport for Meson, so we might as well use that more modern version.
+  * Add framework for more platform tests, and assert python3 is present
+  * CI: Run "make check" to check for pyflakes, mypy, etc. issues
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 09 Jan 2020 15:07:17 +0000
+ -- Simon McVittie <smcv@collabora.com>  Thu, 09 Jan 2020 17:38:53 +0000
 
 steamrt (1.20191213.0) scout; urgency=medium
 
