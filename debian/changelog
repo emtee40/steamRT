@@ -1,3 +1,9 @@
+steamrt (2.20191212.1) UNRELEASED; urgency=medium
+
+  * Platform: Add python3. Proton's launch script wants this.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 09 Jan 2020 15:58:04 +0000
+
 steamrt (2.20191212.0) soldier; urgency=medium
 
   * Use correct cross-pkg-config in -m32 tests.
