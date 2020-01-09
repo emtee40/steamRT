@@ -19,6 +19,7 @@ Depends:
  libx11-data,
  locales,
  pciutils,
+ python3.5,
  realpath,
  steam-runtime-tools-bin,
  steamrt-libs (= ${binary:Version}),

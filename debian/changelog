@@ -1,3 +1,11 @@
+steamrt (1.20191213.1) UNRELEASED; urgency=medium
+
+  * Platform: Add python3.5.
+    Proton's launch script wants Python 3, and we already have a python3.5
+    backport for Meson, so we might as well use that more modern version.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 09 Jan 2020 15:07:17 +0000
+
 steamrt (1.20191213.0) scout; urgency=medium
 
   * SDK: Add Autoconf and Automake 1.15.
