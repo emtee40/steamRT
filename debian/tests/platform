@@ -8,8 +8,14 @@ set -u
 set -x
 set -o pipefail
 
-test -f /usr/lib/steamrt/expectations/i386-linux-gnu/libc6.symbols
-test -f /usr/lib/steamrt/expectations/x86_64-linux-gnu/libc6.symbols
-test -f /usr/lib/steamrt/steam-runtime-abi.json
+mkdir -p "${AUTOPKGTEST_ARTIFACTS:-.}/tests/platform"
 
-steam-runtime-system-info | tee "${AUTOPKGTEST_ARTIFACTS:-.}"/system-info.json
+fail=
+
+for t in tests/platform/*.t tests/platform/*.py; do
+    "$t" | tee "${AUTOPKGTEST_ARTIFACTS:-.}/${t}.tap" || fail=y
+done
+
+if [ -n "$fail" ]; then
+    exit 1
+fi

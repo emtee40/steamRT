@@ -12,6 +12,7 @@ if [ "x${PYFLAKES:=pyflakes3}" = xfalse ] || \
 elif "${PYFLAKES}" \
     abi/*.py \
     tests/*.py \
+    tests/platform/*.py \
     tests/sdk/*.py \
     >&2; then
     echo "1..1"
