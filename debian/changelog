@@ -1,8 +1,10 @@
-steamrt (2.20191212.1) UNRELEASED; urgency=medium
+steamrt (2.20200109.0) soldier; urgency=medium
 
   * Platform: Add python3. Proton's launch script wants this.
+  * Add framework for more platform tests, and assert python3 is present
+  * CI: Run "make check" to check for pyflakes, mypy, etc. issues
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 09 Jan 2020 15:58:04 +0000
+ -- Simon McVittie <smcv@collabora.com>  Thu, 09 Jan 2020 17:37:24 +0000
 
 steamrt (2.20191212.0) soldier; urgency=medium
 
