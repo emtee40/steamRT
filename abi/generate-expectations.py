@@ -11,6 +11,8 @@ try:
         Dict,
         Set,
     )
+    # placate pyflakes
+    Dict, Set
 except ImportError:
     pass
 

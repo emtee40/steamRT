@@ -14,6 +14,8 @@ try:
         List,
         Set,
     )
+    # placate pyflakes
+    List, Set
 except ImportError:
     pass
 
