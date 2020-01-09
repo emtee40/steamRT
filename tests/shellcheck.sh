@@ -14,6 +14,7 @@ fi
 n=0
 for shell_script in \
         tests/*.sh \
+        tests/platform/*.t \
         tests/sdk/*.t \
         ; do
     n=$((n + 1))

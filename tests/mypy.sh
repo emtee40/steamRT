@@ -12,6 +12,7 @@ i=0
 for script in \
     abi/*.py \
     tests/*.py \
+    tests/platform/*.py \
     tests/sdk/*.py \
 ; do
     i=$((i + 1))
