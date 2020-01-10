@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env python3.5
 # Copyright © 2020 Collabora Ltd.
 # SPDX-License-Identifier: BSD-3-Clause
 # (See debian/copyright)

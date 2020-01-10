@@ -1,3 +1,12 @@
+steamrt (1.20200110.1) UNRELEASED; urgency=medium
+
+  * tests: Only assert that python3 exists in Platform and SDK containers,
+    not in arbitrary minimal chroots. The symlink is set up as part of
+    the container build.
+  * tests: Assert that python3.5 exsts (unconditionally)
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 10 Jan 2020 17:48:08 +0000
+
 steamrt (1.20200110.0) scout; urgency=medium
 
   * Platform: Add libelf.so.1.
