@@ -74,6 +74,7 @@ shared_libraries:
   - libdbus-glib-1.so.2
   - libdbusmenu-glib.so.4
   - libdbusmenu-gtk.so.4
+  - libelf.so.1
   - libexif.so.12
   - libexpat.so.1
   - libexpatw.so.1:

@@ -1,3 +1,11 @@
+steamrt (1.20200109.1) UNRELEASED; urgency=medium
+
+  * Platform: Add libelf.so.1.
+    This is required by newer libsteam-runtime-tools, and we already
+    distribute it in containers for libcapsule and pressure-vessel.
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 10 Jan 2020 13:09:22 +0000
+
 steamrt (1.20200109.0) scout; urgency=medium
 
   * Platform: Add python3.5.
