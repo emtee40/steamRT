@@ -1,5 +1,8 @@
 steamrt (1.20200110.1) UNRELEASED; urgency=medium
 
+  * SDK: Add binutils-2.30
+    - tests/sdk/binutils-2.30: Assert that it works, and accepts an option
+      that didn't exist in the baseline version of binutils
   * tests: Only assert that python3 exists in Platform and SDK containers,
     not in arbitrary minimal chroots. The symlink is set up as part of
     the container build.

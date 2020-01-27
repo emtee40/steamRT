@@ -12,4 +12,4 @@ clean:
 	rm -f hello
 
 hello: hello.c
-	$(CC) -o $@ $< $(GLIB_CFLAGS) $(GLIB_LIBS)
+	$(CC) $(CFLAGS) $(LDFLAGS) -o $@ $< $(GLIB_CFLAGS) $(GLIB_LIBS)
