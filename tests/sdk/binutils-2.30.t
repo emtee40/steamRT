@@ -21,13 +21,13 @@ cp -a examples/make-glib/* "$tmpdir"
 
 echo "It's OK for this first one to fail with the default ld" >&2
 e=0
-make -C "$tmpdir" V=1 CFLAGS=-Wl,--require-defined=main || e=$?
+make -C "$tmpdir" V=1 CFLAGS=-Wl,--require-defined=printf || e=$?
 echo "exit status $e" >&2
 make -C "$tmpdir" V=1 clean
 
 export PATH="/usr/lib/binutils-2.30/bin:$PATH"
 
-make -C "$tmpdir" V=1 CFLAGS=-Wl,--require-defined=main
+make -C "$tmpdir" V=1 CFLAGS=-Wl,--require-defined=printf
 "$tmpdir/hello"
 make -C "$tmpdir" V=1 clean
 
