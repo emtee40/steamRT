@@ -1,4 +1,4 @@
-steamrt (1.20200110.1) UNRELEASED; urgency=medium
+steamrt (1.20200128.0) scout; urgency=medium
 
   * SDK: Add binutils-2.30
     - tests/sdk/binutils-2.30: Assert that it works, and accepts an option
@@ -8,7 +8,7 @@ steamrt (1.20200110.1) UNRELEASED; urgency=medium
     the container build.
   * tests: Assert that python3.5 exsts (unconditionally)
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 10 Jan 2020 17:48:08 +0000
+ -- Simon McVittie <smcv@collabora.com>  Tue, 28 Jan 2020 14:19:26 +0000
 
 steamrt (1.20200110.0) scout; urgency=medium
 
