@@ -2,6 +2,7 @@ steamrt (1.20200128.1) UNRELEASED; urgency=medium
 
   * tests: Assert that miscellaneous CLI tools exist, even if only as a
     symlink to busybox
+  * tests: Fix name of tests/sdk/binutils-2.30.t so it gets run in CI
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 28 Jan 2020 16:04:28 +0000
 
