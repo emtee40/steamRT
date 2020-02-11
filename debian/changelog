@@ -1,6 +1,7 @@
 steamrt (2.20200109.1) UNRELEASED; urgency=medium
 
   * Platform: Explicitly add libelf.so.1
+  * SDK: Explicitly add libelf-dev
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 11 Feb 2020 17:30:27 +0000
 
