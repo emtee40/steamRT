@@ -1,5 +1,7 @@
 steamrt (1.20200128.1) UNRELEASED; urgency=medium
 
+  * SDK: Add aptitude interactive package manager.
+    This was previously installed implicitly by flatdeb.
   * tests: Assert that miscellaneous CLI tools exist, even if only as a
     symlink to busybox
   * tests: Fix name of tests/sdk/binutils-2.30.t so it gets run in CI
