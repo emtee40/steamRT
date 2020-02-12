@@ -1,12 +1,13 @@
-steamrt (2.20200109.1) UNRELEASED; urgency=medium
+steamrt (2.20200212.0) soldier; urgency=medium
 
   * Platform: Explicitly add libelf.so.1
   * SDK: Explicitly add libelf-dev
   * tests: Assert that miscellaneous CLI tools exist, even if only as a
     symlink to busybox
   * tests/platform/basic.t: Output valid TAP
+  * tests: Put autopkgtests through shellcheck too
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 11 Feb 2020 17:30:27 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 12 Feb 2020 13:49:55 +0000
 
 steamrt (2.20200109.0) soldier; urgency=medium
 
