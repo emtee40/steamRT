@@ -1,4 +1,4 @@
-steamrt (1.20200128.1) UNRELEASED; urgency=medium
+steamrt (1.20200217.0) scout; urgency=medium
 
   * SDK: Add aptitude interactive package manager.
     This was previously installed implicitly by flatdeb.
@@ -7,7 +7,7 @@ steamrt (1.20200128.1) UNRELEASED; urgency=medium
   * tests: Fix name of tests/sdk/binutils-2.30.t so it gets run in CI
   * tests/platform/basic.t: Output valid TAP
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 28 Jan 2020 16:04:28 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 17 Feb 2020 13:20:49 +0000
 
 steamrt (1.20200128.0) scout; urgency=medium
 
