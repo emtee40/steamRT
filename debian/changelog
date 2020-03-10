@@ -1,3 +1,14 @@
+steamrt (1.h.20191212.1) UNRELEASED; urgency=medium
+
+  * Platform: Add some gcc runtime libraries
+    - libatomic.so.1 (ValveSoftware/steam-runtime#240)
+    - libquadmath.so.0
+    - libitm.so.1
+    - libgomp.so.1
+  * abi: Add missing expectations file for libbsd.so.0
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 10 Mar 2020 19:29:02 +0000
+
 steamrt (1.h.20191212.0) heavy; urgency=medium
 
   * SDK: Add sudo.
