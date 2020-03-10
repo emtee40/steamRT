@@ -1,3 +1,15 @@
+steamrt (1.20200217.1) UNRELEASED; urgency=medium
+
+  * Platform: Depend on libcapsule-tools-relocatable.
+    The latest version of steam-runtime-tools uses this to enumerate GLVND
+    drivers.
+  * Platform: Add some gcc runtime libraries
+    - libatomic.so.1 (ValveSoftware/steam-runtime#240)
+    - libquadmath.so.0
+    - libitm.so.1
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 10 Mar 2020 19:23:28 +0000
+
 steamrt (1.20200217.0) scout; urgency=medium
 
   * SDK: Add aptitude interactive package manager.
