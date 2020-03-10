@@ -19,6 +19,7 @@ shared_libraries:
   - libasyncns.so.0
   - libatk-1.0.so.0:
       deb: libatk1.0-0
+  - libatomic.so.1
   - libattr.so.1
   - libavahi-client.so.3
   - libavahi-common.so.3
@@ -180,6 +181,7 @@ shared_libraries:
   - libICE.so.6
   - libidn.so.11
   - libindicator.so.7
+  - libitm.so.1
   - libjack.so.0:
       deb: libjack-jackd2-0
   - libjacknet.so.0:
@@ -266,6 +268,7 @@ shared_libraries:
       deb: libpulse0
   - libroken.so.18:
       deb: libroken18-heimdal
+  - libquadmath.so.0
   - librtmp.so.0
   - libsamplerate.so.0
   - libsasl2.so.2
