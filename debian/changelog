@@ -1,4 +1,4 @@
-steamrt (1.h.20191212.1) UNRELEASED; urgency=medium
+steamrt (1.h.20200311.0) heavy; urgency=medium
 
   * Platform: Add some gcc runtime libraries
     - libatomic.so.1 (ValveSoftware/steam-runtime#240)
@@ -7,7 +7,7 @@ steamrt (1.h.20191212.1) UNRELEASED; urgency=medium
     - libgomp.so.1
   * abi: Add missing expectations file for libbsd.so.0
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 10 Mar 2020 19:29:02 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 11 Mar 2020 16:12:41 +0000
 
 steamrt (1.h.20191212.0) heavy; urgency=medium
 
