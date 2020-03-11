@@ -1,11 +1,11 @@
-steamrt (2.20200212.1) UNRELEASED; urgency=medium
+steamrt (2.20200311.0) soldier; urgency=medium
 
   * Platform: Add some gcc runtime libraries
     - libatomic.so.1 (ValveSoftware/steam-runtime#240)
     - libquadmath.so.0
     - libitm.so.1
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 10 Mar 2020 19:31:28 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 11 Mar 2020 16:08:12 +0000
 
 steamrt (2.20200212.0) soldier; urgency=medium
 
