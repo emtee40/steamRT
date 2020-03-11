@@ -1,4 +1,4 @@
-steamrt (1.20200217.1) UNRELEASED; urgency=medium
+steamrt (1.20200311.0) scout; urgency=medium
 
   * Platform: Depend on libcapsule-tools-relocatable.
     The latest version of steam-runtime-tools uses this to enumerate GLVND
@@ -8,7 +8,7 @@ steamrt (1.20200217.1) UNRELEASED; urgency=medium
     - libquadmath.so.0
     - libitm.so.1
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 10 Mar 2020 19:23:28 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 11 Mar 2020 16:11:01 +0000
 
 steamrt (1.20200217.0) scout; urgency=medium
 
