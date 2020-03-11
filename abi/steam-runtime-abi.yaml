@@ -12,6 +12,7 @@ shared_libraries:
       deb: libatk-bridge2.0-0
   - libatk-1.0.so.0:
       deb: libatk1.0-0
+  - libatomic.so.1
   - libatspi.so.0:
       deb: libatspi2.0-0
   - libbsd.so.0
@@ -64,6 +65,7 @@ shared_libraries:
       deb: libglib2.0-0
   - libgobject-2.0.so.0:
       deb: libglib2.0-0
+  - libgomp.so.1
   - libgthread-2.0.so.0:
       deb: libglib2.0-0
   - libgtk-3.so.0
@@ -71,6 +73,7 @@ shared_libraries:
   - libharfbuzz.so.0:
       deb: libharfbuzz0b
   - libICE.so.6
+  - libitm.so.1
   - libjpeg.so.62:
       deb: libjpeg62-turbo
   - liblzma.so.5
@@ -94,6 +97,7 @@ shared_libraries:
       deb: libpcre3
   - libpixman-1.so.0
   - libpng12.so.0
+  - libquadmath.so.0
   - libselinux.so.1
   - libSM.so.6
   - libsqlite3.so.0
