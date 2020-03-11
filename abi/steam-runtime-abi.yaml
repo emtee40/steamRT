@@ -16,6 +16,7 @@ shared_libraries:
   - libasyncns.so.0
   - libatk-1.0.so.0:
       deb: libatk1.0-0
+  - libatomic.so.1
   - libattr.so.1
   - libbz2.so.1.0:
       deb: libbz2-1.0
@@ -104,6 +105,7 @@ shared_libraries:
   - libhogweed.so.4
   - libICE.so.6
   - libidn2.so.0
+  - libitm.so.1
   - libjack.so.0:
       deb: libjack-jackd2-0
   - libjacknet.so.0:
@@ -148,6 +150,7 @@ shared_libraries:
   - libpulse.so.0
   - libpulse-simple.so.0:
       deb: libpulse0
+  - libquadmath.so.0
   - libsamplerate.so.0
   - libSDL2-2.0.so.0
   - libSDL2_image-2.0.so.0
