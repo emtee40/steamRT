@@ -10,3 +10,26 @@ variables:
     STEAM_CI_DEPENDENCIES: >-
         debhelper
         python3-yaml
+
+qa:
+    stage: build
+    image: docker.internal.steamos.cloud/steamos/package-builder:buster
+    # Assume Gitlab-CI uses bash, not sh (bash is the default)
+    script: |
+        set -eux
+        set -o pipefail
+        export DEBIAN_FRONTEND=noninteractive
+
+        apt-get -y install mypy
+
+        mkdir -p debian/tmp/artifacts
+        make check 2>&1 | tee debian/tmp/artifacts/qa.log
+
+        if grep -B10 '^not ok\b' debian/tmp/artifacts/qa.log; then
+            exit 1
+        fi
+    # Failure is just a warning, as long as the package build succeeds
+    allow_failure: true
+    artifacts:
+        paths:
+            - debian/tmp/artifacts/qa.log

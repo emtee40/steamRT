@@ -1,3 +1,5 @@
 /.mypy_cache/
 /abi/steam-runtime-abi.json
+/tests/platform/*.tap
+/tests/sdk/*.tap
 __pycache__/

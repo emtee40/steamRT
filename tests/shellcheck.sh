@@ -13,7 +13,10 @@ fi
 
 n=0
 for shell_script in \
+        debian/tests/platform \
+        debian/tests/sdk \
         tests/*.sh \
+        tests/platform/*.t \
         tests/sdk/*.t \
         ; do
     n=$((n + 1))
