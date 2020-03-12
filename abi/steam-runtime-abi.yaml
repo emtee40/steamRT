@@ -257,6 +257,7 @@ extra_debs:
   libs:
     - dconf-gsettings-backend
     - gtk2-engines-pixbuf
+    - libcapsule-tools-relocatable
     - libgl1-mesa-dri
     - libgtk2.0-common
     - libsteam-runtime-tools-0-helpers

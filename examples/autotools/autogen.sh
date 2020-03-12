@@ -13,7 +13,7 @@ cd $srcdir
 }
 
 # shellcheck disable=SC2016
-PKG_NAME=$(autoconf --trace 'AC_INIT:$1' configure.ac)
+PKG_NAME=$(${AUTOCONF:-autoconf} --trace 'AC_INIT:$1' configure.ac)
 
 if [ "$#" = 0 -a "x$NOCONFIGURE" = "x" ]; then
         echo "*** WARNING: I am going to run 'configure' with no arguments." >&2
@@ -22,8 +22,8 @@ if [ "$#" = 0 -a "x$NOCONFIGURE" = "x" ]; then
         echo "" >&2
 fi
 
-aclocal --install || exit 1
-autoreconf --verbose --force --install || exit 1
+${ACLOCAL:-aclocal} --install || exit 1
+${AUTORECONF:-autoreconf} --verbose --force --install || exit 1
 
 cd "$olddir"
 if [ "$NOCONFIGURE" = "" ]; then

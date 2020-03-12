@@ -1,3 +1,11 @@
+steamrt (2.20200311.1) UNRELEASED; urgency=medium
+
+  * Merge packaging from scout
+    - Add libcapsule-tools-relocatable to Platform
+    - Explicitly include dh-autoreconf
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 12 Mar 2020 19:10:29 +0000
+
 steamrt (2.20200311.0) soldier; urgency=medium
 
   * Platform: Add some gcc runtime libraries

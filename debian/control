@@ -56,6 +56,7 @@ Depends:
  debhelper,
  default-jre-headless,
  devscripts,
+ dh-autoreconf,
  dpkg-dev,
  fakeroot,
  fish,
