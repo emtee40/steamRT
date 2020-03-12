@@ -1,3 +1,21 @@
+steamrt (1.h.20200311.1) UNRELEASED; urgency=medium
+
+  * Merge packaging from steamrt/scout
+    - Platform: Add steam-runtime-tools to container (but not to
+      LD_LIBRARY_PATH runtime which remains more minimal)
+    - Platform, SDK: Add vainfo, vainfo-1
+    - SDK: Add dh-autoreconf
+    - SDK: Explicitly add gdbserver
+    - SDK: Add glslang-tools, glslang-dev
+    - SDK: Add libsteam-runtime-tools-0-tests
+    - SDK: Add libcapsule-dev, libcapsule-tools-relocatable
+    - SDK: Add libva-dev, libwaffle-dev
+    - SDK: Explicitly depend on python3.5 now that it's available
+    - tests: Add basic Platform tests
+    - tests: Assert that we have python3.5
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 12 Mar 2020 18:53:01 +0000
+
 steamrt (1.h.20200311.0) heavy; urgency=medium
 
   * Platform: Add some gcc runtime libraries
