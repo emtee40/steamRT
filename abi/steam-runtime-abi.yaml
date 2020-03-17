@@ -409,7 +409,7 @@ extra_debs:
     - libtxc-dxtn-s2tc0
     - vainfo-multiarch
     - vainfo-1-multiarch
-    - vulkan-utils-multiarch
+    - vulkan-tools-multiarch
     - waffle-utils-multiarch
 
 private_libraries:

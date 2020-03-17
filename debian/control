@@ -25,7 +25,7 @@ Depends:
  steamrt-libs (= ${binary:Version}),
  vainfo,
  vainfo-1,
- vulkan-utils,
+ vulkan-tools,
  waffle-utils,
  xterm,
  xz-utils,
@@ -116,7 +116,7 @@ Depends:
  steamrt-libs (= ${binary:Version}),
  vainfo,
  vainfo-1,
- vulkan-utils,
+ vulkan-tools,
  waffle-utils,
  zenity,
 Description: Packages for Steam Runtime tarball
