@@ -1,3 +1,10 @@
+steamrt (1.20200318.0) scout; urgency=medium
+
+  * Use vulkan-tools{,-multiarch} instead of transitional vulkan-utils
+  * d/git-version-gen.control: Add
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 18 Mar 2020 17:04:42 +0000
+
 steamrt (1.20200311.0) scout; urgency=medium
 
   * Platform: Depend on libcapsule-tools-relocatable.
