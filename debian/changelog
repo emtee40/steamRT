@@ -1,10 +1,12 @@
-steamrt (2.20200311.1) UNRELEASED; urgency=medium
+steamrt (2.20200318.0) soldier; urgency=medium
 
   * Merge packaging from scout
     - Add libcapsule-tools-relocatable to Platform
     - Explicitly include dh-autoreconf
+  * d/git-version-gen.control: Configure newer versions of
+    deb-git-version-gen
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 12 Mar 2020 19:10:29 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 18 Mar 2020 12:18:15 +0000
 
 steamrt (2.20200311.0) soldier; urgency=medium
 
