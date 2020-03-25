@@ -23,7 +23,7 @@ Depends:
  steam-runtime-tools-bin,
  steamrt-libs (= ${binary:Version}),
  vainfo,
- vulkan-utils,
+ vulkan-tools,
  waffle-utils,
  xterm,
  xz-utils,

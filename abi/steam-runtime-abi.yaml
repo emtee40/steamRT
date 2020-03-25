@@ -262,7 +262,7 @@ extra_debs:
     - libgtk2.0-common
     - libsteam-runtime-tools-0-helpers
     - vainfo-multiarch
-    - vulkan-utils-multiarch
+    - vulkan-tools-multiarch
     - waffle-utils-multiarch
 
 private_libraries:

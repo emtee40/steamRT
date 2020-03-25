@@ -12,6 +12,32 @@
 %:
 	dh $@ 
 
+override_dh_install:
+	dh_install
+	# Arch Linux 32-bit biarch glibc looks for locales in
+	# /usr/lib32/locale. We might need to use the host system glibc when
+	# pressure-vessel brings in the host graphics drivers.
+	install -d -m755 debian/steamrt-container/usr/lib32
+	install -d -m755 debian/steamrt-container/usr/lib64
+	install -d -m755 debian/steamrt-container/usr/lib/locale
+	ln -s ../lib/locale debian/steamrt-container/usr/lib32/locale
+	ln -s ../lib/locale debian/steamrt-container/usr/lib64/locale
+	# Ensure mount points so we can bring all these in from the host
+	# system too, if necessary.
+	install -d -m755 debian/steamrt-container/usr/lib/gconv
+	install -d -m755 debian/steamrt-container/usr/lib32/gconv
+	install -d -m755 debian/steamrt-container/usr/lib64/gconv
+	install -d -m755 debian/steamrt-container/usr/share/drm
+	install -d -m755 debian/steamrt-container/usr/share/i18n
+	# Arch Linux uses a non-standard ELF interpreter for some binaries in the
+	# glibc package.
+	ln -s /lib64/ld-linux-x86-64.so.2 debian/steamrt-container/usr/lib/
+	# Create symlinks to support the non-standard Exherbo library paths
+	install -d -m755 debian/steamrt-container/usr/x86_64-pc-linux-gnu
+	ln -s ../lib/x86_64-linux-gnu debian/steamrt-container/usr/x86_64-pc-linux-gnu/lib
+	install -d -m755 debian/steamrt-container/usr/i686-pc-linux-gnu
+	ln -s ../lib/i386-linux-gnu debian/steamrt-container/usr/i686-pc-linux-gnu/lib
+
 override_dh_gencontrol:
 	python3 abi/generate-dependencies.py
 	dh_gencontrol \

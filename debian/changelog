@@ -1,3 +1,19 @@
+steamrt (2.20200318.1) UNRELEASED; urgency=medium
+
+  * Merge packaging from scout
+    - Use vulkan-tools{,-multiarch} instead of transitional vulkan-utils
+    - Platform, SDK: Add mount points and compat symlinks for
+      pressure-vessel to be able to import host system glibc if necessary
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 25 Mar 2020 16:17:38 +0000
+
+steamrt (1.20200318.0) scout; urgency=medium
+
+  * Use vulkan-tools{,-multiarch} instead of transitional vulkan-utils
+  * d/git-version-gen.control: Add
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 18 Mar 2020 17:04:42 +0000
+
 steamrt (2.20200318.0) soldier; urgency=medium
 
   * Merge packaging from scout
