@@ -1,0 +1,24 @@
+#!/bin/sh
+# Copyright © 2020 Collabora Ltd.
+# SPDX-License-Identifier: BSD-3-Clause
+# (See debian/copyright)
+
+set -e
+
+if [ "x$1" = xconfigure ]; then
+    for ldso in \
+        /lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 \
+        /lib/i386-linux-gnu/ld-linux.so.2 \
+    ; do
+        # Note that [ -e symlink-to-nonexistent-file ] returns false,
+        # so we need to test both -e and -L.
+        if ! [ -e "/usr$ldso" ] && ! [ -L "/usr/$ldso" ]; then
+            install -d "$(dirname "/usr$ldso")"
+            ln -s "$ldso" "/usr$ldso"
+        fi
+    done
+fi
+
+#DEBHELPER#
+
+# vim:set sw=4 sts=4 et:
