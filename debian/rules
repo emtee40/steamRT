@@ -27,8 +27,8 @@ override_dh_install:
 	install -d -m755 debian/steamrt-container/usr/lib/gconv
 	install -d -m755 debian/steamrt-container/usr/lib32/gconv
 	install -d -m755 debian/steamrt-container/usr/lib64/gconv
-	install -d -m755 debian/steamrt-container/usr/share/drm
 	install -d -m755 debian/steamrt-container/usr/share/i18n
+	install -d -m755 debian/steamrt-container/usr/share/libdrm
 	# Arch Linux uses a non-standard ELF interpreter for some binaries in the
 	# glibc package.
 	ln -s /lib64/ld-linux-x86-64.so.2 debian/steamrt-container/usr/lib/
