@@ -1,6 +1,7 @@
 Tests: platform
 Depends:
  steamrt-container,
+ steamrt-container-host-compat,
 Restrictions: allow-stderr
 
 Tests: sdk

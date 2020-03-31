@@ -19,6 +19,13 @@ steamrt (1.h.20200311.1) UNRELEASED; urgency=medium
 
  -- Simon McVittie <smcv@collabora.com>  Thu, 12 Mar 2020 18:53:01 +0000
 
+steamrt (1.20200331.0) scout; urgency=medium
+
+  * steamrt-container-host:
+    New binary package. Create symlinks and mount points for pressure-vessel
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 31 Mar 2020 20:31:37 +0100
+
 steamrt (1.h.20200311.0) heavy; urgency=medium
 
   * Platform: Add some gcc runtime libraries
