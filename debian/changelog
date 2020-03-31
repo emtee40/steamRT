@@ -1,4 +1,4 @@
-steamrt (1.h.20200311.1) UNRELEASED; urgency=medium
+steamrt (1.h.20200331.0) heavy; urgency=medium
 
   * Merge packaging from steamrt/scout
     - Platform: Add steam-runtime-tools to container (but not to
@@ -17,7 +17,7 @@ steamrt (1.h.20200311.1) UNRELEASED; urgency=medium
     - tests: Assert that we have python3.5
     - debian: Add git-version-gen.control
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 12 Mar 2020 18:53:01 +0000
+ -- Simon McVittie <smcv@collabora.com>  Tue, 31 Mar 2020 20:48:28 +0100
 
 steamrt (1.20200331.0) scout; urgency=medium
 
