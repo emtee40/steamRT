@@ -3,6 +3,7 @@
 /.debhelper/
 /files
 /steamrt-container/
+/steamrt-container-host-compat/
 /steamrt-dev/
 /steamrt-legacy/
 /steamrt-libdebug/

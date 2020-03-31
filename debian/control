@@ -21,6 +21,7 @@ Depends:
  pciutils,
  python3,
  steam-runtime-tools-bin,
+ steamrt-container-host-compat,
  steamrt-libs (= ${binary:Version}),
  vainfo,
  vulkan-tools,
@@ -30,6 +31,18 @@ Depends:
 Description: Executables for Steam Runtime containers
  This metapackage installs the executables that should be available in
  Steam Runtime containers.
+
+Package: steamrt-container-host-compat
+Architecture: any
+Multi-Arch: same
+Section: misc
+Pre-Depends:
+ dpkg (>= 1.15.4),
+ libc6,
+Description: Host system compatibility for Steam Runtime containers
+ This package contains symbolic links and mount points to make the
+ Steam Runtime more compatible with having parts of the library stack
+ come from the host system.
 
 Package: steamrt-dev
 Architecture: any
