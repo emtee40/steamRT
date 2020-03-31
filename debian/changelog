@@ -1,3 +1,10 @@
+steamrt (1.20200331.0) scout; urgency=medium
+
+  * steamrt-container-host:
+    New binary package. Create symlinks and mount points for pressure-vessel
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 31 Mar 2020 20:31:37 +0100
+
 steamrt (1.20200318.0) scout; urgency=medium
 
   * Use vulkan-tools{,-multiarch} instead of transitional vulkan-utils
