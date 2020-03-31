@@ -17,28 +17,30 @@ override_dh_install:
 	# Arch Linux 32-bit biarch glibc looks for locales in
 	# /usr/lib32/locale. We might need to use the host system glibc when
 	# pressure-vessel brings in the host graphics drivers.
-	install -d -m755 debian/steamrt-container/usr/lib32
-	install -d -m755 debian/steamrt-container/usr/lib64
-	install -d -m755 debian/steamrt-container/usr/lib/locale
-	ln -s ../lib/locale debian/steamrt-container/usr/lib32/locale
-	ln -s ../lib/locale debian/steamrt-container/usr/lib64/locale
+	install -d -m755 debian/steamrt-container-host-compat/usr/lib$(DEB_HOST_ARCH_BITS)
+	install -d -m755 debian/steamrt-container-host-compat/usr/lib/locale
+	ln -s ../lib/locale debian/steamrt-container-host-compat/usr/lib$(DEB_HOST_ARCH_BITS)/locale
 	# Ensure mount points so we can bring all these in from the host
 	# system too, if necessary.
-	install -d -m755 debian/steamrt-container/usr/lib/gconv
-	install -d -m755 debian/steamrt-container/usr/lib/i386-linux-gnu/gconv
-	install -d -m755 debian/steamrt-container/usr/lib/x86_64-linux-gnu/gconv
-	install -d -m755 debian/steamrt-container/usr/lib32/gconv
-	install -d -m755 debian/steamrt-container/usr/lib64/gconv
-	install -d -m755 debian/steamrt-container/usr/share/i18n
-	install -d -m755 debian/steamrt-container/usr/share/libdrm
+	install -d -m755 debian/steamrt-container-host-compat/usr/lib/gconv
+	install -d -m755 debian/steamrt-container-host-compat/usr/lib/$(DEB_HOST_MULTIARCH)/gconv
+	install -d -m755 debian/steamrt-container-host-compat/usr/lib$(DEB_HOST_ARCH_BITS)/gconv
+	install -d -m755 debian/steamrt-container-host-compat/usr/share/i18n
+	install -d -m755 debian/steamrt-container-host-compat/usr/share/libdrm
 	# Arch Linux uses a non-standard ELF interpreter for some binaries in the
 	# glibc package.
-	ln -s /lib64/ld-linux-x86-64.so.2 debian/steamrt-container/usr/lib/
+ifeq ($(DEB_HOST_ARCH),amd64)
+	ln -s /lib64/ld-linux-x86-64.so.2 debian/steamrt-container-host-compat/usr/lib/
+endif
 	# Create symlinks to support the non-standard Exherbo library paths
-	install -d -m755 debian/steamrt-container/usr/x86_64-pc-linux-gnu
-	ln -s ../lib/x86_64-linux-gnu debian/steamrt-container/usr/x86_64-pc-linux-gnu/lib
-	install -d -m755 debian/steamrt-container/usr/i686-pc-linux-gnu
-	ln -s ../lib/i386-linux-gnu debian/steamrt-container/usr/i686-pc-linux-gnu/lib
+ifeq ($(DEB_HOST_ARCH),amd64)
+	install -d -m755 debian/steamrt-container-host-compat/usr/x86_64-pc-linux-gnu
+	ln -s ../lib/$(DEB_HOST_MULTIARCH) debian/steamrt-container-host-compat/usr/x86_64-pc-linux-gnu/lib
+endif
+ifeq ($(DEB_HOST_ARCH),i386)
+	install -d -m755 debian/steamrt-container-host-compat/usr/i686-pc-linux-gnu
+	ln -s ../lib/$(DEB_HOST_MULTIARCH) debian/steamrt-container-host-compat/usr/i686-pc-linux-gnu/lib
+endif
 
 override_dh_gencontrol:
 	python3 abi/generate-dependencies.py
