@@ -21,6 +21,19 @@ exists () {
 
 echo "1..1"
 
+# shellcheck disable=SC1091
+. /etc/os-release
+
+case "${VARIANT_ID-}" in
+    (com.valvesoftware.steamruntime.platform-*)
+        is_platform=yes
+        ;;
+
+    (*)
+        is_platform=
+        ;;
+esac
+
 # Platform runtimes don't have dpkg-query, so we can't entirely rely on it
 if command -v dpkg-query >/dev/null; then
     dpkg-query -W steamrt-container-host-compat | sed -e 's/^/# /'
@@ -36,9 +49,6 @@ if command -v dpkg-query >/dev/null; then
         is_i386=
     fi
 else
-    # shellcheck disable=SC1091
-    . /etc/os-release
-
     case "${VARIANT_ID-}" in
         (com.valvesoftware.steamruntime.platform-amd64_i386-*)
             is_amd64=yes
@@ -77,8 +87,10 @@ if [ -n "$is_amd64" ]; then
     isdir /usr/lib/x86_64-linux-gnu/gconv
     exists /lib64/ld-linux-x86-64.so.2
     exists /lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
-    exists /usr/lib/ld-linux-x86-64.so.2
-    exists /usr/x86_64-pc-linux-gnu/lib/ld-linux-x86-64.so.2
+    if [ -n "$is_platform" ]; then
+        exists /usr/lib/ld-linux-x86-64.so.2
+        exists /usr/x86_64-pc-linux-gnu/lib/ld-linux-x86-64.so.2
+    fi
 fi
 
 if [ -n "$is_i386" ]; then
@@ -88,7 +100,9 @@ if [ -n "$is_i386" ]; then
     isdir /usr/lib/i386-linux-gnu/gconv
     exists /lib/ld-linux.so.2
     exists /lib/i386-linux-gnu/ld-linux.so.2
-    exists /usr/i686-pc-linux-gnu/lib/ld-linux.so.2
+    if [ -n "$is_platform" ]; then
+        exists /usr/i686-pc-linux-gnu/lib/ld-linux.so.2
+    fi
 fi
 
 echo "ok 1"
