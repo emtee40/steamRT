@@ -1,3 +1,18 @@
+steamrt (2.20200414.0) soldier; urgency=medium
+
+  * Merge packaging from scout
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 14 Apr 2020 18:41:10 +0100
+
+steamrt (1.20200414.0) scout; urgency=medium
+
+  * steamrt-container-host-compat: Don't create symlinks to ld.so.
+    dpkg-shlibdeps in at least SteamRT 1 'scout' gets confused if it finds
+    ld.so in an unexpected directory. We'll have to create the symlinks
+    in the Platform and SDK runtimes instead.
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 14 Apr 2020 18:31:20 +0100
+
 steamrt (2.20200331.0) soldier; urgency=medium
 
   * Merge packaging from scout

@@ -27,11 +27,6 @@ override_dh_install:
 	install -d -m755 debian/steamrt-container-host-compat/usr/lib$(DEB_HOST_ARCH_BITS)/gconv
 	install -d -m755 debian/steamrt-container-host-compat/usr/share/i18n
 	install -d -m755 debian/steamrt-container-host-compat/usr/share/libdrm
-	# Arch Linux uses a non-standard ELF interpreter for some binaries in the
-	# glibc package.
-ifeq ($(DEB_HOST_ARCH),amd64)
-	ln -s /lib64/ld-linux-x86-64.so.2 debian/steamrt-container-host-compat/usr/lib/
-endif
 	# Create symlinks to support the non-standard Exherbo library paths
 ifeq ($(DEB_HOST_ARCH),amd64)
 	install -d -m755 debian/steamrt-container-host-compat/usr/x86_64-pc-linux-gnu
