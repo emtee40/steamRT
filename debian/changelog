@@ -1,3 +1,14 @@
+steamrt (1.20200421.0) scout; urgency=medium
+
+  [ Ludovico de Nittis ]
+  * Platform: Add zenity-common.
+    When we use zenity from the Steam Runtime it's safer to use "zenity.ui"
+    provided from "zenity-common", because the one from the host might be
+    missing or not compatible with the zenity version of the runtime.
+    (Fixes: steam-runtime#104, T20665)
+
+ -- Ludovico de Nittis <ludovico.denittis@collabora.com>  Tue, 21 Apr 2020 16:35:08 +0200
+
 steamrt (1.20200414.0) scout; urgency=medium
 
   * steamrt-container-host-compat: Don't create symlinks to ld.so.
