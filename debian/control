@@ -31,6 +31,7 @@ Depends:
  xterm,
  xz-utils,
  zenity,
+ zenity-common,
 Description: Executables for Steam Runtime containers
  This metapackage installs the executables that should be available in
  Steam Runtime containers.
@@ -132,6 +133,7 @@ Depends:
  vulkan-tools,
  waffle-utils,
  zenity,
+ zenity-common,
 Description: Packages for Steam Runtime tarball
  This metapackage installs packages that are available in the Steam
  Runtime LD_LIBRARY_PATH tarball for historical reasons, or have been
