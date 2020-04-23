@@ -215,6 +215,7 @@ Depends:
  libgmp-dev,
  libgnutls28-dev,
  libgtk2.0-dev,
+ libgtk-3-dev,
  libgudev-1.0-dev,
  libice-dev,
  libidn2-dev,

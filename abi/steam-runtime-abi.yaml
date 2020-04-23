@@ -97,8 +97,11 @@ shared_libraries:
   - libgnutls.so.30
   - libgomp.so.1
   - libgpg-error.so.0
+  - libgdk-3.so.0:
+      deb: libgtk-3-0
   - libgdk-x11-2.0.so.0:
       deb: libgtk2.0-0
+  - libgtk-3.so.0
   - libgtk-x11-2.0.so.0:
       deb: libgtk2.0-0
   - libgudev-1.0.so.0
