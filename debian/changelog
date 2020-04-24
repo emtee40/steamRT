@@ -1,3 +1,12 @@
+steamrt (2.20200424.0) soldier; urgency=medium
+
+  * Platform, SDK: Add GTK 3
+  * SDK: Move SDL2 from non-multiarch to multiarch metapackage.
+    Now that we have a multiarch version of libsdl2-dev, we should be able
+    to cross-compile most games for i386 in a primarily x86_64 container.
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 24 Apr 2020 18:03:41 +0100
+
 steamrt (2.20200414.0) soldier; urgency=medium
 
   * Merge packaging from scout
