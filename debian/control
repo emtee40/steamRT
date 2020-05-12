@@ -243,6 +243,7 @@ Depends:
  libsdl2-ttf-dev,
  libselinux1-dev,
  libsm-dev,
+ libsndfile1-dev,
  libspeex-dev,
  libspeexdsp-dev,
  libsqlite3-dev,
@@ -335,7 +336,6 @@ Depends:
  libfltk1.1-dev,
  libgcrypt20-dev,
  libgpg-error-dev,
- libsndfile1-dev,
  ${misc:Depends},
  ${shlibs:Depends},
 Description: Development metapackage for steam-runtime - non-multiarch
