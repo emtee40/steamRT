@@ -173,14 +173,12 @@ Package: steamrt-libdebug-non-multiarch
 Architecture: any
 Section: debug
 Depends:
- libspeex-dbg,
- zlib1g-dbg,
  ${misc:Depends},
  ${shlibs:Depends},
 Description: Detached debug symbols for steam-runtime - non-multiarch
  This metapackage provides detached debug symbols for libraries in the
  Steam Runtime that cannot be parallel-installed for both amd64 and i386
- in the same container or chroot.
+ in the same container or chroot. It is currently empty.
 
 Package: steamrt-libdevel
 Multi-Arch: same
