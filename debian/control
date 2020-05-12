@@ -185,6 +185,7 @@ Multi-Arch: same
 Architecture: any
 Depends:
  freeglut3-dev,
+ glslang-dev,
  libacl1-dev,
  libasound2-dev,
  libatk1.0-dev,
@@ -330,7 +331,6 @@ Description: Development metapackage for steam-runtime - multiarch
 Package: steamrt-libdevel-non-multiarch
 Architecture: any
 Depends:
- glslang-dev,
  libfltk1.1-dev,
  libgcrypt20-dev,
  libgpg-error-dev,
