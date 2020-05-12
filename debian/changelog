@@ -1,3 +1,9 @@
+steamrt (2.20200424.1) UNRELEASED; urgency=medium
+
+  * SDK: Remove libopusfile-dbg (T20839)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 12 May 2020 13:43:27 +0100
+
 steamrt (2.20200424.0) soldier; urgency=medium
 
   * Platform, SDK: Add GTK 3

@@ -173,7 +173,6 @@ Package: steamrt-libdebug-non-multiarch
 Architecture: any
 Section: debug
 Depends:
- libopusfile-dbg,
  libspeex-dbg,
  zlib1g-dbg,
  ${misc:Depends},
