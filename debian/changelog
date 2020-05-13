@@ -1,9 +1,9 @@
-steamrt (2.20200512.1) UNRELEASED; urgency=medium
+steamrt (2.20200513.0) soldier; urgency=medium
 
   * SDK: Install glslang-dev, libpci-dev, libsndfile1-dev for multiarch
     (T20839)
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 12 May 2020 18:15:12 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 13 May 2020 11:16:44 +0100
 
 steamrt (2.20200512.0) soldier; urgency=medium
 
