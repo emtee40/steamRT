@@ -126,6 +126,8 @@ Depends:
  vdpauinfo,
  wget,
  x11-utils,
+ xauth,
+ xvfb,
  xz-utils,
  zip,
  ${misc:Depends},
