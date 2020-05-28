@@ -1,4 +1,4 @@
-steamrt (1.20200528.0) UNRELEASED; urgency=medium
+steamrt (1.20200528.0) scout; urgency=medium
 
   * SDK: Add C and C++ multilib (-m32) support for all gcc versions.
     We use a new example project with no dependencies to test the C path,
@@ -6,7 +6,7 @@ steamrt (1.20200528.0) UNRELEASED; urgency=medium
     containers due to multiarch co-installability issues that were only
     fixed in Debian 10 or later. (Fixes: T21490)
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 28 May 2020 14:30:51 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 28 May 2020 17:43:04 +0100
 
 steamrt (1.20200421.0) scout; urgency=medium
 
