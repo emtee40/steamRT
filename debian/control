@@ -120,6 +120,8 @@ Depends:
  vdpauinfo,
  wget,
  x11-utils,
+ xauth,
+ xvfb,
  ${misc:Depends},
  ${shlibs:Depends},
 Suggests:
