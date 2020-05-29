@@ -1,3 +1,15 @@
+steamrt (2.20200529.0) soldier; urgency=medium
+
+  * SDK: Add libsystemd-dev.
+    We already have the shared library as a dependency of other libraries,
+    so we might as well allow developing against APIs like sd-bus.
+    Fixes: T21569
+  * SDK: Don't include Java runtime environment.
+    This is quite large, so let's not include it in our API guarantees.
+    Fixes: T21574
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 29 May 2020 17:01:05 +0100
+
 steamrt (2.20200513.0) soldier; urgency=medium
 
   * SDK: Install glslang-dev, libpci-dev, libsndfile1-dev for multiarch
