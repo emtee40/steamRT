@@ -67,7 +67,6 @@ Depends:
  curl,
  deb-build-snapshot,
  debhelper,
- default-jre-headless,
  devscripts,
  dh-autoreconf,
  dpkg-dev,
