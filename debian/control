@@ -250,6 +250,7 @@ Depends:
  libssl-dev,
  libstdc++-${steamrt:gcc-major}-dev,
  libsteam-runtime-tools-0-dev,
+ libsystemd-dev,
  libtasn1-6-dev,
  libtbb-dev,
  libtheora-dev,
