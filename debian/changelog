@@ -1,6 +1,19 @@
+steamrt (1.h.20200529.0) heavy; urgency=medium
+
+  * SDK: Add libjson-glib-dev (for primary architecture only)
+    We already ship the libjson-glib shared library as a dependency of
+    steam-runtime-tools, so this doesn't really change anything.
+    Fixes: T21570
+  * SDK: Add libsystemd-dev, libudev-dev (fully multiarch)
+    We already have the corresponding shared libraries as dependencies
+    of other libraries.
+    Fixes: T21569
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 29 May 2020 17:04:16 +0100
+
 steamrt (1.h.20200414.0) heavy; urgency=medium
 
-  * Merge packaging from steamrt/heavy
+  * Merge packaging from steamrt/scout
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 14 Apr 2020 18:33:34 +0100
 
