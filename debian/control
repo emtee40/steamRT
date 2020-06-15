@@ -278,6 +278,7 @@ Depends:
  libgstreamer0.10-dev,
  libgtk2.0-dev,
  libgudev-1.0-dev,
+ libibus-1.0-dev,
  libice-dev,
  libidn11-dev,
  libindicator-dev,
