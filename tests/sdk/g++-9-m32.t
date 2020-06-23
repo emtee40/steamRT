@@ -29,7 +29,6 @@ trap cleanup 0 INT QUIT ABRT PIPE TERM
 
 cp -a examples/cxx/* "$tmpdir"
 
-gnu_tuple="$(dpkg-architecture -ai386 -qDEB_HOST_GNU_TYPE 2>/dev/null)"
 CC="gcc-9 -m32"
 CXX="g++-9 -m32"
 
