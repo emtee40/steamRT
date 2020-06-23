@@ -80,6 +80,7 @@ Depends:
  gcc-4.8-multilib,
  gcc-5,
  gcc-5-multilib,
+ gcc-9-monolithic,
  gdb,
  gdbserver,
  git,
