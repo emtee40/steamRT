@@ -200,9 +200,10 @@ shared_libraries:
   - liblcms2.so.2
   - liblber-2.4.so.2:
       deb: libldap-2.4-2
-  - libldap-2.4.so.2
   - libldap_r-2.4.so.2:
       deb: libldap-2.4-2
+      aliases:
+        - libldap-2.4.so.2
   - libltdl.so.7
   - libmikmod.so.2
   - libmpg123.so.0
