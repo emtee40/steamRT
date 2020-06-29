@@ -19,9 +19,9 @@ trap cleanup 0 INT QUIT ABRT PIPE TERM
 
 cp -a examples/cxx/* "$tmpdir"
 
-make -C "$tmpdir" V=1 CC=gcc-5 CXX=g++-9
+make -C "$tmpdir" V=1 CC=gcc-9 CXX=g++-9
 "$tmpdir/hello"
-make -C "$tmpdir" V=1 CC=gcc-5 CXX=g++-9 clean
+make -C "$tmpdir" V=1 CC=gcc-9 CXX=g++-9 clean
 
 echo "ok 1"
 
