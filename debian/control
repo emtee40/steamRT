@@ -22,6 +22,7 @@ Depends:
  python3,
  steam-runtime-tools-bin,
  steamrt-container-host-compat,
+ steamrt-customizations (>= ${source:Version}),
  steamrt-libs (= ${binary:Version}),
  vainfo,
  vulkan-tools,
@@ -131,6 +132,15 @@ Suggests:
 Description: Development metapackage for steam-runtime.
  This meta-package provides development tools building against
  the steam-runtime.
+
+Package: steamrt-customizations
+Multi-Arch: foreign
+Architecture: all
+Depends:
+ ${misc:Depends},
+Description: Steam Runtime customizations
+ This package installs various Steam Runtime specific files, mostly
+ configuration changes.
 
 Package: steamrt-libdebug
 Multi-Arch: same
