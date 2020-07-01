@@ -20,6 +20,7 @@ Depends:
  locales,
  steam-runtime-tools-bin,
  steamrt-container-host-compat,
+ steamrt-customizations (>= ${source:Version}),
  steamrt-libs (= ${binary:Version}),
  vainfo,
  vainfo-1,
@@ -130,6 +131,15 @@ Suggests:
 Description: Development metapackage for steam-runtime.
  This metapackage provides development tools to build games against
  the Steam Runtime.
+
+Package: steamrt-customizations
+Multi-Arch: foreign
+Architecture: all
+Depends:
+ ${misc:Depends},
+Description: Steam Runtime customizations
+ This package installs various Steam Runtime specific files, mostly
+ configuration changes.
 
 Package: steamrt-libdebug
 Multi-Arch: same
