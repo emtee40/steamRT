@@ -59,6 +59,8 @@ shared_libraries:
   - libexpat.so.1
   - libexpatw.so.1:
       deb: libexpat1
+  - libexslt.so.0:
+      deb: libxslt1.1
   - libffi.so.6
   - libFLAC.so.8
   - libfl.so.2
@@ -257,6 +259,8 @@ shared_libraries:
   - libXpm.so.4
   - libXrandr.so.2
   - libXrender.so.1
+  - libxslt.so.1:
+      deb: libxslt1.1
   - libXss.so.1
   - libXt.so.6
   - libXtst.so.6
