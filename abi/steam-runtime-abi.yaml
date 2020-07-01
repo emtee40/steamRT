@@ -134,6 +134,10 @@ shared_libraries:
       deb: libncursesw5
   - libnettle.so.6
   - libnotify.so.4
+  - libOSMesa.so.8:
+      aliases:
+        - libOSMesa.so.6
+      deb: libosmesa6
   - libogg.so.0
   - libopenal.so.1
   - libopus.so.0

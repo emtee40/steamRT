@@ -240,6 +240,7 @@ Depends:
  libopenal-dev,
  libopus-dev,
  libopusfile-dev,
+ libosmesa6-dev,
  libp11-kit-dev,
  libpango1.0-dev,
  libpci-dev,
