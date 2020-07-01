@@ -117,6 +117,7 @@ shared_libraries:
   - libjpeg.so.62:
       deb: libjpeg62-turbo
   - libjson-glib-1.0.so.0
+  - liblcms2.so.2
   - libmpg123.so.0
   - libncurses.so.5
   - libform.so.5:
