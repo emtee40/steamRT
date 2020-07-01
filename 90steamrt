@@ -1,0 +1,21 @@
+Explanation: soldier is the default release
+Package: *
+Pin: release o=Valve Software LLC,n=soldier
+Pin-Priority: 900
+
+Explanation: Prefer packages that are distributed from a Valve repository
+Package: *
+Pin: release o=Valve Software LLC
+Pin-Priority: 800
+
+Explanation: Don't let packages from Debian overrides the version that has
+Explanation: gone through QA in SteamRT, unless specifically requested;
+Package: *
+Pin: release o=Debian
+Pin-Priority: 100
+
+Explanation: Eventual user defined repositories will have the same priority
+Explanation: as the default soldier release
+Package: *
+Pin: release n=*
+Pin-Priority: 900
