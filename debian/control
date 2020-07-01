@@ -229,6 +229,7 @@ Depends:
  libgudev-1.0-dev,
  libice-dev,
  libidn2-dev,
+ libibus-1.0-dev,
  libjack-jackd2-dev,
  libjpeg62-turbo-dev,
  libjson-glib-dev,

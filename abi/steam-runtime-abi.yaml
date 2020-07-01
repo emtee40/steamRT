@@ -109,6 +109,7 @@ shared_libraries:
       deb: libgtk2.0-0
   - libgudev-1.0.so.0
   - libhogweed.so.4
+  - libibus-1.0.so.5
   - libICE.so.6
   - libidn2.so.0
   - libitm.so.1
