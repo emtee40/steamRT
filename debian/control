@@ -271,6 +271,7 @@ Depends:
  libtinfo-dev,
  libudev-dev,
  libusb-1.0-0-dev,
+ libv4l-dev,
  libva-dev,
  libvdpau-dev,
  libvorbis-dev,

@@ -197,6 +197,8 @@ shared_libraries:
   - libudev.so.1
   - libusb-1.0.so.0
   - libuuid.so.1
+  - libv4l2.so.0:
+      deb: libv4l-0
   - libva-drm.so.2
   - libva-glx.so.2
   - libva-x11.so.2
