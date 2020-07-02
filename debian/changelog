@@ -1,12 +1,26 @@
-steamrt (2.20200629.0) UNRELEASED; urgency=medium
+steamrt (2.20200702.0) soldier; urgency=medium
 
+  [ Simon McVittie ]
   * Merge from Steam Runtime 1 'scout'
-    - Add experimental backport of gcc 9, g++ 9
-  * Don't add libibus-1.0-dev for now.
-    Adding packages later is straightforward, but removing them is a
-    compatibility break.
+    - Add experimental backport of gcc 9, g++ 9 (T21481)
+    - Platform, SDK: Add libibus-1.0.so.5.
+      In scout, this was new in 1.20200615.0.
+      In soldier, this was previously brought in by SDL's dependencies, but
+      let's make it official.
+  * Platform, SDK: Add libraries required by Proton (T22322):
+    - flex and its supporting library libfl
+    - libOSMesa.so.8, aka libOSMesa.so.6
+    - libv4l2.so.0
+    - liblcms2.so.2
+    - libxslt
+    This currently also adds libv4l1.so.0 and libv4lconvert.so.0 to the
+    Platform, and libv4l2rds.so.0 to the SDK, but they are considered to be
+    implementation details rather than part of our official ABI.
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 29 Jun 2020 14:32:59 +0100
+  [ Ludovico de Nittis ]
+  * Add apt pinning preferences (part of T14668)
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 02 Jul 2020 11:44:06 +0100
 
 steamrt (1.20200625.0) scout; urgency=medium
 
