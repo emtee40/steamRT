@@ -1,0 +1,33 @@
+#!/usr/bin/env python3
+# Copyright 2020 Collabora Ltd.
+# SPDX-License-Identifier: BSD-3-Clause
+# (See debian/copyright)
+
+import os
+
+from steamrt_abi import AbiData
+
+
+def main() -> None:
+    abi = AbiData()
+
+    output_file = os.path.join(
+        os.path.dirname(__file__),
+        'libcapsule-knowledge.keyfile',
+    )
+
+    with open(output_file, 'w') as writer:
+        for soname in sorted(abi.shared_libraries.keys()):
+            lib = abi.shared_libraries[soname]
+
+            if lib.compare_by:
+                writer.write('[Library {}]\n'.format(lib.soname))
+                writer.write(
+                    'CompareBy={};\n'.format(
+                        ';'.join(lib.compare_by)
+                    )
+                )
+
+
+if __name__ == '__main__':
+    main()

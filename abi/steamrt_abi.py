@@ -49,6 +49,9 @@ class Library:
             self.aliases = v.get('aliases', [])     # type: List[str]
             self.check_loadable = v.get(
                 'check_loadable', True)             # type: bool
+            self.compare_by = v.get(
+                'compare_by', []
+            )                                       # type: List[str]
             self.from_host_system = v.get(
                 'from_host_system', False)          # type: bool
             self.generate_dependency = v.get(
