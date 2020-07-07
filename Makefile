@@ -11,6 +11,7 @@ all: $(ALL)
 
 %.json: %.yaml abi/yaml-to-json.py
 	$(PYTHON) abi/yaml-to-json.py $@ < $<
+	$(PYTHON) abi/generate-libcapsule-knowledge.py
 
 check: all
 	prove --exec=bash -v tests/*.sh

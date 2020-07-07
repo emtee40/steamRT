@@ -74,6 +74,9 @@ shared_libraries:
   - libfontconfig.so.1
   - libfreetype.so.6
   - libgcc_s.so.1:
+      compare_by:
+        - versions
+        - symbols
       deb: libgcc1
   - libgcrypt.so.20
   - libgdk_pixbuf-2.0.so.0:
