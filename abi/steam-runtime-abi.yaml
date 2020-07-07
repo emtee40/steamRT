@@ -48,6 +48,9 @@ shared_libraries:
   - libfontconfig.so.1
   - libfreetype.so.6
   - libgcc_s.so.1:
+      compare_by:
+        - versions
+        - symbols
       deb: libgcc1
   - libGLEW.so.1.10
   - libGLEWmx.so.1.10
