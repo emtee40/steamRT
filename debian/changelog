@@ -1,3 +1,12 @@
+steamrt (2.20200708.1) soldier; urgency=medium
+
+  * ABI: Compare libxcb.so.1 versions by counting symbols.
+    This lets us choose the right implementation to run a more recent
+    container on SteamOS 2 'brewmaster', even though the library's name has
+    been stuck at libxcb.so.1.1.0 since at least 2012. (T22538)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 08 Jul 2020 18:36:40 +0100
+
 steamrt (2.20200708.0) soldier; urgency=medium
 
   * debian/.gitignore: Update for addition of apt pinning
