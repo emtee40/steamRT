@@ -1,3 +1,21 @@
+steamrt (2.20200708.0) soldier; urgency=medium
+
+  * debian/.gitignore: Update for addition of apt pinning
+  * Include data telling libcapsule how to compare libgcc_s.so.1.
+    We had originally planned to compare all libraries by the tuple
+    (versions, name, symbols) rather than by name, but preliminary test
+    results indicate that doing so could break as much as it fixes. Instead,
+    use an opt-in approach where we configure a non-default comparison for
+    libraries that are known to be well-behaved.
+    libgcc_s.so.1 is the library where we need to do this most urgently,
+    because many distributions install it as a regular file libgcc_s.so.1
+    rather than a symlink to libgcc_s.so.1.2.3 or similar, causing the
+    default name-based comparison to be unreliable. (T16561)
+  * ABI: Don't assert that libfl.so.2 is loadable on its own.
+    It assumes that the host application will export yylex().
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 08 Jul 2020 13:46:04 +0100
+
 steamrt (2.20200702.0) soldier; urgency=medium
 
   [ Simon McVittie ]
