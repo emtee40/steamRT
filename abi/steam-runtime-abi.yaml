@@ -249,7 +249,9 @@ shared_libraries:
   - libxcb-xtest.so.0
   - libxcb-xv.so.0
   - libxcb-xvmc.so.0
-  - libxcb.so.1
+  - libxcb.so.1:
+      compare_by:
+        - symbols
   - libXcomposite.so.1
   - libXcursor.so.1
   - libXdamage.so.1
