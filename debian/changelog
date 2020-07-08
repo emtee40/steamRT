@@ -1,3 +1,12 @@
+steamrt (1.20200708.1) scout; urgency=medium
+
+  * ABI: Compare libxcb.so.1 versions by counting symbols.
+    This lets us choose the right implementation to run a more recent
+    container on SteamOS 2 'brewmaster', even though the library's name has
+    been stuck at libxcb.so.1.1.0 since at least 2012. (T22538)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 08 Jul 2020 18:39:30 +0100
+
 steamrt (1.20200708.0) scout; urgency=medium
 
   * tests/sdk/g++-9.t: Refer to gcc-9, not gcc-5.
