@@ -13,6 +13,7 @@ Package: steamrt-container
 Architecture: any
 Section: misc
 Depends:
+ ca-certificates,
  curl,
  file,
  flatpak-xdg-utils,
