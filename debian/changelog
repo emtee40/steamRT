@@ -1,3 +1,36 @@
+steamrt (2.20200731.0) UNRELEASED; urgency=medium
+
+  * Merge from Steam Runtime 1 'scout'
+    - No practical changes
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 31 Jul 2020 12:41:56 +0100
+
+steamrt (1.20200708.1) scout; urgency=medium
+
+  * ABI: Compare libxcb.so.1 versions by counting symbols.
+    This lets us choose the right implementation to run a more recent
+    container on SteamOS 2 'brewmaster', even though the library's name has
+    been stuck at libxcb.so.1.1.0 since at least 2012. (T22538)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 08 Jul 2020 18:39:30 +0100
+
+steamrt (1.20200708.0) scout; urgency=medium
+
+  * tests/sdk/g++-9.t: Refer to gcc-9, not gcc-5.
+    This has no practical effect, because we're only using g++ here.
+  * Include data telling libcapsule how to compare libgcc_s.so.1.
+    We had originally planned to compare all libraries by the tuple
+    (versions, name, symbols) rather than by name, but preliminary test
+    results indicate that doing so could break as much as it fixes. Instead,
+    use an opt-in approach where we configure a non-default comparison for
+    libraries that are known to be well-behaved.
+    libgcc_s.so.1 is the library where we need to do this most urgently,
+    because many distributions install it as a regular file libgcc_s.so.1
+    rather than a symlink to libgcc_s.so.1.2.3 or similar, causing the
+    default name-based comparison to be unreliable. (T16561)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 08 Jul 2020 14:19:54 +0100
+
 steamrt (2.20200708.1) soldier; urgency=medium
 
   * ABI: Compare libxcb.so.1 versions by counting symbols.
