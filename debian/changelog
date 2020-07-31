@@ -1,11 +1,11 @@
-steamrt (2.20200731.0) UNRELEASED; urgency=medium
+steamrt (2.20200731.0) soldier; urgency=medium
 
   * Merge from Steam Runtime 1 'scout'
     - No practical changes
   * Platform: Include ca-certificates.
     Previously these were only included in the SDK via dependencies.
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 31 Jul 2020 12:41:56 +0100
+ -- Simon McVittie <smcv@collabora.com>  Fri, 31 Jul 2020 12:45:18 +0100
 
 steamrt (1.20200708.1) scout; urgency=medium
 
