@@ -1,11 +1,11 @@
-steamrt (1.20200817.0) UNRELEASED; urgency=medium
+steamrt (1.20200819.0) scout; urgency=medium
 
   * SDK: Co-install more packages for amd64 and i386.
     In particular, this provides enough packages to build pressure-vessel
     and steam-runtime-tools for i386 in an amd64 chroot/container, with
     some minor adjustments to debian/rules.
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 17 Aug 2020 17:04:54 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 Aug 2020 16:36:04 +0100
 
 steamrt (1.20200708.1) scout; urgency=medium
 
