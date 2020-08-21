@@ -318,7 +318,9 @@ shared_libraries:
       hidden_dependencies:
         - libtheoradec.so.1
   - libtiff.so.4
-  - libtinfo.so.5
+  - libtinfo.so.5:
+      compare_by:
+        - versions
   - libtic.so.5:
       deb: libtinfo5
   - libudev.so.0
