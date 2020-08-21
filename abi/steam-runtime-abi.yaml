@@ -220,6 +220,10 @@ shared_libraries:
   - libvorbisfile.so.3
   - libvulkan.so.1
   - libwaffle-1.so.0
+  - libwayland-client.so.0:
+      compare_by:
+        - name
+        - symbols
   - libwrap.so.0
   - libX11.so.6
   - libX11-xcb.so.1
