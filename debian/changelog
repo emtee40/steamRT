@@ -1,3 +1,16 @@
+steamrt (1.20200825.0) scout; urgency=medium
+
+  [ Ludovico de Nittis ]
+  * SDK: Co-install libpng12-dev for amd64 and i386
+  * ABI: Compare several libxcb-* libraries by counting symbols.
+    This lets us choose the right implementation to run a more recent
+    container on older host OSs like SteamOS 2 'brewmaster'.
+    (T23256, T23266, T23267, T23269, T23271)
+  * ABI: Compare libtinfo.so.5 library using symbol version definitions,
+    for the same reason. (T23268)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 25 Aug 2020 16:10:45 +0100
+
 steamrt (1.20200819.0) scout; urgency=medium
 
   * SDK: Co-install more packages for amd64 and i386.
