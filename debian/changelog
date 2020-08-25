@@ -1,8 +1,21 @@
-steamrt (2.20200819.1) UNRELEASED; urgency=medium
+steamrt (2.20200825.0) soldier; urgency=medium
 
   * Merge from Steam Runtime 1 'scout'
+    - ABI: Compare several libxcb-* libraries by counting symbols.
+      This lets us choose the right implementation to run a more recent
+      container on older host OSs like SteamOS 2 'brewmaster'.
+      (T23256, T23266, T23267, T23269, T23271)
+    - ABI: Compare libtinfo.so.5 library using symbol version definitions,
+      for the same reason. (T23268)
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 25 Aug 2020 16:13:16 +0100
+  [ Ludovico de Nittis ]
+  * ABI: Compare libwayland-client.so.0 versions also by counting symbols.
+    Currently the library version information is not maintained, and this
+    leads to a situation where multiple versions have the same library name
+    and the same symbols. We hope that in the future releases an incremental
+    version number will be used instead. (T23255)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 25 Aug 2020 16:15:16 +0100
 
 steamrt (1.20200825.0) scout; urgency=medium
 
