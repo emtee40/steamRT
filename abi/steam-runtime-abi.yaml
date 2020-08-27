@@ -75,6 +75,17 @@ shared_libraries:
   - libdbus-glib-1.so.2
   - libdbusmenu-glib.so.4
   - libdbusmenu-gtk.so.4
+  - libdrm_nouveau.so.2:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - '!abi16_*'
+        - '!nouveau_debug'
+        - '!nouveau_object_find'
+        - 'nouveau_*'
+        - '!'
+        - '*'
   - libelf.so.1
   - libexif.so.12
   - libexpat.so.1

@@ -37,6 +37,16 @@ class Library:
                 library. The default is as per Debian Policy §8.1,
                 e.g. libattr.so.1 -> libattr1, libX11.so.6 -> libx11-6.
             - aliases: Alternative names for this library
+            - public_symbol_versions: List of patterns to match public
+                symbol versions. Prepend the pattern with '!' to
+                indicate private symbol versions. The list should end
+                with a wildcard "everything else is public '*'" or a
+                wildcard "everything else is private '!*'".
+            - public_symbols: List of patterns to match public symbols.
+                Prepend the pattern with '!' to indicate private
+                symbols. The list should end with a wildcard
+                "everything else is public '*'" or a wildcard
+                "everything else is private '!*'".
         """
         if isinstance(data, str):
             data = {data: {}}
@@ -56,6 +66,12 @@ class Library:
                 'from_host_system', False)          # type: bool
             self.generate_dependency = v.get(
                 'generate_dependency', True)        # type: bool
+            self.public_symbol_versions = v.get(
+                'public_symbol_versions', []
+            )                                       # type: List[str]
+            self.public_symbols = v.get(
+                'public_symbols', []
+            )                                       # type: List[str]
 
         if not self.deb:
             # Derive the canonical package name from the SONAME according
