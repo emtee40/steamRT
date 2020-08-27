@@ -20,13 +20,41 @@ def main() -> None:
         for soname in sorted(abi.shared_libraries.keys()):
             lib = abi.shared_libraries[soname]
 
-            if lib.compare_by:
+            if (lib.compare_by or
+                lib.public_symbol_versions or
+                lib.public_symbols):
+
                 writer.write('[Library {}]\n'.format(lib.soname))
-                writer.write(
-                    'CompareBy={};\n'.format(
-                        ';'.join(lib.compare_by)
+                if lib.compare_by:
+                    writer.write(
+                        'CompareBy={};\n'.format(
+                            ';'.join(lib.compare_by)
+                        )
                     )
-                )
+
+                if lib.public_symbol_versions:
+                    if lib.public_symbol_versions[-1] not in ('*', '!*'):
+                        raise SystemExit(
+                            'last item of public_symbol_versions for %s '
+                            'should be * or !*', lib.soname
+                        )
+                    writer.write(
+                        'PublicSymbolVersions={};\n'.format(
+                            ';'.join(lib.public_symbol_versions)
+                        )
+                    )
+
+                if lib.public_symbols:
+                    if lib.public_symbols[-1] not in ('*', '!*'):
+                        raise SystemExit(
+                            'last item of public_symbols for %s '
+                            'should be * or !*', lib.soname
+                        )
+                    writer.write(
+                        'PublicSymbols={};\n'.format(
+                            ';'.join(lib.public_symbols)
+                        )
+                    )
 
 
 if __name__ == '__main__':
