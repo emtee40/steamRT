@@ -75,6 +75,15 @@ shared_libraries:
   - libdbus-glib-1.so.2
   - libdbusmenu-glib.so.4
   - libdbusmenu-gtk.so.4
+  - libdrm_intel.so.1:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - '!drm_mm*'
+        - 'drm_intel_*'
+        - '!'
+        - '*'
   - libdrm_nouveau.so.2:
       compare_by:
         - name
@@ -84,6 +93,15 @@ shared_libraries:
         - '!nouveau_debug'
         - '!nouveau_object_find'
         - 'nouveau_*'
+        - '!'
+        - '*'
+  - libdrm_radeon.so.1:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - '!bof_*'
+        - 'radeon_*'
         - '!'
         - '*'
   - libelf.so.1
