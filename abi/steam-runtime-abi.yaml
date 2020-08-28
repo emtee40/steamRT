@@ -54,6 +54,14 @@ shared_libraries:
       aliases:
         - libcurl-gnutls.so.3
   - libdbus-1.so.3
+  - libdrm_amdgpu.so.1:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - 'amdgpu_*'
+        - '!'
+        - '*'
   - libelf.so.1
   - libexif.so.12
   - libexpat.so.1
