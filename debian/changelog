@@ -1,3 +1,9 @@
+steamrt (1.20200908.1) scout; urgency=medium
+
+  * ABI: Don't include libdrm_*, libedit in LD_LIBRARY_PATH runtime
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 08 Sep 2020 20:39:51 +0100
+
 steamrt (1.20200908.0) scout; urgency=medium
 
   [ Ludovico de Nittis ]
