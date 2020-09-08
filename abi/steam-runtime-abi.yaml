@@ -79,6 +79,7 @@ shared_libraries:
       compare_by:
         - name
         - symbols
+      from_host_system: true
       public_symbols:
         - '!drm_mm*'
         - 'drm_intel_*'
@@ -88,6 +89,7 @@ shared_libraries:
       compare_by:
         - name
         - symbols
+      from_host_system: true
       public_symbols:
         - '!abi16_*'
         - '!nouveau_debug'
@@ -99,6 +101,7 @@ shared_libraries:
       compare_by:
         - name
         - symbols
+      from_host_system: true
       public_symbols:
         - '!bof_*'
         - 'radeon_*'
@@ -107,6 +110,7 @@ shared_libraries:
   - libedit.so.2:
       compare_by:
         - symbols
+      from_host_system: true
       public_symbols:
         - '!__ct*'
         - '!c_*'
