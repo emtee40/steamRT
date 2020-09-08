@@ -1,3 +1,16 @@
+steamrt (1.20200908.0) scout; urgency=medium
+
+  [ Ludovico de Nittis ]
+  * ABI: Compare libdrm_* libraries by name and symbols (T23274)
+  * ABI: Add public/private knowledge about symbol versions and symbols for:
+    - libdrm_nouveau.so.2
+    - libedit.so.2 (T21954)
+
+  [ Simon McVittie ]
+  * tests/sdk/cli.t: Pass when run in a non-Platform, non-SDK container
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 08 Sep 2020 19:05:02 +0100
+
 steamrt (1.20200825.0) scout; urgency=medium
 
   [ Ludovico de Nittis ]
