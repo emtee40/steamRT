@@ -1,8 +1,18 @@
 steamrt (2.20200908.0) soldier; urgency=medium
 
+  [ Simon McVittie ]
   * Merge from Steam Runtime 1 'scout'
+    - ABI: Compare libdrm_* libraries by name and symbols (T23274)
+    - ABI: Add public/private knowledge about symbol versions and
+      symbols for:
+      - libdrm_nouveau.so.2
+      - libedit.so.2 (T21954)
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 08 Sep 2020 19:05:02 +0100
+  [ Ludovico de Nittis ]
+  * steam-runtime-abi: compare libdrm_amdgpu.so.1 by name and symbols
+    (T23274)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 08 Sep 2020 19:12:56 +0100
 
 steamrt (1.20200908.0) scout; urgency=medium
 
