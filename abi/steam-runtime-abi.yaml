@@ -62,6 +62,108 @@ shared_libraries:
         - 'amdgpu_*'
         - '!'
         - '*'
+  - libdrm_intel.so.1:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - '!drm_mm*'
+        - 'drm_intel_*'
+        - '!'
+        - '*'
+  - libdrm_nouveau.so.2:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - '!abi16_*'
+        - '!nouveau_debug'
+        - '!nouveau_object_find'
+        - 'nouveau_*'
+        - '!'
+        - '*'
+  - libdrm_radeon.so.1:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - '!bof_*'
+        - 'radeon_*'
+        - '!'
+        - '*'
+  - libedit.so.2:
+      compare_by:
+        - symbols
+      public_symbols:
+        - '!__ct*'
+        - '!c_*'
+        - '!ce_*'
+        - '!ch_*'
+        - '!ct_*'
+        - '!cv_*'
+        - '!ed_*'
+        - '!el_editmode'
+        - '!el_match'
+        - '!el_read*'
+        - '!em_*'
+        - '!fgetln'
+        - '!func__get'
+        - '!help__get'
+        - '!hist_*'
+        - '!keymacro_*'
+        - '!libedit_*'
+        - '!map_*'
+        - '!nvis'
+        - '!parse_*'
+        - '!prompt_*'
+        - '!re_*'
+        - '!read_finish'
+        - '!read_init'
+        - '!read_prepare'
+        - '!search_*'
+        - '!sig_*'
+        - '!snvis'
+        - '!str*'
+        - '!svis'
+        - '!terminal_*'
+        - '!tty_*'
+        - '!unvis'
+        - '!vi_*'
+        - '!vis'
+        - '!wcsdup'
+        - '_el_fn_complete'
+        - '_rl_*'
+        - 'add_history'
+        - 'append_history'
+        - 'clear_history'
+        - 'completion_matches'
+        - 'current_history'
+        - 'el_*'
+        - 'emacs_*'
+        - 'filename_completion_function'
+        - 'fn_*'
+        - 'get_history_event'
+        - 'history'
+        - 'history_*'
+        - 'max_input_history'
+        - 'next_history'
+        - 'previous_history'
+        - 'read_history'
+        - 'readline'
+        - 'readline_echoing_p'
+        - 'remove_history'
+        - 'replace_history_entry'
+        - 'rl_*'
+        - 'stifle_history'
+        - 'tilde_expand'
+        - 'tok_*'
+        - 'unstifle_history'
+        - 'username_completion_function'
+        - 'using_history'
+        - 'where_history'
+        - 'write_history'
+        - '!'
+        - '!*'
   - libelf.so.1
   - libexif.so.12
   - libexpat.so.1
