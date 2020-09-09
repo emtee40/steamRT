@@ -79,6 +79,7 @@ shared_libraries:
       compare_by:
         - name
         - symbols
+      generate_dependency: false
       from_host_system: true
       public_symbols:
         - '!drm_mm*'
@@ -89,6 +90,7 @@ shared_libraries:
       compare_by:
         - name
         - symbols
+      generate_dependency: false
       from_host_system: true
       public_symbols:
         - '!abi16_*'
@@ -101,6 +103,7 @@ shared_libraries:
       compare_by:
         - name
         - symbols
+      generate_dependency: false
       from_host_system: true
       public_symbols:
         - '!bof_*'
@@ -110,6 +113,7 @@ shared_libraries:
   - libedit.so.2:
       compare_by:
         - symbols
+      generate_dependency: false
       from_host_system: true
       public_symbols:
         - '!__ct*'
