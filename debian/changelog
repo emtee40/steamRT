@@ -1,3 +1,9 @@
+steamrt (1.20200909.0) scout; urgency=medium
+
+  * ABI: Really don't generate dependencies on libdrm_*, libedit
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 09 Sep 2020 14:31:43 +0100
+
 steamrt (1.20200908.1) scout; urgency=medium
 
   * ABI: Don't include libdrm_*, libedit in LD_LIBRARY_PATH runtime
