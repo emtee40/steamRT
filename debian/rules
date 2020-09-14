@@ -36,6 +36,16 @@ ifeq ($(DEB_HOST_ARCH),i386)
 	install -d -m755 debian/steamrt-container-host-compat/usr/i686-pc-linux-gnu/lib/gconv
 	ln -s /lib/ld-linux.so.2 debian/steamrt-container-host-compat/usr/i686-pc-linux-gnu/lib/ld-linux.so.2
 endif
+ifeq ($(DEB_HOST_ARCH),amd64)
+	# Minimal support for cross-compiling i386 binaries on x86_64
+	install -m755 -d debian/steamrt-dev/usr/bin/
+	install -m755 debian/i686-linux-gnu-pkg-config debian/steamrt-dev/usr/bin/
+endif
+ifeq ($(DEB_HOST_ARCH),i386)
+	# Command-line compatibility with x86_64
+	install -m755 -d debian/steamrt-dev/usr/bin/
+	ln -s pkg-config debian/steamrt-dev/usr/bin/i686-linux-gnu-pkg-config
+endif
 
 override_dh_gencontrol:
 	python3 abi/generate-dependencies.py

@@ -96,7 +96,7 @@ Depends:
  ninja-build,
  openjdk-8-jre,
  perl,
- pkg-config,
+ pkg-config (<< 0.29-1),
  procps,
  psmisc,
  python,
