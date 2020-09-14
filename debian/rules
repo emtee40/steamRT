@@ -40,11 +40,16 @@ ifeq ($(DEB_HOST_ARCH),amd64)
 	# Minimal support for cross-compiling i386 binaries on x86_64
 	install -m755 -d debian/steamrt-dev/usr/bin/
 	install -m755 debian/i686-linux-gnu-pkg-config debian/steamrt-dev/usr/bin/
+	ln -s pkg-config debian/steamrt-dev/usr/bin/x86_64-linux-gnu-pkg-config
+	install -m755 -d debian/steamrt-dev/usr/share/meson/cross/
+	install -m755 meson/cross/*.txt debian/steamrt-dev/usr/share/meson/cross/
 endif
 ifeq ($(DEB_HOST_ARCH),i386)
 	# Command-line compatibility with x86_64
 	install -m755 -d debian/steamrt-dev/usr/bin/
 	ln -s pkg-config debian/steamrt-dev/usr/bin/i686-linux-gnu-pkg-config
+	install -m755 -d debian/steamrt-dev/usr/share/meson/cross/
+	install -m755 meson/cross/*.txt debian/steamrt-dev/usr/share/meson/cross/
 endif
 
 override_dh_gencontrol:

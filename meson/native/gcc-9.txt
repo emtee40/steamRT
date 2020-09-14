@@ -1,0 +1,6 @@
+[binaries]
+c = '/usr/bin/gcc-9'
+cpp = '/usr/bin/g++-9'
+ar = '/usr/lib/binutils-2.30/bin/ar'
+strip = '/usr/lib/binutils-2.30/bin/strip'
+pkgconfig = '/usr/bin/pkg-config'
