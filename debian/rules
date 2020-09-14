@@ -31,10 +31,14 @@ override_dh_install:
 ifeq ($(DEB_HOST_ARCH),amd64)
 	install -d -m755 debian/steamrt-container-host-compat/usr/x86_64-pc-linux-gnu/lib/gconv
 	ln -s /lib64/ld-linux-x86-64.so.2 debian/steamrt-container-host-compat/usr/x86_64-pc-linux-gnu/lib/ld-linux-x86-64.so.2
+	install -m755 -d debian/steamrt-dev/usr/share/meson/cross/
+	install -m755 meson/cross/*.txt debian/steamrt-dev/usr/share/meson/cross/
 endif
 ifeq ($(DEB_HOST_ARCH),i386)
 	install -d -m755 debian/steamrt-container-host-compat/usr/i686-pc-linux-gnu/lib/gconv
 	ln -s /lib/ld-linux.so.2 debian/steamrt-container-host-compat/usr/i686-pc-linux-gnu/lib/ld-linux.so.2
+	install -m755 -d debian/steamrt-dev/usr/share/meson/cross/
+	install -m755 meson/cross/*.txt debian/steamrt-dev/usr/share/meson/cross/
 endif
 ifeq ($(DEB_HOST_ARCH),amd64)
 	# Minimal support for cross-compiling i386 binaries on x86_64
