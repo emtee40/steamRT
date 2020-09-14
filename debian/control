@@ -96,7 +96,7 @@ Depends:
  meson,
  ninja-build,
  perl,
- pkg-config,
+ pkg-config (<< 0.29-1),
  pressure-vessel-relocatable,
  python,
  python3,
