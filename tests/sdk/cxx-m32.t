@@ -30,6 +30,7 @@ case "${VARIANT_ID-}" in
         ;;
     (*)
         echo '1..0 # SKIP - not a SDK container'
+        exit 0
         ;;
 esac
 
