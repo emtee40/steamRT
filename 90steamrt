@@ -1,6 +1,6 @@
-Explanation: soldier is the default release
+Explanation: sniper is the default release
 Package: *
-Pin: release o=Valve Software LLC,n=soldier
+Pin: release o=Valve Software LLC,n=sniper
 Pin-Priority: 900
 
 Explanation: Prefer packages that are distributed from a Valve repository
@@ -15,7 +15,7 @@ Pin: release o=Debian
 Pin-Priority: 100
 
 Explanation: Eventual user defined repositories will have the same priority
-Explanation: as the default soldier release
+Explanation: as the default sniper release
 Package: *
 Pin: release n=*
 Pin-Priority: 900
