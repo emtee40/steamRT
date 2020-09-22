@@ -189,7 +189,6 @@ shared_libraries:
       compare_by:
         - versions
         - symbols
-      deb: libgcc1
   - libgcrypt.so.20
   - libgdk_pixbuf-2.0.so.0:
       deb: libgdk-pixbuf2.0-0
