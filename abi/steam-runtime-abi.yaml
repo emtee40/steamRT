@@ -230,20 +230,20 @@ shared_libraries:
   - libjson-glib-1.0.so.0
   - liblcms2.so.2
   - libmpg123.so.0
-  - libncurses.so.5
-  - libform.so.5:
-      deb: libncurses5
-  - libpanel.so.5:
-      deb: libncurses5
-  - libmenu.so.5:
-      deb: libncurses5
-  - libncursesw.so.5
-  - libformw.so.5:
-      deb: libncursesw5
-  - libpanelw.so.5:
-      deb: libncursesw5
-  - libmenuw.so.5:
-      deb: libncursesw5
+  - libncurses.so.6
+  - libform.so.6:
+      deb: libncurses6
+  - libpanel.so.6:
+      deb: libncurses6
+  - libmenu.so.6:
+      deb: libncurses6
+  - libncursesw.so.6
+  - libformw.so.6:
+      deb: libncursesw6
+  - libpanelw.so.6:
+      deb: libncursesw6
+  - libmenuw.so.6:
+      deb: libncursesw6
   - libnotify.so.4
   - libOSMesa.so.8:
       aliases:
@@ -302,11 +302,11 @@ shared_libraries:
       hidden_dependencies:
         - libtheoradec.so.1
   - libtiff.so.5
-  - libtinfo.so.5:
+  - libtinfo.so.6:
       compare_by:
         - versions
-  - libtic.so.5:
-      deb: libtinfo5
+  - libtic.so.6:
+      deb: libtinfo6
   - libudev.so.1
   - libusb-1.0.so.0
   - libuuid.so.1
