@@ -8,6 +8,12 @@ Package: *
 Pin: release o=Valve Software LLC
 Pin-Priority: 800
 
+Explanation: Don't let packages from Debian unstable override the
+Explanation: version from testing
+Package: *
+Pin: release o=Debian,n=sid
+Pin-Priority: 90
+
 Explanation: Don't let packages from Debian overrides the version that has
 Explanation: gone through QA in SteamRT, unless specifically requested;
 Package: *
