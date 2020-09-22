@@ -195,7 +195,6 @@ shared_libraries:
   - libgdk_pixbuf_xlib-2.0.so.0:
       deb: libgdk-pixbuf2.0-0
   - libGL.so.1:
-      deb: libgl1-mesa-glx
       from_host_system: true
   - libGLEW.so.2.1
   - libgio-2.0.so.0:
