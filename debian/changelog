@@ -1,3 +1,28 @@
+steamrt (3.20200922.0) UNRELEASED; urgency=medium
+
+  * Branch for Steam Runtime 3 'sniper'
+  * Adjust to package versions from Debian 11 'bullseye' alpha versions:
+    - Platform: libcrypt is a separate .deb now
+    - Platform: Bump libffi SONAME
+    - Platform: Update name of package containing libgcc_s.so.1
+    - Platform: Avoid transitional package for libGL.so.1
+    - SDK: Update list of legacy -dbg packages
+    - SDK: Replace transitional libncurses{,w}5-dev with libncurses-dev
+    - SDK: Update gcc major version
+  * Remove some deprecated packages until/unless we find that we need them:
+    - Platform, SDK: Drop obsolete GTK 2
+    - SDK: Drop Python 2
+    - SDK: Drop gcc-5 until we know we need it
+    - SDK: Drop gcc 9 backport, the default gcc is 10 anyway
+  * Platform, SDK: Remove explicit dependency on Hogweed, Nettle libraries
+  * SDK: Use substvar for gcc major version
+  * SDK: Drop libcasefold for now
+  * 90steamrt: Pin packages from Debian sid (unstable) lower.
+    This means that if necessary we'll be able to install packages from
+    unstable that do not exist at all in testing, such as gcc-snapshot.
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 22 Sep 2020 16:10:36 +0100
+
 steamrt (2.20200908.0) soldier; urgency=medium
 
   [ Simon McVittie ]
