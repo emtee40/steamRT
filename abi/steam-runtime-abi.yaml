@@ -215,11 +215,7 @@ shared_libraries:
   - libgpg-error.so.0
   - libgdk-3.so.0:
       deb: libgtk-3-0
-  - libgdk-x11-2.0.so.0:
-      deb: libgtk2.0-0
   - libgtk-3.so.0
-  - libgtk-x11-2.0.so.0:
-      deb: libgtk2.0-0
   - libgudev-1.0.so.0
   - libhogweed.so.4
   - libibus-1.0.so.5
@@ -409,10 +405,8 @@ shared_libraries:
 extra_debs:
   libs:
     - dconf-gsettings-backend
-    - gtk2-engines-pixbuf
     - libcapsule-tools-relocatable
     - libgl1-mesa-dri
-    - libgtk2.0-common
     - libsteam-runtime-tools-0-helpers
     - vainfo-multiarch
     - vulkan-tools-multiarch
