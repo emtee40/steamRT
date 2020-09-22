@@ -41,5 +41,5 @@ override_dh_gencontrol:
 	python3 abi/generate-dependencies.py
 	dh_gencontrol \
 		-- \
-		-Vsteamrt:gcc-major=8 \
+		-Vsteamrt:gcc-major=10 \
 		${NULL}
