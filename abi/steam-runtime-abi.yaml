@@ -217,7 +217,6 @@ shared_libraries:
       deb: libgtk-3-0
   - libgtk-3.so.0
   - libgudev-1.0.so.0
-  - libhogweed.so.4
   - libibus-1.0.so.5
   - libICE.so.6
   - libidn2.so.0
@@ -245,7 +244,6 @@ shared_libraries:
       deb: libncursesw5
   - libmenuw.so.5:
       deb: libncursesw5
-  - libnettle.so.6
   - libnotify.so.4
   - libOSMesa.so.8:
       aliases:

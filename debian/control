@@ -326,7 +326,6 @@ Depends:
  libxt-dev,
  libxtst-dev,
  libxxf86vm-dev,
- nettle-dev,
  uuid-dev,
  x11proto-composite-dev,
  x11proto-core-dev,
