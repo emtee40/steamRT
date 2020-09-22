@@ -34,7 +34,6 @@ shared_libraries:
       generate_dependency: false
   - libBrokenLocale.so.1: *libc6
   - libanl.so.1: *libc6
-  - libcrypt.so.1: *libc6
   - libdl.so.2: *libc6
   - libm.so.6: *libc6
   - libnsl.so.1: *libc6
@@ -48,6 +47,7 @@ shared_libraries:
       from_host_system: true
       generate_dependency: false
   - libutil.so.1: *libc6
+  - libcrypt.so.1
   - libcurl.so.4
   - libcurl-gnutls.so.4:
       deb: libcurl3-gnutls
