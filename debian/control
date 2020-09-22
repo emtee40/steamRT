@@ -145,9 +145,6 @@ Architecture: any
 Section: debug
 Depends:
  libc6-dbg,
- libffi6-dbg,
- libgcc1-dbg,
- libgomp1-dbg,
  libice6-dbg,
  libogg-dbg,
  libopus-dbg,
@@ -155,12 +152,9 @@ Depends:
  libstdc++6-${steamrt:gcc-major}-dbg,
  libxau6-dbg,
  libxaw7-dbg,
- libxcomposite1-dbg,
  libxdmcp6-dbg,
  libxext6-dbg,
- libxml2-dbg,
  libxmu6-dbg,
- libxt6-dbg,
  libxxf86dga1-dbg,
  libxxf86vm1-dbg,
  ${misc:Depends},
