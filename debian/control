@@ -103,7 +103,6 @@ Depends:
  pkg-config,
  procps,
  psmisc,
- python,
  python3-debian,
  python3-yaml,
  rsync,
