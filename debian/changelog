@@ -1,4 +1,4 @@
-steamrt (3.20200922.0) UNRELEASED; urgency=medium
+steamrt (3.20200924.0) sniper; urgency=medium
 
   * Branch for Steam Runtime 3 'sniper'
   * Adjust to package versions from Debian 11 'bullseye' alpha versions:
@@ -24,7 +24,7 @@ steamrt (3.20200922.0) UNRELEASED; urgency=medium
     This means that if necessary we'll be able to install packages from
     unstable that do not exist at all in testing, such as gcc-snapshot.
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 24 Sep 2020 12:48:09 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 24 Sep 2020 18:35:24 +0100
 
 steamrt (2.20200908.0) soldier; urgency=medium
 
