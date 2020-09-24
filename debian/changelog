@@ -6,12 +6,15 @@ steamrt (3.20200922.0) UNRELEASED; urgency=medium
     - Platform: Bump libffi SONAME
     - Platform: Update name of package containing libgcc_s.so.1
     - Platform: Avoid transitional package for libGL.so.1
+    - Platform: Bump SONAME of libncurses and related libraries
     - SDK: Update list of legacy -dbg packages
     - SDK: Replace transitional libncurses{,w}5-dev with libncurses-dev
     - SDK: Update gcc major version
   * Remove some deprecated packages until/unless we find that we need them:
     - Platform, SDK: Drop obsolete GTK 2
-    - SDK: Drop Python 2
+    - SDK: Drop unversioned python (Python 2).
+      Debian 11 no longer ships it, at least under that name. If we later
+      add python2 to the SDK, we can test for that instead.
     - SDK: Drop gcc-5 until we know we need it
     - SDK: Drop gcc 9 backport, the default gcc is 10 anyway
   * Platform, SDK: Remove explicit dependency on Hogweed, Nettle libraries
@@ -21,7 +24,7 @@ steamrt (3.20200922.0) UNRELEASED; urgency=medium
     This means that if necessary we'll be able to install packages from
     unstable that do not exist at all in testing, such as gcc-snapshot.
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 22 Sep 2020 16:10:36 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 24 Sep 2020 12:48:09 +0100
 
 steamrt (2.20200908.0) soldier; urgency=medium
 
