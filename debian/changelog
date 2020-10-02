@@ -1,3 +1,12 @@
+steamrt (3.20201002.0) sniper; urgency=medium
+
+  * SDK: Don't include legacy -dbg symbols.
+    This is prompted by the removal of libice6-dbg, but the other
+    non-toolchain -dbg packages seem relatively likely to be removed from
+    bullseye too.
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 02 Oct 2020 16:05:09 +0100
+
 steamrt (3.20200924.0) sniper; urgency=medium
 
   * Branch for Steam Runtime 3 'sniper'
