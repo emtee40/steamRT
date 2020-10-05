@@ -15,6 +15,9 @@ build:
 
 qa:
     stage: build
+    tags:
+        - docker
+        - linux
     image: docker.internal.steamos.cloud/steamos/package-builder:buster
     # Assume Gitlab-CI uses bash, not sh (bash is the default)
     script: |
