@@ -54,6 +54,16 @@ shared_libraries:
       aliases:
         - libcurl-gnutls.so.3
   - libdbus-1.so.3
+  - libdrm.so.2:
+      compare_by:
+        - symbols
+      public_symbols:
+        - '!drmAllocCpy'
+        - '!drmModeReplaceFB'
+        - '!drmSetDebugMsgFunction'
+        - 'drm*'
+        - '!'
+        - '*'
   - libdrm_amdgpu.so.1:
       compare_by:
         - name
