@@ -1,3 +1,15 @@
+steamrt (2.20201007.0) soldier; urgency=medium
+
+  [ Ludovico de Nittis ]
+  * steam-runtime-abi: compare libdrm.so.2 by symbols.
+    The default comparison by name is usually not enough for
+    libdrm.so.2 because it is stuck at version libdrm.so.2.4.0 since 2008.
+    Instead using the symbols comparison should give us better results.
+    (T24106)
+  * gitlab-ci: Set tags for the CI image to use.
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 07 Oct 2020 18:03:57 +0100
+
 steamrt (2.20200908.0) soldier; urgency=medium
 
   [ Simon McVittie ]
