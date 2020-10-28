@@ -1,4 +1,0 @@
-Tests: sdk
-Depends:
- steamrt-dev,
-Restrictions: allow-stderr
