@@ -18,6 +18,28 @@ the time we discovered we needed some newer libraries for `steamwebhelper`.
 It's also not a complete runtime (it doesn't have all the libraries
 you would need for games), so "... and a half" seems appropriate.
 
+How this fits into the overall Steam Runtime project
+----------------------------------------------------
+
+1. Build .deb packages for the content of the Steam Runtime.
+    `steamrt` is one of these packages.
+
+2. For `scout` and `heavy` only: Put together the .deb packages into the
+    `LD_LIBRARY_PATH`-based Steam Runtime.
+    This step is done by the scripts in
+    [steam-runtime](https://github.com/ValveSoftware/steam-runtime),
+    but the choice of the actual packages to include is mostly delegated to
+    `steamrt`.
+
+3. Put together the .deb packages into a Flatpak-style container runtime.
+    This step is done by
+    [flatdeb-steam](https://gitlab.steamos.cloud/steamrt/flatdeb-steam),
+    but the choice of the actual packages to include is mostly delegated to
+    `steamrt`.
+
+4. Turn the container runtime into a Steampipe depot.  This is controlled by
+    [steamlinuxruntime](https://gitlab.steamos.cloud/steamrt/steamlinuxruntime).
+
 Where can I get it?
 -------------------
 
