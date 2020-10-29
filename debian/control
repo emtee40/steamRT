@@ -7,7 +7,9 @@ Build-Depends:
  python3:native,
  python3-yaml:native,
 Standards-Version: 3.9.2
-Homepage: http://repo.steampowered.com
+Homepage: https://repo.steampowered.com/
+Vcs-Git: https://gitlab.steamos.cloud/steamrt/steamrt.git
+Vcs-Browser: https://gitlab.steamos.cloud/steamrt/steamrt
 
 Package: steamrt-container
 Architecture: any
