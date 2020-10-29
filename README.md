@@ -32,13 +32,14 @@ How this fits into the overall Steam Runtime project
     `steamrt`.
 
 3. Put together the .deb packages into a Flatpak-style container runtime.
+    We don't use this to run games, only to produce a SDK environment.
     This step is done by
     [flatdeb-steam](https://gitlab.steamos.cloud/steamrt/flatdeb-steam),
     but the choice of the actual packages to include is mostly delegated to
     `steamrt`.
 
-4. Turn the container runtime into a Steampipe depot.  This is controlled by
-    [steamlinuxruntime](https://gitlab.steamos.cloud/steamrt/steamlinuxruntime).
+In theory `heavy` could be used as a container runtime to run games, but
+`soldier` is a better thing to use for that.
 
 Where can I get it?
 -------------------
