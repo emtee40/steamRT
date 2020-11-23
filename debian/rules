@@ -27,6 +27,11 @@ override_dh_install:
 	install -d -m755 debian/steamrt-container-host-compat/usr/lib$(DEB_HOST_ARCH_BITS)/gconv
 	install -d -m755 debian/steamrt-container-host-compat/usr/share/i18n
 	install -d -m755 debian/steamrt-container-host-compat/usr/share/libdrm
+	# Tell fontconfig where to look for host's fonts
+	install -m755 -d debian/steamrt-container-host-compat/etc/fonts/conf.avail/
+	install -m755 fonts/fontconfig-flatpak.conf debian/steamrt-container-host-compat/etc/fonts/conf.avail/50-flatpak.conf
+	install -m755 -d debian/steamrt-container-host-compat/etc/fonts/conf.d/
+	ln -s ../conf.avail/50-flatpak.conf debian/steamrt-container-host-compat/etc/fonts/conf.d/50-flatpak.conf
 	# Create symlinks to support the non-standard Exherbo library paths
 ifeq ($(DEB_HOST_ARCH),amd64)
 	install -d -m755 debian/steamrt-container-host-compat/usr/x86_64-pc-linux-gnu
