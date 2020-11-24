@@ -1,4 +1,4 @@
-steamrt (2.20201124.0) scout; urgency=medium
+steamrt (2.20201124.0) soldier; urgency=medium
 
   * Merge packaging changes from scout
     - steamrt-container-host-compat:
