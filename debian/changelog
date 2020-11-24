@@ -1,4 +1,4 @@
-steamrt (2.20201007.1) UNRELEASED; urgency=medium
+steamrt (2.20201124.0) scout; urgency=medium
 
   * Merge packaging changes from scout
     - steamrt-container-host-compat:
@@ -7,7 +7,7 @@ steamrt (2.20201007.1) UNRELEASED; urgency=medium
     - d/control: Add details of where this package is developed
     - Provide sample Meson native- and cross-files
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 24 Nov 2020 14:44:17 +0000
+ -- Simon McVittie <smcv@collabora.com>  Tue, 24 Nov 2020 15:15:39 +0000
 
 steamrt (1.20201124.1) scout; urgency=medium
 
