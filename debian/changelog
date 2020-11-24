@@ -1,10 +1,15 @@
 steamrt (3.20201124.0) UNRELEASED; urgency=medium
 
-  * ...
+  * Merge packaging changes from soldier
+    - steamrt-container-host-compat:
+      Add support for host fonts bind-mounted by pressure-vessel
+    - README: Say how this interacts with other important packages
+    - d/control: Add details of where this package is developed
+    - Provide sample Meson native- and cross-files
 
  -- Simon McVittie <smcv@collabora.com>  Tue, 24 Nov 2020 15:40:53 +0000
 
-steamrt (2.20201124.0) scout; urgency=medium
+steamrt (2.20201124.0) soldier; urgency=medium
 
   * Merge packaging changes from scout
     - steamrt-container-host-compat:
