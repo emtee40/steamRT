@@ -44,9 +44,9 @@ Pre-Depends:
  dpkg (>= 1.15.4),
  libc6,
 Description: Host system compatibility for Steam Runtime containers
- This package contains symbolic links and mount points to make the
- Steam Runtime more compatible with having parts of the library stack
- come from the host system.
+ This package contains symbolic links, mount points and configuration to
+ make the Steam Runtime more compatible with having parts of the library
+ stack come from the host system.
 
 Package: steamrt-dev
 Architecture: any
