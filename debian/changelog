@@ -1,3 +1,84 @@
+steamrt (3.20201124.0) UNRELEASED; urgency=medium
+
+  * ...
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 24 Nov 2020 15:40:53 +0000
+
+steamrt (2.20201124.0) scout; urgency=medium
+
+  * Merge packaging changes from scout
+    - steamrt-container-host-compat:
+      Add support for host fonts bind-mounted by pressure-vessel
+    - README: Say how this interacts with other important packages
+    - d/control: Add details of where this package is developed
+    - Provide sample Meson native- and cross-files
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 24 Nov 2020 15:15:39 +0000
+
+steamrt (1.20201124.1) scout; urgency=medium
+
+  * Fix Meson tests to use a fresh build directory every time.
+    Otherwise, Meson will continue to use the old configuration and we
+    won't actually be testing the new cross or native file.
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 24 Nov 2020 15:11:32 +0000
+
+steamrt (1.20201124.0) scout; urgency=medium
+
+  [ Ludovico de Nittis ]
+  * steamrt-container-host-compat:
+    Add support for host fonts bind-mounted by pressure-vessel (or Flatpak).
+    pressure-vessel can bind the host fonts when it creates a new container.
+    In order for it to work though, we need to tell fontconfig where these
+    fonts are located.
+  * gitlab-ci: Set tags for the CI image to use.
+    Without any tags we are not able to find a runner to use.
+
+  [ Simon McVittie ]
+  * README: Say how this interacts with other important packages
+  * d/control: Add details of where this package is developed.
+    Now that it's available to the public, let's have a cross-reference.
+  * debian: Improve steamrt-container-host-compat Description.
+    It now contains configuration, not just symlinks and mount points.
+  * tests: Really skip tests that can only be run in a SDK container
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 24 Nov 2020 14:54:03 +0000
+
+steamrt (1.20200914.0) scout; urgency=medium
+
+  * steamrt-dev: Add a minimal i386 cross-pkg-config on amd64
+  * steamrt-dev: Add sample Meson native- and cross-files.
+    These can be used via, for example,
+    `meson setup --cross-file gcc-m32.txt` or
+    `meson setup --native-file gcc-5.txt`.
+  * tests: Exercise Meson cross and native files
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 14 Sep 2020 16:07:13 +0100
+
+steamrt (1.20200909.0) scout; urgency=medium
+
+  * ABI: Really don't generate dependencies on libdrm_*, libedit
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 09 Sep 2020 14:31:43 +0100
+
+steamrt (1.20200908.1) scout; urgency=medium
+
+  * ABI: Don't include libdrm_*, libedit in LD_LIBRARY_PATH runtime
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 08 Sep 2020 20:39:51 +0100
+
+steamrt (2.20201007.0) soldier; urgency=medium
+
+  [ Ludovico de Nittis ]
+  * steam-runtime-abi: compare libdrm.so.2 by symbols.
+    The default comparison by name is usually not enough for
+    libdrm.so.2 because it is stuck at version libdrm.so.2.4.0 since 2008.
+    Instead using the symbols comparison should give us better results.
+    (T24106)
+  * gitlab-ci: Set tags for the CI image to use.
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 07 Oct 2020 18:03:57 +0100
+
 steamrt (3.20201007.0) sniper; urgency=medium
 
   [ Ludovico de Nittis ]
