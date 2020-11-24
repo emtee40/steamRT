@@ -1,4 +1,4 @@
-steamrt (1.20200914.1) UNRELEASED; urgency=medium
+steamrt (1.20201124.0) scout; urgency=medium
 
   [ Ludovico de Nittis ]
   * steamrt-container-host-compat:
@@ -17,7 +17,7 @@ steamrt (1.20200914.1) UNRELEASED; urgency=medium
     It now contains configuration, not just symlinks and mount points.
   * tests: Really skip tests that can only be run in a SDK container
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 24 Nov 2020 14:46:59 +0000
+ -- Simon McVittie <smcv@collabora.com>  Tue, 24 Nov 2020 14:54:03 +0000
 
 steamrt (1.20200914.0) scout; urgency=medium
 
