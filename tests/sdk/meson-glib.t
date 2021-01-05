@@ -28,14 +28,6 @@ n=$((n + 1))
 echo "ok $n"
 rm -fr "$tmpdir/b"
 
-meson --native-file gcc-9.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
-ninja -v -C "$tmpdir/b"
-"$tmpdir/b/hello"
-ninja -v -C "$tmpdir/b" clean
-n=$((n + 1))
-echo "ok $n"
-rm -fr "$tmpdir/b"
-
 meson --native-file clang.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
 ninja -v -C "$tmpdir/b"
 "$tmpdir/b/hello"
