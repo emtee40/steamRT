@@ -36,18 +36,26 @@ esac
 
 # Platform runtimes don't have dpkg-query, so we can't entirely rely on it
 if command -v dpkg-query >/dev/null; then
-    dpkg-query -W steamrt-container-host-compat | sed -e 's/^/# /'
+    dpkg-query -W -f '${Package}\t${Version}\t${Status}\n' \
+        steamrt-container-host-compat | sed -e 's/^/# /'
 
-    if dpkg-query -W steamrt-container-host-compat:amd64 >/dev/null; then
-        is_amd64=yes
-    else
-        is_amd64=
-    fi
-    if dpkg-query -W steamrt-container-host-compat:i386 >/dev/null; then
-        is_i386=yes
-    else
-        is_i386=
-    fi
+    case "$(dpkg-query -W -f '${Status}' steamrt-container-host-compat:amd64)" in
+        (*\ installed)
+            is_amd64=yes
+            ;;
+        (*)
+            is_amd64=
+            ;;
+    esac
+
+    case "$(dpkg-query -W -f '${Status}' steamrt-container-host-compat:i386)" in
+        (*\ installed)
+            is_i386=yes
+            ;;
+        (*)
+            is_i386=
+            ;;
+    esac
 else
     case "${VARIANT_ID-}" in
         (com.valvesoftware.steamruntime.platform-amd64_i386-*)
