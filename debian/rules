@@ -29,12 +29,12 @@ override_dh_install:
 	install -d -m755 debian/steamrt-container-host-compat/usr/share/libdrm
 	# Create symlinks to support the non-standard Exherbo library paths
 ifeq ($(DEB_HOST_ARCH),amd64)
-	install -d -m755 debian/steamrt-container-host-compat/usr/x86_64-pc-linux-gnu
-	ln -s ../lib/$(DEB_HOST_MULTIARCH) debian/steamrt-container-host-compat/usr/x86_64-pc-linux-gnu/lib
+	install -d -m755 debian/steamrt-container-host-compat/usr/x86_64-pc-linux-gnu/lib/gconv
+	ln -s /lib64/ld-linux-x86-64.so.2 debian/steamrt-container-host-compat/usr/x86_64-pc-linux-gnu/lib/ld-linux-x86-64.so.2
 endif
 ifeq ($(DEB_HOST_ARCH),i386)
-	install -d -m755 debian/steamrt-container-host-compat/usr/i686-pc-linux-gnu
-	ln -s ../lib/$(DEB_HOST_MULTIARCH) debian/steamrt-container-host-compat/usr/i686-pc-linux-gnu/lib
+	install -d -m755 debian/steamrt-container-host-compat/usr/i686-pc-linux-gnu/lib/gconv
+	ln -s /lib/ld-linux.so.2 debian/steamrt-container-host-compat/usr/i686-pc-linux-gnu/lib/ld-linux.so.2
 endif
 
 override_dh_gencontrol:
