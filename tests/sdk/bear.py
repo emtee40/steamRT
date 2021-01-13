@@ -29,7 +29,7 @@ int main (void)
 }
 ''')
 
-        subprocess.check_call(['bear', 'make'], cwd=tmpdir)
+        subprocess.check_call(['bear', '--', 'make'], cwd=tmpdir)
 
         with open(os.path.join(tmpdir, 'compile_commands.json')) as reader:
             commands = json.load(reader)
