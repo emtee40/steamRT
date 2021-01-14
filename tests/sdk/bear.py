@@ -7,6 +7,7 @@ import json
 import os
 import subprocess
 import tempfile
+from pathlib import Path
 
 if __name__ == '__main__':
     print('1..1')
@@ -41,6 +42,9 @@ int main (void)
         for command in commands:
             assert '-DMAGIC=more_magic' in command['arguments'], command
             assert command['directory'] == tmpdir, command
-            assert command['file'] == 'hi.c', command
+            assert (
+                (Path(tmpdir) / command['file']).resolve()
+                == (Path(tmpdir) / 'hi.c').resolve()
+            ), command
 
     print('ok 1')
