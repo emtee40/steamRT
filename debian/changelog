@@ -1,4 +1,4 @@
-steamrt (3.20201124.0) UNRELEASED; urgency=medium
+steamrt (3.20210114.0) sniper; urgency=medium
 
   * Merge packaging changes from soldier
     - steamrt-container-host-compat:
@@ -6,8 +6,15 @@ steamrt (3.20201124.0) UNRELEASED; urgency=medium
     - README: Say how this interacts with other important packages
     - d/control: Add details of where this package is developed
     - Provide sample Meson native- and cross-files
+  * Fix suite in changelog
+  * Don't rely on dpkg-query exit status to check for installed packages.
+    A package that has been removed but not purged (conffiles remain) still
+    shows up in dpkg-query output.
+  * tests: Change invocation syntax and expectations for bear(1)
+    In Debian 11, it must be run as 'bear -- make', and produces an
+    absolute path.
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 24 Nov 2020 15:40:53 +0000
+ -- Simon McVittie <smcv@collabora.com>  Thu, 14 Jan 2021 11:15:57 +0000
 
 steamrt (2.20201124.0) soldier; urgency=medium
 
