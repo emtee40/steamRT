@@ -1,3 +1,11 @@
+steamrt (3.20210120.0) sniper; urgency=medium
+
+  * Revert "Pin a version of dpkg with #966083 fixed".
+    The necessary version has migrated so this pin is no longer needed.
+  * Drop deprecated gdk-pixbuf-xlib library
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 20 Jan 2021 13:47:55 +0000
+
 steamrt (3.20210114.1) sniper; urgency=medium
 
   * Pin a version of dpkg with #966083 fixed
