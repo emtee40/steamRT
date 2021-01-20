@@ -3,11 +3,6 @@ Package: *
 Pin: release o=Valve Software LLC,n=sniper
 Pin-Priority: 900
 
-Explanation: dpkg bug 966083
-Package: src:dpkg
-Pin: version 1.20.7.1
-Pin-Priority: 900
-
 Explanation: Prefer packages that are distributed from a Valve repository
 Package: *
 Pin: release o=Valve Software LLC
