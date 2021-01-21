@@ -1,3 +1,17 @@
+steamrt (1.h.20210121.1) heavy; urgency=medium
+
+  [ Simon McVittie ]
+  * Add a README explaining what is going on here
+  * Don't symlink all of /usr/${gnu_tuple}/lib, but be more selective.
+    This should avoid RPATH issues on Exherbo.
+  * tests: Don't rely on dpkg-query exit status to check for
+    installed packages, to handle purged packages correctly.
+
+  [ Ludovico de Nittis ]
+  * gitlab-ci: Set tags for the CI image to use.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 21 Jan 2021 17:12:50 +0000
+
 steamrt (1.h.20200529.0) heavy; urgency=medium
 
   * SDK: Add libjson-glib-dev (for primary architecture only)
