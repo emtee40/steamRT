@@ -1,3 +1,27 @@
+steamrt (3.20210208.0) sniper; urgency=medium
+
+  * Merge from soldier
+    - Add tini
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 08 Feb 2021 14:02:18 +0000
+
+steamrt (2.20210208.0) soldier; urgency=medium
+
+  * SDK: Add tini.
+    This is a tiny process 1 (init/reaper) suitable for Docker containers.
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 08 Feb 2021 13:55:15 +0000
+
+steamrt (2.20210121.0) soldier; urgency=medium
+
+  * Don't symlink all of /usr/${gnu_tuple}/lib, but be more selective.
+    This should avoid RPATH issues on Exherbo.
+  * tests: Don't rely on dpkg-query exit status to check for
+    installed packages, to handle purged packages correctly.
+  * Fix suite in changelog
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 21 Jan 2021 17:11:55 +0000
+
 steamrt (3.20210121.0) sniper; urgency=medium
 
   * Don't symlink all of /usr/${gnu_tuple}/lib, but be more selective.
