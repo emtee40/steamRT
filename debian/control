@@ -122,6 +122,7 @@ Depends:
  strace,
  sudo,
  time,
+ tini,
  unzip,
  vainfo,
  vdpauinfo,
