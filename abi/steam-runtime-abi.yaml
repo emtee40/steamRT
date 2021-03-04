@@ -431,6 +431,8 @@ extra_debs:
     - waffle-utils-multiarch
 
 private_libraries:
+  - libinproctrace.so:
+      deb: gdbserver
   - libVkLayer_*.so:
       deb: libvulkan1
   - libpulsecommon-*.so:

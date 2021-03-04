@@ -17,6 +17,7 @@ Section: misc
 Depends:
  ca-certificates,
  curl,
+ gdbserver,
  file,
  flatpak-xdg-utils,
  libx11-data,
