@@ -335,6 +335,7 @@ shared_libraries:
   - libmenuw.so.5:
       deb: libncursesw5
   - libnettle.so.6
+  - libnm.so.0
   - libnm-glib.so.4
   - libnm-util.so.2
   - libnotify.so.4
