@@ -16,6 +16,7 @@ Architecture: any
 Section: misc
 Depends:
  curl,
+ gdbserver,
  file,
  flatpak-xdg-utils,
  libx11-data,
@@ -132,6 +133,7 @@ Section: misc
 Depends:
  gcc-4.6-base,
  gcc-5-base,
+ gdbserver,
  libsteam-runtime-tools-0-relocatable-libs,
  libstdc++6-4.6-pic,
  nvidia-cg-toolkit,
