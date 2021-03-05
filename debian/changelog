@@ -1,3 +1,11 @@
+steamrt (1.20210305.0) scout; urgency=medium
+
+  * Add gdbserver to Platform (T26714)
+  * Add libnm 1.6 backport (T26357)
+  * Install more packages as multiarch
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 05 Mar 2021 18:17:13 +0000
+
 steamrt (1.20210121.0) scout; urgency=medium
 
   * Don't symlink all of /usr/${gnu_tuple}/lib, but be more selective.
