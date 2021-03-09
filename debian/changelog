@@ -1,3 +1,16 @@
+steamrt (3.20210309.0) sniper; urgency=medium
+
+  * Merge from soldier
+    - Add gdbserver (T26714)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 09 Mar 2021 14:38:27 +0000
+
+steamrt (2.20210309.0) soldier; urgency=medium
+
+  * Add gdbserver to Platform (T26714)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 09 Mar 2021 14:35:01 +0000
+
 steamrt (3.20210208.0) sniper; urgency=medium
 
   * Merge from soldier
