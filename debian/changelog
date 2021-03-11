@@ -1,3 +1,17 @@
+steamrt (3.20210311.0) UNRELEASED; urgency=medium
+
+  * Merge from soldier
+    - Add /usr/share/drirc.d mount point (steamrt#5)
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 11 Mar 2021 20:19:03 +0000
+
+steamrt (2.20210311.0) soldier; urgency=medium
+
+  * container-host-compat: Ensure mount point for /usr/share/drirc.d.
+    Resolves: steamrt#5
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 11 Mar 2021 20:18:03 +0000
+
 steamrt (3.20210309.0) sniper; urgency=medium
 
   * Merge from soldier
