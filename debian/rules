@@ -25,6 +25,7 @@ override_dh_install:
 	install -d -m755 debian/steamrt-container-host-compat/usr/lib/gconv
 	install -d -m755 debian/steamrt-container-host-compat/usr/lib/$(DEB_HOST_MULTIARCH)/gconv
 	install -d -m755 debian/steamrt-container-host-compat/usr/lib$(DEB_HOST_ARCH_BITS)/gconv
+	install -d -m755 debian/steamrt-container-host-compat/usr/share/drirc.d
 	install -d -m755 debian/steamrt-container-host-compat/usr/share/i18n
 	install -d -m755 debian/steamrt-container-host-compat/usr/share/libdrm
 	# Tell fontconfig where to look for host's fonts
