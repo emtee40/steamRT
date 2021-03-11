@@ -1,3 +1,10 @@
+steamrt (1.20210311.0) scout; urgency=medium
+
+  * container-host-compat: Ensure mount point for /usr/share/drirc.d.
+    Resolves: steamrt#5
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 11 Mar 2021 20:10:40 +0000
+
 steamrt (1.20210305.0) scout; urgency=medium
 
   * Add gdbserver to Platform (T26714)
