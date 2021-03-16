@@ -303,7 +303,9 @@ shared_libraries:
   - libcrypto.so.1.1:
       deb: libssl1.1
   - libssl.so.1.1
-  - libstdc++.so.6
+  - libstdc++.so.6:
+      compare_by:
+        - versions
   - libsteam-runtime-tools-0.so.0
   - libtasn1.so.6
   - libtbb.so.2
