@@ -69,4 +69,4 @@ if [ -n "$check" ] && [ -n "${PULSE_SERVER-}" ]; then
     exit 0
 fi
 
-exit 1
+usage 1
