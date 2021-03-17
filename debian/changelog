@@ -1,4 +1,4 @@
-steamrt (3.20210317.0) UNRELEASED; urgency=medium
+steamrt (3.20210317.0) sniper; urgency=medium
 
   * Merge from soldier
     - Add /usr/share/drirc.d mount point (steamrt#5)
@@ -7,7 +7,7 @@ steamrt (3.20210317.0) UNRELEASED; urgency=medium
     - container-host-compat: Add Exherbo locale symlinks
     - container-host-compat: Add a stub pulseaudio executable
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 11 Mar 2021 20:19:03 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 17 Mar 2021 19:29:48 +0000
 
 steamrt (2.20210317.0) soldier; urgency=medium
 
