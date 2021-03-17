@@ -87,6 +87,7 @@ isdir /usr/lib/gconv
 isdir /usr/lib/locale
 isdir /usr/share/i18n
 isdir /usr/share/libdrm
+exists /usr/bin/pulseaudio
 
 if [ -n "$is_amd64" ]; then
     isdir /usr/lib64
