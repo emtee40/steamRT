@@ -1,3 +1,20 @@
+steamrt (1.20210317.0) scout; urgency=medium
+
+  [ Simon McVittie ]
+  * ABI: Compare libstdc++.so.6 by version definitions.
+    This means we get the right libstdc++.so.6 on Exherbo
+    (Resolves: steam-runtime#381)
+
+  [ Ludovico de Nittis ]
+  * container-host-compat: Add Exherbo locale symlinks
+    (partially resolves: steam-runtime-tools#67)
+  * container-host-compat: Add a stub pulseaudio executable.
+    A few games use `pulseaudio --check` as a way to detect whether the
+    system has a working PulseAudio. This convinces them that it does.
+    (Resolves: steam-runtime-tools#64) (partially resolves: steam-runtime#371)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 17 Mar 2021 19:20:16 +0000
+
 steamrt (1.20210311.0) scout; urgency=medium
 
   * container-host-compat: Ensure mount point for /usr/share/drirc.d.
