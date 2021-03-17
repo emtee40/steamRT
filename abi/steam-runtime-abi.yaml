@@ -412,6 +412,7 @@ shared_libraries:
 extra_debs:
   libs:
     - dconf-gsettings-backend
+    - libasound2-plugins
     - libcapsule-tools-relocatable
     - libgl1-mesa-dri
     - libsteam-runtime-tools-0-helpers

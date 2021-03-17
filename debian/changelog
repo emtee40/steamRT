@@ -1,9 +1,34 @@
-steamrt (3.20210311.0) UNRELEASED; urgency=medium
+steamrt (3.20210317.0) UNRELEASED; urgency=medium
 
   * Merge from soldier
     - Add /usr/share/drirc.d mount point (steamrt#5)
+    - ABI: Compare libstdc++.so.6 by version definitions
+    - Platform: Add libasound2-plugins
+    - container-host-compat: Add Exherbo locale symlinks
+    - container-host-compat: Add a stub pulseaudio executable
 
  -- Simon McVittie <smcv@collabora.com>  Thu, 11 Mar 2021 20:19:03 +0000
+
+steamrt (2.20210317.0) soldier; urgency=medium
+
+  [ Simon McVittie ]
+  * ABI: Compare libstdc++.so.6 by version definitions.
+    This means we get the right libstdc++.so.6 on Exherbo
+    (Resolves: steam-runtime#381)
+  * Platform: Add libasound2-plugins.
+    This allows ALSA (libasound.so.2) programs to output via PulseAudio,
+    particularly when combined with a pressure-vessel change to make
+    PulseAudio the default for these programs.
+
+  [ Ludovico de Nittis ]
+  * container-host-compat: Add Exherbo locale symlinks
+    (partially resolves: steam-runtime-tools#67)
+  * container-host-compat: Add a stub pulseaudio executable.
+    A few games use `pulseaudio --check` as a way to detect whether the
+    system has a working PulseAudio. This convinces them that it does.
+    (Resolves: steam-runtime-tools#64) (partially resolves: steam-runtime#371)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 17 Mar 2021 19:24:27 +0000
 
 steamrt (2.20210311.0) soldier; urgency=medium
 
