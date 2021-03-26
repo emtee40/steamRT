@@ -25,7 +25,7 @@ Depends:
  pciutils,
  python-is-python3,
  python3,
- steam-runtime-tools-bin,
+ steam-runtime-tools-bin (>= 0.20210331.0),
  steamrt-container-host-compat,
  steamrt-customizations (>= ${source:Version}),
  steamrt-libs (= ${binary:Version}),
@@ -45,6 +45,8 @@ Section: misc
 Pre-Depends:
  dpkg (>= 1.15.4),
  libc6,
+Depends:
+ steam-runtime-tools-bin (>= 0.20210331.0),
 Description: Host system compatibility for Steam Runtime containers
  This package contains symbolic links and mount points to make the
  Steam Runtime more compatible with having parts of the library stack

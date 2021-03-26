@@ -33,6 +33,9 @@ override_dh_install:
 	install -m755 fonts/fontconfig-flatpak.conf debian/steamrt-container-host-compat/etc/fonts/conf.avail/50-flatpak.conf
 	install -m755 -d debian/steamrt-container-host-compat/etc/fonts/conf.d/
 	ln -s ../conf.avail/50-flatpak.conf debian/steamrt-container-host-compat/etc/fonts/conf.d/50-flatpak.conf
+	# Create a steam symlink to the stub executable steam-runtime-steam-remote
+	install -d -m755 debian/steamrt-container-host-compat/usr/bin/
+	ln -s steam-runtime-steam-remote debian/steamrt-container-host-compat/usr/bin/steam
 	# Create symlinks to support the non-standard Exherbo library paths
 ifeq ($(DEB_HOST_ARCH),amd64)
 	install -d -m755 debian/steamrt-container-host-compat/usr/x86_64-pc-linux-gnu/lib/gconv
