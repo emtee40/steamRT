@@ -24,7 +24,7 @@ Depends:
  pciutils,
  python3.5,
  realpath,
- steam-runtime-tools-bin,
+ steam-runtime-tools-bin (>= 0.20210331.0),
  steamrt-container-host-compat,
  steamrt-libs (= ${binary:Version}),
  vainfo,
@@ -46,6 +46,8 @@ Section: misc
 Pre-Depends:
  dpkg (>= 1.15.4),
  libc6,
+Depends:
+ steam-runtime-tools-bin (>= 0.20210331.0),
 Description: Host system compatibility for Steam Runtime containers
  This package contains symbolic links, mount points and configuration to
  make the Steam Runtime more compatible with having parts of the library
