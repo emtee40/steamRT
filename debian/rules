@@ -36,6 +36,8 @@ override_dh_install:
 	# Create a steam symlink to the stub executable steam-runtime-steam-remote
 	install -d -m755 debian/steamrt-container-host-compat/usr/bin/
 	ln -s steam-runtime-steam-remote debian/steamrt-container-host-compat/usr/bin/steam
+	# Create a xdg-open symlink to the alternative executable steam-runtime-urlopen
+	ln -s steam-runtime-urlopen debian/steamrt-container-host-compat/usr/bin/xdg-open
 	# Create symlinks to support the non-standard Exherbo library paths
 ifeq ($(DEB_HOST_ARCH),amd64)
 	install -d -m755 debian/steamrt-container-host-compat/usr/x86_64-pc-linux-gnu/lib/gconv
