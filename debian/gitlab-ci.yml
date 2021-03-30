@@ -6,7 +6,7 @@ include:
       file: '/steam-gitlab-ci-pipeline.yml'
 
 variables:
-    BUILD_IMAGE: docker.internal.steamos.cloud/steamos/package-builder:buster
+    BUILD_IMAGE: docker.internal.steamos.cloud/steamrt/sdk:sniper-latest
     STEAM_CI_USE_BINARIES_FROM: autopkgtest
 
 qa:
