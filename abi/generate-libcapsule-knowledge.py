@@ -20,10 +20,11 @@ def main() -> None:
         for soname in sorted(abi.shared_libraries.keys()):
             lib = abi.shared_libraries[soname]
 
-            if (lib.compare_by or
-                lib.public_symbol_versions or
-                lib.public_symbols):
-
+            if (
+                lib.compare_by
+                or lib.public_symbol_versions
+                or lib.public_symbols
+            ):
                 writer.write('[Library {}]\n'.format(lib.soname))
                 if lib.compare_by:
                     writer.write(
