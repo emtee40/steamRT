@@ -1,3 +1,20 @@
+steamrt (3.20210331.0) sniper; urgency=medium
+
+  [ Ludovico de Nittis ]
+  * container-host-compat: Add "steam" symlink to steam-runtime-steam-remote
+    (Resolves: T27035)
+  * container-host-compat: Add "xdg-open" symlink to steam-runtime-urlopen
+    (Resolves: T27036)
+
+  [ Simon McVittie ]
+  * container: Add python-is-python3 (Resolves: T27279)
+  * meson: Use non-deprecated section for built-in options
+  * container: Normalize sorted order of dependencies
+  * abi: Improve PEP 8 conformance
+  * CI: Use a more appropriate Docker image
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 31 Mar 2021 18:32:23 +0100
+
 steamrt (3.20210317.0) sniper; urgency=medium
 
   * Merge from soldier
