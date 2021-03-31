@@ -1,3 +1,16 @@
+steamrt (2.20210331.0) soldier; urgency=medium
+
+  [ Ludovico de Nittis ]
+  * container-host-compat: Add "steam" symlink to steam-runtime-steam-remote
+    (Resolves: T27035)
+  * container-host-compat: Add "xdg-open" symlink to steam-runtime-urlopen
+    (Resolves: T27036)
+
+  [ Simon McVittie ]
+  * abi: Improve PEP 8 conformance
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 31 Mar 2021 18:36:28 +0100
+
 steamrt (2.20210317.0) soldier; urgency=medium
 
   [ Simon McVittie ]
