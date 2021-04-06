@@ -1,3 +1,10 @@
+steamrt (3.20210406.0) sniper; urgency=medium
+
+  [ Ludovico de Nittis ]
+  * Add preinst and postrm scripts to cope with xdg-utils
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 06 Apr 2021 13:24:00 +0100
+
 steamrt (3.20210331.0) sniper; urgency=medium
 
   [ Ludovico de Nittis ]
