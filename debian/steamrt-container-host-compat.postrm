@@ -1,0 +1,13 @@
+#!/bin/sh
+set -e
+
+case "$1" in
+    (remove)
+        dpkg-divert --remove --package steamrt-container-host-compat \
+            --rename --divert /usr/bin/xdg-open.real /usr/bin/xdg-open
+        ;;
+esac
+
+#DEBHELPER#
+
+exit 0
