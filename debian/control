@@ -301,6 +301,7 @@ Depends:
  libxext-dev,
  libxpm-dev,
  libxss-dev,
+ libxv-dev,
  network-manager-dev,
  x11proto-composite-dev,
  x11proto-core-dev,
