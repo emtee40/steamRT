@@ -527,6 +527,7 @@ shared_libraries:
   - libXss.so.1
   - libXt.so.6
   - libXtst.so.6
+  - libXv.so.1
   - libXxf86vm.so.1
   - libz.so.1:
       deb: zlib1g
