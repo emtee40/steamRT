@@ -1,3 +1,11 @@
+steamrt (1.20210422.0) scout; urgency=medium
+
+  * SDK: Add libxv-dev
+  * Platform: Add libXv.so.1
+  * d/README.source: Document how to add new libraries
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 22 Apr 2021 17:46:45 +0100
+
 steamrt (1.20210406.0) scout; urgency=medium
 
   [ Ludovico de Nittis ]
