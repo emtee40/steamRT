@@ -1,3 +1,12 @@
+steamrt (3.20210429.0) UNRELEASED; urgency=medium
+
+  [ Ludovico de Nittis ]
+  * d/control: Do not install glslang-dev as multiatch
+    `glslang-dev` now depends on `spirv-tools` that cannot be installed for
+    multiple architectures.
+
+ -- Ludovico de Nittis <ludovico.denittis@collabora.com>  Thu, 29 Apr 2021 09:31:18 +0000
+
 steamrt (3.20210406.0) sniper; urgency=medium
 
   [ Ludovico de Nittis ]
