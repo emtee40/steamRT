@@ -1,3 +1,14 @@
+steamrt (2.20210504.0) UNRELEASED; urgency=medium
+
+  * SDK: Add xauth, xvfb (T21572)
+  * d/README.source: Document how to add new libraries
+  * Platform: add libXpresent.so.1 (steamrt#6, T27966)
+  * Platform: Include libwayland-client.so.0 in ABI checks
+  * Platform: Include libedit.so.2 in ABI checks
+  * Platform: Include libdrm family in ABI checks
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 04 May 2021 19:13:33 +0100
+
 steamrt (2.20210406.0) soldier; urgency=medium
 
   [ Ludovico de Nittis ]
