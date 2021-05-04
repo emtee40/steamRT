@@ -398,6 +398,7 @@ shared_libraries:
       deb: libxml2
   - libXmu.so.6
   - libXpm.so.4
+  - libXpresent.so.1
   - libXrandr.so.2
   - libXrender.so.1
   - libxslt.so.1:
