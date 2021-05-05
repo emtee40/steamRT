@@ -1,12 +1,13 @@
-steamrt (3.20210504.0) UNRELEASED; urgency=medium
+steamrt (3.20210505.0) sniper; urgency=medium
 
-  * SDK: Add xauth, xvfb (T21572)
   * d/README.source: Document how to add new libraries
   * Platform: add libXpresent.so.1 (steamrt#6, T27966)
   * Platform: Include libdrm2 in ABI checks
   * Update name of ABI expectations for gdk-pixbuf
+  * SDK: Add xauth, xvfb (T21572)
+  * SDK: Add python3-vdf
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 04 May 2021 19:08:18 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 05 May 2021 15:16:18 +0100
 
 steamrt (3.20210429.0) sniper; urgency=medium
 
