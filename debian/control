@@ -115,6 +115,7 @@ Depends:
  psmisc,
  python,
  python3-debian,
+ python3-vdf,
  python3-yaml,
  rsync,
  scons,
