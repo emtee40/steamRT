@@ -1,3 +1,12 @@
+steamrt (1.h.20210510.0) UNRELEASED; urgency=medium
+
+  * SDK: Add xauth, xvfb.
+    These are very useful for unit tests, in particular for the xvfb-run
+    script. (Resolves: T21572)
+  * d/README.source: Document how to add new libraries
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 10 May 2021 13:13:36 +0100
+
 steamrt (1.h.20210121.1) heavy; urgency=medium
 
   [ Simon McVittie ]
