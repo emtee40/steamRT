@@ -232,6 +232,10 @@ shared_libraries:
         - versions
         - symbols
       deb: libgcc1
+      public_symbols:
+        - '*'
+      public_symbol_versions:
+        - '*'
   - libgcrypt.so.20
   - libgdk_pixbuf-2.0.so.0:
       deb: libgdk-pixbuf2.0-0
