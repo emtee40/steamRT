@@ -238,6 +238,10 @@ shared_libraries:
         - versions
         - symbols
       deb: libgcc1
+      public_symbols:
+        - '*'
+      public_symbol_versions:
+        - '*'
   - libgconf-2.so.4
   - libgcrypt.so.11
   - libgdk_pixbuf-2.0.so.0:
