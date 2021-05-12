@@ -257,12 +257,33 @@ shared_libraries:
       deb: libglib2.0-0
   - libglib-2.0.so.0:
       deb: libglib2.0-0
+      public_symbols:
+        - '!glib__private__'
+        - '!glib_gettext'
+        - '!g_set_user_dirs'
+        - '!__glib_*'
+        - 'g_*'
+        - 'glib_*'
+        - '!'
+        - '!*'
   - libgmodule-2.0.so.0:
       deb: libglib2.0-0
+      public_symbols:
+        - 'g_*'
+        - '!'
+        - '!*'
   - libgobject-2.0.so.0:
       deb: libglib2.0-0
+      public_symbols:
+        - 'g_*'
+        - '!'
+        - '!*'
   - libgthread-2.0.so.0:
       deb: libglib2.0-0
+      public_symbols:
+        - 'g_*'
+        - '!'
+        - '!*'
   - libGLU.so.1:
       deb: libglu1-mesa
   - libgmp.so.10
