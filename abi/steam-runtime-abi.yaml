@@ -32,6 +32,18 @@ shared_libraries:
       deb: libc6
       from_host_system: true
       generate_dependency: false
+      public_symbol_versions:
+        - '!GLIBC_PRIVATE'
+        - 'GLIBC_*'
+        - '!GCC_*'
+        - '!'
+        - '!*'
+      public_symbols:
+        - '!*@GLIBC_PRIVATE'
+        - '*@GLIBC_*'
+        - '!*@GCC_*'
+        - '!'
+        - '!*'
   - libBrokenLocale.so.1: *libc6
   - libanl.so.1: *libc6
   - libcrypt.so.1: *libc6
