@@ -103,7 +103,13 @@ shared_libraries:
         - '!Curl_*'
         - '!'
         - '!*'
-  - libdbus-1.so.3
+  - libdbus-1.so.3:
+      public_symbols:
+        - '!_dbus_*'
+        - '!dbus_internal_*'
+        - 'dbus_*'
+        - '!'
+        - '!*'
   - libdbus-glib-1.so.2
   - libdbusmenu-glib.so.4
   - libdbusmenu-gtk.so.4
