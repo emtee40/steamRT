@@ -79,10 +79,30 @@ shared_libraries:
       deb: libcurl3
       aliases:
         - libcurl.so.3
+      public_symbol_versions:
+        - 'CURL_OPENSSL_3'
+        - '!HIDDEN'
+        - '!'
+        - '!*'
+      public_symbols:
+        - 'curl_*'
+        - '!Curl_*'
+        - '!'
+        - '!*'
   - libcurl-gnutls.so.4:
       deb: libcurl3-gnutls
       aliases:
         - libcurl-gnutls.so.3
+      public_symbol_versions:
+        - 'CURL_GNUTLS_3'
+        - '!HIDDEN'
+        - '!'
+        - '!*'
+      public_symbols:
+        - 'curl_*'
+        - '!Curl_*'
+        - '!'
+        - '!*'
   - libdbus-1.so.3
   - libdbus-glib-1.so.2
   - libdbusmenu-glib.so.4
