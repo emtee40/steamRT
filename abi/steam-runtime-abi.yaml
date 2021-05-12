@@ -543,33 +543,49 @@ shared_libraries:
   - libxcb-dri3.so.0:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-glx.so.0:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-present.so.0:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-randr.so.0:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-record.so.0
   - libxcb-render.so.0:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-res.so.0
   - libxcb-screensaver.so.0
   - libxcb-shape.so.0:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-shm.so.0
   - libxcb-sync.so.1:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-xevie.so.0
   - libxcb-xf86dri.so.0
   - libxcb-xfixes.so.0:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-xinerama.so.0
   - libxcb-xkb.so.1
   - libxcb-xprint.so.0
@@ -579,6 +595,8 @@ shared_libraries:
   - libxcb.so.1:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libXcomposite.so.1
   - libXcursor.so.1
   - libXdamage.so.1
