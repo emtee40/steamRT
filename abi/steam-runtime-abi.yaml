@@ -376,6 +376,7 @@ shared_libraries:
   - libpcreposix.so.3:
       deb: libpcre3
   - libpcrecpp.so.0
+  - libpipewire-0.3.so.0
   - libpixman-1.so.0
   - libpng12.so.0
   - libpulse.so.0
@@ -543,6 +544,8 @@ extra_debs:
     - libcapsule-tools-relocatable
     - libgl1-mesa-dri
     - libgtk2.0-common
+    - libpipewire-0.3-modules
+    - libspa-0.2-modules
     - libsteam-runtime-tools-0-helpers
     - libtxc-dxtn-s2tc0
     - vainfo-multiarch
