@@ -282,6 +282,7 @@ shared_libraries:
   - libpcre.so.3
   - libpcreposix.so.3:
       deb: libpcre3
+  - libpipewire-0.3.so.0
   - libpixman-1.so.0
   - libpng16.so.16
   - libpulse.so.0
@@ -430,6 +431,7 @@ extra_debs:
     - libgl1-mesa-dri
     - libgtk2.0-common
     - libsteam-runtime-tools-0-helpers
+    - pipewire
     - vainfo-multiarch
     - vulkan-tools-multiarch
     - waffle-utils-multiarch
