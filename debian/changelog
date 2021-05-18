@@ -1,3 +1,9 @@
+steamrt (2.20210518.0) soldier; urgency=medium
+
+  * Platform, SDK: Add Pipewire client library (T28194)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 18 May 2021 12:20:04 +0100
+
 steamrt (2.20210505.0) soldier; urgency=medium
 
   * d/README.source: Document how to add new libraries
