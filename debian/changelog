@@ -1,3 +1,30 @@
+steamrt (1.h.20210519.0) UNRELEASED; urgency=medium
+
+  [ Simon McVittie ]
+  * SDK: Add a backport of gcc 9 (T28253)
+    As with Steam Runtime 1 'scout' and Steam Runtime 2 'soldier', this
+    always behaves as though it had been invoked with -static-libstdc++
+    and -static-libgcc, to avoid introducing dependencies on newer runtime
+    libraries than those available in the runtime (which come from the
+    runtime's older default gcc version).
+  * SDK: Add a minimal i386 cross-pkg-config on amd64
+  * SDK: Install GLib development files for both word sizes.
+    We use these in unit tests and to build steam-runtime-tools.
+  * SDK: Add sample Meson native- and cross-files.
+    These can be used via, for example,
+    `meson setup --cross-file gcc-m32.txt` or
+    `meson setup --native-file gcc-5.txt`.
+  * SDK: Add gcc-5-multilib, g++-5-multilib
+  * tests/sdk/cli: Really skip tests that can only be run in a SDK container
+  * debian: Install python3 for build architecture
+
+  [ Ludovico de Nittis, Simon McVittie ]
+  * ABI: Include data telling libcapsule how to compare libgcc_s.so.1
+    (T16561) and libxcb.so.1 (T22538)
+  * Add apt pinning preferences (T14668)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 May 2021 12:46:21 +0100
+
 steamrt (1.h.20210510.0) heavy; urgency=medium
 
   * SDK: Add xauth, xvfb.
