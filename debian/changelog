@@ -1,4 +1,4 @@
-steamrt (1.h.20210519.0) UNRELEASED; urgency=medium
+steamrt (1.h.20210519.0) heavy; urgency=medium
 
   [ Simon McVittie ]
   * SDK: Add a backport of gcc 9 (T28253)
@@ -23,7 +23,7 @@ steamrt (1.h.20210519.0) UNRELEASED; urgency=medium
     (T16561) and libxcb.so.1 (T22538)
   * Add apt pinning preferences (T14668)
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 19 May 2021 12:46:21 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 May 2021 17:36:24 +0100
 
 steamrt (1.h.20210510.0) heavy; urgency=medium
 
