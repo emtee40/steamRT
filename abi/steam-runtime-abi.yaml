@@ -60,11 +60,31 @@ shared_libraries:
       from_host_system: true
       generate_dependency: false
   - libutil.so.1: *libc6
-  - libcurl.so.4
+  - libcurl.so.4:
+      public_symbol_versions:
+        - 'CURL_OPENSSL_4'
+        - '!HIDDEN'
+        - '!'
+        - '!*'
+      public_symbols:
+        - 'curl_*'
+        - '!Curl_*'
+        - '!'
+        - '!*'
   - libcurl-gnutls.so.4:
       deb: libcurl3-gnutls
       aliases:
         - libcurl-gnutls.so.3
+      public_symbol_versions:
+        - 'CURL_GNUTLS_3'
+        - '!HIDDEN'
+        - '!'
+        - '!*'
+      public_symbols:
+        - 'curl_*'
+        - '!Curl_*'
+        - '!'
+        - '!*'
   - libdbus-1.so.3
   - libdrm.so.2:
       compare_by:
