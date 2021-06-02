@@ -1,3 +1,9 @@
+steamrt (4.20210602.0) UNRELEASED; urgency=medium
+
+  * Branch for Steam Runtime 4 'medic'
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 02 Jun 2021 13:06:30 +0100
+
 steamrt (3.20210518.0) sniper; urgency=medium
 
   * Platform, SDK: Add Pipewire client library (T28194)
