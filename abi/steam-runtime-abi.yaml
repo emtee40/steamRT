@@ -117,6 +117,7 @@ shared_libraries:
       compare_by:
         - name
         - symbols
+      check_loadable: false
       generate_dependency: false
       from_host_system: true
       public_symbols:
@@ -128,6 +129,7 @@ shared_libraries:
       compare_by:
         - name
         - symbols
+      check_loadable: false
       generate_dependency: false
       from_host_system: true
       public_symbols:
@@ -141,6 +143,7 @@ shared_libraries:
       compare_by:
         - name
         - symbols
+      check_loadable: false
       generate_dependency: false
       from_host_system: true
       public_symbols:
