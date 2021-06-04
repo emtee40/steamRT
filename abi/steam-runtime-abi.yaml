@@ -32,6 +32,18 @@ shared_libraries:
       deb: libc6
       from_host_system: true
       generate_dependency: false
+      public_symbol_versions:
+        - '!GLIBC_PRIVATE'
+        - 'GLIBC_*'
+        - '!GCC_*'
+        - '!'
+        - '!*'
+      public_symbols:
+        - '!*@GLIBC_PRIVATE'
+        - '*@GLIBC_*'
+        - '!*@GCC_*'
+        - '!'
+        - '!*'
   - libBrokenLocale.so.1: *libc6
   - libanl.so.1: *libc6
   - libdl.so.2: *libc6
@@ -48,12 +60,43 @@ shared_libraries:
       generate_dependency: false
   - libutil.so.1: *libc6
   - libcrypt.so.1
-  - libcurl.so.4
+  - libcurl.so.4:
+      public_symbol_versions:
+        - 'CURL_OPENSSL_4'
+        - '!HIDDEN'
+        - '!'
+        - '!*'
+      public_symbols:
+        - 'curl_*'
+        - '!Curl_*'
+        - '!'
+        - '!*'
   - libcurl-gnutls.so.4:
       deb: libcurl3-gnutls
       aliases:
         - libcurl-gnutls.so.3
-  - libdbus-1.so.3
+      public_symbol_versions:
+        - 'CURL_GNUTLS_3'
+        - '!HIDDEN'
+        - '!'
+        - '!*'
+      public_symbols:
+        - 'curl_*'
+        - '!Curl_*'
+        - '!'
+        - '!*'
+  - libdbus-1.so.3:
+      public_symbol_versions:
+        - '!LIBDBUS_PRIVATE_*'
+        - 'LIBDBUS_1_3'
+        - '!'
+        - '*'
+      public_symbols:
+        - '!_dbus_*'
+        - '!dbus_internal_*'
+        - 'dbus_*'
+        - '!'
+        - '!*'
   - libdrm.so.2:
       compare_by:
         - symbols
@@ -199,6 +242,10 @@ shared_libraries:
       compare_by:
         - versions
         - symbols
+      public_symbols:
+        - '*'
+      public_symbol_versions:
+        - '*'
   - libgcrypt.so.20
   - libgdk_pixbuf-2.0.so.0
   - libGL.so.1:
@@ -208,12 +255,33 @@ shared_libraries:
       deb: libglib2.0-0
   - libglib-2.0.so.0:
       deb: libglib2.0-0
+      public_symbols:
+        - '!glib__private__'
+        - '!glib_gettext'
+        - '!g_set_user_dirs'
+        - '!__glib_*'
+        - 'g_*'
+        - 'glib_*'
+        - '!'
+        - '!*'
   - libgmodule-2.0.so.0:
       deb: libglib2.0-0
+      public_symbols:
+        - 'g_*'
+        - '!'
+        - '!*'
   - libgobject-2.0.so.0:
       deb: libglib2.0-0
+      public_symbols:
+        - 'g_*'
+        - '!'
+        - '!*'
   - libgthread-2.0.so.0:
       deb: libglib2.0-0
+      public_symbols:
+        - 'g_*'
+        - '!'
+        - '!*'
   - libGLU.so.1:
       deb: libglu1-mesa
   - libgmp.so.10
@@ -279,7 +347,19 @@ shared_libraries:
       deb: libpulse0
   - libquadmath.so.0
   - libsamplerate.so.0
-  - libSDL2-2.0.so.0
+  - libSDL2-2.0.so.0:
+      public_symbols:
+        - 'SDL_*'
+        # https://github.com/libsdl-org/SDL/issues/3984 aka
+        # https://bugzilla.libsdl.org/show_bug.cgi?id=5463
+        - '!org_kde_kwin_*'
+        - '!qt_*'
+        - '!wl_*'
+        - '!xdg_*'
+        - '!zwp_*'
+        - '!zxdg_*'
+        - '!'
+        - '!*'
   - libSDL2_image-2.0.so.0
   - libSDL2_mixer-2.0.so.0
   - libSDL2_net-2.0.so.0
@@ -352,32 +432,48 @@ shared_libraries:
   - libxcb-dri3.so.0:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-glx.so.0:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-present.so.0:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-randr.so.0:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-record.so.0
   - libxcb-render.so.0:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-res.so.0
   - libxcb-screensaver.so.0
   - libxcb-shape.so.0:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-shm.so.0
   - libxcb-sync.so.1:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-xf86dri.so.0
   - libxcb-xfixes.so.0:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libxcb-xinerama.so.0
   - libxcb-xkb.so.1
   - libxcb-xtest.so.0
@@ -386,6 +482,8 @@ shared_libraries:
   - libxcb.so.1:
       compare_by:
         - symbols
+      public_symbols:
+        - '*'
   - libXcomposite.so.1
   - libXcursor.so.1
   - libXdamage.so.1

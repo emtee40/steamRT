@@ -1,3 +1,28 @@
+steamrt (3.20210604.1) UNRELEASED; urgency=medium
+
+  * Merge from soldier
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 04 Jun 2021 18:40:57 +0100
+
+steamrt (2.20210604.1) soldier; urgency=medium
+
+  * abi: Populate ABI expectations for libraries that list public symbols
+    (T16026)
+  * abi: Check that some important or previously problematic libraries
+    have all the symbols we expect:
+    - glibc
+    - libdrm
+    - pipewire
+    - curl
+    - libgcc
+    - GLib
+    - SDL
+    - xcb
+    - dbus
+    - libedit
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 04 Jun 2021 18:26:28 +0100
+
 steamrt (3.20210604.0) sniper; urgency=medium
 
   * Merge from soldier
