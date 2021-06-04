@@ -1,8 +1,13 @@
-steamrt (3.20210604.0) UNRELEASED; urgency=medium
+steamrt (3.20210604.0) sniper; urgency=medium
 
   * Merge from soldier
+    - SDK: Add various packages used to build Proton (T28550)
+      + libxpresent-dev (steamrt#7)
+      + libcapstone-dev (steamrt#8)
+      + python3-pefile (steamrt#9)
+      + gcc build-dependencies (steamrt#10)
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 04 Jun 2021 15:55:33 +0100
+ -- Simon McVittie <smcv@collabora.com>  Fri, 04 Jun 2021 15:56:35 +0100
 
 steamrt (2.20210604.0) soldier; urgency=medium
 
