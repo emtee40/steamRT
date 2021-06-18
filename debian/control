@@ -34,6 +34,7 @@ Depends:
  waffle-utils,
  xterm,
  xz-utils,
+ zenity,
 Description: Executables for Steam Runtime containers
  This metapackage installs the executables that should be available in
  Steam Runtime containers.
