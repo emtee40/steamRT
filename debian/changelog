@@ -1,3 +1,9 @@
+steamrt (2.20210618.0) soldier; urgency=medium
+
+  * Platform: Add zenity, so we can display error messages
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 18 Jun 2021 13:36:18 +0100
+
 steamrt (2.20210604.1) soldier; urgency=medium
 
   * abi: Populate ABI expectations for libraries that list public symbols
