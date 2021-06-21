@@ -1,3 +1,16 @@
+steamrt (3.20210621.0) sniper; urgency=medium
+
+  * Merge from soldier
+    - Platform: Add zenity, so we can display error messages
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 21 Jun 2021 15:41:13 +0100
+
+steamrt (2.20210618.0) soldier; urgency=medium
+
+  * Platform: Add zenity, so we can display error messages
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 18 Jun 2021 13:36:18 +0100
+
 steamrt (3.20210604.1) sniper; urgency=medium
 
   * Merge from soldier
@@ -374,12 +387,6 @@ steamrt (3.20200924.0) sniper; urgency=medium
     unstable that do not exist at all in testing, such as gcc-snapshot.
 
  -- Simon McVittie <smcv@collabora.com>  Thu, 24 Sep 2020 18:35:24 +0100
-
-steamrt (2.20210618.0) soldier; urgency=medium
-
-  * Platform: Add zenity, so we can display error messages
-
- -- Simon McVittie <smcv@collabora.com>  Fri, 18 Jun 2021 13:36:18 +0100
 
 steamrt (2.20200908.0) soldier; urgency=medium
 
