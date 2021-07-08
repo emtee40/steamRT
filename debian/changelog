@@ -1,8 +1,8 @@
-steamrt (4.20210708.0) UNRELEASED; urgency=medium
+steamrt (4.20210708.0) sniper; urgency=medium
 
   * Branch for Steam Runtime 4 'medic'
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 02 Jun 2021 13:06:30 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 08 Jul 2021 14:50:11 +0100
 
 steamrt (3.20210621.0) sniper; urgency=medium
 
