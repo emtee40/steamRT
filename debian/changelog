@@ -1,8 +1,109 @@
-steamrt (4.20210602.0) UNRELEASED; urgency=medium
+steamrt (4.20210708.0) UNRELEASED; urgency=medium
 
   * Branch for Steam Runtime 4 'medic'
 
  -- Simon McVittie <smcv@collabora.com>  Wed, 02 Jun 2021 13:06:30 +0100
+
+steamrt (3.20210621.0) sniper; urgency=medium
+
+  * Merge from soldier
+    - Platform: Add zenity, so we can display error messages
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 21 Jun 2021 15:41:13 +0100
+
+steamrt (2.20210618.0) soldier; urgency=medium
+
+  * Platform: Add zenity, so we can display error messages
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 18 Jun 2021 13:36:18 +0100
+
+steamrt (3.20210604.1) sniper; urgency=medium
+
+  * Merge from soldier
+    - abi: Populate ABI expectations for libraries that list public symbols
+      (T16026)
+    - abi: Check that some important or previously problematic libraries
+      have all the symbols we expect
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 04 Jun 2021 18:44:21 +0100
+
+steamrt (2.20210604.1) soldier; urgency=medium
+
+  * abi: Populate ABI expectations for libraries that list public symbols
+    (T16026)
+  * abi: Check that some important or previously problematic libraries
+    have all the symbols we expect:
+    - glibc
+    - libdrm
+    - pipewire
+    - curl
+    - libgcc
+    - GLib
+    - SDL
+    - xcb
+    - dbus
+    - libedit
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 04 Jun 2021 18:26:28 +0100
+
+steamrt (3.20210604.0) sniper; urgency=medium
+
+  * Merge from soldier
+    - SDK: Add various packages used to build Proton (T28550)
+      + libxpresent-dev (steamrt#7)
+      + libcapstone-dev (steamrt#8)
+      + python3-pefile (steamrt#9)
+      + gcc build-dependencies (steamrt#10)
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 04 Jun 2021 15:56:35 +0100
+
+steamrt (2.20210604.0) soldier; urgency=medium
+
+  * SDK: Add various packages used to build Proton (T28550)
+    - libxpresent-dev (steamrt#7)
+    - libcapstone-dev (steamrt#8)
+    - python3-pefile (steamrt#9)
+    - gcc build-dependencies (steamrt#10)
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 04 Jun 2021 15:44:48 +0100
+
+steamrt (2.20210518.0) soldier; urgency=medium
+
+  * Platform, SDK: Add Pipewire client library (T28194)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 18 May 2021 12:20:04 +0100
+
+steamrt (2.20210505.0) soldier; urgency=medium
+
+  * d/README.source: Document how to add new libraries
+  * Platform: add libXpresent.so.1 (steamrt#6, T27966)
+  * Platform: Include libwayland-client.so.0 in ABI checks
+  * Platform: Include libedit.so.2 in ABI checks
+  * Platform: Include libdrm family in ABI checks
+  * SDK: Add xauth, xvfb (T21572)
+  * SDK: Add python3-vdf
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 05 May 2021 15:14:10 +0100
+
+steamrt (2.20210406.0) soldier; urgency=medium
+
+  [ Ludovico de Nittis ]
+  * Add preinst and postrm scripts to cope with xdg-utils
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 06 Apr 2021 13:22:59 +0100
+
+steamrt (2.20210331.0) soldier; urgency=medium
+
+  [ Ludovico de Nittis ]
+  * container-host-compat: Add "steam" symlink to steam-runtime-steam-remote
+    (Resolves: T27035)
+  * container-host-compat: Add "xdg-open" symlink to steam-runtime-urlopen
+    (Resolves: T27036)
+
+  [ Simon McVittie ]
+  * abi: Improve PEP 8 conformance
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 31 Mar 2021 18:36:28 +0100
 
 steamrt (3.20210518.0) sniper; urgency=medium
 
