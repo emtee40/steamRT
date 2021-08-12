@@ -1,3 +1,9 @@
+steamrt (1.h.20210519.1) UNRELEASED; urgency=medium
+
+  * Add libibus-1.0.so.5 (T29829)
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 12 Aug 2021 17:35:36 +0100
+
 steamrt (1.h.20210519.0) heavy; urgency=medium
 
   [ Simon McVittie ]
