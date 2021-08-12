@@ -76,6 +76,7 @@ shared_libraries:
   - libharfbuzz.so.0:
       deb: libharfbuzz0b
   - libICE.so.6
+  - libibus-1.0.so.5
   - libitm.so.1
   - libjpeg.so.62:
       deb: libjpeg62-turbo
