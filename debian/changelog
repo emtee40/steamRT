@@ -1,3 +1,9 @@
+steamrt (1.20210817.0) scout; urgency=medium
+
+  * Update SDL symbol expectations for 2.0.16
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 17 Aug 2021 16:39:36 +0100
+
 steamrt (1.20210608.0) scout; urgency=medium
 
   * abi: Populate ABI expectations for libraries that list public symbols
