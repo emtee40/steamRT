@@ -331,6 +331,9 @@ shared_libraries:
       deb: libncursesw5
   - libnettle.so.6
   - libnotify.so.4
+  - libnss3.so
+  - libnssutil3.so:
+      deb: libnss3
   - libOSMesa.so.8:
       aliases:
         - libOSMesa.so.6
@@ -352,6 +355,10 @@ shared_libraries:
       deb: libpcre3
   - libpipewire-0.3.so.0
   - libpixman-1.so.0
+  - libplc4.so:
+      deb: libnspr4
+  - libplds4.so:
+      deb: libnspr4
   - libpng16.so.16
   - libpulse.so.0
   - libpulse-simple.so.0:
@@ -377,6 +384,8 @@ shared_libraries:
   - libSDL2_ttf-2.0.so.0
   - libselinux.so.1
   - libSM.so.6
+  - libsmime3.so:
+      deb: libnss3
   - libsndfile.so.1
   - libspeex.so.1
   - libspeexdsp.so.1
@@ -384,6 +393,8 @@ shared_libraries:
   - libcrypto.so.1.1:
       deb: libssl1.1
   - libssl.so.1.1
+  - libssl3.so:
+      deb: libnss3
   - libstdc++.so.6:
       compare_by:
         - versions
