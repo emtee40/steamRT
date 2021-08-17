@@ -387,6 +387,7 @@ Architecture: any
 Section: libs
 Depends:
  ${steamrt:Libs},
+ libsdl2-2.0-0 (>= 2.0.16~),
  libsteam-runtime-tools-0-0 (>= 0.20191112),
 Description: Library metapackage for Steam Runtime
  This metapackage provides the libraries and plugins available to games

@@ -80,6 +80,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_FillRect@Base 0
  SDL_FillRects@Base 0
  SDL_FilterEvents@Base 0
+ SDL_FlashWindow@Base 0
  SDL_FlushEvent@Base 0
  SDL_FlushEvents@Base 0
  SDL_FreeAudioStream@Base 0
@@ -127,6 +128,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GameControllerGetProduct@Base 0
  SDL_GameControllerGetProductVersion@Base 0
  SDL_GameControllerGetSensorData@Base 0
+ SDL_GameControllerGetSensorDataRate@Base 0
  SDL_GameControllerGetSerial@Base 0
  SDL_GameControllerGetStringForAxis@Base 0
  SDL_GameControllerGetStringForButton@Base 0
@@ -148,6 +150,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GameControllerOpen@Base 0
  SDL_GameControllerRumble@Base 0
  SDL_GameControllerRumbleTriggers@Base 0
+ SDL_GameControllerSendEffect@Base 0
  SDL_GameControllerSetLED@Base 0
  SDL_GameControllerSetPlayerIndex@Base 0
  SDL_GameControllerSetSensorEnabled@Base 0
@@ -156,6 +159,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GetAssertionHandler@Base 0
  SDL_GetAssertionReport@Base 0
  SDL_GetAudioDeviceName@Base 0
+ SDL_GetAudioDeviceSpec@Base 0
  SDL_GetAudioDeviceStatus@Base 0
  SDL_GetAudioDriver@Base 0
  SDL_GetAudioStatus@Base 0
@@ -255,8 +259,10 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GetWindowGammaRamp@Base 0
  SDL_GetWindowGrab@Base 0
  SDL_GetWindowID@Base 0
+ SDL_GetWindowKeyboardGrab@Base 0
  SDL_GetWindowMaximumSize@Base 0
  SDL_GetWindowMinimumSize@Base 0
+ SDL_GetWindowMouseGrab@Base 0
  SDL_GetWindowOpacity@Base 0
  SDL_GetWindowPixelFormat@Base 0
  SDL_GetWindowPosition@Base 0
@@ -367,6 +373,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_JoystickOpen@Base 0
  SDL_JoystickRumble@Base 0
  SDL_JoystickRumbleTriggers@Base 0
+ SDL_JoystickSendEffect@Base 0
  SDL_JoystickSetLED@Base 0
  SDL_JoystickSetPlayerIndex@Base 0
  SDL_JoystickSetVirtualAxis@Base 0
@@ -560,6 +567,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_SetTextureColorMod@Base 0
  SDL_SetTextureScaleMode@Base 0
  SDL_SetThreadPriority@Base 0
+ SDL_SetWindowAlwaysOnTop@Base 0
  SDL_SetWindowBordered@Base 0
  SDL_SetWindowBrightness@Base 0
  SDL_SetWindowData@Base 0
@@ -570,9 +578,11 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_SetWindowHitTest@Base 0
  SDL_SetWindowIcon@Base 0
  SDL_SetWindowInputFocus@Base 0
+ SDL_SetWindowKeyboardGrab@Base 0
  SDL_SetWindowMaximumSize@Base 0
  SDL_SetWindowMinimumSize@Base 0
  SDL_SetWindowModalFor@Base 0
+ SDL_SetWindowMouseGrab@Base 0
  SDL_SetWindowOpacity@Base 0
  SDL_SetWindowPosition@Base 0
  SDL_SetWindowResizable@Base 0
@@ -585,8 +595,10 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_ShowSimpleMessageBox@Base 0
  SDL_ShowWindow@Base 0
  SDL_SoftStretch@Base 0
+ SDL_SoftStretchLinear@Base 0
  SDL_StartTextInput@Base 0
  SDL_StopTextInput@Base 0
+ SDL_TLSCleanup@Base 0
  SDL_TLSCreate@Base 0
  SDL_TLSGet@Base 0
  SDL_TLSSet@Base 0
@@ -601,6 +613,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_UnlockSensors@Base 0
  SDL_UnlockSurface@Base 0
  SDL_UnlockTexture@Base 0
+ SDL_UpdateNVTexture@Base 0
  SDL_UpdateTexture@Base 0
  SDL_UpdateWindowSurface@Base 0
  SDL_UpdateWindowSurfaceRects@Base 0
@@ -661,16 +674,26 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_iconv_close@Base 0
  SDL_iconv_open@Base 0
  SDL_iconv_string@Base 0
+ SDL_isalnum@Base 0
+ SDL_isalpha@Base 0
+ SDL_isblank@Base 0
+ SDL_iscntrl@Base 0
  SDL_isdigit@Base 0
+ SDL_isgraph@Base 0
  SDL_islower@Base 0
+ SDL_isprint@Base 0
+ SDL_ispunct@Base 0
  SDL_isspace@Base 0
  SDL_isupper@Base 0
+ SDL_isxdigit@Base 0
  SDL_itoa@Base 0
  SDL_lltoa@Base 0
  SDL_log10@Base 0
  SDL_log10f@Base 0
  SDL_log@Base 0
  SDL_logf@Base 0
+ SDL_lround@Base 0
+ SDL_lroundf@Base 0
  SDL_ltoa@Base 0
  SDL_malloc@Base 0
  SDL_memcmp@Base 0
@@ -681,6 +704,8 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_powf@Base 0
  SDL_qsort@Base 0
  SDL_realloc@Base 0
+ SDL_round@Base 0
+ SDL_roundf@Base 0
  SDL_scalbn@Base 0
  SDL_scalbnf@Base 0
  SDL_setenv@Base 0
