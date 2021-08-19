@@ -141,6 +141,16 @@ Description: Steam Runtime customizations
  This package installs various Steam Runtime specific files, mostly
  configuration changes.
 
+Package: steamrt-ld-library-path
+Architecture: any
+Section: misc
+Depends:
+ steam-runtime-tools-minimal (>= 0.20210820~),
+ steamrt-libs (= ${binary:Version}),
+Description: Executables for Steam Runtime LD_LIBRARY_PATH
+ This metapackage installs the executables and libraries that should
+ be available in the LD_LIBRARY_PATH Steam Runtime.
+
 Package: steamrt-libdebug
 Multi-Arch: same
 Architecture: any
