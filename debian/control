@@ -158,6 +158,25 @@ Description: Packages for Steam Runtime tarball
  added to the Steam Runtime LD_LIBRARY_PATH tarball but are not desired
  in containers.
 
+Package: steamrt-ld-library-path
+Architecture: any
+Section: misc
+Depends:
+ gdbserver,
+ libsteam-runtime-tools-0-relocatable-libs,
+ steam-runtime-tools-bin,
+ steam-runtime-tools-minimal (>= 0.20210820~),
+ steamrt-libs (= ${binary:Version}),
+ vainfo,
+ vainfo-1,
+ vulkan-tools,
+ waffle-utils,
+ zenity,
+ zenity-common,
+Description: Executables for Steam Runtime LD_LIBRARY_PATH
+ This metapackage installs the executables and libraries that should
+ be available in the LD_LIBRARY_PATH Steam Runtime.
+
 Package: steamrt-libdebug
 Multi-Arch: same
 Architecture: any
