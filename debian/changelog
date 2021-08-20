@@ -1,3 +1,10 @@
+steamrt (1.h.20210820.0) heavy; urgency=medium
+
+  * Add a steamrt-ld-library-path metapackage.
+    This controls non-libraries that go into the LD_LIBRARY_PATH runtime.
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 20 Aug 2021 20:08:36 +0100
+
 steamrt (1.h.20210812.0) heavy; urgency=medium
 
   * Add libibus-1.0.so.5 (T29829)
