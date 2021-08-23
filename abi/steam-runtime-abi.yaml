@@ -97,6 +97,7 @@ shared_libraries:
         - 'dbus_*'
         - '!'
         - '!*'
+  - libdbus-glib-1.so.2
   - libdrm.so.2:
       compare_by:
         - symbols
