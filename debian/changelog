@@ -1,3 +1,14 @@
+steamrt (1.20210823.0) scout; urgency=medium
+
+  * d/control: Explicitly pull in steam-runtime-tools-minimal.
+    If we don't do this, build-runtime.py from steam-runtime will flag it
+    as a potentially unintended dependency and break the build.
+  * Add a steamrt-ld-library-path metapackage.
+    This is mostly for parity with heavy, where steamrt-legacy does not
+    exist (it has no legacy compatibility requirements).
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 23 Aug 2021 15:22:59 +0100
+
 steamrt (1.20210817.0) scout; urgency=medium
 
   * Update SDL symbol expectations for 2.0.16
