@@ -52,14 +52,6 @@ shared_libraries:
         - versions
         - symbols
       deb: libgcc1
-  - libGLEW.so.1.10
-  - libGLEWmx.so.1.10
-  - libgdk-3.so.0:
-      deb: libgtk-3-0
-  - libgdk_pixbuf-2.0.so.0:
-      deb: libgdk-pixbuf2.0-0
-  - libgdk_pixbuf_xlib-2.0.so.0:
-      deb: libgdk-pixbuf2.0-0
   - libgio-2.0.so.0:
       deb: libglib2.0-0
   - libglib-2.0.so.0:
@@ -71,11 +63,9 @@ shared_libraries:
   - libgomp.so.1
   - libgthread-2.0.so.0:
       deb: libglib2.0-0
-  - libgtk-3.so.0
   - libgraphite2.so.3
   - libharfbuzz.so.0:
       deb: libharfbuzz0b
-  - libICE.so.6
   - libibus-1.0.so.5
   - libitm.so.1
   - libjpeg.so.62:
@@ -103,15 +93,11 @@ shared_libraries:
   - libpng12.so.0
   - libquadmath.so.0
   - libselinux.so.1
-  - libSM.so.6
   - libsqlite3.so.0
   - libstdc++.so.6
   - libthai.so.0
-  - libtiff.so.5
   - libuuid.so.1
   - libvulkan.so.1
-  - libwayland-client.so.0
-  - libwayland-cursor.so.0
   - libX11.so.6
   - libX11-xcb.so.1
   - libXau.so.6
@@ -128,14 +114,11 @@ shared_libraries:
   - libXfixes.so.3
   - libXi.so.6
   - libXinerama.so.1
-  - libxkbcommon.so.0
-  - libXmu.so.6
   - libxml2.so.2:
       deb: libxml2
   - libXrandr.so.2
   - libXrender.so.1
   - libXss.so.1
-  - libXt.so.6
   - libXtst.so.6
   - libz.so.1:
       deb: zlib1g
@@ -143,16 +126,12 @@ shared_libraries:
 extra_debs:
   libs:
     - dconf-gsettings-backend
-    - libgtk-3-common
-    - xkb-data
 
 private_libraries:
   - libVkLayer_*.so:
       deb: libvulkan1
   - libpulsecommon-*.so:
       deb: libpulse0
-  - libtxc_dxtn_s2tc.so.0:
-      deb: libtxc-dxtn-s2tc0
   - libnss_*.so.2:
       deb: libc6
 
