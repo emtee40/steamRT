@@ -1,3 +1,9 @@
+steamrt (1.h.20210826.0) heavy; urgency=medium
+
+  * ABI: Drop libraries that steamwebhelper doesn't actually need
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 26 Aug 2021 14:00:47 +0100
+
 steamrt (1.h.20210820.0) heavy; urgency=medium
 
   * Add a steamrt-ld-library-path metapackage.
