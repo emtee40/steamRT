@@ -1,3 +1,9 @@
+steamrt (1.h.20210903.0) heavy; urgency=medium
+
+  * ABI: Add libcups.so.2 (T30150, steam-for-linux#8031)
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 03 Sep 2021 16:41:48 +0100
+
 steamrt (1.h.20210826.0) heavy; urgency=medium
 
   * ABI: Drop libraries that steamwebhelper doesn't actually need
