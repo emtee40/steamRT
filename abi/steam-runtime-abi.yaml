@@ -38,6 +38,7 @@ shared_libraries:
       from_host_system: true
       generate_dependency: false
   - libutil.so.1: *libc6
+  - libcups.so.2
   - libdatrie.so.1
   - libdconf.so.1
   - libdbus-1.so.3
