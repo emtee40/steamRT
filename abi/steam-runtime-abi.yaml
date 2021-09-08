@@ -540,6 +540,7 @@ extra_debs:
     - libcapsule-tools-relocatable
     - libgl1-mesa-dri
     - libgtk2.0-common
+    - libnss-myhostname
     - libsteam-runtime-tools-0-helpers
     - pipewire
     - vainfo-multiarch
