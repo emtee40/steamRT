@@ -517,8 +517,6 @@ extra_debs:
     - libgl1-mesa-dri
     - libsteam-runtime-tools-0-helpers
     - pipewire
-    - vainfo-multiarch
-    - vulkan-tools-multiarch
     - waffle-utils-multiarch
 
 private_libraries:
