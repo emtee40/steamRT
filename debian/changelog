@@ -1,4 +1,15 @@
-steamrt (4.20210708.0) sniper; urgency=medium
+steamrt (4.20210915.0) medic; urgency=medium
+
+  * Update ABI of SDL2
+  * ABI: Drop multiarch vainfo and vulkan-tools.
+    We no longer produce these for SteamRT 4 'medic'. They were originally
+    for the diagnostic tools in steam-runtime-tools, but we no longer use
+    vainfo or vulkan-tools there; patching these packages to produce
+    multiarch versions doesn't seem worth it for a future-facing runtime.
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 15 Sep 2021 18:08:39 +0100
+
+steamrt (4.20210708.0) medic; urgency=medium
 
   * Branch for Steam Runtime 4 'medic'
 
