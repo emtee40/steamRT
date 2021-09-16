@@ -418,6 +418,21 @@ shared_libraries:
       compare_by:
         - name
         - symbols
+      public_symbols:
+        # Removed in 2017
+        - 'wl_map_for_each'
+        - 'wl_map_init'
+        - 'wl_map_insert_at'
+        - 'wl_map_insert_new'
+        - 'wl_map_lookup'
+        - 'wl_map_lookup_flags'
+        - 'wl_map_release'
+        - 'wl_map_remove'
+        - 'wl_map_reserve_new'
+        # wl_* is public API, except as above
+        - 'wl_*'
+        - '!'
+        - '!*'
   - libwrap.so.0
   - libX11.so.6
   - libX11-xcb.so.1
