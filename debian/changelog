@@ -1,3 +1,9 @@
+steamrt (3.20210917.1) sniper; urgency=medium
+
+  * ABI: Correct sense of public symbol marking for libwayland-client
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 17 Sep 2021 16:07:29 +0100
+
 steamrt (3.20210917.0) sniper; urgency=medium
 
   * Update known ABI of SDL2 to 2.0.16
