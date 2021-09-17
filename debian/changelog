@@ -1,3 +1,18 @@
+steamrt (4.20210917.0) medic; urgency=medium
+
+  * ABI: Track public symbols in libwayland-client.so.0.
+    If the versions we are comparing are on opposite sides of the removal
+    of wl_map_*, for example running Steam Runtime 3 'sniper' on Debian 9,
+    then we'll be unable to work out an order by just counting symbols;
+    we have to take the private symbols into account.
+    (Resolves: T23255; related: steamrt#13)
+  * ABI: Add libnss-myhostname.
+    This ensures that $(hostname) and localhost are resolvable, even if they
+    are not listed in /etc/hosts (which pressure-vessel gets from the host
+    system, so we do not 100% control it). (Resolves: steam-runtime-tools#75)
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 17 Sep 2021 13:37:27 +0100
+
 steamrt (4.20210915.0) medic; urgency=medium
 
   * Update ABI of SDL2
