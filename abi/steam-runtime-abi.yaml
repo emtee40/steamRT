@@ -196,6 +196,7 @@ shared_libraries:
         - 'emacs_*'
         - 'filename_completion_function'
         - 'fn_*'
+        - 'free_history_entry'
         - 'get_history_event'
         - 'history'
         - 'history_*'
