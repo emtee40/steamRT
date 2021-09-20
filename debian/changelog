@@ -1,3 +1,14 @@
+steamrt (2.20210920.0) soldier; urgency=medium
+
+  * ABI: libedit.so.2 rl_did_startup_hook is private.
+    This was removed in 3.1-20210910-1.
+  * ABI: libedit.so.2 free_history_entry() is public.
+    This isn't in the versions of libedit.so.2 in soldier or sniper, but is
+    in the version in Debian unstable, so will likely be in medic at some
+    point in the future.
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 20 Sep 2021 17:47:14 +0100
+
 steamrt (2.20210917.1) soldier; urgency=medium
 
   * ABI: Correct sense of public symbol marking for libwayland-client
