@@ -1,3 +1,43 @@
+steamrt (4.20210920.0) medic; urgency=medium
+
+  * Merge from sniper
+    - Update libedit.so.2 ABI for 3.1-20210910-1
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 20 Sep 2021 17:51:37 +0100
+
+steamrt (3.20210920.0) sniper; urgency=medium
+
+  * ABI: libedit.so.2 rl_did_startup_hook is private.
+    This was removed in 3.1-20210910-1.
+  * ABI: libedit.so.2 free_history_entry() is public.
+    This isn't in the versions of libedit.so.2 in soldier or sniper, but is
+    in the version in Debian unstable, so will likely be in medic at some
+    point in the future.
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 20 Sep 2021 17:49:48 +0100
+
+steamrt (3.20210917.1) sniper; urgency=medium
+
+  * ABI: Correct sense of public symbol marking for libwayland-client
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 17 Sep 2021 16:07:29 +0100
+
+steamrt (3.20210917.0) sniper; urgency=medium
+
+  * Update known ABI of SDL2 to 2.0.16
+  * ABI: Track public symbols in libwayland-client.so.0.
+    If the versions we are comparing are on opposite sides of the removal
+    of wl_map_*, for example running Steam Runtime 3 'sniper' on Debian 9,
+    then we'll be unable to work out an order by just counting symbols;
+    we have to take the private symbols into account.
+    (Resolves: T23255; related: steamrt#13)
+  * ABI: Add libnss-myhostname.
+    This ensures that $(hostname) and localhost are resolvable, even if they
+    are not listed in /etc/hosts (which pressure-vessel gets from the host
+    system, so we do not 100% control it). (Resolves: steam-runtime-tools#75)
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 17 Sep 2021 13:35:44 +0100
+
 steamrt (4.20210917.1) medic; urgency=medium
 
   * ABI: Correct sense of public symbol marking for libwayland-client
@@ -35,39 +75,6 @@ steamrt (4.20210708.0) medic; urgency=medium
   * Branch for Steam Runtime 4 'medic'
 
  -- Simon McVittie <smcv@collabora.com>  Thu, 08 Jul 2021 14:50:11 +0100
-
-steamrt (3.20210920.0) sniper; urgency=medium
-
-  * ABI: libedit.so.2 rl_did_startup_hook is private.
-    This was removed in 3.1-20210910-1.
-  * ABI: libedit.so.2 free_history_entry() is public.
-    This isn't in the versions of libedit.so.2 in soldier or sniper, but is
-    in the version in Debian unstable, so will likely be in medic at some
-    point in the future.
-
- -- Simon McVittie <smcv@collabora.com>  Mon, 20 Sep 2021 17:49:48 +0100
-
-steamrt (3.20210917.1) sniper; urgency=medium
-
-  * ABI: Correct sense of public symbol marking for libwayland-client
-
- -- Simon McVittie <smcv@collabora.com>  Fri, 17 Sep 2021 16:07:29 +0100
-
-steamrt (3.20210917.0) sniper; urgency=medium
-
-  * Update known ABI of SDL2 to 2.0.16
-  * ABI: Track public symbols in libwayland-client.so.0.
-    If the versions we are comparing are on opposite sides of the removal
-    of wl_map_*, for example running Steam Runtime 3 'sniper' on Debian 9,
-    then we'll be unable to work out an order by just counting symbols;
-    we have to take the private symbols into account.
-    (Resolves: T23255; related: steamrt#13)
-  * ABI: Add libnss-myhostname.
-    This ensures that $(hostname) and localhost are resolvable, even if they
-    are not listed in /etc/hosts (which pressure-vessel gets from the host
-    system, so we do not 100% control it). (Resolves: steam-runtime-tools#75)
-
- -- Simon McVittie <smcv@collabora.com>  Fri, 17 Sep 2021 13:35:44 +0100
 
 steamrt (3.20210621.0) sniper; urgency=medium
 
