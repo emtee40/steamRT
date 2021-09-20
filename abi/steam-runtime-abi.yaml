@@ -173,6 +173,7 @@ shared_libraries:
         - '!read_finish'
         - '!read_init'
         - '!read_prepare'
+        - '!rl_did_startup_hook'
         - '!search_*'
         - '!sig_*'
         - '!snvis'
