@@ -101,7 +101,6 @@ libedit.so.2 libedit2 #MINVER#
  rl_completion_word_break_hook@Base 0
  rl_deprep_term_function@Base 0
  rl_deprep_terminal@Base 0
- rl_did_startup_hook@Base 0
  rl_display_match_list@Base 0
  rl_done@Base 0
  rl_echo_signal_char@Base 0
