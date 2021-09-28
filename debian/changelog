@@ -1,3 +1,10 @@
+steamrt (4.20210928.0) medic; urgency=medium
+
+  * Merge from sniper
+    - Stop depending on transitional packages
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 28 Sep 2021 18:05:28 +0100
+
 steamrt (3.20210928.0) sniper; urgency=medium
 
   * SDK: Explicitly pull in libgl-dev
