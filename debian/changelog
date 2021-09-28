@@ -1,3 +1,17 @@
+steamrt (3.20210928.0) sniper; urgency=medium
+
+  * SDK: Explicitly pull in libgl-dev
+  * SDK: Replace transitional libfontconfig1-dev with libfontconfig-dev
+  * SDK: Replace transitional libfreetype6-dev with libfreetype-dev
+  * SDK: Drop transitional libtinfo-dev, now part of libncurses-dev
+  * SDK: Replace transitional bsdmainutils with bsdutils, bsdextrautils.
+    It also pulls in ncal, but I'm fairly sure we don't actually want that.
+  * SDK: Replace separate transitional x11proto-*-dev with x11proto-dev.
+    These are transitional packages in Debian 11 and will not all be
+    available in Debian 12.
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 28 Sep 2021 18:02:43 +0100
+
 steamrt (3.20210920.0) sniper; urgency=medium
 
   * ABI: libedit.so.2 rl_did_startup_hook is private.
