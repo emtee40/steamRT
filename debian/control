@@ -263,7 +263,6 @@ Depends:
  libtbb-dev,
  libtheora-dev,
  libtiff-dev,
- libtinfo-dev,
  libudev-dev,
  libusb-1.0-0-dev,
  libv4l-dev,
