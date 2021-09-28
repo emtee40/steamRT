@@ -208,6 +208,7 @@ Depends:
  libfontconfig1-dev,
  libfreetype6-dev,
  libgdk-pixbuf-2.0-dev,
+ libgl-dev,
  libglew-dev,
  libglib2.0-dev,
  libglu1-mesa-dev,
