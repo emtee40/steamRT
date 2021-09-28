@@ -206,7 +206,7 @@ Depends:
  libfl-dev,
  libflac-dev,
  libfontconfig-dev,
- libfreetype6-dev,
+ libfreetype-dev,
  libgdk-pixbuf-2.0-dev,
  libgl-dev,
  libglew-dev,
