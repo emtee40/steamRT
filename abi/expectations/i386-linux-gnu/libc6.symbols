@@ -1413,9 +1413,7 @@ libc.so.6 libc6 #MINVER#
  makecontext@GLIBC_2.1 0
  mallinfo@GLIBC_2.0 0
  malloc@GLIBC_2.0 0
- malloc_get_state@GLIBC_2.0 0
  malloc_info@GLIBC_2.10 0
- malloc_set_state@GLIBC_2.0 0
  malloc_stats@GLIBC_2.0 0
  malloc_trim@GLIBC_2.0 0
  malloc_usable_size@GLIBC_2.0 0

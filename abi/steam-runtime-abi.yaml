@@ -52,6 +52,8 @@ shared_libraries:
         - '!*'
       public_symbols:
         - '!*@GLIBC_PRIVATE'
+        - '!malloc_get_state@*'
+        - '!malloc_set_state@*'
         - '*@GLIBC_*'
         - '!*@GCC_*'
         - '!'
