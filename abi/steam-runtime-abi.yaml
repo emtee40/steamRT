@@ -163,6 +163,7 @@ shared_libraries:
         - '!el_read*'
         - '!em_*'
         - '!fgetln'
+        - '!fn_complete2'
         - '!func__get'
         - '!help__get'
         - '!hist_*'
