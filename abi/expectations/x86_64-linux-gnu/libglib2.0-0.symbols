@@ -43,6 +43,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_assertion_message@Base 0
  g_assertion_message_cmpnum@Base 0
  g_assertion_message_cmpstr@Base 0
+ g_assertion_message_cmpstrv@Base 0
  g_assertion_message_error@Base 0
  g_assertion_message_expr@Base 0
  g_async_queue_length@Base 0
@@ -188,6 +189,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_bytes_compare@Base 0
  g_bytes_equal@Base 0
  g_bytes_get_data@Base 0
+ g_bytes_get_region@Base 0
  g_bytes_get_size@Base 0
  g_bytes_hash@Base 0
  g_bytes_new@Base 0
@@ -388,6 +390,8 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_environ_setenv@Base 0
  g_environ_unsetenv@Base 0
  g_error_copy@Base 0
+ g_error_domain_register@Base 0
+ g_error_domain_register_static@Base 0
  g_error_free@Base 0
  g_error_matches@Base 0
  g_error_new@Base 0
@@ -664,6 +668,8 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_log_structured_standard@Base 0
  g_log_variant@Base 0
  g_log_writer_default@Base 0
+ g_log_writer_default_set_use_stderr@Base 0
+ g_log_writer_default_would_drop@Base 0
  g_log_writer_format_fields@Base 0
  g_log_writer_is_journald@Base 0
  g_log_writer_journald@Base 0
@@ -765,6 +771,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_mem_is_system_malloc@Base 0
  g_mem_profile@Base 0
  g_mem_set_vtable@Base 0
+ g_memdup2@Base 0
  g_memdup@Base 0
  g_mkdir@Base 0
  g_mkdir_with_parents@Base 0
@@ -855,14 +862,18 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_pattern_match@Base 0
  g_pattern_match_simple@Base 0
  g_pattern_match_string@Base 0
+ g_pattern_spec_copy@Base 0
  g_pattern_spec_equal@Base 0
  g_pattern_spec_free@Base 0
+ g_pattern_spec_match@Base 0
+ g_pattern_spec_match_string@Base 0
  g_pattern_spec_new@Base 0
  g_pointer_bit_lock@Base 0
  g_pointer_bit_trylock@Base 0
  g_pointer_bit_unlock@Base 0
  g_poll@Base 0
  g_prefix_error@Base 0
+ g_prefix_error_literal@Base 0
  g_print@Base 0
  g_printerr@Base 0
  g_printf@Base 0
@@ -1179,12 +1190,15 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_source_set_name_by_id@Base 0
  g_source_set_priority@Base 0
  g_source_set_ready_time@Base 0
+ g_source_set_static_name@Base 0
  g_source_unref@Base 0
  g_spaced_primes_closest@Base 0
  g_spawn_async@Base 0
  g_spawn_async_with_fds@Base 0
  g_spawn_async_with_pipes@Base 0
+ g_spawn_async_with_pipes_and_fds@Base 0
  g_spawn_check_exit_status@Base 0
+ g_spawn_check_wait_status@Base 0
  g_spawn_close_pid@Base 0
  g_spawn_command_line_async@Base 0
  g_spawn_command_line_sync@Base 0
@@ -1275,6 +1289,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_string_prepend_len@Base 0
  g_string_prepend_unichar@Base 0
  g_string_printf@Base 0
+ g_string_replace@Base 0
  g_string_set_size@Base 0
  g_string_sized_new@Base 0
  g_string_truncate@Base 0
@@ -1297,6 +1312,13 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_strstr_len@Base 0
  g_strtod@Base 0
  g_strup@Base 0
+ g_strv_builder_add@Base 0
+ g_strv_builder_add_many@Base 0
+ g_strv_builder_addv@Base 0
+ g_strv_builder_end@Base 0
+ g_strv_builder_new@Base 0
+ g_strv_builder_ref@Base 0
+ g_strv_builder_unref@Base 0
  g_strv_contains@Base 0
  g_strv_equal@Base 0
  g_strv_length@Base 0
@@ -1308,16 +1330,20 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_test_bug@Base 0
  g_test_bug_base@Base 0
  g_test_build_filename@Base 0
+ g_test_case_free@Base 0
  g_test_config_vars@Base 0
  g_test_create_case@Base 0
  g_test_create_suite@Base 0
  g_test_expect_message@Base 0
  g_test_fail@Base 0
+ g_test_fail_printf@Base 0
  g_test_failed@Base 0
  g_test_get_dir@Base 0
  g_test_get_filename@Base 0
+ g_test_get_path@Base 0
  g_test_get_root@Base 0
  g_test_incomplete@Base 0
+ g_test_incomplete_printf@Base 0
  g_test_init@Base 0
  g_test_log_buffer_free@Base 0
  g_test_log_buffer_new@Base 0
@@ -1339,9 +1365,11 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_test_run_suite@Base 0
  g_test_set_nonfatal_assertions@Base 0
  g_test_skip@Base 0
+ g_test_skip_printf@Base 0
  g_test_subprocess@Base 0
  g_test_suite_add@Base 0
  g_test_suite_add_suite@Base 0
+ g_test_suite_free@Base 0
  g_test_summary@Base 0
  g_test_timer_elapsed@Base 0
  g_test_timer_last@Base 0
@@ -1370,6 +1398,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_thread_pool_get_num_unused_threads@Base 0
  g_thread_pool_move_to_front@Base 0
  g_thread_pool_new@Base 0
+ g_thread_pool_new_full@Base 0
  g_thread_pool_push@Base 0
  g_thread_pool_set_max_idle_time@Base 0
  g_thread_pool_set_max_threads@Base 0
@@ -1395,6 +1424,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_time_zone_get_offset@Base 0
  g_time_zone_is_dst@Base 0
  g_time_zone_new@Base 0
+ g_time_zone_new_identifier@Base 0
  g_time_zone_new_local@Base 0
  g_time_zone_new_offset@Base 0
  g_time_zone_new_utc@Base 0
@@ -1421,21 +1451,35 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_trash_stack_push@Base 0
  g_tree_destroy@Base 0
  g_tree_foreach@Base 0
+ g_tree_foreach_node@Base 0
  g_tree_height@Base 0
  g_tree_insert@Base 0
+ g_tree_insert_node@Base 0
  g_tree_lookup@Base 0
  g_tree_lookup_extended@Base 0
+ g_tree_lookup_node@Base 0
+ g_tree_lower_bound@Base 0
  g_tree_new@Base 0
  g_tree_new_full@Base 0
  g_tree_new_with_data@Base 0
  g_tree_nnodes@Base 0
+ g_tree_node_first@Base 0
+ g_tree_node_key@Base 0
+ g_tree_node_last@Base 0
+ g_tree_node_next@Base 0
+ g_tree_node_previous@Base 0
+ g_tree_node_value@Base 0
  g_tree_ref@Base 0
  g_tree_remove@Base 0
+ g_tree_remove_all@Base 0
  g_tree_replace@Base 0
+ g_tree_replace_node@Base 0
  g_tree_search@Base 0
+ g_tree_search_node@Base 0
  g_tree_steal@Base 0
  g_tree_traverse@Base 0
  g_tree_unref@Base 0
+ g_tree_upper_bound@Base 0
  g_try_malloc0@Base 0
  g_try_malloc0_n@Base 0
  g_try_malloc@Base 0
@@ -1761,13 +1805,17 @@ libgmodule-2.0.so.0 libglib2.0-0 #MINVER#
  g_module_build_path@Base 0
  g_module_close@Base 0
  g_module_error@Base 0
+ g_module_error_quark@Base 0
  g_module_make_resident@Base 0
  g_module_name@Base 0
  g_module_open@Base 0
+ g_module_open_full@Base 0
  g_module_supported@Base 0
  g_module_symbol@Base 0
 libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_array_get_type@Base 0
+ g_binding_dup_source@Base 0
+ g_binding_dup_target@Base 0
  g_binding_flags_get_type@Base 0
  g_binding_get_flags@Base 0
  g_binding_get_source@Base 0
@@ -1928,6 +1976,7 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_object_setv@Base 0
  g_object_steal_data@Base 0
  g_object_steal_qdata@Base 0
+ g_object_take_ref@Base 0
  g_object_thaw_notify@Base 0
  g_object_unref@Base 0
  g_object_watch_closure@Base 0
@@ -1986,6 +2035,7 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_param_value_set_default@Base 0
  g_param_value_validate@Base 0
  g_param_values_cmp@Base 0
+ g_pattern_spec_get_type@Base 0
  g_pointer_type_register_static@Base 0
  g_pollfd_get_type@Base 0
  g_ptr_array_get_type@Base 0
@@ -2038,6 +2088,7 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_strv_get_type@Base 0
  g_thread_get_type@Base 0
  g_time_zone_get_type@Base 0
+ g_tree_get_type@Base 0
  g_type_add_class_cache_func@Base 0
  g_type_add_class_private@Base 0
  g_type_add_instance_private@Base 0
@@ -2083,6 +2134,7 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_type_instance_get_private@Base 0
  g_type_interface_add_prerequisite@Base 0
  g_type_interface_get_plugin@Base 0
+ g_type_interface_instantiatable_prerequisite@Base 0
  g_type_interface_peek@Base 0
  g_type_interface_peek_parent@Base 0
  g_type_interface_prerequisites@Base 0

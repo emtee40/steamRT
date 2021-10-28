@@ -1,6 +1,10 @@
 libedit.so.2 libedit2 #MINVER#
  _el_fn_complete@Base 0
  _rl_abort_internal@Base 0
+ _rl_complete_mark_directories@Base 0
+ _rl_completion_prefix_display_length@Base 0
+ _rl_echoing_p@Base 0
+ _rl_erase_entire_line@Base 0
  _rl_print_completions_horizontally@Base 0
  _rl_qsort_string_compare@Base 0
  add_history@Base 0
@@ -41,6 +45,7 @@ libedit.so.2 libedit2 #MINVER#
  fn_display_match_list@Base 0
  fn_filename_completion_function@Base 0
  fn_tilde_expand@Base 0
+ free_history_entry@Base 0
  get_history_event@Base 0
  history@Base 0
  history_arg_extract@Base 0
@@ -55,6 +60,7 @@ libedit.so.2 libedit2 #MINVER#
  history_is_stifled@Base 0
  history_length@Base 0
  history_list@Base 0
+ history_max_entries@Base 0
  history_no_expand_chars@Base 0
  history_offset@Base 0
  history_search@Base 0
@@ -76,10 +82,12 @@ libedit.so.2 libedit2 #MINVER#
  readline_echoing_p@Base 0
  remove_history@Base 0
  replace_history_entry@Base 0
+ rl_abort@Base 0
  rl_add_defun@Base 0
  rl_already_prompted@Base 0
  rl_attempted_completion_function@Base 0
  rl_attempted_completion_over@Base 0
+ rl_basic_quote_characters@Base 0
  rl_basic_word_break_characters@Base 0
  rl_bind_key@Base 0
  rl_bind_key_in_map@Base 0
@@ -97,11 +105,16 @@ libedit.so.2 libedit2 #MINVER#
  rl_completion_entry_function@Base 0
  rl_completion_matches@Base 0
  rl_completion_query_items@Base 0
+ rl_completion_suppress_append@Base 0
  rl_completion_type@Base 0
  rl_completion_word_break_hook@Base 0
+ rl_crlf@Base 0
  rl_deprep_term_function@Base 0
  rl_deprep_terminal@Base 0
+ rl_ding@Base 0
+ rl_directory_completion_hook@Base 0
  rl_display_match_list@Base 0
+ rl_display_prompt@Base 0
  rl_done@Base 0
  rl_echo_signal_char@Base 0
  rl_end@Base 0
@@ -138,6 +151,7 @@ libedit.so.2 libedit2 #MINVER#
  rl_read_init_file@Base 0
  rl_read_key@Base 0
  rl_readline_name@Base 0
+ rl_readline_state@Base 0
  rl_readline_version@Base 0
  rl_redisplay@Base 0
  rl_redisplay_function@Base 0
@@ -146,8 +160,10 @@ libedit.so.2 libedit2 #MINVER#
  rl_resize_terminal@Base 0
  rl_set_keyboard_input_timeout@Base 0
  rl_set_keymap@Base 0
+ rl_set_keymap_name@Base 0
  rl_set_prompt@Base 0
  rl_set_screen_size@Base 0
+ rl_sort_completion_matches@Base 0
  rl_special_prefixes@Base 0
  rl_startup1_hook@Base 0
  rl_startup_hook@Base 0

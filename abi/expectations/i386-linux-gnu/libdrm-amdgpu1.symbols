@@ -67,6 +67,7 @@ libdrm_amdgpu.so.1 libdrm-amdgpu1 #MINVER#
  amdgpu_query_info@Base 0
  amdgpu_query_sensor_info@Base 0
  amdgpu_query_sw_info@Base 0
+ amdgpu_query_video_caps_info@Base 0
  amdgpu_read_mm_registers@Base 0
  amdgpu_va_range_alloc@Base 0
  amdgpu_va_range_free@Base 0

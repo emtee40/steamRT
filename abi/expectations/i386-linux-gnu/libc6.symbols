@@ -40,6 +40,7 @@ libc.so.6 libc6 #MINVER#
  GLIBC_2.3.3@GLIBC_2.3.3 0
  GLIBC_2.3.4@GLIBC_2.3.4 0
  GLIBC_2.30@GLIBC_2.30 0
+ GLIBC_2.32@GLIBC_2.32 0
  GLIBC_2.3@GLIBC_2.3 0
  GLIBC_2.4@GLIBC_2.4 0
  GLIBC_2.5@GLIBC_2.5 0
@@ -372,6 +373,7 @@ libc.so.6 libc6 #MINVER#
  __libc_pvalloc@GLIBC_2.0 0
  __libc_realloc@GLIBC_2.0 0
  __libc_sa_len@GLIBC_2.1 0
+ __libc_single_threaded@GLIBC_2.32 0
  __libc_start_main@GLIBC_2.0 0
  __libc_valloc@GLIBC_2.0 0
  __longjmp_chk@GLIBC_2.11 0
@@ -1664,13 +1666,18 @@ libc.so.6 libc6 #MINVER#
  pthread_attr_getschedparam@GLIBC_2.0 0
  pthread_attr_getschedpolicy@GLIBC_2.0 0
  pthread_attr_getscope@GLIBC_2.0 0
+ pthread_attr_getsigmask_np@GLIBC_2.32 0
  pthread_attr_init@GLIBC_2.0 0
  pthread_attr_init@GLIBC_2.1 0
+ pthread_attr_setaffinity_np@GLIBC_2.3.3 0
+ pthread_attr_setaffinity_np@GLIBC_2.3.4 0
+ pthread_attr_setaffinity_np@GLIBC_2.32 0
  pthread_attr_setdetachstate@GLIBC_2.0 0
  pthread_attr_setinheritsched@GLIBC_2.0 0
  pthread_attr_setschedparam@GLIBC_2.0 0
  pthread_attr_setschedpolicy@GLIBC_2.0 0
  pthread_attr_setscope@GLIBC_2.0 0
+ pthread_attr_setsigmask_np@GLIBC_2.32 0
  pthread_cond_broadcast@GLIBC_2.0 0
  pthread_cond_broadcast@GLIBC_2.3.2 0
  pthread_cond_destroy@GLIBC_2.0 0
@@ -1687,6 +1694,11 @@ libc.so.6 libc6 #MINVER#
  pthread_condattr_init@GLIBC_2.0 0
  pthread_equal@GLIBC_2.0 0
  pthread_exit@GLIBC_2.0 0
+ pthread_getaffinity_np@GLIBC_2.3.3 0
+ pthread_getaffinity_np@GLIBC_2.3.4 0
+ pthread_getaffinity_np@GLIBC_2.32 0
+ pthread_getattr_np@GLIBC_2.2.3 0
+ pthread_getattr_np@GLIBC_2.32 0
  pthread_getschedparam@GLIBC_2.0 0
  pthread_mutex_destroy@GLIBC_2.0 0
  pthread_mutex_init@GLIBC_2.0 0
@@ -1696,6 +1708,8 @@ libc.so.6 libc6 #MINVER#
  pthread_setcancelstate@GLIBC_2.0 0
  pthread_setcanceltype@GLIBC_2.0 0
  pthread_setschedparam@GLIBC_2.0 0
+ pthread_sigmask@GLIBC_2.0 0
+ pthread_sigmask@GLIBC_2.32 0
  ptrace@GLIBC_2.0 0
  ptsname@GLIBC_2.1 0
  ptsname_r@GLIBC_2.1 0
@@ -1919,12 +1933,14 @@ libc.so.6 libc6 #MINVER#
  shmdt@GLIBC_2.0 0
  shmget@GLIBC_2.0 0
  shutdown@GLIBC_2.0 0
+ sigabbrev_np@GLIBC_2.32 0
  sigaction@GLIBC_2.0 0
  sigaddset@GLIBC_2.0 0
  sigaltstack@GLIBC_2.0 0
  sigandset@GLIBC_2.0 0
  sigblock@GLIBC_2.0 0
  sigdelset@GLIBC_2.0 0
+ sigdescr_np@GLIBC_2.32 0
  sigemptyset@GLIBC_2.0 0
  sigfillset@GLIBC_2.0 0
  siggetmask@GLIBC_2.0 0
@@ -1994,6 +2010,8 @@ libc.so.6 libc6 #MINVER#
  strerror@GLIBC_2.0 0
  strerror_l@GLIBC_2.6 0
  strerror_r@GLIBC_2.0 0
+ strerrordesc_np@GLIBC_2.32 0
+ strerrorname_np@GLIBC_2.32 0
  strfmon@GLIBC_2.0 0
  strfmon_l@GLIBC_2.3 0
  strfromd@GLIBC_2.25 0
@@ -2424,6 +2442,7 @@ libm.so.6 libc6 #MINVER#
  GLIBC_2.29@GLIBC_2.29 0
  GLIBC_2.2@GLIBC_2.2 0
  GLIBC_2.31@GLIBC_2.31 0
+ GLIBC_2.32@GLIBC_2.32 0
  GLIBC_2.4@GLIBC_2.4 0
  _LIB_VERSION@GLIBC_2.0 0
  __acos_finite@GLIBC_2.15 0
@@ -2880,6 +2899,7 @@ libm.so.6 libc6 #MINVER#
  exp10f64@GLIBC_2.27 0
  exp10f64x@GLIBC_2.27 0
  exp10f@GLIBC_2.1 0
+ exp10f@GLIBC_2.32 0
  exp10l@GLIBC_2.1 0
  exp2@GLIBC_2.1 0
  exp2@GLIBC_2.29 0
@@ -3679,6 +3699,7 @@ libpthread.so.0 libc6 #MINVER#
  __libc_current_sigrtmax@GLIBC_2.1 0
  __libc_current_sigrtmin@GLIBC_2.1 0
  __libpthread_version_placeholder@GLIBC_2.1.2 0
+ __libpthread_version_placeholder@GLIBC_2.2.3 0
  __libpthread_version_placeholder@GLIBC_2.2.6 0
  __lseek@GLIBC_2.0 0
  __open64@GLIBC_2.2 0
@@ -3754,16 +3775,10 @@ libpthread.so.0 libc6 #MINVER#
  pthread_attr_getaffinity_np@GLIBC_2.3.3 0
  pthread_attr_getaffinity_np@GLIBC_2.3.4 0
  pthread_attr_getguardsize@GLIBC_2.1 0
- pthread_attr_getschedpolicy@GLIBC_2.0 0
- pthread_attr_getscope@GLIBC_2.0 0
  pthread_attr_getstack@GLIBC_2.2 0
  pthread_attr_getstackaddr@GLIBC_2.1 0
  pthread_attr_getstacksize@GLIBC_2.1 0
- pthread_attr_setaffinity_np@GLIBC_2.3.3 0
- pthread_attr_setaffinity_np@GLIBC_2.3.4 0
  pthread_attr_setguardsize@GLIBC_2.1 0
- pthread_attr_setschedpolicy@GLIBC_2.0 0
- pthread_attr_setscope@GLIBC_2.0 0
  pthread_attr_setstack@GLIBC_2.2 0
  pthread_attr_setstackaddr@GLIBC_2.1 0
  pthread_attr_setstacksize@GLIBC_2.1 0
@@ -3779,34 +3794,24 @@ libpthread.so.0 libc6 #MINVER#
  pthread_cond_broadcast@GLIBC_2.0 0
  pthread_cond_broadcast@GLIBC_2.3.2 0
  pthread_cond_clockwait@GLIBC_2.30 0
- pthread_cond_destroy@GLIBC_2.0 0
- pthread_cond_destroy@GLIBC_2.3.2 0
- pthread_cond_init@GLIBC_2.0 0
- pthread_cond_init@GLIBC_2.3.2 0
  pthread_cond_signal@GLIBC_2.0 0
  pthread_cond_signal@GLIBC_2.3.2 0
  pthread_cond_timedwait@GLIBC_2.0 0
  pthread_cond_timedwait@GLIBC_2.3.2 0
  pthread_cond_wait@GLIBC_2.0 0
  pthread_cond_wait@GLIBC_2.3.2 0
- pthread_condattr_destroy@GLIBC_2.0 0
  pthread_condattr_getclock@GLIBC_2.3.3 0
  pthread_condattr_getpshared@GLIBC_2.2 0
- pthread_condattr_init@GLIBC_2.0 0
  pthread_condattr_setclock@GLIBC_2.3.3 0
  pthread_condattr_setpshared@GLIBC_2.2 0
  pthread_create@GLIBC_2.0 0
  pthread_create@GLIBC_2.1 0
  pthread_detach@GLIBC_2.0 0
  pthread_exit@GLIBC_2.0 0
- pthread_getaffinity_np@GLIBC_2.3.3 0
- pthread_getaffinity_np@GLIBC_2.3.4 0
  pthread_getattr_default_np@GLIBC_2.18 0
- pthread_getattr_np@GLIBC_2.2.3 0
  pthread_getconcurrency@GLIBC_2.1 0
  pthread_getcpuclockid@GLIBC_2.2 0
  pthread_getname_np@GLIBC_2.12 0
- pthread_getschedparam@GLIBC_2.0 0
  pthread_getspecific@GLIBC_2.0 0
  pthread_join@GLIBC_2.0 0
  pthread_key_create@GLIBC_2.0 0
@@ -3865,10 +3870,8 @@ libpthread.so.0 libc6 #MINVER#
  pthread_setcanceltype@GLIBC_2.0 0
  pthread_setconcurrency@GLIBC_2.1 0
  pthread_setname_np@GLIBC_2.12 0
- pthread_setschedparam@GLIBC_2.0 0
  pthread_setschedprio@GLIBC_2.3.4 0
  pthread_setspecific@GLIBC_2.0 0
- pthread_sigmask@GLIBC_2.0 0
  pthread_sigqueue@GLIBC_2.11 0
  pthread_spin_destroy@GLIBC_2.2 0
  pthread_spin_init@GLIBC_2.2 0

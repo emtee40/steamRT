@@ -63,6 +63,8 @@ libdrm.so.2 libdrm2 #MINVER#
  drmGetDevices2@Base 0
  drmGetDevices@Base 0
  drmGetEntry@Base 0
+ drmGetFormatModifierName@Base 0
+ drmGetFormatModifierVendor@Base 0
  drmGetHashTable@Base 0
  drmGetInterruptFromBusID@Base 0
  drmGetLibVersion@Base 0
@@ -84,6 +86,7 @@ libdrm.so.2 libdrm2 #MINVER#
  drmHashLookup@Base 0
  drmHashNext@Base 0
  drmIoctl@Base 0
+ drmIsKMS@Base 0
  drmIsMaster@Base 0
  drmMalloc@Base 0
  drmMap@Base 0
