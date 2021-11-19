@@ -1,3 +1,15 @@
+steamrt (3.20211119.0) sniper; urgency=medium
+
+  * README: Add a policy describing what we can and can't backport
+  * ABI: Treat malloc_get_state and malloc_set_state as private.
+    These have been deprecated stubs for a long time, and were finally
+    removed in glibc 2.34 (which is technically an ABI break, but their only
+    user was Emacs, and even that use was extremely questionable).
+  * ABI: Treat libedit.so.2 fn_complete2 as private.
+    It's in version 3.1-20210910-1, but not mentioned in header files.
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 19 Nov 2021 16:07:24 +0000
+
 steamrt (3.20210928.0) sniper; urgency=medium
 
   * SDK: Explicitly pull in libgl-dev
