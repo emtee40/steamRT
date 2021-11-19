@@ -60,6 +60,10 @@ ifeq ($(DEB_HOST_ARCH),i386)
 	install -m644 meson/cross/*.txt debian/steamrt-dev/usr/share/meson/cross/
 endif
 
+override_dh_auto_test:
+	dh_auto_test
+	test "$$(gcc -dumpversion)" = $(gcc_major)
+
 override_dh_gencontrol:
 	python3 abi/generate-dependencies.py
 	dh_gencontrol \
