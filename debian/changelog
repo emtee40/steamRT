@@ -1,3 +1,23 @@
+steamrt (4.20211119.0) medic; urgency=medium
+
+  * README: Add a policy describing what we can and can't backport
+  * ABI: Treat malloc_get_state and malloc_set_state as private.
+    These have been deprecated stubs for a long time, and were finally
+    removed in glibc 2.34 (which is technically an ABI break, but their only
+    user was Emacs, and even that use was extremely questionable).
+  * ABI: Treat libedit.so.2 fn_complete2 as private.
+    It's in version 3.1-20210910-1, but not mentioned in header files.
+  * ABI: Update expected library symbols from medic 0.20211027.0
+  * d/rules: Update gcc major version to 11.
+    This changed in gcc-defaults/1.194, which migrated to bookworm on
+    2021-11-03. We need to know this so that we can install the correct
+    multilib -dev packages, for i386 support on x86_64.
+  * d/rules: Assert that the gcc major version is correct at build time.
+    This doesn't prevent a subsequent gcc-defaults update from invalidating
+    this, but it's better than nothing.
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 19 Nov 2021 15:51:54 +0000
+
 steamrt (4.20210928.0) medic; urgency=medium
 
   * Merge from sniper
