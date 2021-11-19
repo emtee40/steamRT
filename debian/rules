@@ -9,6 +9,8 @@
 # Uncomment this to turn on verbose mode.
 #export DH_VERBOSE=1
 
+gcc_major = 11
+
 %:
 	dh $@ 
 
@@ -62,5 +64,5 @@ override_dh_gencontrol:
 	python3 abi/generate-dependencies.py
 	dh_gencontrol \
 		-- \
-		-Vsteamrt:gcc-major=10 \
+		-Vsteamrt:gcc-major=$(gcc_major) \
 		${NULL}
