@@ -469,6 +469,15 @@ shared_libraries:
         - 'wl_*'
         - '!'
         - '!*'
+  - libwebp.so.6:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - 'VP8*'
+        - 'WebP*'
+        - '!'
+        - '!*'
   - libwrap.so.0
   - libX11.so.6
   - libX11-xcb.so.1
