@@ -23,6 +23,7 @@ libdrm.so.2 libdrm2 #MINVER#
  drmAvailable@Base 0
  drmCheckModesettingSupported@Base 0
  drmClose@Base 0
+ drmCloseBufferHandle@Base 0
  drmCloseOnce@Base 0
  drmCommandNone@Base 0
  drmCommandRead@Base 0
@@ -112,6 +113,7 @@ libdrm.so.2 libdrm2 #MINVER#
  drmModeDestroyPropertyBlob@Base 0
  drmModeDetachMode@Base 0
  drmModeDirtyFB@Base 0
+ drmModeFormatModifierBlobIterNext@Base 0
  drmModeFreeConnector@Base 0
  drmModeFreeCrtc@Base 0
  drmModeFreeEncoder@Base 0
