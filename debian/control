@@ -297,6 +297,7 @@ Depends:
  libvorbis-dev,
  libvulkan-dev,
  libwaffle-dev,
+ libwebp-dev,
  libwrap0-dev,
  libx11-dev,
  libx11-xcb-dev,
