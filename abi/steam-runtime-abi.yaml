@@ -371,6 +371,14 @@ shared_libraries:
       deb: libpulse0
   - libquadmath.so.0
   - libsamplerate.so.0
+  - libSDL-1.2.so.0:
+      deb: libsdl1.2-compat-shim
+      public_symbols:
+        - 'SDL_*'
+        # https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=376560
+        - '!X11_KeyToUnicode'
+        - '!'
+        - '!*'
   - libSDL2-2.0.so.0:
       public_symbols:
         - 'SDL_*'
