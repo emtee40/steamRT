@@ -6,8 +6,7 @@ include:
       file: '/steam-gitlab-ci-pipeline.yml'
 
 variables:
-    # Use sniper image for CI until we have medic images
-    BUILD_IMAGE: docker.internal.steamos.cloud/steamrt/sdk:sniper-latest
+    BUILD_IMAGE: docker.internal.steamos.cloud/steamrt/sdk:medic-latest
     STEAM_CI_USE_BINARIES_FROM: autopkgtest
 
 qa:
