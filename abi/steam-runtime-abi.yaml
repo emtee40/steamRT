@@ -539,6 +539,15 @@ shared_libraries:
         - libvpx.so.1.0
   - libvulkan.so.1
   - libwaffle-1.so.0
+  - libwebp.so.6:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - 'VP8*'
+        - 'WebP*'
+        - '!'
+        - '!*'
   - libwind.so.0:
       deb: libwind0-heimdal
   - libwrap.so.0
