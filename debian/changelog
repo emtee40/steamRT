@@ -1,3 +1,15 @@
+steamrt (4.20211130.0) medic; urgency=medium
+
+  * Update CI files for medic
+  * ABI: Add libwebp.so.6
+  * SDK: Install libwebp development files.
+    Note that this brings libwebpmux and libwebpdemux into the SDK, but
+    they are not currently part of the Platform runtime and should not be
+    relied on.
+  * ABI: Update libdrm ABI
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 30 Nov 2021 19:07:27 +0000
+
 steamrt (4.20211119.0) medic; urgency=medium
 
   * README: Add a policy describing what we can and can't backport
