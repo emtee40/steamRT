@@ -1,3 +1,18 @@
+steamrt (2.20211201.0) soldier; urgency=medium
+
+  * ABI: Add sdl12-compat (steamrt/tasks#39)
+    This provides the ABI of SDL 1.2, but implemented in terms of SDL 2 for
+    better support for modern systems when used via Steam Linux Runtime.
+    The SDK does not include SDL 1.2 headers: legacy games should be
+    compiled in a scout environment.
+  * ABI: Add libwebp.so.6 (steamrt/tasks#30)
+  * SDK: Install libwebp development files.
+    Note that this brings libwebpmux and libwebpdemux into the SDK, but
+    they are not currently part of the Platform runtime and should not be
+    relied on.
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 01 Dec 2021 14:49:16 +0000
+
 steamrt (2.20211126.0) soldier; urgency=medium
 
   * README: Add a policy describing what we can and can't backport
