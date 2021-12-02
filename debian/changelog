@@ -1,3 +1,11 @@
+steamrt (2.20211202.0) soldier; urgency=medium
+
+  * Revert "ABI: Add sdl12-compat"
+    sdl12-compat is known to cause regressions in some games (at least
+    Awesomenauts) so we shouldn't do this yet.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 02 Dec 2021 11:51:25 +0000
+
 steamrt (2.20211201.0) soldier; urgency=medium
 
   * ABI: Add sdl12-compat (steamrt/tasks#39)
