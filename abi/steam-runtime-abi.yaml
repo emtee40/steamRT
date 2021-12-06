@@ -156,6 +156,7 @@ shared_libraries:
   - libedit.so.2:
       compare_by:
         - symbols
+      check_loadable: false
       generate_dependency: false
       from_host_system: true
       public_symbols:
