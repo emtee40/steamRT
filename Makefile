@@ -24,5 +24,4 @@ clean:
 # installed already, for all the supported architectures. As a result
 # this is not done at build-time.
 maintainer-update-expectations:
-	abi/have-all-libraries.py
-	abi/generate-expectations.py
+	abi/maintainer-generate-expectations.py

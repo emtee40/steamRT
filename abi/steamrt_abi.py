@@ -158,17 +158,22 @@ class AbiData:
     """
     The ABI of the Steam Runtime.
     """
-    def __init__(self) -> None:
+    def __init__(self, filename: str = '') -> None:
         self.shared_libraries = {}      # type: Mapping[str, Library]
         self.architectures = {}         # type: Mapping[str, Architecture]
 
-        filename = os.path.join(
-            os.path.dirname(__file__),
-            'steam-runtime-abi.json',
-        )
+        if not filename:
+            filename = os.path.join(
+                os.path.dirname(__file__),
+                'steam-runtime-abi.json',
+            )
 
         with open(filename, 'r') as reader:
-            self.data = json.load(reader)   # type: Any
+            if filename.endswith('.yaml'):
+                import yaml
+                self.data = yaml.safe_load(reader)      # type: Any
+            else:
+                self.data = json.load(reader)           # type: Any
 
         for arch, data in self.data['architectures'].items():
             self.architectures[arch] = Architecture(arch, data)
