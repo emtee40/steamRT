@@ -3,6 +3,7 @@
 # SPDX-License-Identifier: BSD-3-Clause
 # (See debian/copyright)
 
+import logging
 import os
 import shutil
 import subprocess
@@ -19,6 +20,9 @@ except ImportError:
     pass
 
 import steamrt_abi
+
+
+logger = logging.getLogger('generate-expectations')
 
 
 def gensymbols(
@@ -91,7 +95,45 @@ def gensymbols(
 
 
 def main() -> None:
-    abi = steamrt_abi.AbiData()
+    abi = steamrt_abi.AbiData(
+        os.path.join(
+            os.path.dirname(__file__),
+            'steam-runtime-abi.yaml',
+        )
+    )
+    failed = False
+
+    for multiarch_tuple in abi.architectures:
+        for lib in abi.shared_libraries.values():
+            for libdir in (
+                os.path.join('/lib', multiarch_tuple),
+                os.path.join('/usr/lib', multiarch_tuple),
+            ):
+                if os.path.exists(os.path.join(libdir, lib.soname)):
+                    break
+            else:
+                if not lib.from_host_system:
+                    logger.error(
+                        '%s/%s not found', multiarch_tuple, lib.soname,
+                    )
+                    failed = True
+
+            for alias in lib.aliases:
+                for libdir in (
+                    os.path.join('/lib', multiarch_tuple),
+                    os.path.join('/usr/lib', multiarch_tuple),
+                ):
+                    if os.path.exists(os.path.join(libdir, alias)):
+                        break
+                else:
+                    logger.error(
+                        '%s/%s not found (should be symlink to %s)',
+                        multiarch_tuple, alias, lib.soname,
+                    )
+                    failed = True
+
+    if failed:
+        sys.exit(1)
 
     for multiarch_tuple in abi.architectures:
         # { 'zlib1g': set(['libz.so.1']) }
@@ -113,7 +155,7 @@ def main() -> None:
         for lib in abi.shared_libraries.values():
             packages.setdefault(lib.deb, set()).add(lib.soname)
 
-        for package, sonames in packages.items():
+        for package, sonames in sorted(packages.items()):
             for soname in sonames:
                 lib = abi.shared_libraries[soname]
 
@@ -126,6 +168,11 @@ def main() -> None:
                 os.path.join(output_dir, package + '.symbols'),
                 'w'
             ) as writer:
+                logger.info(
+                    'Generating: %s/%s',
+                    multiarch_tuple, package + '.symbols',
+                )
+
                 for soname in sorted(sonames):
                     lib = abi.shared_libraries[soname]
 
@@ -146,4 +193,5 @@ def main() -> None:
 
 
 if __name__ == '__main__':
+    logging.basicConfig(level=logging.INFO)
     main()
