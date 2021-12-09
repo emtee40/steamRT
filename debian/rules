@@ -32,15 +32,19 @@ SUBST += -e '/^\[i386\]/d'
 endif
 
 %:
-	dh $@ 
+	dh $@
 
-override_dh_install:
-	set -e; for p in \
-		steamrt-dev \
-	; do \
-		$(SUBST) < debian/$$p.install.in > debian/$$p.install; \
-	done
-	dh_install
+# debcrossgen in Debian 10 got the i386 Meson architecture wrong
+override_dh_auto_configure:
+	if ! meson obj-$(DEB_HOST_GNU_TYPE) \
+		--sysconfdir=/etc \
+		--prefix=/usr \
+		--libexecdir=libexec \
+		--libdir=lib/$(DEB_HOST_MULTIARCH) \
+	; then \
+		cat obj-$(DEB_HOST_GNU_TYPE)/meson-logs/meson-log.txt; \
+		exit 1; \
+	fi
 
 override_dh_installdirs:
 	set -e; for p in \
@@ -63,8 +67,11 @@ override_dh_auto_test:
 	test "$$(gcc -dumpversion)" = $(gcc_major)
 
 override_dh_gencontrol:
-	python3 abi/generate-dependencies.py
+	python3 abi/generate-dependencies.py obj-$(DEB_HOST_GNU_TYPE)/abi/steam-runtime-abi.json
 	dh_gencontrol \
 		-- \
 		-Vsteamrt:gcc-major=$(gcc_major) \
 		${NULL}
+
+override_dh_missing:
+	dh_missing --fail-missing
