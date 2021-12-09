@@ -1,0 +1,6 @@
+# Existing symlink target               Name of symlink
+# ------------------------------------- -----------------------------------
+
+# Command-line compatibility with cross pkg-config in later versions of Debian
+[amd64] usr/bin/pkg-config              usr/bin/x86_64-linux-gnu-pkg-config
+[i386]  usr/bin/pkg-config              usr/bin/i686-linux-gnu-pkg-config
