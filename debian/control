@@ -3,7 +3,7 @@ Section: devel
 Priority: extra
 Maintainer: Scott Ludwig <scottlu@valvesoftware.com>
 Build-Depends:
- debhelper (>= 8.0.0),
+ debhelper (>= 10),
  python3:native,
  python3-yaml:native,
 Standards-Version: 3.9.2
