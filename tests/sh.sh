@@ -20,7 +20,7 @@ for shell_script in \
         tests/sdk/*.t \
         ; do
     n=$((n + 1))
-    if bash -n "$shell_script"; then
+    if bash -n "$shell_script" >&2; then
         echo "ok $n - $shell_script"
     else
         echo "not ok $n # TODO - $shell_script"
