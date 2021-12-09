@@ -86,7 +86,9 @@ def main() -> None:
     with subprocess.Popen([
         '/sbin/ldconfig', '-X', '-n', '-v',
     ] + libdirs, stdout=subprocess.PIPE, universal_newlines=True) as ldconfig:
-        for line in ldconfig.stdout:
+        stdout = ldconfig.stdout
+        assert stdout is not None
+        for line in stdout:
             line = line.strip()
 
             if ' -> ' in line:

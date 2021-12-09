@@ -130,7 +130,7 @@ class AbiData:
                 import yaml
                 self.data = yaml.safe_load(reader)      # type: Any
             else:
-                self.data = json.load(reader)           # type: Any
+                self.data = json.load(reader)
 
         for arch, data in self.data['architectures'].items():
             self.architectures[arch] = Architecture(arch, data)
