@@ -30,7 +30,7 @@ override_dh_install:
 	install -d -m755 debian/steamrt-container-host-compat/usr/share/libdrm
 	# Tell fontconfig where to look for host's fonts
 	install -m755 -d debian/steamrt-container-host-compat/etc/fonts/conf.avail/
-	install -m755 fonts/fontconfig-flatpak.conf debian/steamrt-container-host-compat/etc/fonts/conf.avail/50-flatpak.conf
+	install -m644 fonts/fontconfig-flatpak.conf debian/steamrt-container-host-compat/etc/fonts/conf.avail/50-flatpak.conf
 	install -m755 -d debian/steamrt-container-host-compat/etc/fonts/conf.d/
 	ln -s ../conf.avail/50-flatpak.conf debian/steamrt-container-host-compat/etc/fonts/conf.d/50-flatpak.conf
 	# Create a steam symlink to the stub executable steam-runtime-steam-remote
@@ -51,11 +51,11 @@ ifeq ($(DEB_HOST_ARCH),i386)
 endif
 ifeq ($(DEB_HOST_ARCH),amd64)
 	install -m755 -d debian/steamrt-dev/usr/share/meson/cross/
-	install -m755 meson/cross/*.txt debian/steamrt-dev/usr/share/meson/cross/
+	install -m644 meson/cross/*.txt debian/steamrt-dev/usr/share/meson/cross/
 endif
 ifeq ($(DEB_HOST_ARCH),i386)
 	install -m755 -d debian/steamrt-dev/usr/share/meson/cross/
-	install -m755 meson/cross/*.txt debian/steamrt-dev/usr/share/meson/cross/
+	install -m644 meson/cross/*.txt debian/steamrt-dev/usr/share/meson/cross/
 endif
 
 override_dh_gencontrol:
