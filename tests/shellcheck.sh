@@ -11,6 +11,13 @@ if ! command -v shellcheck >/dev/null 2>&1; then
     exit 0
 fi
 
+if [ -z "${G_TEST_SRCDIR-}" ]; then
+    me="$(readlink -f "$0")"
+    G_TEST_SRCDIR="${me%/*}"
+fi
+
+cd "$G_TEST_SRCDIR/.."
+
 n=0
 for shell_script in \
         debian/tests/platform \

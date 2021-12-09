@@ -6,6 +6,13 @@
 set -e
 set -u
 
+if [ -z "${G_TEST_SRCDIR-}" ]; then
+    me="$(readlink -f "$0")"
+    G_TEST_SRCDIR="${me%/*}"
+fi
+
+cd "$G_TEST_SRCDIR/.."
+
 export MYPYPATH="${PYTHONPATH:=$(pwd)}"
 
 i=0

@@ -32,7 +32,36 @@ SUBST += -e '/^\[i386\]/d'
 endif
 
 %:
-	dh $@ 
+	dh $@
+
+# We open-code the Meson clean, configure, build, test, install steps
+# because the debhelper in SteamRT 1 'scout' is too old to have built-in
+# knowledge of Meson.
+
+override_dh_auto_clean:
+	rm -fr obj-$(DEB_HOST_GNU_TYPE)
+
+override_dh_auto_configure:
+	if ! meson obj-$(DEB_HOST_GNU_TYPE) \
+		--sysconfdir=/etc \
+		--prefix=/usr \
+		--libexecdir=libexec \
+		--libdir=lib/$(DEB_HOST_MULTIARCH) \
+	; then \
+		cat obj-$(DEB_HOST_GNU_TYPE)/meson-logs/meson-log.txt; \
+		exit 1; \
+	fi
+
+override_dh_auto_build:
+	ninja -v -C obj-$(DEB_HOST_GNU_TYPE)
+
+override_dh_auto_test:
+ifeq ($(filter nocheck,$(DEB_BUILD_OPTIONS)),)
+	meson test -C obj-$(DEB_HOST_GNU_TYPE) --verbose
+endif
+
+override_dh_auto_install:
+	DESTDIR=$(DESTDIR) ninja -C obj-$(DEB_HOST_GNU_TYPE) install
 
 override_dh_install:
 	set -e; for p in \
@@ -64,5 +93,8 @@ override_dh_builddeb:
 	dh_builddeb
 
 override_dh_gencontrol:
-	python3 abi/generate-dependencies.py
+	python3 abi/generate-dependencies.py obj-$(DEB_HOST_GNU_TYPE)/abi/steam-runtime-abi.json
 	dh_gencontrol
+
+override_dh_missing:
+	dh_missing --fail-missing
