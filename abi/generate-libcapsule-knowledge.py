@@ -4,17 +4,15 @@
 # (See debian/copyright)
 
 import os
+import sys
 
 from steamrt_abi import AbiData
 
 
 def main() -> None:
-    abi = AbiData()
+    abi = AbiData(sys.argv[1])
 
-    output_file = os.path.join(
-        os.path.dirname(__file__),
-        'libcapsule-knowledge.keyfile',
-    )
+    output_file = sys.argv[2]
 
     with open(output_file, 'w') as writer:
         for soname in sorted(abi.shared_libraries.keys()):

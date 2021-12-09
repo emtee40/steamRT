@@ -3,6 +3,8 @@
 # SPDX-License-Identifier: BSD-3-Clause
 # (See debian/copyright)
 
+import sys
+
 try:
     from typing import (
         Set,
@@ -16,7 +18,7 @@ from steamrt_abi import AbiData
 
 
 def main() -> None:
-    abi = AbiData()
+    abi = AbiData(sys.argv[1])
 
     debs = set()    # type: Set[str]
 

@@ -11,8 +11,18 @@ def main() -> None:
     sys.path[:0] = [os.path.join(os.path.dirname(__file__), os.pardir, 'abi')]
     from steamrt_abi import AbiData
 
+    if 'G_TEST_BUILDDIR' in os.environ:
+        filename = os.path.join(
+            os.environ['G_TEST_BUILDDIR'],
+            os.pardir,
+            'abi',
+            'steam-runtime-abi.json',
+        )
+    else:
+        filename = ''
+
     # Just check that we can load it
-    AbiData()
+    AbiData(filename)
 
 
 if __name__ == '__main__':

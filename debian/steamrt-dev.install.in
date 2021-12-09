@@ -1,3 +1,0 @@
-meson/native/*.txt usr/share/meson/native
-[amd64] meson/cross/*.txt usr/share/meson/cross
-[i386]  meson/cross/*.txt usr/share/meson/cross
