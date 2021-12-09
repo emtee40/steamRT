@@ -11,13 +11,14 @@ import yaml
 
 
 if __name__ == '__main__':
-    data = yaml.safe_load(sys.stdin)
+    with open(sys.argv[1], 'r') as reader:
+        data = yaml.safe_load(reader)
 
     # Chosen to sort before all the real keys
     data['  GENERATED FILE, DO NOT EDIT'] = True
 
-    with open(sys.argv[1] + '.new', 'w') as writer:
+    with open(sys.argv[2] + '.new', 'w') as writer:
         json.dump(data, writer, indent=1, sort_keys=True)
         writer.write('\n')
 
-    os.rename(sys.argv[1] + '.new', sys.argv[1])
+    os.rename(sys.argv[2] + '.new', sys.argv[2])
