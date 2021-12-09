@@ -1,3 +1,1 @@
-abi/expectations usr/lib/steamrt
-abi/libcapsule-knowledge.keyfile usr/lib/steamrt
-abi/steam-runtime-abi.json usr/lib/steamrt
+usr/lib/steamrt

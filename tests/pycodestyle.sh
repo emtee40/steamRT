@@ -6,6 +6,13 @@
 set -e
 set -u
 
+if [ -z "${G_TEST_SRCDIR-}" ]; then
+    me="$(readlink -f "$0")"
+    G_TEST_SRCDIR="${me%/*}"
+fi
+
+cd "$G_TEST_SRCDIR/.."
+
 if [ "x${PYCODESTYLE:=pycodestyle}" = xfalse ] || \
         [ -z "$(command -v "$PYCODESTYLE")" ]; then
     echo "1..0 # SKIP pycodestyle not found"
