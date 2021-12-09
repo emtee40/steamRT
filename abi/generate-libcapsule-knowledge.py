@@ -3,7 +3,6 @@
 # SPDX-License-Identifier: BSD-3-Clause
 # (See debian/copyright)
 
-import os
 import sys
 
 from steamrt_abi import AbiData
