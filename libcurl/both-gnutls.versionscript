@@ -1,0 +1,11 @@
+/* Copyright © 2021 Collabora Ltd.
+ * SPDX-License-Identifier: BSD-3-Clause
+ * (See debian/copyright) */
+
+CURL_GNUTLS_3 {
+};
+
+CURL_GNUTLS_4 {
+    global:
+        curl_*;
+};

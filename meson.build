@@ -5,6 +5,7 @@
 project(
     'steamrt', 'c',
     default_options: [
+        'b_asneeded=false',
         'c_std=c99',
         'warning_level=3',
     ],
@@ -15,6 +16,7 @@ python = find_program('python3', required : true)
 
 subdir('abi')
 subdir('fonts')
+subdir('libcurl')
 subdir('meson')
 subdir('pkg-config')
 subdir('pulseaudio')
