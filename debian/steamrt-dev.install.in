@@ -1,0 +1,4 @@
+meson/native/*.txt usr/share/meson/native
+[amd64] debian/i686-linux-gnu-pkg-config usr/bin
+[amd64] meson/cross/*.txt usr/share/meson/cross
+[i386]  meson/cross/*.txt usr/share/meson/cross

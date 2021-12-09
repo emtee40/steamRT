@@ -11,47 +11,53 @@
 
 export SOURCE_DATE_EPOCH ?= $(shell dpkg-parsechangelog -SDate | date -f- +%s)
 
+DESTDIR := $(CURDIR)/debian/tmp
+
+# This is a subset of debhelper compat level 13 syntax.
+SUBST := sed \
+	-e 's![$$]{DEB_HOST_ARCH_BITS}!$(DEB_HOST_ARCH_BITS)!' \
+	-e 's![$$]{DEB_HOST_MULTIARCH}!$(DEB_HOST_MULTIARCH)!' \
+	$(NULL)
+
+# This is a subset of dh-exec syntax.
+ifeq ($(DEB_HOST_ARCH),amd64)
+SUBST += -e 's/^\[amd64\] *//'
+else
+SUBST += -e '/^\[amd64\]/d'
+endif
+ifeq ($(DEB_HOST_ARCH),i386)
+SUBST += -e 's/^\[i386\] *//'
+else
+SUBST += -e '/^\[i386\]/d'
+endif
+
 %:
 	dh $@ 
 
 override_dh_install:
+	set -e; for p in \
+		steamrt-dev \
+	; do \
+		$(SUBST) < debian/$$p.install.in > debian/$$p.install; \
+	done
 	dh_install
-	# Arch Linux 32-bit biarch glibc looks for locales in
-	# /usr/lib32/locale. We might need to use the host system glibc when
-	# pressure-vessel brings in the host graphics drivers.
-	install -d -m755 debian/steamrt-container-host-compat/usr/lib$(DEB_HOST_ARCH_BITS)
-	install -d -m755 debian/steamrt-container-host-compat/usr/lib/locale
-	ln -s ../lib/locale debian/steamrt-container-host-compat/usr/lib$(DEB_HOST_ARCH_BITS)/locale
-	# Ensure mount points so we can bring all these in from the host
-	# system too, if necessary.
-	install -d -m755 debian/steamrt-container-host-compat/usr/lib/gconv
-	install -d -m755 debian/steamrt-container-host-compat/usr/lib/$(DEB_HOST_MULTIARCH)/gconv
-	install -d -m755 debian/steamrt-container-host-compat/usr/lib$(DEB_HOST_ARCH_BITS)/gconv
-	install -d -m755 debian/steamrt-container-host-compat/usr/share/i18n
-	install -d -m755 debian/steamrt-container-host-compat/usr/share/libdrm
-	# Create symlinks to support the non-standard Exherbo library paths
-ifeq ($(DEB_HOST_ARCH),amd64)
-	install -d -m755 debian/steamrt-container-host-compat/usr/x86_64-pc-linux-gnu/lib/gconv
-	ln -s /lib64/ld-linux-x86-64.so.2 debian/steamrt-container-host-compat/usr/x86_64-pc-linux-gnu/lib/ld-linux-x86-64.so.2
-	install -m755 -d debian/steamrt-dev/usr/share/meson/cross/
-	install -m755 meson/cross/*.txt debian/steamrt-dev/usr/share/meson/cross/
-endif
-ifeq ($(DEB_HOST_ARCH),i386)
-	install -d -m755 debian/steamrt-container-host-compat/usr/i686-pc-linux-gnu/lib/gconv
-	ln -s /lib/ld-linux.so.2 debian/steamrt-container-host-compat/usr/i686-pc-linux-gnu/lib/ld-linux.so.2
-	install -m755 -d debian/steamrt-dev/usr/share/meson/cross/
-	install -m755 meson/cross/*.txt debian/steamrt-dev/usr/share/meson/cross/
-endif
-ifeq ($(DEB_HOST_ARCH),amd64)
-	# Minimal support for cross-compiling i386 binaries on x86_64
-	install -m755 -d debian/steamrt-dev/usr/bin/
-	install -m755 debian/i686-linux-gnu-pkg-config debian/steamrt-dev/usr/bin/
-endif
-ifeq ($(DEB_HOST_ARCH),i386)
-	# Command-line compatibility with x86_64
-	install -m755 -d debian/steamrt-dev/usr/bin/
-	ln -s pkg-config debian/steamrt-dev/usr/bin/i686-linux-gnu-pkg-config
-endif
+
+override_dh_installdirs:
+	set -e; for p in \
+		steamrt-container-host-compat \
+	; do \
+		$(SUBST) < debian/$$p.dirs.in > debian/$$p.dirs; \
+	done
+	dh_installdirs
+
+override_dh_link:
+	set -e; for p in \
+		steamrt-container-host-compat \
+		steamrt-dev \
+	; do \
+		$(SUBST) < debian/$$p.links.in > debian/$$p.links; \
+	done
+	dh_link
 
 override_dh_builddeb:
 	find debian/steamrt-*/ -newermt @$(SOURCE_DATE_EPOCH) -print0 | xargs -0 touch -h -d @$(SOURCE_DATE_EPOCH)

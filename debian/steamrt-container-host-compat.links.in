@@ -1,0 +1,13 @@
+# Existing symlink target               Name of symlink
+# ------------------------------------- -----------------------------------
+
+# Arch Linux 32-bit biarch glibc looks for locales in
+# /usr/lib32/locale. We might need to use the host system glibc when
+# pressure-vessel brings in the host graphics drivers.
+usr/lib/locale                          usr/lib${DEB_HOST_ARCH_BITS}/locale
+
+# Create symlinks to support the non-standard Exherbo library paths
+[amd64] usr/lib/locale                  usr/x86_64-pc-linux-gnu/lib/locale
+[amd64] lib64/ld-linux-x86-64.so.2      usr/x86_64-pc-linux-gnu/lib/ld-linux-x86-64.so.2
+[i386]  usr/lib/locale                  usr/i686-pc-linux-gnu/lib/locale
+[i386]  lib/ld-linux.so.2               usr/i686-pc-linux-gnu/lib/ld-linux.so.2
