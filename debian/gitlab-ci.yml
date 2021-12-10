@@ -9,7 +9,7 @@ variables:
     BUILD_IMAGE: docker.internal.steamos.cloud/steamrt/sdk:sniper-latest
     STEAM_CI_USE_BINARIES_FROM: autopkgtest
 
-qa:
+lint:
     stage: build
     tags:
         - docker
@@ -21,16 +21,18 @@ qa:
         set -o pipefail
         export DEBIAN_FRONTEND=noninteractive
 
-        apt-get -y install mypy
+        apt-get -y install meson mypy
 
         mkdir -p debian/tmp/artifacts
-        make check 2>&1 | tee debian/tmp/artifacts/qa.log
+        meson obj-lint
+        ninja -C obj-lint
+        meson test -C obj-lint --suite lint -v 2>&1 | tee debian/tmp/artifacts/lint.log
 
-        if grep -B10 '^not ok\b' debian/tmp/artifacts/qa.log; then
+        if grep -B10 '^not ok\b' debian/tmp/artifacts/lint.log; then
             exit 1
         fi
     # Failure is just a warning, as long as the package build succeeds
     allow_failure: true
     artifacts:
         paths:
-            - debian/tmp/artifacts/qa.log
+            - debian/tmp/artifacts/lint.log
