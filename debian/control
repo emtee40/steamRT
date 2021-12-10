@@ -46,6 +46,10 @@ Section: misc
 Pre-Depends:
  dpkg (>= 1.15.4),
  libc6,
+Conflicts:
+ pulseaudio,
+ steam,
+ steam-launcher,
 Depends:
  steam-runtime-tools-bin (>= 0.20210331.0),
 Description: Host system compatibility for Steam Runtime containers
@@ -112,7 +116,7 @@ Depends:
  nano,
  ninja-build,
  perl,
- pkg-config,
+ pkg-config (>= 0.29-1~),
  procps,
  psmisc,
  python,
