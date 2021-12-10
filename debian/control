@@ -41,6 +41,10 @@ Section: misc
 Pre-Depends:
  dpkg (>= 1.15.4),
  libc6,
+Conflicts:
+ pulseaudio,
+ steam,
+ steam-launcher,
 Description: Host system compatibility for Steam Runtime containers
  This package contains symbolic links and mount points to make the
  Steam Runtime more compatible with having parts of the library stack
@@ -102,7 +106,7 @@ Depends:
  ninja-build,
  openjdk-8-jre,
  perl,
- pkg-config (<< 0.29-1),
+ pkg-config (<< 0.29-1~),
  procps,
  psmisc,
  python,
@@ -128,6 +132,8 @@ Depends:
  xvfb,
  ${misc:Depends},
  ${shlibs:Depends},
+Conflicts:
+ pkg-config (>= 0.29-1~),
 Suggests:
  steamrt-libdebug,
  steamrt-libdebug-non-multiarch,
