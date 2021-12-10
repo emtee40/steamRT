@@ -9,6 +9,4 @@ set -x
 
 prove -v tests/sdk/*.t
 prove -v tests/sdk/*.py
-
-make
 python3 ./abi/have-all-libraries.py
