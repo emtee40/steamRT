@@ -48,6 +48,10 @@ Section: misc
 Pre-Depends:
  dpkg (>= 1.15.4),
  libc6,
+Conflicts:
+ pulseaudio,
+ steam,
+ steam-launcher,
 Depends:
  steam-runtime-tools-bin (>= 0.20210331.0),
 Description: Host system compatibility for Steam Runtime containers
@@ -104,7 +108,7 @@ Depends:
  ninja-build,
  perl,
  pipewire,
- pkg-config (<< 0.29-1),
+ pkg-config (<< 0.29-1~),
  pressure-vessel-relocatable,
  python,
  python3,
@@ -127,6 +131,8 @@ Depends:
  xvfb,
  ${misc:Depends},
  ${shlibs:Depends},
+Conflicts:
+ pkg-config (>= 0.29-1~),
 Suggests:
  steamrt-libdebug (= ${binary:Version}),
  steamrt-libdebug-non-multiarch (= ${binary:Version}),
