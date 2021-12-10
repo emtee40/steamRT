@@ -15,7 +15,12 @@ logger = logging.getLogger('have-all-libraries')
 
 
 def main() -> None:
-    abi = AbiData()
+    abi = AbiData(
+        os.path.join(
+            os.path.dirname(__file__),
+            'steam-runtime-abi.yaml',
+        )
+    )
     failed = False
 
     multiarchs = sys.argv[1:] or [subprocess.check_output([
