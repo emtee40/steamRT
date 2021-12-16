@@ -43,8 +43,8 @@ not, you'll have to add it as a dict that contains a `deb:` key, similar
 to `libz.so.1` containing `deb: zlib1g`.
 
 After editing `abi/steam-runtime-abi.yaml`, regenerate
-the `abi/expectations` directory by running `make
-maintainer-update-expectations` in a `heavy` chroot or container.
+the `abi/expectations` directory by running
+`abi/maintainer-generate-expectations.py` in a `heavy` chroot or container.
 
 If you want to be able to compile against this library without downloading
 extra packages, you'll need to provide the library in the SDK (see above).
