@@ -94,6 +94,27 @@ with old versions of the runtime, their names cannot start with either
 `soldier_0.` or `soldier_before_`.  A name starting with `soldier_test`
 or `soldier_platform` is recommended.
 
+There are currently three interesting use-cases for soldier:
+
+* Configure a Windows game to use the `Proton Experimental`
+    compatibility tool, or Proton version 5.13 or newer (or run a
+    Windows-only game that uses one of these Proton versions by default).
+    These Proton versions run in a `soldier` container.
+
+* Configure a native Linux game to use the `Steam Linux Runtime`
+    compatibility tool. This runs `scout` games in a `soldier` container,
+    with a few libraries from `scout` and the rest from `soldier`.
+
+* Run a native Linux game that has done its own unsupported workarounds to
+    find and use a `soldier` runtime. Retroarch is currently the only
+    known example.
+
+In both cases, it can be useful to launch Steam with the environment
+variable `PRESSURE_VESSEL_SHELL=instead`, or set the game's launch options
+to `PRESSURE_VESSEL_SHELL=instead %command%`. This provides an easy way to
+confirm that you are using the runtime you think you are using: its version
+number appears in the shell prompt. Type `"$@"` to run the game.
+
 Testing a new soldier SDK
 -------------------------
 
