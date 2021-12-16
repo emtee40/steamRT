@@ -52,6 +52,8 @@ extra packages, you'll need to provide the library in the SDK (see above).
 Testing a new soldier runtime
 -----------------------------
 
+### Within Steam
+
 Build the runtime using CI or `flatdeb-steam`.
 Various artifacts are produced, but the ones we need here are
 `com.valvesoftware.SteamRuntime.Platform-amd64,i386-soldier-runtime.tar.gz`
@@ -114,6 +116,33 @@ variable `PRESSURE_VESSEL_SHELL=instead`, or set the game's launch options
 to `PRESSURE_VESSEL_SHELL=instead %command%`. This provides an easy way to
 confirm that you are using the runtime you think you are using: its version
 number appears in the shell prompt. Type `"$@"` to run the game.
+
+### Outside Steam
+
+Build the runtime using CI or `flatdeb-steam`, as before.
+Various artifacts are produced, but the only one we need here is
+`com.valvesoftware.SteamRuntime.Platform-amd64,i386-soldier-runtime.tar.gz`.
+
+Unpack it into an empty directory, for example `~/tmp/soldier`, so that
+you have `~/tmp/soldier/metadata` and `~/tmp/soldier/files/bin/env`.
+Create a directory on the same filesystem that can be used for temporary
+copies and logs, for example `~/tmp/pressure-vessel-var`.
+
+Download a pressure-vessel relocatable release from
+<https://repo.steampowered.com/pressure-vessel/snapshots/> and unpack it
+into a directory, or use the one included in `SteamLinuxRuntime_soldier`,
+or build your own.
+
+Then run a command like:
+
+```
+$ .../pressure-vessel/bin/pressure-vessel-wrap \
+    --variable-dir ~/tmp/pressure-vessel-var \
+    --copy-runtime \
+    --runtime ~/tmp/soldier \
+    -- \
+    xterm
+```
 
 Testing a new soldier SDK
 -------------------------
