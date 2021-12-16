@@ -48,3 +48,70 @@ the `abi/expectations` directory by running
 
 If you want to be able to compile against this library without downloading
 extra packages, you'll need to provide the library in the SDK (see above).
+
+Testing a new soldier runtime
+-----------------------------
+
+Build the runtime using CI or `flatdeb-steam`.
+Various artifacts are produced, but the ones we need here are
+`com.valvesoftware.SteamRuntime.Platform-amd64,i386-soldier-runtime.tar.gz`
+and optionally `steam-container-runtime.tar.gz`.
+
+If you have downloaded `steam-container-runtime.tar.gz`, you can replace
+the entire `steamapps/common/SteamLinuxRuntime_soldier` directory:
+
+```
+$ common=/path/to/steamapps/common
+$ rm -fr "$common"/SteamLinuxRuntime_soldier/*
+$ tar --strip-components=2 \
+    -C "$common/SteamLinuxRuntime_soldier" \
+    -xf steam-container-runtime.tar.gz \
+    steam-container-runtime/depot
+$ tar -C "$common"/SteamLinuxRuntime_soldier/soldier_platform_* \
+    -xf com.valvesoftware.SteamRuntime.Platform-amd64,i386-soldier-runtime.tar.gz
+```
+
+This will replace everything in the SLR directory, including pressure-vessel.
+
+Or if you only downloaded
+`com.valvesoftware.SteamRuntime.Platform-amd64,i386-soldier-runtime.tar.gz`,
+you can modify an existing copy of SLR to use it, keeping the existing
+pressure-vessel and helper scripts:
+
+```
+$ common=/path/to/steamapps/common
+$ rm -fr "$common"/SteamLinuxRuntime_soldier/soldier_test
+$ mkdir "$common"/SteamLinuxRuntime_soldier/soldier_test
+$ tar -C "$common"/SteamLinuxRuntime_soldier/soldier_test \
+    -xf com.valvesoftware.SteamRuntime.Platform-amd64,i386-soldier-runtime.tar.gz
+$ sed -i -e 's,^dir=,dir=soldier_test,' "$common"/SteamLinuxRuntime_soldier/run
+$ sed -i -e 's,^dir=,dir=soldier_test,' "$common"/SteamLinuxRuntime_soldier/run-in-soldier
+```
+
+You can use multiple subdirectories of `SteamLinuxRuntime_soldier`
+to keep different runtime versions available, but for compatibility
+with old versions of the runtime, their names cannot start with either
+`soldier_0.` or `soldier_before_`.  A name starting with `soldier_test`
+or `soldier_platform` is recommended.
+
+Testing a new soldier SDK
+-------------------------
+
+Build the runtime using CI or `flatdeb-steam`. Various artifacts are
+produced, but the ones we'll need here are
+`com.valvesoftware.SteamRuntime.Sdk-amd64,i386-soldier-sysroot.tar.gz`
+and `com.valvesoftware.SteamRuntime.Sdk-amd64,i386-soldier-sysroot.Dockerfile`.
+Download them into a new, empty directory and `cd` into that directory.
+
+For Docker users:
+
+    $ sudo docker build -t steamrt_soldier_amd64:latest -f *.Dockerfile .
+
+Then you can use the `steamrt_soldier_amd64` Docker image for builds.
+
+For Podman users: it's the same as Docker, but use `podman build` instead
+of `sudo docker build`.
+
+For `schroot` users:
+
+    $ /path/to/steam-runtime/setup_chroot.sh --suite=soldier --amd64 --tarball *-sysroot.tar.gz
