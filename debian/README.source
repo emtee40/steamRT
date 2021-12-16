@@ -62,3 +62,63 @@ the `abi/expectations` directory by running
 
 If you want to be able to compile against this library without downloading
 extra packages, you'll need to provide the library in the SDK (see above).
+
+Testing a new scout runtime
+---------------------------
+
+Build the runtime using CI or the `build-runtime.py` script.
+Various artifacts are produced, but the one we need here is
+`steam-runtime.tar.xz`.
+
+Unpack that tarball to get a `steam-runtime` directory in a temporary
+location, for example `~/tmp/steam-runtime`, so that you have files
+that include `~/tmp/steam-runtime/run.sh`.
+
+Then run Steam with the `STEAM_RUNTIME` and `STEAM_RUNTIME_SCOUT`
+environment variables set to the absolute path to the scout runtime,
+for example:
+
+    $ export STEAM_RUNTIME="$HOME/tmp/steam-runtime"
+    $ export STEAM_RUNTIME_SCOUT="$STEAM_RUNTIME"
+    $ steam
+
+`STEAM_RUNTIME` is used for Steam itself, for native Linux games
+with no special compatibility tool configured, and for old versions of
+Proton.
+
+`STEAM_RUNTIME_SCOUT` is used for native Linux games that run under the
+`Steam Linux Runtime` compatibility tool.
+
+To test without using Steam, you must run the `setup.sh` script at least
+once, and then wrap programs in the `run.sh` script, for example:
+
+    $ cd .../"Team Fortress 2"
+    $ ~/tmp/steam-runtime/setup.sh
+    $ ~/tmp/steam-runtime/run.sh -- ./hl2.sh
+
+Testing a new scout SDK
+-----------------------
+
+Build the runtime using CI or `flatdeb-steam`. Various artifacts are
+produced, but the ones we'll need here are
+`com.valvesoftware.SteamRuntime.Sdk-amd64,i386-scout-sysroot.tar.gz`
+and `com.valvesoftware.SteamRuntime.Sdk-amd64,i386-scout-sysroot.Dockerfile`.
+Download them into a new, empty directory and `cd` into that directory.
+
+For Docker users:
+
+    $ sudo docker build -t steamrt_scout_amd64:latest -f *.Dockerfile .
+
+Then you can use the `steamrt_scout_amd64` Docker image for builds.
+
+For Podman users: it's the same as Docker, but use `podman build` instead
+of `sudo docker build`.
+
+For `schroot` users:
+
+    $ /path/to/steam-runtime/setup_chroot.sh --amd64 --tarball *-sysroot.tar.gz
+
+The `amd64,i386` image only provides selected packages for 32-bit use.
+If you are building i386 software that requires broader 32-bit support,
+replace `amd64,i386` with `i386`, replace `steamrt_scout_amd64` with
+`steamrt_scout_i386`, and replace `--amd64` with `--i386`.
