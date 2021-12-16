@@ -48,3 +48,79 @@ the `abi/expectations` directory by running
 
 If you want to be able to compile against this library without downloading
 extra packages, you'll need to provide the library in the SDK (see above).
+
+Testing a new heavy runtime
+---------------------------
+
+Build the runtime using CI or the `build-runtime.py` script.
+Various artifacts are produced, but the one we need here is
+`steam-runtime-heavy.tar.xz`.
+
+Unpack that tarball to get a `steam-runtime-heavy` directory in a temporary
+location, for example `~/tmp/steam-runtime-heavy`, so that you have files
+that include `~/tmp/steam-runtime-heavy/run.sh`.
+
+Then run Steam with the `STEAM_RUNTIME_HEAVY`
+environment variable set to the absolute path to the heavy runtime,
+for example:
+
+    $ export STEAM_RUNTIME_HEAVY="$HOME/tmp/steam-runtime-heavy"
+    $ steam
+
+It should log:
+
+    steamwebhelper.sh[12345]: Runtime for steamwebhelper: overridden to /home/me/tmp/steam-runtime-heavy
+
+Alternatively, you can overwrite the following files in
+`~/.steam/root/ubuntu12_64/` with the versions from the new runtime,
+then run Steam with the unsupported parameter that makes it skip the
+file integrity check that would normally re-download them (deliberately
+not documented here):
+
+* `steam-runtime-heavy.sh`
+* `steam-runtime-heavy.tar.xz`
+* `steam-runtime-heavy.tar.xz.checksum`
+* `steam-runtime-heavy.version.txt`
+
+To test without using Steam, you must run the `setup.sh` script at least
+once, and then wrap programs in the `run.sh` script, for example:
+
+    $ ~/tmp/steam-runtime-heavy/setup.sh
+    $ ~/tmp/steam-runtime-heavy/run.sh -- gdb steamwebhelper
+
+Testing a new heavy SDK
+-----------------------
+
+Build the runtime using CI or `flatdeb-steam`. Various artifacts are
+produced, but the ones we'll need here are
+`com.valvesoftware.SteamRuntime.Sdk-amd64,i386-heavy-sysroot.tar.gz`
+and `com.valvesoftware.SteamRuntime.Sdk-amd64,i386-heavy-sysroot.Dockerfile`.
+Download them into a new, empty directory and `cd` into that directory.
+
+For Docker users:
+
+    $ sudo docker build -t steamrt_heavy_amd64:latest -f *.Dockerfile .
+
+Then you can use the `steamrt_heavy_amd64` Docker image for builds.
+
+For Podman users: it's the same as Docker, but use `podman build` instead
+of `sudo docker build`.
+
+For `schroot` users:
+
+    $ /path/to/steam-runtime/setup_chroot.sh --suite=heavy --amd64 --tarball *-sysroot.tar.gz
+
+Committing a new heavy runtime to Steam
+---------------------------------------
+
+The following files in `ubuntu12_64/` need to be overwritten with the
+versions from the new runtime:
+
+* `steam-runtime-heavy.sh`
+* `steam-runtime-heavy.tar.xz`
+* `steam-runtime-heavy.tar.xz.checksum`
+* `steam-runtime-heavy.version.txt`
+
+Please remember to trigger the `heavy/record-steam-main-branch` Jenkins job
+afterwards, setting `CI_SOURCE_VERSION` to the version number of the new
+runtime.
