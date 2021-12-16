@@ -89,6 +89,18 @@ Proton.
 `STEAM_RUNTIME_SCOUT` is used for native Linux games that run under the
 `Steam Linux Runtime` compatibility tool.
 
+Alternatively, you can overwrite the following files in
+`~/.steam/root/ubuntu12_32/` with the versions from the new runtime,
+then run Steam with the unsupported parameter that makes it skip the
+file integrity check that would normally re-download them (deliberately
+not documented here):
+
+* `steam-runtime.checksum` (rename from `steam-runtime.tar.xz.checksum`)
+* `steam-runtime.tar.xz`
+* `steam-runtime.tar.xz.part0` (a copy of `steam-runtime.tar.xz`)
+* `steam-runtime.tar.xz.part1` (truncate to 0 bytes)
+* `steam-runtime.tar.xz.part2` (truncate to 0 bytes)
+
 To test without using Steam, you must run the `setup.sh` script at least
 once, and then wrap programs in the `run.sh` script, for example:
 
@@ -122,3 +134,24 @@ The `amd64,i386` image only provides selected packages for 32-bit use.
 If you are building i386 software that requires broader 32-bit support,
 replace `amd64,i386` with `i386`, replace `steamrt_scout_amd64` with
 `steamrt_scout_i386`, and replace `--amd64` with `--i386`.
+
+Committing a new version to Steam
+---------------------------------
+
+Overwrite the following files in `ubuntu12_32/` with the versions from the
+new runtime:
+
+* `steam-runtime.checksum` (rename from `steam-runtime.tar.xz.checksum`)
+* `steam-runtime.tar.xz.part0` (first part of `steam-runtime.tar.xz`)
+* `steam-runtime.tar.xz.part1` (second part, or truncate to 0 bytes)
+* `steam-runtime.tar.xz.part2` (third part, or truncate to 0 bytes)
+
+The `.partN` files will be concatenated by the client to form the new
+`steam-runtime.tar.xz`.
+
+After committing the new version, remember to trigger the
+`scout/record-steam-main-branch` Jenkins job, setting `CI_SOURCE_VERSION`
+to the new version number.
+
+There is a Valve-internal CI job that can do all this automatically
+when triggered.
