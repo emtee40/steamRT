@@ -1,3 +1,4 @@
+/debhelper-build-stamp
 /*.debhelper.log
 /*.substvars
 /.debhelper/
@@ -15,3 +16,4 @@
 /steamrt-libdevel-non-multiarch/
 /steamrt-libdevel/
 /steamrt-libs/
+/tmp/
