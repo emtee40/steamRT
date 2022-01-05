@@ -1,3 +1,29 @@
+steamrt (4.20220105.0) medic; urgency=medium
+
+  * d/rules: Don't install files executable if they don't need to be
+  * Use debhelper-compat 13
+  * generate-expectations: Make script self-contained.
+    This avoids needing to generate the .json version of the ABI data first,
+    and ensures that all necessary libraries are present without having
+    to run abi/have-all-libraries.py separately.
+  * d/rules: Install more declaratively
+  * Build using Meson.
+    Writing logic in Make can be quite painful, and we have a better build
+    system available to us now.
+  * tests: Output strict TAP
+  * Fix lint warnings
+  * d/control: Add Conflicts on mutually-exclusive packages
+  * CI: Use a newer Docker image to run lint checks
+  * d/README.source: Update documentation for new build system
+  * d/README.source: Write down how to test new versions
+  * README.md: Clarify release status
+    medic is based on an unreleased version of Debian, so it can't possibly
+    be stable until Debian 12 is at least frozen, expected to happen in
+    late 2022 or early 2023.
+  * d/.gitignore: Update
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 05 Jan 2022 13:12:34 +0000
+
 steamrt (4.20211130.0) medic; urgency=medium
 
   * Update CI files for medic
