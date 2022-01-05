@@ -1,3 +1,9 @@
+steamrt (4.20220105.1) medic; urgency=medium
+
+  * ABI: Replace libGLEW.so.2.1 with libGLEW.so.2.2
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 05 Jan 2022 18:50:23 +0000
+
 steamrt (4.20220105.0) medic; urgency=medium
 
   * d/rules: Don't install files executable if they don't need to be
