@@ -1,3 +1,30 @@
+steamrt (2.20220105.0) soldier; urgency=medium
+
+  * d/rules: Don't install files executable if they don't need to be
+  * d/rules: Parameterize gcc major version
+  * d/rules: Assert that the gcc major version is correct at build time
+  * Use debhelper-compat 12
+  * generate-expectations: Make script self-contained.
+    This avoids needing to generate the .json version of the ABI data first,
+    and ensures that all necessary libraries are present without having
+    to run abi/have-all-libraries.py separately.
+  * d/rules: Install more declaratively
+  * Build using Meson.
+    Writing logic in Make can be quite painful, and we have a better build
+    system available to us now.
+  * tests: Output strict TAP
+  * Fix lint warnings
+  * Fix CI for move from Make to Meson
+  * d/control: Add Conflicts on mutually-exclusive packages
+  * CI: Use a newer Docker image to run lint checks
+  * d/README.source: Update documentation for new build system
+  * d/README.source: Write down how to test new versions
+  * d/README.source: Mention the three current use-cases for soldier
+  * d/README.source: Describe how to test soldier outside Steam
+  * d/.gitignore: Update
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 05 Jan 2022 12:16:50 +0000
+
 steamrt (2.20211202.0) soldier; urgency=medium
 
   * Revert "ABI: Add sdl12-compat"
