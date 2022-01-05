@@ -1,3 +1,35 @@
+steamrt (1.h.20220105.0) heavy; urgency=medium
+
+  * README: Add a policy describing what we can and can't backport.
+    Based on the similar text in scout.
+  * d/rules: Clamp mtime of installed files to changelog date.
+    This makes it considerably easier to determine whether refactoring
+    is producing identical results, by removing a major source of variation
+    from the built binaries.
+  * Use debhelper compat level 10
+  * generate-expectations: Make script self-contained.
+    This avoids needing to generate the .json version of the ABI data first,
+    and ensures that all necessary libraries are present without having
+    to run abi/have-all-libraries.py separately.
+  * d/rules: Install more declaratively.
+    This incorporates a couple of changes from scout:
+    - Create usr/share/drirc.d mount point
+    - Create usr/*-pc-linux-gnu/lib/locale symlinks
+    - Create usr/bin/x86_64-linux-gnu-pkg-config symlink
+  * Build using Meson.
+    Writing logic in Make can be quite painful, and we have a better build
+    system available to us now.
+  * tests: Output strict TAP
+  * Fix lint warnings
+  * Fix CI for move from Make to Meson
+  * d/control: Add Conflicts on mutually-exclusive packages
+  * CI: Use a newer Docker image to run lint checks
+  * d/README.source: Update documentation for new build system
+  * d/README.source: Write down how to test new versions
+  * d/.gitignore: Update
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 05 Jan 2022 12:22:43 +0000
+
 steamrt (1.h.20210903.0) heavy; urgency=medium
 
   * ABI: Add libcups.so.2 (T30150, steam-for-linux#8031)
