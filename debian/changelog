@@ -1,3 +1,30 @@
+steamrt (1.20220105.0) scout; urgency=medium
+
+  * d/rules: Clamp mtime of installed files to changelog date.
+    This makes it considerably easier to determine whether refactoring
+    is producing identical results, by removing a major source of variation
+    from the built binaries.
+  * d/rules: Don't install files executable if they don't need to be
+  * Use debhelper compat level 9
+  * generate-expectations: Make script self-contained.
+    This avoids needing to generate the .json version of the ABI data first,
+    and ensures that all necessary libraries are present without having
+    to run abi/have-all-libraries.py separately.
+  * d/rules: Install more declaratively
+  * Build using Meson.
+    Writing logic in Make can be quite painful, and we have a better build
+    system available to us now.
+  * tests: Output strict TAP
+  * Fix lint warnings
+  * d/control: Add Conflicts on mutually-exclusive packages
+  * CI: Use a newer Docker image to run lint checks
+  * d/README.source: Update documentation for new build system
+  * d/README.source: Write down how to test new versions
+  * d/README.source: Add details of how this fits into the Steam client
+  * d/.gitignore: Update
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 05 Jan 2022 12:13:50 +0000
+
 steamrt (1.20211206.0) scout; urgency=medium
 
   * ABI: Add libwebp.so.6
