@@ -1,3 +1,11 @@
+steamrt (3.20220113.0) sniper; urgency=medium
+
+  * SDK: Add afdko (proton/soldier/sdk#4)
+    Proton wants this (specifically the makeotf, tx, sftnedit and otf2otc
+    subcommands) to generate compatibility fonts.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 13 Jan 2022 18:52:23 +0000
+
 steamrt (3.20220105.0) sniper; urgency=medium
 
   * d/rules: Don't install files executable if they don't need to be
