@@ -1,3 +1,11 @@
+steamrt (4.20220113.0) medic; urgency=medium
+
+  * SDK: Add afdko (proton/soldier/sdk#4)
+    Proton wants this (specifically the makeotf, tx, sftnedit and otf2otc
+    subcommands) to generate compatibility fonts.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 13 Jan 2022 18:53:04 +0000
+
 steamrt (4.20220105.1) medic; urgency=medium
 
   * ABI: Replace libGLEW.so.2.1 with libGLEW.so.2.2
