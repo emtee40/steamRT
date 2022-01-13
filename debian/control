@@ -60,6 +60,7 @@ Description: Host system compatibility for Steam Runtime containers
 Package: steamrt-dev
 Architecture: any
 Depends:
+ afdko-steamrt (>= 3.6.0) | afdko (>= 3.6.0),
  apt-utils,
  aptitude,
  autoconf,
