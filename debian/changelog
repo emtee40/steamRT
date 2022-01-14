@@ -1,3 +1,11 @@
+steamrt (2.20220114.0) soldier; urgency=medium
+
+  * SDK: Include a cut-down backport of afdko (Adobe font tools).
+    Proton uses these to generate compatibility fonts, but it doesn't need
+    the full set with non-trivial Python dependencies.
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 14 Jan 2022 17:37:49 +0000
+
 steamrt (2.20220105.0) soldier; urgency=medium
 
   * d/rules: Don't install files executable if they don't need to be
