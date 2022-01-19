@@ -1,3 +1,10 @@
+steamrt (1.20220119.0) scout; urgency=medium
+
+  * SDK: Depend on the packages required by Toolbx (steamrt/tasks#69)
+  * SDK: Ensure /etc/krb5.conf.d exists
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 Jan 2022 14:53:57 +0000
+
 steamrt (1.20220105.0) scout; urgency=medium
 
   * d/rules: Clamp mtime of installed files to changelog date.
