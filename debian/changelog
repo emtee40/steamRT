@@ -1,3 +1,10 @@
+steamrt (2.20220119.0) soldier; urgency=medium
+
+  * SDK: Depend on the packages required by Toolbx (steamrt/tasks#69)
+  * SDK: Ensure /etc/krb5.conf.d exists
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 Jan 2022 14:57:20 +0000
+
 steamrt (2.20220114.0) soldier; urgency=medium
 
   * SDK: Include a cut-down backport of afdko (Adobe font tools).
