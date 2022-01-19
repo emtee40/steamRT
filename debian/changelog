@@ -1,3 +1,10 @@
+steamrt (3.20220119.0) sniper; urgency=medium
+
+  * SDK: Depend on the packages required by Toolbx (steamrt/tasks#69)
+  * SDK: Ensure /etc/krb5.conf.d exists
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 Jan 2022 14:58:47 +0000
+
 steamrt (3.20220113.0) sniper; urgency=medium
 
   * SDK: Add afdko (proton/soldier/sdk#4)
