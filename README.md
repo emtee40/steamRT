@@ -1,29 +1,54 @@
-Steam Runtime 3 'sniper' prototype
-==================================
+Steam Runtime 3 'sniper'
+========================
 
-Steam Runtime 3 'sniper' is a possible future runtime environment for
-Steam. It's essentially the same as Steam Runtime 2 'soldier', but based
-on a newer version of Debian (currently Debian 11 'bullseye').
-
+Steam Runtime 3 'sniper' is a new runtime environment for Steam.
 Instead of forming a `LD_LIBRARY_PATH` that merges the host OS's shared
 libraries with the shared libraries provided by Valve, it uses Linux
 namespace (container) technology to build a more predictable environment.
-Steam Runtime 2 'soldier' works the same way.
 
-At the time of writing, no versions of 'sniper' have been released:
-it's a development codename for a possible future runtime, superseding
-Steam Runtime 2 'soldier'. Depending what happens during development,
-it might be released at some point in the future, or it might be rebased
-on a newer version of Debian, or Steam Runtime 3 might be something
-completely different.
+It is structurally the same as the Steam Runtime 2 'soldier' environment
+used by Proton >= 5.13, but it is based on Debian 11 instead of Debian 10,
+so most of the included libraries are approximately 2 years newer.
 
 See <https://github.com/ValveSoftware/steam-runtime> for more information
 about the Steam Runtime.
 
+How this fits into the overall Steam Runtime project
+----------------------------------------------------
+
+1. Build .deb packages for the content of the Steam Runtime.
+    `steamrt` is one of these packages.
+
+2. Put together the .deb packages into a Flatpak-style container runtime.
+    This step is done by
+    [flatdeb-steam](https://gitlab.steamos.cloud/steamrt/flatdeb-steam),
+    but the choice of the actual packages to include is mostly delegated to
+    `steamrt`.
+
+3. Turn the container runtime into a Steampipe depot.  This is controlled by
+    [steamlinuxruntime](https://gitlab.steamos.cloud/steamrt/steamlinuxruntime).
+
 Where can I get it?
 -------------------
 
-Builds of 'sniper' are not yet available.
+The "Steam Linux Runtime - sniper" compatibility tool (app ID 1628350)
+can be added to your Steam library in the same way as older container
+runtimes. It will install into `steamapps/common/SteamLinuxRuntime_sniper`.
+
+If you need more,
+<https://repo.steampowered.com/steamrt-images-sniper/snapshots/> contains
+several versions of sniper. Each version's subdirectory contains:
+
+* source code in the `sources` subdirectory
+* container images that can run games
+  (`*.Platform-*-runtime.tar.gz`, which can also be converted into Flatpak
+  runtimes)
+* container images that can run games with debugging tools available
+  (`*.Sdk-*-runtime.tar.gz` and `*.Sdk-*-debug.tar.gz`,
+  which can also be converted into Flatpak runtimes)
+* container images for compiling your own software
+  (`*.Sdk-*-sysroot.tar.gz`, and `*.Sdk-*-sysroot.Dockerfile`, which can
+  also be converted into a Docker image)
 
 What's in this repository?
 --------------------------
@@ -39,7 +64,10 @@ Games that require sniper cannot yet be released on Steam. This
 will hopefully become possible in future, when the container runtime
 infrastructure is more robust.
 
-A SDK environment is not yet available to the public.
+A SDK environment is available as an OCI image, suitable for use with
+OCI-compatible container tools such as Docker, Podman and Toolbx.
+Please see <https://gitlab.steamos.cloud/steamrt/sniper/sdk> for
+details.
 
 Backporting policy
 ------------------
@@ -92,7 +120,7 @@ bugfix updates.
 The most likely version to be able to backport is the version from the
 *next* stable release of Debian, for example backporting from Debian 12
 into sniper - this matches official Debian backports. We can use a
-version from buster-backports as-is, if it exists.
+version from bullseye-backports as-is, if it exists.
 
 If we need a version newer than what's in the current Debian stable release,
 we prefer to use the version from Debian testing or unstable, but in this
