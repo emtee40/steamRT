@@ -1,3 +1,13 @@
+steamrt (1.20220202.0) scout; urgency=medium
+
+  * SDK: Stop including pressure-vessel-relocatable.
+    We used to install this as part of the circuitous route that
+    pressure-vessel took to get into SteamLinuxRuntime releases, but now
+    we build standalone pressure-vessel releases from steam-runtime-tools'
+    own CI, so this is no longer necessary.
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 02 Feb 2022 12:25:29 +0000
+
 steamrt (1.20220119.0) scout; urgency=medium
 
   * SDK: Depend on the packages required by Toolbx (steamrt/tasks#69)
