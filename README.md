@@ -44,8 +44,8 @@ Release notes
 -------------
 
 medic includes glibc >= 2.33, so using the SDK image in Docker will
-require Docker 20.10.0 or later (Debian 11 or later, Ubuntu 18.04
-or later).
+require runc 1.0.0-rc93 or later (Debian 11 or later, Ubuntu 18.04 or
+later) or a version of Docker that vendors it (20.10.0 or later).
 
 Backporting policy
 ------------------
