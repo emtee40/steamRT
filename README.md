@@ -40,6 +40,13 @@ Games that require medic cannot yet be released on Steam.
 
 A SDK environment is not yet available to the public.
 
+Release notes
+-------------
+
+medic includes glibc >= 2.33, so using the SDK image in Docker will
+require Docker 20.10.0 or later (Debian 11 or later, Ubuntu 18.04
+or later).
+
 Backporting policy
 ------------------
 
