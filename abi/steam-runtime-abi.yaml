@@ -536,6 +536,16 @@ shared_libraries:
         - symbols
       public_symbols:
         - '*'
+  - libXNVCtrl.so.0:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'XNVCTRL*'
+        - 'XNVCtrl*'
+        - '!pNV_ID'
+        - '!NV_ID'
+        - '!'
+        - '!*'
   - libXcomposite.so.1
   - libXcursor.so.1
   - libXdamage.so.1
