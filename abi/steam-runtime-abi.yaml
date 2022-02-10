@@ -536,6 +536,7 @@ shared_libraries:
         - symbols
       public_symbols:
         - '*'
+  - libXNVCtrl.so.0
   - libXcomposite.so.1
   - libXcursor.so.1
   - libXdamage.so.1
