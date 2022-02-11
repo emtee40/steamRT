@@ -114,6 +114,8 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GameControllerEventState@Base 0
  SDL_GameControllerFromInstanceID@Base 0
  SDL_GameControllerFromPlayerIndex@Base 0
+ SDL_GameControllerGetAppleSFSymbolsNameForAxis@Base 0
+ SDL_GameControllerGetAppleSFSymbolsNameForButton@Base 0
  SDL_GameControllerGetAttached@Base 0
  SDL_GameControllerGetAxis@Base 0
  SDL_GameControllerGetAxisFromString@Base 0
@@ -138,6 +140,8 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GameControllerHasAxis@Base 0
  SDL_GameControllerHasButton@Base 0
  SDL_GameControllerHasLED@Base 0
+ SDL_GameControllerHasRumble@Base 0
+ SDL_GameControllerHasRumbleTriggers@Base 0
  SDL_GameControllerHasSensor@Base 0
  SDL_GameControllerIsSensorEnabled@Base 0
  SDL_GameControllerMapping@Base 0
@@ -241,8 +245,10 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GetTextureBlendMode@Base 0
  SDL_GetTextureColorMod@Base 0
  SDL_GetTextureScaleMode@Base 0
+ SDL_GetTextureUserData@Base 0
  SDL_GetThreadID@Base 0
  SDL_GetThreadName@Base 0
+ SDL_GetTicks64@Base 0
  SDL_GetTicks@Base 0
  SDL_GetTouchDevice@Base 0
  SDL_GetTouchDeviceType@Base 0
@@ -258,11 +264,13 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GetWindowFromID@Base 0
  SDL_GetWindowGammaRamp@Base 0
  SDL_GetWindowGrab@Base 0
+ SDL_GetWindowICCProfile@Base 0
  SDL_GetWindowID@Base 0
  SDL_GetWindowKeyboardGrab@Base 0
  SDL_GetWindowMaximumSize@Base 0
  SDL_GetWindowMinimumSize@Base 0
  SDL_GetWindowMouseGrab@Base 0
+ SDL_GetWindowMouseRect@Base 0
  SDL_GetWindowOpacity@Base 0
  SDL_GetWindowPixelFormat@Base 0
  SDL_GetWindowPosition@Base 0
@@ -361,6 +369,8 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_JoystickGetType@Base 0
  SDL_JoystickGetVendor@Base 0
  SDL_JoystickHasLED@Base 0
+ SDL_JoystickHasRumble@Base 0
+ SDL_JoystickHasRumbleTriggers@Base 0
  SDL_JoystickInstanceID@Base 0
  SDL_JoystickIsHaptic@Base 0
  SDL_JoystickIsVirtual@Base 0
@@ -381,6 +391,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_JoystickSetVirtualHat@Base 0
  SDL_JoystickUpdate@Base 0
  SDL_LinuxSetThreadPriority@Base 0
+ SDL_LinuxSetThreadPriorityAndPolicy@Base 0
  SDL_LoadBMP_RW@Base 0
  SDL_LoadDollarTemplates@Base 0
  SDL_LoadFile@Base 0
@@ -445,6 +456,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_PeepEvents@Base 0
  SDL_PixelFormatEnumToMasks@Base 0
  SDL_PollEvent@Base 0
+ SDL_PremultiplyAlpha@Base 0
  SDL_PumpEvents@Base 0
  SDL_PushEvent@Base 0
  SDL_QueryTexture@Base 0
@@ -494,6 +506,8 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_RenderFillRects@Base 0
  SDL_RenderFillRectsF@Base 0
  SDL_RenderFlush@Base 0
+ SDL_RenderGeometry@Base 0
+ SDL_RenderGeometryRaw@Base 0
  SDL_RenderGetClipRect@Base 0
  SDL_RenderGetIntegerScale@Base 0
  SDL_RenderGetLogicalSize@Base 0
@@ -502,14 +516,17 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_RenderGetScale@Base 0
  SDL_RenderGetViewport@Base 0
  SDL_RenderIsClipEnabled@Base 0
+ SDL_RenderLogicalToWindow@Base 0
  SDL_RenderPresent@Base 0
  SDL_RenderReadPixels@Base 0
  SDL_RenderSetClipRect@Base 0
  SDL_RenderSetIntegerScale@Base 0
  SDL_RenderSetLogicalSize@Base 0
  SDL_RenderSetScale@Base 0
+ SDL_RenderSetVSync@Base 0
  SDL_RenderSetViewport@Base 0
  SDL_RenderTargetSupported@Base 0
+ SDL_RenderWindowToLogical@Base 0
  SDL_ReportAssertion@Base 0
  SDL_ResetAssertionReport@Base 0
  SDL_RestoreWindow@Base 0
@@ -566,6 +583,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_SetTextureBlendMode@Base 0
  SDL_SetTextureColorMod@Base 0
  SDL_SetTextureScaleMode@Base 0
+ SDL_SetTextureUserData@Base 0
  SDL_SetThreadPriority@Base 0
  SDL_SetWindowAlwaysOnTop@Base 0
  SDL_SetWindowBordered@Base 0
@@ -583,6 +601,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_SetWindowMinimumSize@Base 0
  SDL_SetWindowModalFor@Base 0
  SDL_SetWindowMouseGrab@Base 0
+ SDL_SetWindowMouseRect@Base 0
  SDL_SetWindowOpacity@Base 0
  SDL_SetWindowPosition@Base 0
  SDL_SetWindowResizable@Base 0
@@ -646,6 +665,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_acosf@Base 0
  SDL_asin@Base 0
  SDL_asinf@Base 0
+ SDL_asprintf@Base 0
  SDL_atan2@Base 0
  SDL_atan2f@Base 0
  SDL_atan@Base 0
@@ -670,6 +690,25 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_fmodf@Base 0
  SDL_free@Base 0
  SDL_getenv@Base 0
+ SDL_hid_ble_scan@Base 0
+ SDL_hid_close@Base 0
+ SDL_hid_device_change_count@Base 0
+ SDL_hid_enumerate@Base 0
+ SDL_hid_exit@Base 0
+ SDL_hid_free_enumeration@Base 0
+ SDL_hid_get_feature_report@Base 0
+ SDL_hid_get_indexed_string@Base 0
+ SDL_hid_get_manufacturer_string@Base 0
+ SDL_hid_get_product_string@Base 0
+ SDL_hid_get_serial_number_string@Base 0
+ SDL_hid_init@Base 0
+ SDL_hid_open@Base 0
+ SDL_hid_open_path@Base 0
+ SDL_hid_read@Base 0
+ SDL_hid_read_timeout@Base 0
+ SDL_hid_send_feature_report@Base 0
+ SDL_hid_set_nonblocking@Base 0
+ SDL_hid_write@Base 0
  SDL_iconv@Base 0
  SDL_iconv_close@Base 0
  SDL_iconv_open@Base 0
@@ -746,6 +785,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_ultoa@Base 0
  SDL_utf8strlcpy@Base 0
  SDL_utf8strlen@Base 0
+ SDL_vasprintf@Base 0
  SDL_vsnprintf@Base 0
  SDL_vsscanf@Base 0
  SDL_wcscasecmp@Base 0
