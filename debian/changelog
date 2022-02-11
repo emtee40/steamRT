@@ -1,3 +1,13 @@
+steamrt (3.20220211.0) sniper; urgency=medium
+
+  * README.md: Update to reflect public release.
+    sniper build 0.20220119.0 was the first public release.
+  * ABI: Add libXNVCtrl.so.0 (steam-runtime-tools#82)
+    MangoHUD uses this to get performance metrics from older NVIDIA GPUs.
+  * ABI: Update expected symbols to include SDL 2.0.20
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 11 Feb 2022 16:26:19 +0000
+
 steamrt (3.20220119.0) sniper; urgency=medium
 
   * SDK: Depend on the packages required by Toolbx (steamrt/tasks#69)
