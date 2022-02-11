@@ -41,6 +41,7 @@ libc.so.6 libc6 #MINVER#
  GLIBC_2.3.4@GLIBC_2.3.4 0
  GLIBC_2.30@GLIBC_2.30 0
  GLIBC_2.32@GLIBC_2.32 0
+ GLIBC_2.33@GLIBC_2.33 0
  GLIBC_2.3@GLIBC_2.3 0
  GLIBC_2.4@GLIBC_2.4 0
  GLIBC_2.5@GLIBC_2.5 0
@@ -656,6 +657,7 @@ libc.so.6 libc6 #MINVER#
  __write@GLIBC_2.0 0
  __wuflow@GLIBC_2.2 0
  __wunderflow@GLIBC_2.2 0
+ __x86_get_cpuid_feature_leaf@GLIBC_2.33 0
  __xmknod@GLIBC_2.0 0
  __xmknodat@GLIBC_2.4 0
  __xpg_basename@GLIBC_2.0 0
@@ -1032,6 +1034,10 @@ libc.so.6 libc6 #MINVER#
  fsetpos@GLIBC_2.0 0
  fsetpos@GLIBC_2.2 0
  fsetxattr@GLIBC_2.3 0
+ fstat64@GLIBC_2.33 0
+ fstat@GLIBC_2.33 0
+ fstatat64@GLIBC_2.33 0
+ fstatat@GLIBC_2.33 0
  fstatfs64@GLIBC_2.1 0
  fstatfs@GLIBC_2.0 0
  fstatvfs64@GLIBC_2.1 0
@@ -1460,9 +1466,12 @@ libc.so.6 libc6 #MINVER#
  lseek64@GLIBC_2.1 0
  lseek@GLIBC_2.0 0
  lsetxattr@GLIBC_2.3 0
+ lstat64@GLIBC_2.33 0
+ lstat@GLIBC_2.33 0
  lutimes@GLIBC_2.3 0
  madvise@GLIBC_2.0 0
  makecontext@GLIBC_2.1 0
+ mallinfo2@GLIBC_2.33 0
  mallinfo@GLIBC_2.0 0
  malloc@GLIBC_2.0 0
  malloc_info@GLIBC_2.10 0
@@ -1503,6 +1512,8 @@ libc.so.6 libc6 #MINVER#
  mkdtemp@GLIBC_2.2 0
  mkfifo@GLIBC_2.0 0
  mkfifoat@GLIBC_2.4 0
+ mknod@GLIBC_2.33 0
+ mknodat@GLIBC_2.33 0
  mkostemp64@GLIBC_2.7 0
  mkostemp@GLIBC_2.7 0
  mkostemps64@GLIBC_2.11 0
@@ -1983,6 +1994,8 @@ libc.so.6 libc6 #MINVER#
  sscanf@GLIBC_2.0 0
  ssignal@GLIBC_2.0 0
  sstk@GLIBC_2.0 0
+ stat64@GLIBC_2.33 0
+ stat@GLIBC_2.33 0
  statfs64@GLIBC_2.1 0
  statfs@GLIBC_2.0 0
  statvfs64@GLIBC_2.1 0
