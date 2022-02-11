@@ -55,8 +55,10 @@ libwayland-client.so.0 libwayland-client0 #MINVER#
  wl_proxy_marshal_array@Base 0
  wl_proxy_marshal_array_constructor@Base 0
  wl_proxy_marshal_array_constructor_versioned@Base 0
+ wl_proxy_marshal_array_flags@Base 0
  wl_proxy_marshal_constructor@Base 0
  wl_proxy_marshal_constructor_versioned@Base 0
+ wl_proxy_marshal_flags@Base 0
  wl_proxy_set_queue@Base 0
  wl_proxy_set_tag@Base 0
  wl_proxy_set_user_data@Base 0
