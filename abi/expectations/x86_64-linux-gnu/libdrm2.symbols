@@ -59,6 +59,7 @@ libdrm.so.2 libdrm2 #MINVER#
  drmGetContextTag@Base 0
  drmGetDevice2@Base 0
  drmGetDevice@Base 0
+ drmGetDeviceFromDevId@Base 0
  drmGetDeviceNameFromFd2@Base 0
  drmGetDeviceNameFromFd@Base 0
  drmGetDevices2@Base 0
