@@ -1,3 +1,14 @@
+steamrt (4.20220211.0) medic; urgency=medium
+
+  * README: Document dependency on updated runc.
+    A Debian 10 Docker host is no longer sufficient for this branch.
+  * ABI: Add libXNVCtrl.so.0 (steam-runtime-tools#82)
+    MangoHUD uses this to get performance metrics from older NVIDIA GPUs.
+  * ABI: Update expected symbols to include SDL 2.0.20
+  * ABI: Update expected symbols for glibc, libcurl, libdrm, libwayland
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 11 Feb 2022 16:27:17 +0000
+
 steamrt (4.20220119.0) medic; urgency=medium
 
   * SDK: Depend on the packages required by Toolbx (steamrt/tasks#69)
