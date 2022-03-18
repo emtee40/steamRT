@@ -557,7 +557,6 @@ extra_debs:
     - libnss-myhostname
     - libsteam-runtime-tools-0-helpers
     - pipewire
-    - waffle-utils-multiarch
 
 private_libraries:
   - libinproctrace.so:
