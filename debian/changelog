@@ -1,3 +1,16 @@
+steamrt (3.20220318.0) sniper; urgency=medium
+
+  * steamrt-container: Add libnotify-bin.
+    This will let things like the Source engine's libtier0.so use it as a
+    client for desktop notifications. (steamrt/tasks#98, Dota-2#2031)
+  * ABI: Don't include multiarch-tuple-prefixed diagnostic tools.
+    libsteam-runtime-tools no longer needs these: it ships its own diagnostic
+    tool helpers with machine-readable output. The legacy-free sniper
+    container is not really intended for legacy i386 binaries, and dropping
+    this will mean three fewer things we have to patch.
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 18 Mar 2022 13:58:31 +0000
+
 steamrt (3.20220211.0) sniper; urgency=medium
 
   * README.md: Update to reflect public release.
