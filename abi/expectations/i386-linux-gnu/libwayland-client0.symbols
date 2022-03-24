@@ -48,6 +48,7 @@ libwayland-client.so.0 libwayland-client0 #MINVER#
  wl_proxy_get_class@Base 0
  wl_proxy_get_id@Base 0
  wl_proxy_get_listener@Base 0
+ wl_proxy_get_tag@Base 0
  wl_proxy_get_user_data@Base 0
  wl_proxy_get_version@Base 0
  wl_proxy_marshal@Base 0
@@ -57,6 +58,7 @@ libwayland-client.so.0 libwayland-client0 #MINVER#
  wl_proxy_marshal_constructor@Base 0
  wl_proxy_marshal_constructor_versioned@Base 0
  wl_proxy_set_queue@Base 0
+ wl_proxy_set_tag@Base 0
  wl_proxy_set_user_data@Base 0
  wl_proxy_wrapper_destroy@Base 0
  wl_region_interface@Base 0
