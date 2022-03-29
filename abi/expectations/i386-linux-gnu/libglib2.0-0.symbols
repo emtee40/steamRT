@@ -2,6 +2,9 @@ libgio-2.0.so.0 libglib2.0-0 #MINVER#
 # No symbols listed here yet
 libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_access@Base 0
+ g_aligned_alloc0@Base 0
+ g_aligned_alloc@Base 0
+ g_aligned_free@Base 0
  g_allocator_free@Base 0
  g_allocator_new@Base 0
  g_array_append_vals@Base 0
@@ -448,6 +451,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_get_user_name@Base 0
  g_get_user_runtime_dir@Base 0
  g_get_user_special_dir@Base 0
+ g_get_user_state_dir@Base 0
  g_getenv@Base 0
  g_hash_table_add@Base 0
  g_hash_table_contains@Base 0
@@ -470,6 +474,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_hash_table_lookup_extended@Base 0
  g_hash_table_new@Base 0
  g_hash_table_new_full@Base 0
+ g_hash_table_new_similar@Base 0
  g_hash_table_ref@Base 0
  g_hash_table_remove@Base 0
  g_hash_table_remove_all@Base 0
@@ -656,8 +661,10 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_locale_to_utf8@Base 0
  g_log@Base 0
  g_log_default_handler@Base 0
+ g_log_get_debug_enabled@Base 0
  g_log_remove_handler@Base 0
  g_log_set_always_fatal@Base 0
+ g_log_set_debug_enabled@Base 0
  g_log_set_default_handler@Base 0
  g_log_set_fatal_mask@Base 0
  g_log_set_handler@Base 0
@@ -692,6 +699,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_main_context_is_owner@Base 0
  g_main_context_iteration@Base 0
  g_main_context_new@Base 0
+ g_main_context_new_with_flags@Base 0
  g_main_context_pending@Base 0
  g_main_context_pop_thread_default@Base 0
  g_main_context_prepare@Base 0
@@ -1823,6 +1831,13 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_binding_get_target@Base 0
  g_binding_get_target_property@Base 0
  g_binding_get_type@Base 0
+ g_binding_group_bind@Base 0
+ g_binding_group_bind_full@Base 0
+ g_binding_group_bind_with_closures@Base 0
+ g_binding_group_dup_source@Base 0
+ g_binding_group_get_type@Base 0
+ g_binding_group_new@Base 0
+ g_binding_group_set_source@Base 0
  g_binding_unbind@Base 0
  g_boxed_copy@Base 0
  g_boxed_free@Base 0
@@ -2054,6 +2069,17 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_signal_emit_valist@Base 0
  g_signal_emitv@Base 0
  g_signal_get_invocation_hint@Base 0
+ g_signal_group_block@Base 0
+ g_signal_group_connect@Base 0
+ g_signal_group_connect_after@Base 0
+ g_signal_group_connect_data@Base 0
+ g_signal_group_connect_object@Base 0
+ g_signal_group_connect_swapped@Base 0
+ g_signal_group_dup_target@Base 0
+ g_signal_group_get_type@Base 0
+ g_signal_group_new@Base 0
+ g_signal_group_set_target@Base 0
+ g_signal_group_unblock@Base 0
  g_signal_handler_block@Base 0
  g_signal_handler_disconnect@Base 0
  g_signal_handler_find@Base 0
