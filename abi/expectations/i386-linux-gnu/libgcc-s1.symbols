@@ -1,4 +1,5 @@
 libgcc_s.so.1 libgcc-s1 #MINVER#
+ GCC_12.0.0@GCC_12.0.0 0
  GCC_3.0@GCC_3.0 0
  GCC_3.3.1@GCC_3.3.1 0
  GCC_3.3@GCC_3.3 0
@@ -56,6 +57,7 @@ libgcc_s.so.1 libgcc-s1 #MINVER#
  __deregister_frame_info_bases@GCC_3.0 0
  __divdc3@GCC_4.0.0 0
  __divdi3@GLIBC_2.0 0
+ __divhc3@GCC_12.0.0 0
  __divmoddi4@GCC_7.0.0 0
  __divsc3@GCC_4.0.0 0
  __divtc3@GCC_4.4.0 0
@@ -64,8 +66,14 @@ libgcc_s.so.1 libgcc-s1 #MINVER#
  __emutls_get_address@GCC_4.3.0 0
  __emutls_register_common@GCC_4.3.0 0
  __enable_execute_stack@GCC_3.4.2 0
+ __eqhf2@GCC_12.0.0 0
  __eqtf2@GCC_4.4.0 0
  __extenddftf2@GCC_4.4.0 0
+ __extendhfdf2@GCC_12.0.0 0
+ __extendhfsf2@GCC_12.0.0 0
+ __extendhftf2@GCC_12.0.0 0
+ __extendhfxf2@GCC_12.0.0 0
+ __extendsfdf2@GCC_3.0 0
  __extendsftf2@GCC_4.4.0 0
  __extendxftf2@GCC_4.5.0 0
  __fabstf2@GCC_4.4.0 0
@@ -104,6 +112,7 @@ libgcc_s.so.1 libgcc-s1 #MINVER#
  __moddi3@GLIBC_2.0 0
  __muldc3@GCC_4.0.0 0
  __muldi3@GCC_3.0 0
+ __mulhc3@GCC_12.0.0 0
  __mulsc3@GCC_4.0.0 0
  __multc3@GCC_4.4.0 0
  __multf3@GCC_4.4.0 0
@@ -114,6 +123,7 @@ libgcc_s.so.1 libgcc-s1 #MINVER#
  __negtf2@GCC_4.4.0 0
  __negvdi2@GCC_3.0 0
  __negvsi2@GCC_3.0 0
+ __nehf2@GCC_12.0.0 0
  __netf2@GCC_4.4.0 0
  __paritydi2@GCC_3.4 0
  __paritysi2@GCC_3.4 0
@@ -132,9 +142,14 @@ libgcc_s.so.1 libgcc-s1 #MINVER#
  __subtf3@GCC_4.4.0 0
  __subvdi3@GCC_3.0 0
  __subvsi3@GCC_3.0 0
+ __truncdfhf2@GCC_12.0.0 0
+ __truncdfsf2@GCC_3.0 0
+ __truncsfhf2@GCC_12.0.0 0
  __trunctfdf2@GCC_4.4.0 0
+ __trunctfhf2@GCC_12.0.0 0
  __trunctfsf2@GCC_4.4.0 0
  __trunctfxf2@GCC_4.4.0 0
+ __truncxfhf2@GCC_12.0.0 0
  __ucmpdi2@GCC_3.0 0
  __udivdi3@GLIBC_2.0 0
  __udivmoddi4@GCC_3.0 0
