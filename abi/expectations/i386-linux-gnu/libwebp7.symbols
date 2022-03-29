@@ -1,4 +1,4 @@
-libwebp.so.6 libwebp6 #MINVER#
+libwebp.so.7 libwebp7 #MINVER#
  VP8CheckSignature@Base 0
  VP8GetCPUInfo@Base 0
  VP8GetInfo@Base 0
@@ -53,6 +53,7 @@ libwebp.so.6 libwebp6 #MINVER#
  WebPIUpdate@Base 0
  WebPInitDecBufferInternal@Base 0
  WebPInitDecoderConfigInternal@Base 0
+ WebPMalloc@Base 0
  WebPMemoryWrite@Base 0
  WebPMemoryWriterClear@Base 0
  WebPMemoryWriterInit@Base 0
