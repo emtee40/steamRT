@@ -26,6 +26,7 @@ libdrm_amdgpu.so.1 libdrm-amdgpu1 #MINVER#
  amdgpu_cs_ctx_create@Base 0
  amdgpu_cs_ctx_free@Base 0
  amdgpu_cs_ctx_override_priority@Base 0
+ amdgpu_cs_ctx_stable_pstate@Base 0
  amdgpu_cs_destroy_semaphore@Base 0
  amdgpu_cs_destroy_syncobj@Base 0
  amdgpu_cs_export_syncobj@Base 0
