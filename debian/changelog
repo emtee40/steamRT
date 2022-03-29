@@ -1,3 +1,13 @@
+steamrt (4.20220329.0) medic; urgency=medium
+
+  * ABI: Bump SONAME of libwebp
+  * ABI: Update expected symbols for libdbus 1.14.x
+  * abi: Update expected symbols for libdrm
+  * ABI: Update expected symbols for gcc 12 runtime
+  * ABI: Update expected symbols for GLib 2.72.x
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 29 Mar 2022 13:30:02 +0100
+
 steamrt (4.20220318.0) medic; urgency=medium
 
   * steamrt-container: Add libnotify-bin.
