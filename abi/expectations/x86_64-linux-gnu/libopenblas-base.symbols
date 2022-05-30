@@ -1,0 +1,6 @@
+libblas.so.3 libopenblas-base #MINVER#
+# No symbols listed here yet
+liblapack.so.3 libopenblas-base #MINVER#
+# No symbols listed here yet
+libopenblas.so.0 libopenblas-base #MINVER#
+# No symbols listed here yet

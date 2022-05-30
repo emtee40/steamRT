@@ -18,6 +18,8 @@ shared_libraries:
       deb: libatk1.0-0
   - libatomic.so.1
   - libattr.so.1
+  - libblas.so.3:
+      deb: libopenblas-base
   - libbz2.so.1.0:
       deb: libbz2-1.0
       aliases:
@@ -319,6 +321,8 @@ shared_libraries:
   - libjpeg.so.62:
       deb: libjpeg62-turbo
   - libjson-glib-1.0.so.0
+  - liblapack.so.3:
+      deb: libopenblas-base
   - liblcms2.so.2
   - libmpg123.so.0
   - libncurses.so.5
@@ -346,6 +350,8 @@ shared_libraries:
       deb: libosmesa6
   - libogg.so.0
   - libopenal.so.1
+  - libopenblas.so.0:
+      deb: libopenblas-base
   - libopus.so.0
   - libopusfile.so.0
   - libopusurl.so.0:

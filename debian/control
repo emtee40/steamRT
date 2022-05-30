@@ -266,6 +266,7 @@ Depends:
  libnotify-dev,
  libogg-dev,
  libopenal-dev,
+ libopenblas-dev,
  libopus-dev,
  libopusfile-dev,
  libosmesa6-dev,
