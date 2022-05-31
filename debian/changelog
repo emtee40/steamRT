@@ -1,9 +1,10 @@
-steamrt (4.20220531.0) UNRELEASED; urgency=medium
+steamrt (4.20220531.0) medic; urgency=medium
 
   * abi/expectations: Update SDL to 2.0.22
   * abi/expectations: Update libcurl
+  * Add OpenBLAS (steamrt/tasks#120)
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 31 May 2022 16:01:59 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 31 May 2022 19:39:48 +0100
 
 steamrt (4.20220420.0) medic; urgency=medium
 
