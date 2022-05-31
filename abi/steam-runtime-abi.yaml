@@ -399,6 +399,8 @@ shared_libraries:
   - libsmime3.so:
       deb: libnss3
   - libsndfile.so.1
+  - libsoup-2.4.so.1:
+      deb: libsoup2.4-1
   - libspeex.so.1
   - libspeexdsp.so.1
   - libsqlite3.so.0
