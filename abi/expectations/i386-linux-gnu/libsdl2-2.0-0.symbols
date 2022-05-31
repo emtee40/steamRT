@@ -25,6 +25,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_BuildAudioCVT@Base 0
  SDL_CalculateGammaRamp@Base 0
  SDL_CaptureMouse@Base 0
+ SDL_ClearComposition@Base 0
  SDL_ClearError@Base 0
  SDL_ClearHints@Base 0
  SDL_ClearQueuedAudio@Base 0
@@ -74,6 +75,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_DisableScreenSaver@Base 0
  SDL_DuplicateSurface@Base 0
  SDL_EnableScreenSaver@Base 0
+ SDL_EncloseFPoints@Base 0
  SDL_EnclosePoints@Base 0
  SDL_Error@Base 0
  SDL_EventState@Base 0
@@ -253,6 +255,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GetTouchDevice@Base 0
  SDL_GetTouchDeviceType@Base 0
  SDL_GetTouchFinger@Base 0
+ SDL_GetTouchName@Base 0
  SDL_GetVersion@Base 0
  SDL_GetVideoDriver@Base 0
  SDL_GetWindowBordersSize@Base 0
@@ -318,6 +321,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_HasEvent@Base 0
  SDL_HasEvents@Base 0
  SDL_HasIntersection@Base 0
+ SDL_HasIntersectionF@Base 0
  SDL_HasMMX@Base 0
  SDL_HasNEON@Base 0
  SDL_HasRDTSC@Base 0
@@ -331,6 +335,8 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_HideWindow@Base 0
  SDL_Init@Base 0
  SDL_InitSubSystem@Base 0
+ SDL_IntersectFRect@Base 0
+ SDL_IntersectFRectAndLine@Base 0
  SDL_IntersectRect@Base 0
  SDL_IntersectRectAndLine@Base 0
  SDL_IsGameController@Base 0
@@ -339,6 +345,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_IsShapedWindow@Base 0
  SDL_IsTablet@Base 0
  SDL_IsTextInputActive@Base 0
+ SDL_IsTextInputShown@Base 0
  SDL_JoystickAttachVirtual@Base 0
  SDL_JoystickClose@Base 0
  SDL_JoystickCurrentPowerLevel@Base 0
@@ -515,6 +522,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_RenderGetMetalLayer@Base 0
  SDL_RenderGetScale@Base 0
  SDL_RenderGetViewport@Base 0
+ SDL_RenderGetWindow@Base 0
  SDL_RenderIsClipEnabled@Base 0
  SDL_RenderLogicalToWindow@Base 0
  SDL_RenderPresent@Base 0
@@ -623,6 +631,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_TLSSet@Base 0
  SDL_ThreadID@Base 0
  SDL_TryLockMutex@Base 0
+ SDL_UnionFRect@Base 0
  SDL_UnionRect@Base 0
  SDL_UnloadObject@Base 0
  SDL_UnlockAudio@Base 0
