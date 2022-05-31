@@ -1,3 +1,10 @@
+steamrt (2.20220531.1) UNRELEASED; urgency=medium
+
+  * ABI: Add libsoup (steamrt/tasks#122)
+    This is needed for ValveSoftware/wine#142.
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 31 May 2022 19:54:38 +0100
+
 steamrt (2.20220531.0) soldier; urgency=medium
 
   * abi/expectations: Update for SDL 2.0.22
