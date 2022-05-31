@@ -1,3 +1,10 @@
+steamrt (4.20220531.0) UNRELEASED; urgency=medium
+
+  * abi/expectations: Update SDL to 2.0.22
+  * abi/expectations: Update libcurl
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 31 May 2022 16:01:59 +0100
+
 steamrt (4.20220420.0) medic; urgency=medium
 
   * ABI: Add libdecor plugin for Cairo window decorations.
