@@ -1,9 +1,8 @@
-steamrt (3.20220531.1) UNRELEASED; urgency=medium
+steamrt (3.20220601.0) sniper; urgency=medium
 
-  * ABI: Add libsoup (steamrt/tasks#122)
-    This is needed for ValveSoftware/wine#142.
+  * ABI: Add libsoup (steamrt/tasks#122), for ValveSoftware/wine#142
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 31 May 2022 19:54:53 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 01 Jun 2022 12:02:57 +0100
 
 steamrt (3.20220531.0) sniper; urgency=medium
 
