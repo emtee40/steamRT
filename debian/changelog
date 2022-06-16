@@ -1,3 +1,9 @@
+steamrt (4.20220616.0) medic; urgency=medium
+
+  * ABI: Replace obsolete libssl1.1 with libssl3
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 16 Jun 2022 11:03:15 +0100
+
 steamrt (4.20220601.0) medic; urgency=medium
 
   * ABI: Add libsoup (steamrt/tasks#122), for ValveSoftware/wine#142
