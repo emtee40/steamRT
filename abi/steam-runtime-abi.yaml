@@ -391,7 +391,7 @@ shared_libraries:
         - versions
   - libsteam-runtime-tools-0.so.0
   - libtasn1.so.6
-  - libtbb.so.2
+  - libtbb.so.12
   - libtbbmalloc.so.2
   - libtbbmalloc_proxy.so.2:
       deb: libtbbmalloc2
