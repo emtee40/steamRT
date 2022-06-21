@@ -392,10 +392,9 @@ shared_libraries:
   - libsteam-runtime-tools-0.so.0
   - libtasn1.so.6
   - libtbb.so.2
-  - libtbbmalloc.so.2:
-      deb: libtbb2
+  - libtbbmalloc.so.2
   - libtbbmalloc_proxy.so.2:
-      deb: libtbb2
+      deb: libtbbmalloc2
   - libtheora.so.0
   - libtheoradec.so.1:
       deb: libtheora0
