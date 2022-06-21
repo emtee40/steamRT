@@ -1,3 +1,10 @@
+steamrt (4.20220621.0) medic; urgency=medium
+
+  * ABI: libtbbmalloc.so.2 is now in its own package
+  * ABI: Replace obsolete libtbb.so.2 with libtbb.so.12
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 21 Jun 2022 13:42:09 +0100
+
 steamrt (4.20220616.0) medic; urgency=medium
 
   * ABI: Replace obsolete libssl1.1 with libssl3
