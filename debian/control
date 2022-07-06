@@ -24,6 +24,7 @@ Depends:
  libnotify-bin,
  libx11-data,
  locales,
+ netbase,
  pciutils,
  python-is-python3,
  python3,
