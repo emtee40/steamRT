@@ -1,3 +1,12 @@
+steamrt (2.20220711.0) soldier; urgency=medium
+
+  [ Ludovico de Nittis ]
+  * steamrt-container: Add netbase (steamrt/tasks#139).
+    This adds `/etc/services` to the runtime, required by Borderlands 2
+    (steam-runtime#515) and might help other games too.
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 11 Jul 2022 13:41:39 +0100
+
 steamrt (2.20220601.0) soldier; urgency=medium
 
   * ABI: Add libsoup (steamrt/tasks#122), for ValveSoftware/wine#142
