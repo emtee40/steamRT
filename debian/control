@@ -32,6 +32,7 @@ Depends:
  steamrt-container-host-compat,
  steamrt-customizations (>= ${source:Version}),
  steamrt-libs (= ${binary:Version}),
+ usr-is-merged,
  vainfo,
  vulkan-tools,
  waffle-utils,
