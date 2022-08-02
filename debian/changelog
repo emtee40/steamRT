@@ -1,3 +1,11 @@
+steamrt (4.20220802.0) medic; urgency=medium
+
+  * container: Mark all containers as already being merged-/usr.
+    This ensures we won't accidentally pull in the usrmerge package, which
+    has extra dependencies, when it becomes transitively Essential.
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 02 Aug 2022 16:46:07 +0100
+
 steamrt (4.20220711.0) medic; urgency=medium
 
   [ Ludovico de Nittis ]
