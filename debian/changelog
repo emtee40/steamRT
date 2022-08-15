@@ -1,8 +1,13 @@
-steamrt (4.20220815.0) UNRELEASED; urgency=medium
+steamrt (4.20220815.0) medic; urgency=medium
 
   * Bump dependencies for gcc 12 as default
+  * d/control: Temporarily remove gcc-i686-linux-gnu, g++-i686-linux-gnu.
+    These are no longer co-installable with x86_64 development files due to
+    the glibc 2.34 transition in Debian. They can be reinstated when
+    release-critical bugs in cross-toolchain-base are fixed.
+  * abi/expectations: Update expected ABIs
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 15 Aug 2022 15:30:04 +0100
+ -- Simon McVittie <smcv@collabora.com>  Mon, 15 Aug 2022 19:31:38 +0100
 
 steamrt (4.20220802.0) medic; urgency=medium
 
