@@ -9,7 +9,8 @@
 # Uncomment this to turn on verbose mode.
 #export DH_VERBOSE=1
 
-gcc_major = 11
+gcc_major = 12
+gcc_major_plus_one = $(shell expr $(gcc_major) + 1)
 
 DESTDIR := $(CURDIR)/debian/tmp
 
@@ -54,4 +55,5 @@ override_dh_gencontrol:
 	dh_gencontrol \
 		-- \
 		-Vsteamrt:gcc-major=$(gcc_major) \
+		-Vsteamrt:gcc-major-plus-one=$(gcc_major_plus_one) \
 		${NULL}

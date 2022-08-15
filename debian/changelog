@@ -1,3 +1,9 @@
+steamrt (4.20220815.0) UNRELEASED; urgency=medium
+
+  * Bump dependencies for gcc 12 as default
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 15 Aug 2022 15:30:04 +0100
+
 steamrt (4.20220802.0) medic; urgency=medium
 
   * container: Mark all containers as already being merged-/usr.
