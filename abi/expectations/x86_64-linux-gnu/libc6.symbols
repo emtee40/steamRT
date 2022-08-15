@@ -3,10 +3,7 @@ libBrokenLocale.so.1 libc6 #MINVER#
  __ctype_get_mb_cur_max@GLIBC_2.2.5 0
 libanl.so.1 libc6 #MINVER#
  GLIBC_2.2.5@GLIBC_2.2.5 0
- gai_cancel@GLIBC_2.2.5 0
- gai_error@GLIBC_2.2.5 0
- gai_suspend@GLIBC_2.2.5 0
- getaddrinfo_a@GLIBC_2.2.5 0
+ __libanl_version_placeholder@GLIBC_2.2.5 0
 libc.so.6 libc6 #MINVER#
  GLIBC_2.10@GLIBC_2.10 0
  GLIBC_2.11@GLIBC_2.11 0
@@ -31,8 +28,10 @@ libc.so.6 libc6 #MINVER#
  GLIBC_2.3.3@GLIBC_2.3.3 0
  GLIBC_2.3.4@GLIBC_2.3.4 0
  GLIBC_2.30@GLIBC_2.30 0
+ GLIBC_2.31@GLIBC_2.31 0
  GLIBC_2.32@GLIBC_2.32 0
  GLIBC_2.33@GLIBC_2.33 0
+ GLIBC_2.34@GLIBC_2.34 0
  GLIBC_2.3@GLIBC_2.3 0
  GLIBC_2.4@GLIBC_2.4 0
  GLIBC_2.5@GLIBC_2.5 0
@@ -41,6 +40,7 @@ libc.so.6 libc6 #MINVER#
  GLIBC_2.8@GLIBC_2.8 0
  GLIBC_2.9@GLIBC_2.9 0
  _Exit@GLIBC_2.2.5 0
+ _Fork@GLIBC_2.34 0
  _IO_2_1_stderr_@GLIBC_2.2.5 0
  _IO_2_1_stdin_@GLIBC_2.2.5 0
  _IO_2_1_stdout_@GLIBC_2.2.5 0
@@ -215,6 +215,9 @@ libc.so.6 libc6 #MINVER#
  __dcgettext@GLIBC_2.2.5 0
  __default_morecore@GLIBC_2.2.5 0
  __dgettext@GLIBC_2.2.5 0
+ __dn_comp@GLIBC_2.2.5 0
+ __dn_expand@GLIBC_2.2.5 0
+ __dn_skipname@GLIBC_2.2.5 0
  __dprintf_chk@GLIBC_2.8 0
  __dup2@GLIBC_2.2.5 0
  __duplocale@GLIBC_2.2.5 0
@@ -284,6 +287,8 @@ libc.so.6 libc6 #MINVER#
  __isinfl@GLIBC_2.2.5 0
  __islower_l@GLIBC_2.2.5 0
  __isnan@GLIBC_2.2.5 0
+ __isnanf128@GLIBC_2.26 0
+ __isnanf128@GLIBC_2.34 0
  __isnanf@GLIBC_2.2.5 0
  __isnanl@GLIBC_2.2.5 0
  __isoc99_fscanf@GLIBC_2.7 0
@@ -337,6 +342,7 @@ libc.so.6 libc6 #MINVER#
  __libc_sa_len@GLIBC_2.2.5 0
  __libc_single_threaded@GLIBC_2.32 0
  __libc_start_main@GLIBC_2.2.5 0
+ __libc_start_main@GLIBC_2.34 0
  __libc_valloc@GLIBC_2.2.5 0
  __longjmp_chk@GLIBC_2.11 0
  __lseek@GLIBC_2.2.5 0
@@ -358,6 +364,8 @@ libc.so.6 libc6 #MINVER#
  __memset_chk@GLIBC_2.3.4 0
  __monstartup@GLIBC_2.2.5 0
  __morecore@GLIBC_2.2.5 0
+ __mq_open_2@GLIBC_2.34 0
+ __mq_open_2@GLIBC_2.7 0
  __nanosleep@GLIBC_2.2.6 0
  __newlocale@GLIBC_2.2.5 0
  __nl_langinfo_l@GLIBC_2.2.5 0
@@ -390,6 +398,38 @@ libc.so.6 libc6 #MINVER#
  __profile_frequency@GLIBC_2.2.5 0
  __progname@GLIBC_2.2.5 0
  __progname_full@GLIBC_2.2.5 0
+ __pthread_cleanup_routine@GLIBC_2.3.3 0
+ __pthread_cleanup_routine@GLIBC_2.34 0
+ __pthread_getspecific@GLIBC_2.2.5 0
+ __pthread_key_create@GLIBC_2.2.5 0
+ __pthread_key_create@GLIBC_2.34 0
+ __pthread_mutex_destroy@GLIBC_2.2.5 0
+ __pthread_mutex_init@GLIBC_2.2.5 0
+ __pthread_mutex_lock@GLIBC_2.2.5 0
+ __pthread_mutex_trylock@GLIBC_2.2.5 0
+ __pthread_mutex_unlock@GLIBC_2.2.5 0
+ __pthread_mutexattr_destroy@GLIBC_2.2.5 0
+ __pthread_mutexattr_init@GLIBC_2.2.5 0
+ __pthread_mutexattr_settype@GLIBC_2.2.5 0
+ __pthread_once@GLIBC_2.2.5 0
+ __pthread_register_cancel@GLIBC_2.3.3 0
+ __pthread_register_cancel@GLIBC_2.34 0
+ __pthread_register_cancel_defer@GLIBC_2.3.3 0
+ __pthread_register_cancel_defer@GLIBC_2.34 0
+ __pthread_rwlock_destroy@GLIBC_2.2.5 0
+ __pthread_rwlock_init@GLIBC_2.2.5 0
+ __pthread_rwlock_rdlock@GLIBC_2.2.5 0
+ __pthread_rwlock_tryrdlock@GLIBC_2.2.5 0
+ __pthread_rwlock_trywrlock@GLIBC_2.2.5 0
+ __pthread_rwlock_unlock@GLIBC_2.2.5 0
+ __pthread_rwlock_wrlock@GLIBC_2.2.5 0
+ __pthread_setspecific@GLIBC_2.2.5 0
+ __pthread_unregister_cancel@GLIBC_2.3.3 0
+ __pthread_unregister_cancel@GLIBC_2.34 0
+ __pthread_unregister_cancel_restore@GLIBC_2.3.3 0
+ __pthread_unregister_cancel_restore@GLIBC_2.34 0
+ __pthread_unwind_next@GLIBC_2.3.3 0
+ __pthread_unwind_next@GLIBC_2.34 0
  __ptsname_r_chk@GLIBC_2.4 0
  __pwrite64@GLIBC_2.2.5 0
  __rawmemchr@GLIBC_2.2.5 0
@@ -403,10 +443,24 @@ libc.so.6 libc6 #MINVER#
  __recv_chk@GLIBC_2.4 0
  __recvfrom_chk@GLIBC_2.4 0
  __register_atfork@GLIBC_2.3.2 0
+ __res_dnok@GLIBC_2.2.5 0
+ __res_hnok@GLIBC_2.2.5 0
  __res_init@GLIBC_2.2.5 0
+ __res_mailok@GLIBC_2.2.5 0
+ __res_mkquery@GLIBC_2.2.5 0
  __res_nclose@GLIBC_2.2.5 0
  __res_ninit@GLIBC_2.2.5 0
+ __res_nmkquery@GLIBC_2.2.5 0
+ __res_nquery@GLIBC_2.2.5 0
+ __res_nquerydomain@GLIBC_2.2.5 0
+ __res_nsearch@GLIBC_2.2.5 0
+ __res_nsend@GLIBC_2.2.5 0
+ __res_ownok@GLIBC_2.2.5 0
+ __res_query@GLIBC_2.2.5 0
+ __res_querydomain@GLIBC_2.2.5 0
  __res_randomid@GLIBC_2.2.5 0
+ __res_search@GLIBC_2.2.5 0
+ __res_send@GLIBC_2.2.5 0
  __res_state@GLIBC_2.2.5 0
  __rpc_thread_createerr@GLIBC_2.2.5 0
  __rpc_thread_svc_fdset@GLIBC_2.2.5 0
@@ -597,6 +651,12 @@ libc.so.6 libc6 #MINVER#
  _obstack_free@GLIBC_2.2.5 0
  _obstack_memory_used@GLIBC_2.2.5 0
  _obstack_newchunk@GLIBC_2.2.5 0
+ _pthread_cleanup_pop@GLIBC_2.2.5 0
+ _pthread_cleanup_pop@GLIBC_2.34 0
+ _pthread_cleanup_pop_restore@GLIBC_2.2.5 0
+ _pthread_cleanup_push@GLIBC_2.2.5 0
+ _pthread_cleanup_push@GLIBC_2.34 0
+ _pthread_cleanup_push_defer@GLIBC_2.2.5 0
  _res@GLIBC_2.2.5 0
  _res_hconf@GLIBC_2.2.5 0
  _rpc_dtablesize@GLIBC_2.2.5 0
@@ -626,6 +686,36 @@ libc.so.6 libc6 #MINVER#
  adjtime@GLIBC_2.2.5 0
  adjtimex@GLIBC_2.2.5 0
  advance@GLIBC_2.2.5 0
+ aio_cancel64@GLIBC_2.2.5 0
+ aio_cancel64@GLIBC_2.34 0
+ aio_cancel@GLIBC_2.2.5 0
+ aio_cancel@GLIBC_2.34 0
+ aio_error64@GLIBC_2.2.5 0
+ aio_error64@GLIBC_2.34 0
+ aio_error@GLIBC_2.2.5 0
+ aio_error@GLIBC_2.34 0
+ aio_fsync64@GLIBC_2.2.5 0
+ aio_fsync64@GLIBC_2.34 0
+ aio_fsync@GLIBC_2.2.5 0
+ aio_fsync@GLIBC_2.34 0
+ aio_init@GLIBC_2.2.5 0
+ aio_init@GLIBC_2.34 0
+ aio_read64@GLIBC_2.2.5 0
+ aio_read64@GLIBC_2.34 0
+ aio_read@GLIBC_2.2.5 0
+ aio_read@GLIBC_2.34 0
+ aio_return64@GLIBC_2.2.5 0
+ aio_return64@GLIBC_2.34 0
+ aio_return@GLIBC_2.2.5 0
+ aio_return@GLIBC_2.34 0
+ aio_suspend64@GLIBC_2.2.5 0
+ aio_suspend64@GLIBC_2.34 0
+ aio_suspend@GLIBC_2.2.5 0
+ aio_suspend@GLIBC_2.34 0
+ aio_write64@GLIBC_2.2.5 0
+ aio_write64@GLIBC_2.34 0
+ aio_write@GLIBC_2.2.5 0
+ aio_write@GLIBC_2.34 0
  alarm@GLIBC_2.2.5 0
  aligned_alloc@GLIBC_2.16 0
  alphasort64@GLIBC_2.2.5 0
@@ -684,6 +774,8 @@ libc.so.6 libc6 #MINVER#
  bzero@GLIBC_2.2.5 0
  c16rtomb@GLIBC_2.16 0
  c32rtomb@GLIBC_2.16 0
+ call_once@GLIBC_2.28 0
+ call_once@GLIBC_2.34 0
  calloc@GLIBC_2.2.5 0
  callrpc@GLIBC_2.2.5 0
  canonicalize_file_name@GLIBC_2.2.5 0
@@ -735,8 +827,22 @@ libc.so.6 libc6 #MINVER#
  clock_settime@GLIBC_2.2.5 0
  clone@GLIBC_2.2.5 0
  close@GLIBC_2.2.5 0
+ close_range@GLIBC_2.34 0
  closedir@GLIBC_2.2.5 0
+ closefrom@GLIBC_2.34 0
  closelog@GLIBC_2.2.5 0
+ cnd_broadcast@GLIBC_2.28 0
+ cnd_broadcast@GLIBC_2.34 0
+ cnd_destroy@GLIBC_2.28 0
+ cnd_destroy@GLIBC_2.34 0
+ cnd_init@GLIBC_2.28 0
+ cnd_init@GLIBC_2.34 0
+ cnd_signal@GLIBC_2.28 0
+ cnd_signal@GLIBC_2.34 0
+ cnd_timedwait@GLIBC_2.28 0
+ cnd_timedwait@GLIBC_2.34 0
+ cnd_wait@GLIBC_2.28 0
+ cnd_wait@GLIBC_2.34 0
  confstr@GLIBC_2.2.5 0
  connect@GLIBC_2.2.5 0
  copy_file_range@GLIBC_2.27 0
@@ -762,6 +868,27 @@ libc.so.6 libc6 #MINVER#
  dirname@GLIBC_2.2.5 0
  div@GLIBC_2.2.5 0
  dl_iterate_phdr@GLIBC_2.2.5 0
+ dladdr1@GLIBC_2.3.3 0
+ dladdr1@GLIBC_2.34 0
+ dladdr@GLIBC_2.2.5 0
+ dladdr@GLIBC_2.34 0
+ dlclose@GLIBC_2.2.5 0
+ dlclose@GLIBC_2.34 0
+ dlerror@GLIBC_2.2.5 0
+ dlerror@GLIBC_2.34 0
+ dlinfo@GLIBC_2.3.3 0
+ dlinfo@GLIBC_2.34 0
+ dlmopen@GLIBC_2.3.4 0
+ dlmopen@GLIBC_2.34 0
+ dlopen@GLIBC_2.2.5 0
+ dlopen@GLIBC_2.34 0
+ dlsym@GLIBC_2.2.5 0
+ dlsym@GLIBC_2.34 0
+ dlvsym@GLIBC_2.2.5 0
+ dlvsym@GLIBC_2.34 0
+ dn_comp@GLIBC_2.34 0
+ dn_expand@GLIBC_2.34 0
+ dn_skipname@GLIBC_2.34 0
  dngettext@GLIBC_2.2.5 0
  dprintf@GLIBC_2.2.5 0
  drand48@GLIBC_2.2.5 0
@@ -829,6 +956,7 @@ libc.so.6 libc6 #MINVER#
  execlp@GLIBC_2.2.5 0
  execv@GLIBC_2.2.5 0
  execve@GLIBC_2.2.5 0
+ execveat@GLIBC_2.34 0
  execvp@GLIBC_2.2.5 0
  execvpe@GLIBC_2.11 0
  exit@GLIBC_2.2.5 0
@@ -900,6 +1028,8 @@ libc.so.6 libc6 #MINVER#
  fopen@GLIBC_2.2.5 0
  fopencookie@GLIBC_2.2.5 0
  fork@GLIBC_2.2.5 0
+ forkpty@GLIBC_2.2.5 0
+ forkpty@GLIBC_2.34 0
  fpathconf@GLIBC_2.2.5 0
  fprintf@GLIBC_2.2.5 0
  fputc@GLIBC_2.2.5 0
@@ -967,7 +1097,13 @@ libc.so.6 libc6 #MINVER#
  fwrite@GLIBC_2.2.5 0
  fwrite_unlocked@GLIBC_2.2.5 0
  fwscanf@GLIBC_2.2.5 0
+ gai_cancel@GLIBC_2.2.5 0
+ gai_cancel@GLIBC_2.34 0
+ gai_error@GLIBC_2.2.5 0
+ gai_error@GLIBC_2.34 0
  gai_strerror@GLIBC_2.2.5 0
+ gai_suspend@GLIBC_2.2.5 0
+ gai_suspend@GLIBC_2.34 0
  gcvt@GLIBC_2.2.5 0
  get_avphys_pages@GLIBC_2.2.5 0
  get_current_dir_name@GLIBC_2.2.5 0
@@ -977,6 +1113,8 @@ libc.so.6 libc6 #MINVER#
  get_nprocs_conf@GLIBC_2.2.5 0
  get_phys_pages@GLIBC_2.2.5 0
  getaddrinfo@GLIBC_2.2.5 0
+ getaddrinfo_a@GLIBC_2.2.5 0
+ getaddrinfo_a@GLIBC_2.34 0
  getaliasbyname@GLIBC_2.2.5 0
  getaliasbyname_r@GLIBC_2.2.5 0
  getaliasent@GLIBC_2.2.5 0
@@ -1309,6 +1447,12 @@ libc.so.6 libc6 #MINVER#
  lgetxattr@GLIBC_2.3 0
  link@GLIBC_2.2.5 0
  linkat@GLIBC_2.4 0
+ lio_listio64@GLIBC_2.2.5 0
+ lio_listio64@GLIBC_2.34 0
+ lio_listio64@GLIBC_2.4 0
+ lio_listio@GLIBC_2.2.5 0
+ lio_listio@GLIBC_2.34 0
+ lio_listio@GLIBC_2.4 0
  listen@GLIBC_2.2.5 0
  listxattr@GLIBC_2.3 0
  llabs@GLIBC_2.2.5 0
@@ -1323,6 +1467,14 @@ libc.so.6 libc6 #MINVER#
  lockf64@GLIBC_2.2.5 0
  lockf@GLIBC_2.2.5 0
  locs@GLIBC_2.2.5 0
+ login@GLIBC_2.2.5 0
+ login@GLIBC_2.34 0
+ login_tty@GLIBC_2.2.5 0
+ login_tty@GLIBC_2.34 0
+ logout@GLIBC_2.2.5 0
+ logout@GLIBC_2.34 0
+ logwtmp@GLIBC_2.2.5 0
+ logwtmp@GLIBC_2.34 0
  longjmp@GLIBC_2.2.5 0
  lrand48@GLIBC_2.2.5 0
  lrand48_r@GLIBC_2.2.5 0
@@ -1404,6 +1556,26 @@ libc.so.6 libc6 #MINVER#
  mount@GLIBC_2.2.5 0
  mprobe@GLIBC_2.2.5 0
  mprotect@GLIBC_2.2.5 0
+ mq_close@GLIBC_2.3.4 0
+ mq_close@GLIBC_2.34 0
+ mq_getattr@GLIBC_2.3.4 0
+ mq_getattr@GLIBC_2.34 0
+ mq_notify@GLIBC_2.3.4 0
+ mq_notify@GLIBC_2.34 0
+ mq_open@GLIBC_2.3.4 0
+ mq_open@GLIBC_2.34 0
+ mq_receive@GLIBC_2.3.4 0
+ mq_receive@GLIBC_2.34 0
+ mq_send@GLIBC_2.3.4 0
+ mq_send@GLIBC_2.34 0
+ mq_setattr@GLIBC_2.3.4 0
+ mq_setattr@GLIBC_2.34 0
+ mq_timedreceive@GLIBC_2.3.4 0
+ mq_timedreceive@GLIBC_2.34 0
+ mq_timedsend@GLIBC_2.3.4 0
+ mq_timedsend@GLIBC_2.34 0
+ mq_unlink@GLIBC_2.3.4 0
+ mq_unlink@GLIBC_2.34 0
  mrand48@GLIBC_2.2.5 0
  mrand48_r@GLIBC_2.2.5 0
  mremap@GLIBC_2.2.5 0
@@ -1413,6 +1585,18 @@ libc.so.6 libc6 #MINVER#
  msgsnd@GLIBC_2.2.5 0
  msync@GLIBC_2.2.5 0
  mtrace@GLIBC_2.2.5 0
+ mtx_destroy@GLIBC_2.28 0
+ mtx_destroy@GLIBC_2.34 0
+ mtx_init@GLIBC_2.28 0
+ mtx_init@GLIBC_2.34 0
+ mtx_lock@GLIBC_2.28 0
+ mtx_lock@GLIBC_2.34 0
+ mtx_timedlock@GLIBC_2.28 0
+ mtx_timedlock@GLIBC_2.34 0
+ mtx_trylock@GLIBC_2.28 0
+ mtx_trylock@GLIBC_2.34 0
+ mtx_unlock@GLIBC_2.28 0
+ mtx_unlock@GLIBC_2.34 0
  munlock@GLIBC_2.2.5 0
  munlockall@GLIBC_2.2.5 0
  munmap@GLIBC_2.2.5 0
@@ -1433,6 +1617,20 @@ libc.so.6 libc6 #MINVER#
  nl_langinfo_l@GLIBC_2.3 0
  nrand48@GLIBC_2.2.5 0
  nrand48_r@GLIBC_2.2.5 0
+ ns_name_compress@GLIBC_2.34 0
+ ns_name_compress@GLIBC_2.9 0
+ ns_name_ntop@GLIBC_2.34 0
+ ns_name_ntop@GLIBC_2.9 0
+ ns_name_pack@GLIBC_2.34 0
+ ns_name_pack@GLIBC_2.9 0
+ ns_name_pton@GLIBC_2.34 0
+ ns_name_pton@GLIBC_2.9 0
+ ns_name_skip@GLIBC_2.34 0
+ ns_name_skip@GLIBC_2.9 0
+ ns_name_uncompress@GLIBC_2.34 0
+ ns_name_uncompress@GLIBC_2.9 0
+ ns_name_unpack@GLIBC_2.34 0
+ ns_name_unpack@GLIBC_2.9 0
  ntohl@GLIBC_2.2.5 0
  ntohs@GLIBC_2.2.5 0
  ntp_adjtime@GLIBC_2.2.5 0
@@ -1453,6 +1651,8 @@ libc.so.6 libc6 #MINVER#
  openat@GLIBC_2.4 0
  opendir@GLIBC_2.2.5 0
  openlog@GLIBC_2.2.5 0
+ openpty@GLIBC_2.2.5 0
+ openpty@GLIBC_2.34 0
  optarg@GLIBC_2.2.5 0
  opterr@GLIBC_2.2.5 0
  optind@GLIBC_2.2.5 0
@@ -1490,6 +1690,7 @@ libc.so.6 libc6 #MINVER#
  posix_spawn@GLIBC_2.2.5 0
  posix_spawn_file_actions_addchdir_np@GLIBC_2.29 0
  posix_spawn_file_actions_addclose@GLIBC_2.2.5 0
+ posix_spawn_file_actions_addclosefrom_np@GLIBC_2.34 0
  posix_spawn_file_actions_adddup2@GLIBC_2.2.5 0
  posix_spawn_file_actions_addfchdir_np@GLIBC_2.29 0
  posix_spawn_file_actions_addopen@GLIBC_2.2.5 0
@@ -1532,25 +1733,65 @@ libc.so.6 libc6 #MINVER#
  pselect@GLIBC_2.2.5 0
  psiginfo@GLIBC_2.10 0
  psignal@GLIBC_2.2.5 0
+ pthread_atfork@GLIBC_2.2.5 0
  pthread_attr_destroy@GLIBC_2.2.5 0
+ pthread_attr_getaffinity_np@GLIBC_2.3.3 0
+ pthread_attr_getaffinity_np@GLIBC_2.3.4 0
+ pthread_attr_getaffinity_np@GLIBC_2.34 0
  pthread_attr_getdetachstate@GLIBC_2.2.5 0
+ pthread_attr_getguardsize@GLIBC_2.2.5 0
+ pthread_attr_getguardsize@GLIBC_2.34 0
  pthread_attr_getinheritsched@GLIBC_2.2.5 0
  pthread_attr_getschedparam@GLIBC_2.2.5 0
  pthread_attr_getschedpolicy@GLIBC_2.2.5 0
  pthread_attr_getscope@GLIBC_2.2.5 0
  pthread_attr_getsigmask_np@GLIBC_2.32 0
+ pthread_attr_getstack@GLIBC_2.2.5 0
+ pthread_attr_getstack@GLIBC_2.34 0
+ pthread_attr_getstackaddr@GLIBC_2.2.5 0
+ pthread_attr_getstackaddr@GLIBC_2.34 0
+ pthread_attr_getstacksize@GLIBC_2.2.5 0
+ pthread_attr_getstacksize@GLIBC_2.34 0
  pthread_attr_init@GLIBC_2.2.5 0
  pthread_attr_setaffinity_np@GLIBC_2.3.3 0
  pthread_attr_setaffinity_np@GLIBC_2.3.4 0
  pthread_attr_setaffinity_np@GLIBC_2.32 0
  pthread_attr_setdetachstate@GLIBC_2.2.5 0
+ pthread_attr_setguardsize@GLIBC_2.2.5 0
+ pthread_attr_setguardsize@GLIBC_2.34 0
  pthread_attr_setinheritsched@GLIBC_2.2.5 0
  pthread_attr_setschedparam@GLIBC_2.2.5 0
  pthread_attr_setschedpolicy@GLIBC_2.2.5 0
  pthread_attr_setscope@GLIBC_2.2.5 0
  pthread_attr_setsigmask_np@GLIBC_2.32 0
+ pthread_attr_setstack@GLIBC_2.2.5 0
+ pthread_attr_setstack@GLIBC_2.34 0
+ pthread_attr_setstackaddr@GLIBC_2.2.5 0
+ pthread_attr_setstackaddr@GLIBC_2.34 0
+ pthread_attr_setstacksize@GLIBC_2.2.5 0
+ pthread_attr_setstacksize@GLIBC_2.34 0
+ pthread_barrier_destroy@GLIBC_2.2.5 0
+ pthread_barrier_destroy@GLIBC_2.34 0
+ pthread_barrier_init@GLIBC_2.2.5 0
+ pthread_barrier_init@GLIBC_2.34 0
+ pthread_barrier_wait@GLIBC_2.2.5 0
+ pthread_barrier_wait@GLIBC_2.34 0
+ pthread_barrierattr_destroy@GLIBC_2.2.5 0
+ pthread_barrierattr_destroy@GLIBC_2.34 0
+ pthread_barrierattr_getpshared@GLIBC_2.3.3 0
+ pthread_barrierattr_getpshared@GLIBC_2.34 0
+ pthread_barrierattr_init@GLIBC_2.2.5 0
+ pthread_barrierattr_init@GLIBC_2.34 0
+ pthread_barrierattr_setpshared@GLIBC_2.2.5 0
+ pthread_barrierattr_setpshared@GLIBC_2.34 0
+ pthread_cancel@GLIBC_2.2.5 0
+ pthread_cancel@GLIBC_2.34 0
+ pthread_clockjoin_np@GLIBC_2.31 0
+ pthread_clockjoin_np@GLIBC_2.34 0
  pthread_cond_broadcast@GLIBC_2.2.5 0
  pthread_cond_broadcast@GLIBC_2.3.2 0
+ pthread_cond_clockwait@GLIBC_2.30 0
+ pthread_cond_clockwait@GLIBC_2.34 0
  pthread_cond_destroy@GLIBC_2.2.5 0
  pthread_cond_destroy@GLIBC_2.3.2 0
  pthread_cond_init@GLIBC_2.2.5 0
@@ -1562,25 +1803,165 @@ libc.so.6 libc6 #MINVER#
  pthread_cond_wait@GLIBC_2.2.5 0
  pthread_cond_wait@GLIBC_2.3.2 0
  pthread_condattr_destroy@GLIBC_2.2.5 0
+ pthread_condattr_getclock@GLIBC_2.3.3 0
+ pthread_condattr_getclock@GLIBC_2.34 0
+ pthread_condattr_getpshared@GLIBC_2.2.5 0
+ pthread_condattr_getpshared@GLIBC_2.34 0
  pthread_condattr_init@GLIBC_2.2.5 0
+ pthread_condattr_setclock@GLIBC_2.3.3 0
+ pthread_condattr_setclock@GLIBC_2.34 0
+ pthread_condattr_setpshared@GLIBC_2.2.5 0
+ pthread_condattr_setpshared@GLIBC_2.34 0
+ pthread_create@GLIBC_2.2.5 0
+ pthread_create@GLIBC_2.34 0
+ pthread_detach@GLIBC_2.2.5 0
+ pthread_detach@GLIBC_2.34 0
  pthread_equal@GLIBC_2.2.5 0
  pthread_exit@GLIBC_2.2.5 0
  pthread_getaffinity_np@GLIBC_2.3.3 0
  pthread_getaffinity_np@GLIBC_2.3.4 0
  pthread_getaffinity_np@GLIBC_2.32 0
+ pthread_getattr_default_np@GLIBC_2.18 0
+ pthread_getattr_default_np@GLIBC_2.34 0
  pthread_getattr_np@GLIBC_2.2.5 0
  pthread_getattr_np@GLIBC_2.32 0
+ pthread_getconcurrency@GLIBC_2.2.5 0
+ pthread_getconcurrency@GLIBC_2.34 0
+ pthread_getcpuclockid@GLIBC_2.2.5 0
+ pthread_getcpuclockid@GLIBC_2.34 0
+ pthread_getname_np@GLIBC_2.12 0
+ pthread_getname_np@GLIBC_2.34 0
  pthread_getschedparam@GLIBC_2.2.5 0
+ pthread_getspecific@GLIBC_2.2.5 0
+ pthread_getspecific@GLIBC_2.34 0
+ pthread_join@GLIBC_2.2.5 0
+ pthread_join@GLIBC_2.34 0
+ pthread_key_create@GLIBC_2.2.5 0
+ pthread_key_create@GLIBC_2.34 0
+ pthread_key_delete@GLIBC_2.2.5 0
+ pthread_key_delete@GLIBC_2.34 0
+ pthread_kill@GLIBC_2.2.5 0
+ pthread_kill@GLIBC_2.34 0
+ pthread_kill_other_threads_np@GLIBC_2.2.5 0
+ pthread_mutex_clocklock@GLIBC_2.30 0
+ pthread_mutex_clocklock@GLIBC_2.34 0
+ pthread_mutex_consistent@GLIBC_2.12 0
+ pthread_mutex_consistent@GLIBC_2.34 0
+ pthread_mutex_consistent_np@GLIBC_2.4 0
  pthread_mutex_destroy@GLIBC_2.2.5 0
+ pthread_mutex_getprioceiling@GLIBC_2.34 0
+ pthread_mutex_getprioceiling@GLIBC_2.4 0
  pthread_mutex_init@GLIBC_2.2.5 0
  pthread_mutex_lock@GLIBC_2.2.5 0
+ pthread_mutex_setprioceiling@GLIBC_2.34 0
+ pthread_mutex_setprioceiling@GLIBC_2.4 0
+ pthread_mutex_timedlock@GLIBC_2.2.5 0
+ pthread_mutex_timedlock@GLIBC_2.34 0
+ pthread_mutex_trylock@GLIBC_2.2.5 0
+ pthread_mutex_trylock@GLIBC_2.34 0
  pthread_mutex_unlock@GLIBC_2.2.5 0
+ pthread_mutexattr_destroy@GLIBC_2.2.5 0
+ pthread_mutexattr_destroy@GLIBC_2.34 0
+ pthread_mutexattr_getkind_np@GLIBC_2.2.5 0
+ pthread_mutexattr_getprioceiling@GLIBC_2.34 0
+ pthread_mutexattr_getprioceiling@GLIBC_2.4 0
+ pthread_mutexattr_getprotocol@GLIBC_2.34 0
+ pthread_mutexattr_getprotocol@GLIBC_2.4 0
+ pthread_mutexattr_getpshared@GLIBC_2.2.5 0
+ pthread_mutexattr_getpshared@GLIBC_2.34 0
+ pthread_mutexattr_getrobust@GLIBC_2.12 0
+ pthread_mutexattr_getrobust@GLIBC_2.34 0
+ pthread_mutexattr_getrobust_np@GLIBC_2.4 0
+ pthread_mutexattr_gettype@GLIBC_2.2.5 0
+ pthread_mutexattr_gettype@GLIBC_2.34 0
+ pthread_mutexattr_init@GLIBC_2.2.5 0
+ pthread_mutexattr_init@GLIBC_2.34 0
+ pthread_mutexattr_setkind_np@GLIBC_2.2.5 0
+ pthread_mutexattr_setprioceiling@GLIBC_2.34 0
+ pthread_mutexattr_setprioceiling@GLIBC_2.4 0
+ pthread_mutexattr_setprotocol@GLIBC_2.34 0
+ pthread_mutexattr_setprotocol@GLIBC_2.4 0
+ pthread_mutexattr_setpshared@GLIBC_2.2.5 0
+ pthread_mutexattr_setpshared@GLIBC_2.34 0
+ pthread_mutexattr_setrobust@GLIBC_2.12 0
+ pthread_mutexattr_setrobust@GLIBC_2.34 0
+ pthread_mutexattr_setrobust_np@GLIBC_2.4 0
+ pthread_mutexattr_settype@GLIBC_2.2.5 0
+ pthread_mutexattr_settype@GLIBC_2.34 0
+ pthread_once@GLIBC_2.2.5 0
+ pthread_once@GLIBC_2.34 0
+ pthread_rwlock_clockrdlock@GLIBC_2.30 0
+ pthread_rwlock_clockrdlock@GLIBC_2.34 0
+ pthread_rwlock_clockwrlock@GLIBC_2.30 0
+ pthread_rwlock_clockwrlock@GLIBC_2.34 0
+ pthread_rwlock_destroy@GLIBC_2.2.5 0
+ pthread_rwlock_destroy@GLIBC_2.34 0
+ pthread_rwlock_init@GLIBC_2.2.5 0
+ pthread_rwlock_init@GLIBC_2.34 0
+ pthread_rwlock_rdlock@GLIBC_2.2.5 0
+ pthread_rwlock_rdlock@GLIBC_2.34 0
+ pthread_rwlock_timedrdlock@GLIBC_2.2.5 0
+ pthread_rwlock_timedrdlock@GLIBC_2.34 0
+ pthread_rwlock_timedwrlock@GLIBC_2.2.5 0
+ pthread_rwlock_timedwrlock@GLIBC_2.34 0
+ pthread_rwlock_tryrdlock@GLIBC_2.2.5 0
+ pthread_rwlock_tryrdlock@GLIBC_2.34 0
+ pthread_rwlock_trywrlock@GLIBC_2.2.5 0
+ pthread_rwlock_trywrlock@GLIBC_2.34 0
+ pthread_rwlock_unlock@GLIBC_2.2.5 0
+ pthread_rwlock_unlock@GLIBC_2.34 0
+ pthread_rwlock_wrlock@GLIBC_2.2.5 0
+ pthread_rwlock_wrlock@GLIBC_2.34 0
+ pthread_rwlockattr_destroy@GLIBC_2.2.5 0
+ pthread_rwlockattr_destroy@GLIBC_2.34 0
+ pthread_rwlockattr_getkind_np@GLIBC_2.2.5 0
+ pthread_rwlockattr_getkind_np@GLIBC_2.34 0
+ pthread_rwlockattr_getpshared@GLIBC_2.2.5 0
+ pthread_rwlockattr_getpshared@GLIBC_2.34 0
+ pthread_rwlockattr_init@GLIBC_2.2.5 0
+ pthread_rwlockattr_init@GLIBC_2.34 0
+ pthread_rwlockattr_setkind_np@GLIBC_2.2.5 0
+ pthread_rwlockattr_setkind_np@GLIBC_2.34 0
+ pthread_rwlockattr_setpshared@GLIBC_2.2.5 0
+ pthread_rwlockattr_setpshared@GLIBC_2.34 0
  pthread_self@GLIBC_2.2.5 0
+ pthread_setaffinity_np@GLIBC_2.3.3 0
+ pthread_setaffinity_np@GLIBC_2.3.4 0
+ pthread_setaffinity_np@GLIBC_2.34 0
+ pthread_setattr_default_np@GLIBC_2.18 0
+ pthread_setattr_default_np@GLIBC_2.34 0
  pthread_setcancelstate@GLIBC_2.2.5 0
  pthread_setcanceltype@GLIBC_2.2.5 0
+ pthread_setconcurrency@GLIBC_2.2.5 0
+ pthread_setconcurrency@GLIBC_2.34 0
+ pthread_setname_np@GLIBC_2.12 0
+ pthread_setname_np@GLIBC_2.34 0
  pthread_setschedparam@GLIBC_2.2.5 0
+ pthread_setschedprio@GLIBC_2.3.4 0
+ pthread_setschedprio@GLIBC_2.34 0
+ pthread_setspecific@GLIBC_2.2.5 0
+ pthread_setspecific@GLIBC_2.34 0
  pthread_sigmask@GLIBC_2.2.5 0
  pthread_sigmask@GLIBC_2.32 0
+ pthread_sigqueue@GLIBC_2.11 0
+ pthread_sigqueue@GLIBC_2.34 0
+ pthread_spin_destroy@GLIBC_2.2.5 0
+ pthread_spin_destroy@GLIBC_2.34 0
+ pthread_spin_init@GLIBC_2.2.5 0
+ pthread_spin_init@GLIBC_2.34 0
+ pthread_spin_lock@GLIBC_2.2.5 0
+ pthread_spin_lock@GLIBC_2.34 0
+ pthread_spin_trylock@GLIBC_2.2.5 0
+ pthread_spin_trylock@GLIBC_2.34 0
+ pthread_spin_unlock@GLIBC_2.2.5 0
+ pthread_spin_unlock@GLIBC_2.34 0
+ pthread_testcancel@GLIBC_2.2.5 0
+ pthread_testcancel@GLIBC_2.34 0
+ pthread_timedjoin_np@GLIBC_2.3.3 0
+ pthread_timedjoin_np@GLIBC_2.34 0
+ pthread_tryjoin_np@GLIBC_2.3.3 0
+ pthread_tryjoin_np@GLIBC_2.34 0
+ pthread_yield@GLIBC_2.2.5 0
  ptrace@GLIBC_2.2.5 0
  ptsname@GLIBC_2.2.5 0
  ptsname_r@GLIBC_2.2.5 0
@@ -1676,6 +2057,20 @@ libc.so.6 libc6 #MINVER#
  rename@GLIBC_2.2.5 0
  renameat2@GLIBC_2.28 0
  renameat@GLIBC_2.4 0
+ res_dnok@GLIBC_2.34 0
+ res_hnok@GLIBC_2.34 0
+ res_mailok@GLIBC_2.34 0
+ res_mkquery@GLIBC_2.34 0
+ res_nmkquery@GLIBC_2.34 0
+ res_nquery@GLIBC_2.34 0
+ res_nquerydomain@GLIBC_2.34 0
+ res_nsearch@GLIBC_2.34 0
+ res_nsend@GLIBC_2.34 0
+ res_ownok@GLIBC_2.34 0
+ res_query@GLIBC_2.34 0
+ res_querydomain@GLIBC_2.34 0
+ res_search@GLIBC_2.34 0
+ res_send@GLIBC_2.34 0
  revoke@GLIBC_2.2.5 0
  rewind@GLIBC_2.2.5 0
  rewinddir@GLIBC_2.2.5 0
@@ -1719,6 +2114,28 @@ libc.so.6 libc6 #MINVER#
  seed48_r@GLIBC_2.2.5 0
  seekdir@GLIBC_2.2.5 0
  select@GLIBC_2.2.5 0
+ sem_clockwait@GLIBC_2.30 0
+ sem_clockwait@GLIBC_2.34 0
+ sem_close@GLIBC_2.2.5 0
+ sem_close@GLIBC_2.34 0
+ sem_destroy@GLIBC_2.2.5 0
+ sem_destroy@GLIBC_2.34 0
+ sem_getvalue@GLIBC_2.2.5 0
+ sem_getvalue@GLIBC_2.34 0
+ sem_init@GLIBC_2.2.5 0
+ sem_init@GLIBC_2.34 0
+ sem_open@GLIBC_2.2.5 0
+ sem_open@GLIBC_2.34 0
+ sem_post@GLIBC_2.2.5 0
+ sem_post@GLIBC_2.34 0
+ sem_timedwait@GLIBC_2.2.5 0
+ sem_timedwait@GLIBC_2.34 0
+ sem_trywait@GLIBC_2.2.5 0
+ sem_trywait@GLIBC_2.34 0
+ sem_unlink@GLIBC_2.2.5 0
+ sem_unlink@GLIBC_2.34 0
+ sem_wait@GLIBC_2.2.5 0
+ sem_wait@GLIBC_2.34 0
  semctl@GLIBC_2.2.5 0
  semget@GLIBC_2.2.5 0
  semop@GLIBC_2.2.5 0
@@ -1789,6 +2206,10 @@ libc.so.6 libc6 #MINVER#
  sgetsgent_r@GLIBC_2.10 0
  sgetspent@GLIBC_2.2.5 0
  sgetspent_r@GLIBC_2.2.5 0
+ shm_open@GLIBC_2.2.5 0
+ shm_open@GLIBC_2.34 0
+ shm_unlink@GLIBC_2.2.5 0
+ shm_unlink@GLIBC_2.34 0
  shmat@GLIBC_2.2.5 0
  shmctl@GLIBC_2.2.5 0
  shmdt@GLIBC_2.2.5 0
@@ -2013,18 +2434,42 @@ libc.so.6 libc6 #MINVER#
  textdomain@GLIBC_2.2.5 0
  tfind@GLIBC_2.2.5 0
  tgkill@GLIBC_2.30 0
+ thrd_create@GLIBC_2.28 0
+ thrd_create@GLIBC_2.34 0
  thrd_current@GLIBC_2.28 0
+ thrd_detach@GLIBC_2.28 0
+ thrd_detach@GLIBC_2.34 0
  thrd_equal@GLIBC_2.28 0
+ thrd_exit@GLIBC_2.28 0
+ thrd_exit@GLIBC_2.34 0
+ thrd_join@GLIBC_2.28 0
+ thrd_join@GLIBC_2.34 0
  thrd_sleep@GLIBC_2.28 0
  thrd_yield@GLIBC_2.28 0
  time@GLIBC_2.2.5 0
  timegm@GLIBC_2.2.5 0
  timelocal@GLIBC_2.2.5 0
+ timer_create@GLIBC_2.2.5 0
+ timer_create@GLIBC_2.3.3 0
+ timer_create@GLIBC_2.34 0
+ timer_delete@GLIBC_2.2.5 0
+ timer_delete@GLIBC_2.3.3 0
+ timer_delete@GLIBC_2.34 0
+ timer_getoverrun@GLIBC_2.2.5 0
+ timer_getoverrun@GLIBC_2.3.3 0
+ timer_getoverrun@GLIBC_2.34 0
+ timer_gettime@GLIBC_2.2.5 0
+ timer_gettime@GLIBC_2.3.3 0
+ timer_gettime@GLIBC_2.34 0
+ timer_settime@GLIBC_2.2.5 0
+ timer_settime@GLIBC_2.3.3 0
+ timer_settime@GLIBC_2.34 0
  timerfd_create@GLIBC_2.8 0
  timerfd_gettime@GLIBC_2.8 0
  timerfd_settime@GLIBC_2.8 0
  times@GLIBC_2.2.5 0
  timespec_get@GLIBC_2.16 0
+ timespec_getres@GLIBC_2.34 0
  timezone@GLIBC_2.2.5 0
  tmpfile64@GLIBC_2.2.5 0
  tmpfile@GLIBC_2.2.5 0
@@ -2045,6 +2490,14 @@ libc.so.6 libc6 #MINVER#
  truncate64@GLIBC_2.2.5 0
  truncate@GLIBC_2.2.5 0
  tsearch@GLIBC_2.2.5 0
+ tss_create@GLIBC_2.28 0
+ tss_create@GLIBC_2.34 0
+ tss_delete@GLIBC_2.28 0
+ tss_delete@GLIBC_2.34 0
+ tss_get@GLIBC_2.28 0
+ tss_get@GLIBC_2.34 0
+ tss_set@GLIBC_2.28 0
+ tss_set@GLIBC_2.34 0
  ttyname@GLIBC_2.2.5 0
  ttyname_r@GLIBC_2.2.5 0
  ttyslot@GLIBC_2.2.5 0
@@ -2272,15 +2725,9 @@ libdl.so.2 libc6 #MINVER#
  GLIBC_2.2.5@GLIBC_2.2.5 0
  GLIBC_2.3.3@GLIBC_2.3.3 0
  GLIBC_2.3.4@GLIBC_2.3.4 0
- dladdr1@GLIBC_2.3.3 0
- dladdr@GLIBC_2.2.5 0
- dlclose@GLIBC_2.2.5 0
- dlerror@GLIBC_2.2.5 0
- dlinfo@GLIBC_2.3.3 0
- dlmopen@GLIBC_2.3.4 0
- dlopen@GLIBC_2.2.5 0
- dlsym@GLIBC_2.2.5 0
- dlvsym@GLIBC_2.2.5 0
+ __libdl_version_placeholder@GLIBC_2.2.5 0
+ __libdl_version_placeholder@GLIBC_2.3.3 0
+ __libdl_version_placeholder@GLIBC_2.3.4 0
 libm.so.6 libc6 #MINVER#
  GLIBC_2.15@GLIBC_2.15 0
  GLIBC_2.18@GLIBC_2.18 0
@@ -2361,7 +2808,6 @@ libm.so.6 libc6 #MINVER#
  __iseqsigf@GLIBC_2.25 0
  __iseqsigl@GLIBC_2.25 0
  __isinff128@GLIBC_2.26 0
- __isnanf128@GLIBC_2.26 0
  __issignaling@GLIBC_2.18 0
  __issignalingf128@GLIBC_2.26 0
  __issignalingf@GLIBC_2.18 0
@@ -3521,244 +3967,25 @@ libpthread.so.0 libc6 #MINVER#
  GLIBC_2.30@GLIBC_2.30 0
  GLIBC_2.31@GLIBC_2.31 0
  GLIBC_2.4@GLIBC_2.4 0
- _IO_flockfile@GLIBC_2.2.5 0
- _IO_ftrylockfile@GLIBC_2.2.5 0
- _IO_funlockfile@GLIBC_2.2.5 0
- __close@GLIBC_2.2.5 0
- __connect@GLIBC_2.2.5 0
- __errno_location@GLIBC_2.2.5 0
- __fcntl@GLIBC_2.2.5 0
- __fork@GLIBC_2.2.5 0
- __h_errno_location@GLIBC_2.2.5 0
- __libc_allocate_rtsig@GLIBC_2.2.5 0
- __libc_current_sigrtmax@GLIBC_2.2.5 0
- __libc_current_sigrtmin@GLIBC_2.2.5 0
+ __libpthread_version_placeholder@GLIBC_2.11 0
+ __libpthread_version_placeholder@GLIBC_2.12 0
+ __libpthread_version_placeholder@GLIBC_2.18 0
+ __libpthread_version_placeholder@GLIBC_2.2.5 0
  __libpthread_version_placeholder@GLIBC_2.2.6 0
- __lseek@GLIBC_2.2.5 0
- __open64@GLIBC_2.2.5 0
- __open@GLIBC_2.2.5 0
- __pread64@GLIBC_2.2.5 0
- __pthread_cleanup_routine@GLIBC_2.3.3 0
- __pthread_getspecific@GLIBC_2.2.5 0
- __pthread_key_create@GLIBC_2.2.5 0
- __pthread_mutex_destroy@GLIBC_2.2.5 0
- __pthread_mutex_init@GLIBC_2.2.5 0
- __pthread_mutex_lock@GLIBC_2.2.5 0
- __pthread_mutex_trylock@GLIBC_2.2.5 0
- __pthread_mutex_unlock@GLIBC_2.2.5 0
- __pthread_mutexattr_destroy@GLIBC_2.2.5 0
- __pthread_mutexattr_init@GLIBC_2.2.5 0
- __pthread_mutexattr_settype@GLIBC_2.2.5 0
- __pthread_once@GLIBC_2.2.5 0
- __pthread_register_cancel@GLIBC_2.3.3 0
- __pthread_register_cancel_defer@GLIBC_2.3.3 0
- __pthread_rwlock_destroy@GLIBC_2.2.5 0
- __pthread_rwlock_init@GLIBC_2.2.5 0
- __pthread_rwlock_rdlock@GLIBC_2.2.5 0
- __pthread_rwlock_tryrdlock@GLIBC_2.2.5 0
- __pthread_rwlock_trywrlock@GLIBC_2.2.5 0
- __pthread_rwlock_unlock@GLIBC_2.2.5 0
- __pthread_rwlock_wrlock@GLIBC_2.2.5 0
- __pthread_setspecific@GLIBC_2.2.5 0
- __pthread_unregister_cancel@GLIBC_2.3.3 0
- __pthread_unregister_cancel_restore@GLIBC_2.3.3 0
- __pthread_unwind_next@GLIBC_2.3.3 0
- __pwrite64@GLIBC_2.2.5 0
- __read@GLIBC_2.2.5 0
- __res_state@GLIBC_2.2.5 0
- __send@GLIBC_2.2.5 0
- __sigaction@GLIBC_2.2.5 0
- __write@GLIBC_2.2.5 0
- _pthread_cleanup_pop@GLIBC_2.2.5 0
- _pthread_cleanup_pop_restore@GLIBC_2.2.5 0
- _pthread_cleanup_push@GLIBC_2.2.5 0
- _pthread_cleanup_push_defer@GLIBC_2.2.5 0
- accept@GLIBC_2.2.5 0
- call_once@GLIBC_2.28 0
- close@GLIBC_2.2.5 0
- cnd_broadcast@GLIBC_2.28 0
- cnd_destroy@GLIBC_2.28 0
- cnd_init@GLIBC_2.28 0
- cnd_signal@GLIBC_2.28 0
- cnd_timedwait@GLIBC_2.28 0
- cnd_wait@GLIBC_2.28 0
- connect@GLIBC_2.2.5 0
- fcntl@GLIBC_2.2.5 0
- flockfile@GLIBC_2.2.5 0
- fork@GLIBC_2.2.5 0
- fsync@GLIBC_2.2.5 0
- ftrylockfile@GLIBC_2.2.5 0
- funlockfile@GLIBC_2.2.5 0
- longjmp@GLIBC_2.2.5 0
- lseek64@GLIBC_2.2.5 0
- lseek@GLIBC_2.2.5 0
- msync@GLIBC_2.2.5 0
- mtx_destroy@GLIBC_2.28 0
- mtx_init@GLIBC_2.28 0
- mtx_lock@GLIBC_2.28 0
- mtx_timedlock@GLIBC_2.28 0
- mtx_trylock@GLIBC_2.28 0
- mtx_unlock@GLIBC_2.28 0
- open64@GLIBC_2.2.5 0
- open@GLIBC_2.2.5 0
- pause@GLIBC_2.2.5 0
- pread64@GLIBC_2.2.5 0
- pread@GLIBC_2.2.5 0
- pthread_atfork@GLIBC_2.2.5 0
- pthread_attr_getaffinity_np@GLIBC_2.3.3 0
- pthread_attr_getaffinity_np@GLIBC_2.3.4 0
- pthread_attr_getguardsize@GLIBC_2.2.5 0
- pthread_attr_getstack@GLIBC_2.2.5 0
- pthread_attr_getstackaddr@GLIBC_2.2.5 0
- pthread_attr_getstacksize@GLIBC_2.2.5 0
- pthread_attr_setguardsize@GLIBC_2.2.5 0
- pthread_attr_setstack@GLIBC_2.2.5 0
- pthread_attr_setstackaddr@GLIBC_2.2.5 0
- pthread_attr_setstacksize@GLIBC_2.2.5 0
- pthread_barrier_destroy@GLIBC_2.2.5 0
- pthread_barrier_init@GLIBC_2.2.5 0
- pthread_barrier_wait@GLIBC_2.2.5 0
- pthread_barrierattr_destroy@GLIBC_2.2.5 0
- pthread_barrierattr_getpshared@GLIBC_2.3.3 0
- pthread_barrierattr_init@GLIBC_2.2.5 0
- pthread_barrierattr_setpshared@GLIBC_2.2.5 0
- pthread_cancel@GLIBC_2.2.5 0
- pthread_clockjoin_np@GLIBC_2.31 0
- pthread_cond_broadcast@GLIBC_2.2.5 0
- pthread_cond_broadcast@GLIBC_2.3.2 0
- pthread_cond_clockwait@GLIBC_2.30 0
- pthread_cond_signal@GLIBC_2.2.5 0
- pthread_cond_signal@GLIBC_2.3.2 0
- pthread_cond_timedwait@GLIBC_2.2.5 0
- pthread_cond_timedwait@GLIBC_2.3.2 0
- pthread_cond_wait@GLIBC_2.2.5 0
- pthread_cond_wait@GLIBC_2.3.2 0
- pthread_condattr_getclock@GLIBC_2.3.3 0
- pthread_condattr_getpshared@GLIBC_2.2.5 0
- pthread_condattr_setclock@GLIBC_2.3.3 0
- pthread_condattr_setpshared@GLIBC_2.2.5 0
- pthread_create@GLIBC_2.2.5 0
- pthread_detach@GLIBC_2.2.5 0
- pthread_exit@GLIBC_2.2.5 0
- pthread_getattr_default_np@GLIBC_2.18 0
- pthread_getconcurrency@GLIBC_2.2.5 0
- pthread_getcpuclockid@GLIBC_2.2.5 0
- pthread_getname_np@GLIBC_2.12 0
- pthread_getspecific@GLIBC_2.2.5 0
- pthread_join@GLIBC_2.2.5 0
- pthread_key_create@GLIBC_2.2.5 0
- pthread_key_delete@GLIBC_2.2.5 0
- pthread_kill@GLIBC_2.2.5 0
- pthread_kill_other_threads_np@GLIBC_2.2.5 0
- pthread_mutex_clocklock@GLIBC_2.30 0
- pthread_mutex_consistent@GLIBC_2.12 0
- pthread_mutex_consistent_np@GLIBC_2.4 0
- pthread_mutex_destroy@GLIBC_2.2.5 0
- pthread_mutex_getprioceiling@GLIBC_2.4 0
- pthread_mutex_init@GLIBC_2.2.5 0
- pthread_mutex_lock@GLIBC_2.2.5 0
- pthread_mutex_setprioceiling@GLIBC_2.4 0
- pthread_mutex_timedlock@GLIBC_2.2.5 0
- pthread_mutex_trylock@GLIBC_2.2.5 0
- pthread_mutex_unlock@GLIBC_2.2.5 0
- pthread_mutexattr_destroy@GLIBC_2.2.5 0
- pthread_mutexattr_getkind_np@GLIBC_2.2.5 0
- pthread_mutexattr_getprioceiling@GLIBC_2.4 0
- pthread_mutexattr_getprotocol@GLIBC_2.4 0
- pthread_mutexattr_getpshared@GLIBC_2.2.5 0
- pthread_mutexattr_getrobust@GLIBC_2.12 0
- pthread_mutexattr_getrobust_np@GLIBC_2.4 0
- pthread_mutexattr_gettype@GLIBC_2.2.5 0
- pthread_mutexattr_init@GLIBC_2.2.5 0
- pthread_mutexattr_setkind_np@GLIBC_2.2.5 0
- pthread_mutexattr_setprioceiling@GLIBC_2.4 0
- pthread_mutexattr_setprotocol@GLIBC_2.4 0
- pthread_mutexattr_setpshared@GLIBC_2.2.5 0
- pthread_mutexattr_setrobust@GLIBC_2.12 0
- pthread_mutexattr_setrobust_np@GLIBC_2.4 0
- pthread_mutexattr_settype@GLIBC_2.2.5 0
- pthread_once@GLIBC_2.2.5 0
- pthread_rwlock_clockrdlock@GLIBC_2.30 0
- pthread_rwlock_clockwrlock@GLIBC_2.30 0
- pthread_rwlock_destroy@GLIBC_2.2.5 0
- pthread_rwlock_init@GLIBC_2.2.5 0
- pthread_rwlock_rdlock@GLIBC_2.2.5 0
- pthread_rwlock_timedrdlock@GLIBC_2.2.5 0
- pthread_rwlock_timedwrlock@GLIBC_2.2.5 0
- pthread_rwlock_tryrdlock@GLIBC_2.2.5 0
- pthread_rwlock_trywrlock@GLIBC_2.2.5 0
- pthread_rwlock_unlock@GLIBC_2.2.5 0
- pthread_rwlock_wrlock@GLIBC_2.2.5 0
- pthread_rwlockattr_destroy@GLIBC_2.2.5 0
- pthread_rwlockattr_getkind_np@GLIBC_2.2.5 0
- pthread_rwlockattr_getpshared@GLIBC_2.2.5 0
- pthread_rwlockattr_init@GLIBC_2.2.5 0
- pthread_rwlockattr_setkind_np@GLIBC_2.2.5 0
- pthread_rwlockattr_setpshared@GLIBC_2.2.5 0
- pthread_setaffinity_np@GLIBC_2.3.3 0
- pthread_setaffinity_np@GLIBC_2.3.4 0
- pthread_setattr_default_np@GLIBC_2.18 0
- pthread_setcancelstate@GLIBC_2.2.5 0
- pthread_setcanceltype@GLIBC_2.2.5 0
- pthread_setconcurrency@GLIBC_2.2.5 0
- pthread_setname_np@GLIBC_2.12 0
- pthread_setschedprio@GLIBC_2.3.4 0
- pthread_setspecific@GLIBC_2.2.5 0
- pthread_sigqueue@GLIBC_2.11 0
- pthread_spin_destroy@GLIBC_2.2.5 0
- pthread_spin_init@GLIBC_2.2.5 0
- pthread_spin_lock@GLIBC_2.2.5 0
- pthread_spin_trylock@GLIBC_2.2.5 0
- pthread_spin_unlock@GLIBC_2.2.5 0
- pthread_testcancel@GLIBC_2.2.5 0
- pthread_timedjoin_np@GLIBC_2.3.3 0
- pthread_tryjoin_np@GLIBC_2.3.3 0
- pthread_yield@GLIBC_2.2.5 0
- pwrite64@GLIBC_2.2.5 0
- pwrite@GLIBC_2.2.5 0
- raise@GLIBC_2.2.5 0
- read@GLIBC_2.2.5 0
- recv@GLIBC_2.2.5 0
- recvfrom@GLIBC_2.2.5 0
- recvmsg@GLIBC_2.2.5 0
- sem_clockwait@GLIBC_2.30 0
- sem_close@GLIBC_2.2.5 0
- sem_destroy@GLIBC_2.2.5 0
- sem_getvalue@GLIBC_2.2.5 0
- sem_init@GLIBC_2.2.5 0
- sem_open@GLIBC_2.2.5 0
- sem_post@GLIBC_2.2.5 0
- sem_timedwait@GLIBC_2.2.5 0
- sem_trywait@GLIBC_2.2.5 0
- sem_unlink@GLIBC_2.2.5 0
- sem_wait@GLIBC_2.2.5 0
- send@GLIBC_2.2.5 0
- sendmsg@GLIBC_2.2.5 0
- sendto@GLIBC_2.2.5 0
- sigaction@GLIBC_2.2.5 0
- siglongjmp@GLIBC_2.2.5 0
- sigwait@GLIBC_2.2.5 0
- system@GLIBC_2.2.5 0
- tcdrain@GLIBC_2.2.5 0
- thrd_create@GLIBC_2.28 0
- thrd_detach@GLIBC_2.28 0
- thrd_exit@GLIBC_2.28 0
- thrd_join@GLIBC_2.28 0
- tss_create@GLIBC_2.28 0
- tss_delete@GLIBC_2.28 0
- tss_get@GLIBC_2.28 0
- tss_set@GLIBC_2.28 0
- write@GLIBC_2.2.5 0
+ __libpthread_version_placeholder@GLIBC_2.28 0
+ __libpthread_version_placeholder@GLIBC_2.3.2 0
+ __libpthread_version_placeholder@GLIBC_2.3.3 0
+ __libpthread_version_placeholder@GLIBC_2.3.4 0
+ __libpthread_version_placeholder@GLIBC_2.30 0
+ __libpthread_version_placeholder@GLIBC_2.31 0
+ __libpthread_version_placeholder@GLIBC_2.4 0
 libresolv.so.2 libc6 #MINVER#
  GLIBC_2.2.5@GLIBC_2.2.5 0
  GLIBC_2.3.2@GLIBC_2.3.2 0
  GLIBC_2.9@GLIBC_2.9 0
  __b64_ntop@GLIBC_2.2.5 0
  __b64_pton@GLIBC_2.2.5 0
- __dn_comp@GLIBC_2.2.5 0
  __dn_count_labels@GLIBC_2.2.5 0
- __dn_expand@GLIBC_2.2.5 0
- __dn_skipname@GLIBC_2.2.5 0
  __fp_nquery@GLIBC_2.2.5 0
  __fp_query@GLIBC_2.2.5 0
  __fp_resstat@GLIBC_2.2.5 0
@@ -3781,24 +4008,10 @@ libresolv.so.2 libc6 #MINVER#
  __putlong@GLIBC_2.2.5 0
  __putshort@GLIBC_2.2.5 0
  __res_close@GLIBC_2.2.5 0
- __res_dnok@GLIBC_2.2.5 0
- __res_hnok@GLIBC_2.2.5 0
  __res_hostalias@GLIBC_2.2.5 0
  __res_isourserver@GLIBC_2.2.5 0
- __res_mailok@GLIBC_2.2.5 0
- __res_mkquery@GLIBC_2.2.5 0
  __res_nameinquery@GLIBC_2.2.5 0
- __res_nmkquery@GLIBC_2.2.5 0
- __res_nquery@GLIBC_2.2.5 0
- __res_nquerydomain@GLIBC_2.2.5 0
- __res_nsearch@GLIBC_2.2.5 0
- __res_nsend@GLIBC_2.2.5 0
- __res_ownok@GLIBC_2.2.5 0
  __res_queriesmatch@GLIBC_2.2.5 0
- __res_query@GLIBC_2.2.5 0
- __res_querydomain@GLIBC_2.2.5 0
- __res_search@GLIBC_2.2.5 0
- __res_send@GLIBC_2.2.5 0
  __sym_ntop@GLIBC_2.2.5 0
  __sym_ntos@GLIBC_2.2.5 0
  __sym_ston@GLIBC_2.2.5 0
@@ -3820,15 +4033,8 @@ libresolv.so.2 libc6 #MINVER#
  ns_initparse@GLIBC_2.9 0
  ns_makecanon@GLIBC_2.9 0
  ns_msg_getflag@GLIBC_2.9 0
- ns_name_compress@GLIBC_2.9 0
  ns_name_ntol@GLIBC_2.9 0
- ns_name_ntop@GLIBC_2.9 0
- ns_name_pack@GLIBC_2.9 0
- ns_name_pton@GLIBC_2.9 0
  ns_name_rollback@GLIBC_2.9 0
- ns_name_skip@GLIBC_2.9 0
- ns_name_uncompress@GLIBC_2.9 0
- ns_name_unpack@GLIBC_2.9 0
  ns_parse_ttl@GLIBC_2.9 0
  ns_parserr@GLIBC_2.9 0
  ns_put16@GLIBC_2.9 0
@@ -3850,53 +4056,11 @@ librt.so.1 libc6 #MINVER#
  GLIBC_2.3.4@GLIBC_2.3.4 0
  GLIBC_2.4@GLIBC_2.4 0
  GLIBC_2.7@GLIBC_2.7 0
- __mq_open_2@GLIBC_2.7 0
- aio_cancel64@GLIBC_2.2.5 0
- aio_cancel@GLIBC_2.2.5 0
- aio_error64@GLIBC_2.2.5 0
- aio_error@GLIBC_2.2.5 0
- aio_fsync64@GLIBC_2.2.5 0
- aio_fsync@GLIBC_2.2.5 0
- aio_init@GLIBC_2.2.5 0
- aio_read64@GLIBC_2.2.5 0
- aio_read@GLIBC_2.2.5 0
- aio_return64@GLIBC_2.2.5 0
- aio_return@GLIBC_2.2.5 0
- aio_suspend64@GLIBC_2.2.5 0
- aio_suspend@GLIBC_2.2.5 0
- aio_write64@GLIBC_2.2.5 0
- aio_write@GLIBC_2.2.5 0
- lio_listio64@GLIBC_2.2.5 0
- lio_listio64@GLIBC_2.4 0
- lio_listio@GLIBC_2.2.5 0
- lio_listio@GLIBC_2.4 0
- mq_close@GLIBC_2.3.4 0
- mq_getattr@GLIBC_2.3.4 0
- mq_notify@GLIBC_2.3.4 0
- mq_open@GLIBC_2.3.4 0
- mq_receive@GLIBC_2.3.4 0
- mq_send@GLIBC_2.3.4 0
- mq_setattr@GLIBC_2.3.4 0
- mq_timedreceive@GLIBC_2.3.4 0
- mq_timedsend@GLIBC_2.3.4 0
- mq_unlink@GLIBC_2.3.4 0
- shm_open@GLIBC_2.2.5 0
- shm_unlink@GLIBC_2.2.5 0
- timer_create@GLIBC_2.2.5 0
- timer_create@GLIBC_2.3.3 0
- timer_delete@GLIBC_2.2.5 0
- timer_delete@GLIBC_2.3.3 0
- timer_getoverrun@GLIBC_2.2.5 0
- timer_getoverrun@GLIBC_2.3.3 0
- timer_gettime@GLIBC_2.2.5 0
- timer_gettime@GLIBC_2.3.3 0
- timer_settime@GLIBC_2.2.5 0
- timer_settime@GLIBC_2.3.3 0
+ __librt_version_placeholder@GLIBC_2.2.5 0
+ __librt_version_placeholder@GLIBC_2.3.3 0
+ __librt_version_placeholder@GLIBC_2.3.4 0
+ __librt_version_placeholder@GLIBC_2.4 0
+ __librt_version_placeholder@GLIBC_2.7 0
 libutil.so.1 libc6 #MINVER#
  GLIBC_2.2.5@GLIBC_2.2.5 0
- forkpty@GLIBC_2.2.5 0
- login@GLIBC_2.2.5 0
- login_tty@GLIBC_2.2.5 0
- logout@GLIBC_2.2.5 0
- logwtmp@GLIBC_2.2.5 0
- openpty@GLIBC_2.2.5 0
+ __libutil_version_placeholder@GLIBC_2.2.5 0

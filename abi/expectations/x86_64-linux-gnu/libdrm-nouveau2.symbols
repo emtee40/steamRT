@@ -13,6 +13,7 @@ libdrm_nouveau.so.2 libdrm-nouveau2 #MINVER#
  nouveau_bufctx_new@Base 0
  nouveau_bufctx_refn@Base 0
  nouveau_bufctx_reset@Base 0
+ nouveau_check_dead_channel@Base 0
  nouveau_client_del@Base 0
  nouveau_client_new@Base 0
  nouveau_device_del@Base 0

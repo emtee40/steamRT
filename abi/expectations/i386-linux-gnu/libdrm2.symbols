@@ -106,6 +106,7 @@ libdrm.so.2 libdrm2 #MINVER#
  drmModeAtomicMerge@Base 0
  drmModeAtomicSetCursor@Base 0
  drmModeAttachMode@Base 0
+ drmModeConnectorGetPossibleCrtcs@Base 0
  drmModeConnectorSetProperty@Base 0
  drmModeCreateLease@Base 0
  drmModeCreatePropertyBlob@Base 0
@@ -129,6 +130,7 @@ libdrm.so.2 libdrm2 #MINVER#
  drmModeFreeResources@Base 0
  drmModeGetConnector@Base 0
  drmModeGetConnectorCurrent@Base 0
+ drmModeGetConnectorTypeName@Base 0
  drmModeGetCrtc@Base 0
  drmModeGetEncoder@Base 0
  drmModeGetFB2@Base 0
