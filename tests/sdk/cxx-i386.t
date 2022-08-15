@@ -34,6 +34,8 @@ CC="${gnu_tuple}-gcc"
 CXX="${gnu_tuple}-g++"
 PKG_CONFIG="${gnu_tuple}-pkg-config"
 
+if [ -x "/usr/bin/${gnu_tuple}-g++" ]; then
+
 make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG"
 file "$tmpdir/hello"
 grep -F /lib/ld-linux.so.2 "$tmpdir/hello"
@@ -41,6 +43,10 @@ grep -F /lib/ld-linux.so.2 "$tmpdir/hello"
 make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG" clean
 
 echo "ok 1 - gcc"
+
+else
+echo "not ok 1 # TODO ${gnu_tuple}-g++ temporarily unavailable"
+fi
 
 CC="clang --target=${gnu_tuple}"
 CXX="clang++ --target=${gnu_tuple}"
