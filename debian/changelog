@@ -1,3 +1,9 @@
+steamrt (4.20220824.0) medic; urgency=medium
+
+  * Revert removal of gcc-i686-linux-gnu, g++-i686-linux-gnu
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 24 Aug 2022 15:19:16 +0100
+
 steamrt (4.20220815.0) medic; urgency=medium
 
   * Bump dependencies for gcc 12 as default
