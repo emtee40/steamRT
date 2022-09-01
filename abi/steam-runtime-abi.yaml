@@ -657,6 +657,7 @@ extra_debs:
     - libgtk2.0-common
     - libpipewire-0.3-modules
     - libspa-0.2-modules
+    - libsteam-runtime-shim-libcurl4
     - libsteam-runtime-tools-0-helpers
     - libtxc-dxtn-s2tc0
     - vainfo-multiarch
@@ -671,6 +672,8 @@ private_libraries:
       deb: libvulkan1
   - libpulsecommon-*.so:
       deb: libpulse0
+  - libsteam-runtime-shim-libcurl*.so.4:
+      deb: libsteam-runtime-shim-libcurl4
   - libtxc_dxtn_s2tc.so.0:
       deb: libtxc-dxtn-s2tc0
   - libnss_*.so.2:

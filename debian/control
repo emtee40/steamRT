@@ -149,6 +149,7 @@ Depends:
  gcc-4.6-base,
  gcc-5-base,
  gdbserver,
+ libsteam-runtime-shim-libcurl-bin,
  libsteam-runtime-tools-0-relocatable-libs,
  libstdc++6-4.6-pic,
  nvidia-cg-toolkit,
@@ -172,6 +173,7 @@ Architecture: any
 Section: misc
 Depends:
  gdbserver,
+ libsteam-runtime-shim-libcurl-bin,
  libsteam-runtime-tools-0-relocatable-libs,
  steam-runtime-tools-bin,
  steam-runtime-tools-minimal (>= 0.20210820~),
