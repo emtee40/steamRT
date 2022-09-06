@@ -81,7 +81,9 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_atomic_int_add@Base 0
  g_atomic_int_and@Base 0
  g_atomic_int_compare_and_exchange@Base 0
+ g_atomic_int_compare_and_exchange_full@Base 0
  g_atomic_int_dec_and_test@Base 0
+ g_atomic_int_exchange@Base 0
  g_atomic_int_exchange_and_add@Base 0
  g_atomic_int_get@Base 0
  g_atomic_int_inc@Base 0
@@ -91,6 +93,8 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_atomic_pointer_add@Base 0
  g_atomic_pointer_and@Base 0
  g_atomic_pointer_compare_and_exchange@Base 0
+ g_atomic_pointer_compare_and_exchange_full@Base 0
+ g_atomic_pointer_exchange@Base 0
  g_atomic_pointer_get@Base 0
  g_atomic_pointer_or@Base 0
  g_atomic_pointer_set@Base 0
@@ -265,6 +269,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_datalist_get_flags@Base 0
  g_datalist_id_dup_data@Base 0
  g_datalist_id_get_data@Base 0
+ g_datalist_id_remove_multiple@Base 0
  g_datalist_id_remove_no_notify@Base 0
  g_datalist_id_replace_data@Base 0
  g_datalist_id_set_data_full@Base 0
@@ -524,6 +529,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_iconv_open@Base 0
  g_idle_add@Base 0
  g_idle_add_full@Base 0
+ g_idle_add_once@Base 0
  g_idle_funcs@Base 0
  g_idle_remove_by_data@Base 0
  g_idle_source_new@Base 0
@@ -901,8 +907,10 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_ptr_array_foreach@Base 0
  g_ptr_array_free@Base 0
  g_ptr_array_insert@Base 0
+ g_ptr_array_is_null_terminated@Base 0
  g_ptr_array_new@Base 0
  g_ptr_array_new_full@Base 0
+ g_ptr_array_new_null_terminated@Base 0
  g_ptr_array_new_with_free_func@Base 0
  g_ptr_array_ref@Base 0
  g_ptr_array_remove@Base 0
@@ -1440,6 +1448,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_time_zone_unref@Base 0
  g_timeout_add@Base 0
  g_timeout_add_full@Base 0
+ g_timeout_add_once@Base 0
  g_timeout_add_seconds@Base 0
  g_timeout_add_seconds_full@Base 0
  g_timeout_funcs@Base 0
@@ -2047,6 +2056,7 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_param_type_register_static@Base 0
  g_param_value_convert@Base 0
  g_param_value_defaults@Base 0
+ g_param_value_is_valid@Base 0
  g_param_value_set_default@Base 0
  g_param_value_validate@Base 0
  g_param_values_cmp@Base 0
@@ -2072,6 +2082,7 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_signal_group_block@Base 0
  g_signal_group_connect@Base 0
  g_signal_group_connect_after@Base 0
+ g_signal_group_connect_closure@Base 0
  g_signal_group_connect_data@Base 0
  g_signal_group_connect_object@Base 0
  g_signal_group_connect_swapped@Base 0
