@@ -1,3 +1,12 @@
+steamrt (2.20220906.0) soldier; urgency=medium
+
+  * ABI: Don't treat curl_jmpenv as a public symbol.
+    It's present in Debian builds of libcurl, but for some reason not in
+    Arch builds, and isn't mentioned in the public header files.
+  * ABI: Update expected symbols for SDL 2.24.0
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 06 Sep 2022 11:51:29 +0100
+
 steamrt (2.20220711.0) soldier; urgency=medium
 
   [ Ludovico de Nittis ]
