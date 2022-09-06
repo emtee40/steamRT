@@ -110,6 +110,8 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GL_SwapWindow@Base 0
  SDL_GL_UnbindTexture@Base 0
  SDL_GL_UnloadLibrary@Base 0
+ SDL_GUIDFromString@Base 0
+ SDL_GUIDToString@Base 0
  SDL_GameControllerAddMapping@Base 0
  SDL_GameControllerAddMappingsFromRW@Base 0
  SDL_GameControllerClose@Base 0
@@ -125,6 +127,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GameControllerGetBindForButton@Base 0
  SDL_GameControllerGetButton@Base 0
  SDL_GameControllerGetButtonFromString@Base 0
+ SDL_GameControllerGetFirmwareVersion@Base 0
  SDL_GameControllerGetJoystick@Base 0
  SDL_GameControllerGetNumTouchpadFingers@Base 0
  SDL_GameControllerGetNumTouchpads@Base 0
@@ -154,6 +157,8 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GameControllerNameForIndex@Base 0
  SDL_GameControllerNumMappings@Base 0
  SDL_GameControllerOpen@Base 0
+ SDL_GameControllerPath@Base 0
+ SDL_GameControllerPathForIndex@Base 0
  SDL_GameControllerRumble@Base 0
  SDL_GameControllerRumbleTriggers@Base 0
  SDL_GameControllerSendEffect@Base 0
@@ -181,6 +186,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GetCurrentVideoDriver@Base 0
  SDL_GetCursor@Base 0
  SDL_GetDefaultAssertionHandler@Base 0
+ SDL_GetDefaultAudioInfo@Base 0
  SDL_GetDefaultCursor@Base 0
  SDL_GetDesktopDisplayMode@Base 0
  SDL_GetDisplayBounds@Base 0
@@ -214,16 +220,19 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GetNumTouchFingers@Base 0
  SDL_GetNumVideoDisplays@Base 0
  SDL_GetNumVideoDrivers@Base 0
+ SDL_GetOriginalMemoryFunctions@Base 0
  SDL_GetPerformanceCounter@Base 0
  SDL_GetPerformanceFrequency@Base 0
  SDL_GetPixelFormatName@Base 0
  SDL_GetPlatform@Base 0
+ SDL_GetPointDisplayIndex@Base 0
  SDL_GetPowerInfo@Base 0
  SDL_GetPrefPath@Base 0
  SDL_GetPreferredLocales@Base 0
  SDL_GetQueuedAudioSize@Base 0
  SDL_GetRGB@Base 0
  SDL_GetRGBA@Base 0
+ SDL_GetRectDisplayIndex@Base 0
  SDL_GetRelativeMouseMode@Base 0
  SDL_GetRelativeMouseState@Base 0
  SDL_GetRenderDrawBlendMode@Base 0
@@ -322,6 +331,8 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_HasEvents@Base 0
  SDL_HasIntersection@Base 0
  SDL_HasIntersectionF@Base 0
+ SDL_HasLASX@Base 0
+ SDL_HasLSX@Base 0
  SDL_HasMMX@Base 0
  SDL_HasNEON@Base 0
  SDL_HasRDTSC@Base 0
@@ -347,6 +358,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_IsTextInputActive@Base 0
  SDL_IsTextInputShown@Base 0
  SDL_JoystickAttachVirtual@Base 0
+ SDL_JoystickAttachVirtualEx@Base 0
  SDL_JoystickClose@Base 0
  SDL_JoystickCurrentPowerLevel@Base 0
  SDL_JoystickDetachVirtual@Base 0
@@ -365,6 +377,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_JoystickGetDeviceProductVersion@Base 0
  SDL_JoystickGetDeviceType@Base 0
  SDL_JoystickGetDeviceVendor@Base 0
+ SDL_JoystickGetFirmwareVersion@Base 0
  SDL_JoystickGetGUID@Base 0
  SDL_JoystickGetGUIDFromString@Base 0
  SDL_JoystickGetGUIDString@Base 0
@@ -388,6 +401,8 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_JoystickNumButtons@Base 0
  SDL_JoystickNumHats@Base 0
  SDL_JoystickOpen@Base 0
+ SDL_JoystickPath@Base 0
+ SDL_JoystickPathForIndex@Base 0
  SDL_JoystickRumble@Base 0
  SDL_JoystickRumbleTriggers@Base 0
  SDL_JoystickSendEffect@Base 0
@@ -537,6 +552,8 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_RenderWindowToLogical@Base 0
  SDL_ReportAssertion@Base 0
  SDL_ResetAssertionReport@Base 0
+ SDL_ResetHint@Base 0
+ SDL_ResetKeyboard@Base 0
  SDL_RestoreWindow@Base 0
  SDL_SIMDAlloc@Base 0
  SDL_SIMDFree@Base 0
@@ -681,6 +698,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_atanf@Base 0
  SDL_atof@Base 0
  SDL_atoi@Base 0
+ SDL_bsearch@Base 0
  SDL_calloc@Base 0
  SDL_ceil@Base 0
  SDL_ceilf@Base 0
@@ -688,6 +706,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_copysignf@Base 0
  SDL_cos@Base 0
  SDL_cosf@Base 0
+ SDL_crc16@Base 0
  SDL_crc32@Base 0
  SDL_exp@Base 0
  SDL_expf@Base 0
@@ -794,6 +813,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_ultoa@Base 0
  SDL_utf8strlcpy@Base 0
  SDL_utf8strlen@Base 0
+ SDL_utf8strnlen@Base 0
  SDL_vasprintf@Base 0
  SDL_vsnprintf@Base 0
  SDL_vsscanf@Base 0
