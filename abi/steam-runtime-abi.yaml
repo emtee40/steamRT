@@ -87,6 +87,7 @@ shared_libraries:
         - '!'
         - '!*'
       public_symbols:
+        - '!curl_jmpenv'
         - 'curl_*'
         - '!Curl_*'
         - '!'
@@ -101,6 +102,7 @@ shared_libraries:
         - '!'
         - '!*'
       public_symbols:
+        - '!curl_jmpenv'
         - 'curl_*'
         - '!Curl_*'
         - '!'
