@@ -1,3 +1,9 @@
+steamrt (1.h.20220907.1) heavy; urgency=medium
+
+  * tests: Don't assert that binutils-2.30 is available in the i386 SDK
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 07 Sep 2022 15:19:56 +0100
+
 steamrt (1.h.20220907.0) heavy; urgency=medium
 
   * SDK: Add binutils-2.30 backport to steamrt-dev:amd64.

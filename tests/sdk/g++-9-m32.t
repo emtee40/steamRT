@@ -11,7 +11,13 @@ set -x
 # with the -m32 option.
 
 case "$(dpkg --print-architecture)" in
-    (amd64|i386)
+    (amd64)
+        # Check that our binutils backport works
+        binutils_suffix="-2.30"
+        ;;
+    (i386)
+        # Our binutils backport isn't available on i386 yet
+        binutils_suffix=""
         ;;
     (*)
         echo "1..0 # SKIP - not x86"
@@ -34,8 +40,8 @@ for dir in cxx cxx2; do
     cp -a examples/"$dir"/* "$tmpdir"
 
     make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX"
-    strip-2.30 "$tmpdir/hello"
-    objdump-2.30 -T -x "$tmpdir/hello" >&2
+    "strip$binutils_suffix" "$tmpdir/hello"
+    "objdump$binutils_suffix" -T -x "$tmpdir/hello" >&2
     grep -F /lib/ld-linux.so.2 "$tmpdir/hello" >&2
     "$tmpdir/hello"
     make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" clean
