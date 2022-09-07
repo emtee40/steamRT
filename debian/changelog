@@ -1,4 +1,4 @@
-steamrt (1.h.20220907.0) UNRELEASED; urgency=medium
+steamrt (1.h.20220907.0) heavy; urgency=medium
 
   * SDK: Add binutils-2.30 backport to steamrt-dev:amd64.
     This is only on amd64 for now; the backport doesn't compile
@@ -8,7 +8,7 @@ steamrt (1.h.20220907.0) UNRELEASED; urgency=medium
     exercise those in our tests.
     This also asserts that binutils-2.30 is available.
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 07 Sep 2022 13:39:05 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 07 Sep 2022 13:46:42 +0100
 
 steamrt (1.h.20220119.0) heavy; urgency=medium
 
