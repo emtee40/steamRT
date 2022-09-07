@@ -1,4 +1,4 @@
-steamrt (1.20220907.0) UNRELEASED; urgency=medium
+steamrt (1.20220907.0) scout; urgency=medium
 
   * ABI: Don't treat curl_jmpenv as a public symbol.
     It's present in Debian builds of libcurl, but for some reason not in
@@ -8,7 +8,7 @@ steamrt (1.20220907.0) UNRELEASED; urgency=medium
     exercise those in our tests.
     This also asserts that binutils-2.30 is available.
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 07 Sep 2022 13:40:23 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 07 Sep 2022 13:45:39 +0100
 
 steamrt (1.20220211.0) scout; urgency=medium
 
