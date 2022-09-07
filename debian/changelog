@@ -1,3 +1,15 @@
+steamrt (1.20220907.0) UNRELEASED; urgency=medium
+
+  * ABI: Don't treat curl_jmpenv as a public symbol.
+    It's present in Debian builds of libcurl, but for some reason not in
+    Arch builds, and isn't mentioned in the public header files.
+  * tests: Expand g++-9 test coverage to include non-trivial linking.
+    We've had issues with std::call_once and the gold linker, so let's
+    exercise those in our tests.
+    This also asserts that binutils-2.30 is available.
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 07 Sep 2022 13:40:23 +0100
+
 steamrt (1.20220211.0) scout; urgency=medium
 
   * ABI: Update expected symbols to include SDL 2.0.20
