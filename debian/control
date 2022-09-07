@@ -60,6 +60,7 @@ Depends:
  autopoint,
  bear,
  binutils,
+ binutils-2.30 [amd64],
  bison,
  bsdmainutils,
  bubblewrap,
