@@ -1,3 +1,15 @@
+steamrt (1.h.20220907.0) UNRELEASED; urgency=medium
+
+  * SDK: Add binutils-2.30 backport to steamrt-dev:amd64.
+    This is only on amd64 for now; the backport doesn't compile
+    successfully on i386 yet. (steamrt/tasks#163)
+  * tests: Expand g++-9 test coverage to include non-trivial linking.
+    We've had issues with std::call_once and the gold linker, so let's
+    exercise those in our tests.
+    This also asserts that binutils-2.30 is available.
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 07 Sep 2022 13:39:05 +0100
+
 steamrt (1.h.20220119.0) heavy; urgency=medium
 
   * SDK: Depend on the packages required by Toolbx (steamrt/tasks#69)
