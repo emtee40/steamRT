@@ -1,5 +1,5 @@
 #!/bin/bash
-# Copyright © 2019-2020 Collabora Ltd.
+# Copyright © 2019-2022 Collabora Ltd.
 # SPDX-License-Identifier: BSD-3-Clause
 # (See debian/copyright)
 
@@ -7,9 +7,7 @@ set -e
 set -u
 set -x
 
-# Test that we can compile a simple C++ project using make and g++-9.
-
-echo "1..1"
+# Test that we can compile some simple C++ projects using make and g++-9.
 
 tmpdir="$(mktemp -d)"
 cleanup () {
@@ -17,12 +15,24 @@ cleanup () {
 }
 trap cleanup 0 INT QUIT ABRT PIPE TERM
 
-cp -a examples/cxx/* "$tmpdir"
+CC=gcc-9
+CXX=g++-9
 
-make -C "$tmpdir" V=1 CC=gcc-9 CXX=g++-9
-"$tmpdir/hello"
-make -C "$tmpdir" V=1 CC=gcc-9 CXX=g++-9 clean
+i=0
 
-echo "ok 1"
+for dir in cxx cxx2; do
+    cp -a examples/"$dir"/* "$tmpdir"
+
+    make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX"
+    strip-2.30 "$tmpdir/hello"
+    objdump-2.30 -T -x "$tmpdir/hello" >&2
+    "$tmpdir/hello"
+    make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" clean
+
+    i=$(( i + 1 ))
+    echo "ok $i"
+done
+
+echo "1..$i"
 
 # vim:set sw=4 sts=4 et ft=sh:
