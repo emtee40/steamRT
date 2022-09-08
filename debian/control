@@ -422,7 +422,7 @@ Depends:
  libsdl-mixer1.2-dev,
  libsdl-ttf2.0-dev,
  libsdl1.2-dev,
- libsdl2-dev,
+ libsdl2-dev (>= 2.24.0),
  libsdl2-image-dev,
  libsdl2-mixer-dev,
  libsdl2-net-dev,
