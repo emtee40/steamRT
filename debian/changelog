@@ -1,3 +1,15 @@
+steamrt (1.20220908.0) scout; urgency=medium
+
+  * steamrt-legacy, -libs: Depend on libsteam-runtime-shim-libcurl-bin,
+    libsteam-runtime-shim-libcurl4.
+    This provides the necessary pieces to be able to export both the
+    upstream ABI and the historical Debian ABI, enabling newer versions
+    of Arch's valgrind to be used in a scout LD_LIBRARY_PATH environment.
+    (steamrt/tasks#119)
+  * ABI: Update expected SDL symbols to 2.24.0 (steamrt/tasks#114)
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 08 Sep 2022 14:28:37 +0100
+
 steamrt (1.20220907.0) scout; urgency=medium
 
   * ABI: Don't treat curl_jmpenv as a public symbol.
