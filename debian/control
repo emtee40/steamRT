@@ -477,3 +477,11 @@ Depends:
 Description: Library metapackage for Steam Runtime
  This metapackage provides the libraries and plugins available to games
  in the Steam Runtime.
+
+Package: usr-is-merged
+Multi-Arch: foreign
+Architecture: all
+Section: oldlibs
+Description: Empty compatibility package for some debootstrap versions
+ This package doesn't do anything useful.
+ It exists for compatibility with newer versions of debootstrap.
