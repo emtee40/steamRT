@@ -1,3 +1,11 @@
+steamrt (1.20220919.0) scout; urgency=medium
+
+  * d/control: Build an empty usr-is-merged package.
+    Some versions of debootstrap want to be able to install this.
+    (steamrt/tasks#172)
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 19 Sep 2022 16:05:44 +0100
+
 steamrt (1.20220908.0) scout; urgency=medium
 
   * steamrt-legacy, -libs: Depend on libsteam-runtime-shim-libcurl-bin,
