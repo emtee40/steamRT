@@ -1,3 +1,12 @@
+steamrt (4.20221004.0) medic; urgency=medium
+
+  * SDK: Add spirv-headers, glslang-dev and spirv-tools.
+    Followup for steamrt/tasks#177
+  * ABI: Update glibc ABI expectations for 2.35
+  * ABI: Update libdrm expectations for 2.4.104
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 04 Oct 2022 16:41:08 +0100
+
 steamrt (4.20220906.0) medic; urgency=medium
 
   * ABI: Don't treat curl_jmpenv as a public symbol.
