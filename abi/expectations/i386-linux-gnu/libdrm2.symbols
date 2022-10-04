@@ -67,6 +67,7 @@ libdrm.so.2 libdrm2 #MINVER#
  drmGetEntry@Base 0
  drmGetFormatModifierName@Base 0
  drmGetFormatModifierVendor@Base 0
+ drmGetFormatName@Base 0
  drmGetHashTable@Base 0
  drmGetInterruptFromBusID@Base 0
  drmGetLibVersion@Base 0
