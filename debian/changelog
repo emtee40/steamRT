@@ -1,3 +1,10 @@
+steamrt (3.20221004.0) sniper; urgency=medium
+
+  * SDK: Add spirv-headers, glslang-dev and spirv-tools.
+    Followup for steamrt/tasks#177
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 04 Oct 2022 17:59:38 +0100
+
 steamrt (3.20220906.0) sniper; urgency=medium
 
   * ABI: Don't treat curl_jmpenv as a public symbol.
