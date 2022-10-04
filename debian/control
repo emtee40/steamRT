@@ -199,7 +199,6 @@ Multi-Arch: same
 Architecture: any
 Depends:
  freeglut3-dev,
- glslang-dev,
  libacl1-dev,
  libasound2-dev,
  libatk1.0-dev,
