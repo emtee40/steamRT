@@ -1,3 +1,11 @@
+steamrt (4.20221004.1) medic; urgency=medium
+
+  * Move glslang-dev to steamrt-libdevel-non-multiarch.
+    It isn't currently multiarch co-installable, because its dependency
+    spirv-tools hasn't been split into a -dev part and a tools part.
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 04 Oct 2022 18:35:18 +0100
+
 steamrt (4.20221004.0) medic; urgency=medium
 
   * SDK: Add spirv-headers, glslang-dev and spirv-tools.
