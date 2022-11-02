@@ -14,6 +14,7 @@ libedit.so.2 libedit2 #MINVER#
  current_history@Base 0
  el_beep@Base 0
  el_cursor@Base 0
+ el_deletestr1@Base 0
  el_deletestr@Base 0
  el_end@Base 0
  el_get@Base 0
@@ -25,6 +26,7 @@ libedit.so.2 libedit2 #MINVER#
  el_line@Base 0
  el_parse@Base 0
  el_push@Base 0
+ el_replacestr@Base 0
  el_reset@Base 0
  el_resize@Base 0
  el_set@Base 0
@@ -36,6 +38,7 @@ libedit.so.2 libedit2 #MINVER#
  el_wline@Base 0
  el_wparse@Base 0
  el_wpush@Base 0
+ el_wreplacestr@Base 0
  el_wset@Base 0
  emacs_ctlx_keymap@Base 0
  emacs_meta_keymap@Base 0
@@ -108,7 +111,9 @@ libedit.so.2 libedit2 #MINVER#
  rl_completion_suppress_append@Base 0
  rl_completion_type@Base 0
  rl_completion_word_break_hook@Base 0
+ rl_copy_text@Base 0
  rl_crlf@Base 0
+ rl_delete_text@Base 0
  rl_deprep_term_function@Base 0
  rl_deprep_terminal@Base 0
  rl_ding@Base 0
@@ -118,6 +123,7 @@ libedit.so.2 libedit2 #MINVER#
  rl_done@Base 0
  rl_echo_signal_char@Base 0
  rl_end@Base 0
+ rl_erase_empty_line@Base 0
  rl_event_hook@Base 0
  rl_filename_completion_desired@Base 0
  rl_filename_completion_function@Base 0
@@ -139,6 +145,7 @@ libedit.so.2 libedit2 #MINVER#
  rl_line_buffer@Base 0
  rl_linefunc@Base 0
  rl_make_bare_keymap@Base 0
+ rl_message@Base 0
  rl_newline@Base 0
  rl_on_new_line@Base 0
  rl_outstream@Base 0
@@ -155,9 +162,13 @@ libedit.so.2 libedit2 #MINVER#
  rl_readline_version@Base 0
  rl_redisplay@Base 0
  rl_redisplay_function@Base 0
+ rl_replace_line@Base 0
  rl_reset_after_signal@Base 0
  rl_reset_terminal@Base 0
  rl_resize_terminal@Base 0
+ rl_restore_prompt@Base 0
+ rl_save_prompt@Base 0
+ rl_set_key@Base 0
  rl_set_keyboard_input_timeout@Base 0
  rl_set_keymap@Base 0
  rl_set_keymap_name@Base 0
