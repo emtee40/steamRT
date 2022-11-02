@@ -234,7 +234,7 @@ shared_libraries:
   - libexslt.so.0:
       deb: libxslt1.1
   - libffi.so.7
-  - libFLAC.so.8
+  - libFLAC.so.12
   - libfl.so.2:
       # Relies on host application providing yylex() symbol
       check_loadable: false
