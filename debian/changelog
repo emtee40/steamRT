@@ -1,3 +1,11 @@
+steamrt (4.20221102.0) medic; urgency=medium
+
+  * ABI: Add libflac12, remove libflac8
+  * ABI: Ignore two new private symbols in libedit2
+  * ABI: Update libedit2 expectations
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 02 Nov 2022 14:37:41 +0000
+
 steamrt (4.20221004.1) medic; urgency=medium
 
   * Move glslang-dev to steamrt-libdevel-non-multiarch.
