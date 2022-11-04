@@ -30,8 +30,26 @@ n=0
 
 for compiler in \
     clang \
+    clang-14 \
     gcc \
+    gcc-12 \
 ; do
+    case "$compiler" in
+        (clang | gcc-12)
+            # default version, guaranteed to be present in SDK
+            # TODO: When Debian 12 freezes, also check a specific clang
+            # version here
+            ;;
+
+        (*)
+            if ! command -v "$compiler" >/dev/null; then
+                n=$((n + 1))
+                echo "ok $n # SKIP $compiler not in PATH"
+                continue
+            fi
+            ;;
+    esac
+
     meson setup \
         --cross-file "i686-linux-gnu-${compiler}.txt" \
         "$tmpdir/b" \

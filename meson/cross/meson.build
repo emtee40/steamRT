@@ -6,7 +6,9 @@ if host_machine.cpu_family() in ['x86_64', 'x86', 'i686']
     install_data(
         'gcc-m32.txt',
         'i686-linux-gnu-clang.txt',
+        'i686-linux-gnu-clang-14.txt',
         'i686-linux-gnu-gcc.txt',
+        'i686-linux-gnu-gcc-12.txt',
         install_dir : get_option('datadir') / 'meson' / 'cross',
     )
 endif

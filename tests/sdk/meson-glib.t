@@ -28,13 +28,38 @@ n=$((n + 1))
 echo "ok $n"
 rm -fr "$tmpdir/b"
 
-meson setup --native-file clang.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
-ninja -v -C "$tmpdir/b"
-"$tmpdir/b/hello"
-ninja -v -C "$tmpdir/b" clean
-n=$((n + 1))
-echo "ok $n"
-rm -fr "$tmpdir/b"
+for compiler in \
+    clang \
+    clang-14 \
+    gcc-12 \
+; do
+    case "$compiler" in
+        (clang | gcc-12)
+            # default version, guaranteed to be present in SDK
+            # TODO: When Debian 12 freezes, also check a specific clang
+            # version here
+            ;;
+
+        (*)
+            if ! command -v "$compiler" >/dev/null; then
+                n=$((n + 1))
+                echo "ok $n # SKIP $compiler not in PATH"
+                continue
+            fi
+            ;;
+    esac
+
+    meson setup \
+        --native-file "${compiler}.txt" \
+        "$tmpdir/b" \
+        "$(pwd)/examples/meson-glib"
+    ninja -v -C "$tmpdir/b"
+    "$tmpdir/b/hello"
+    ninja -v -C "$tmpdir/b" clean
+    n=$((n + 1))
+    echo "ok $n"
+    rm -fr "$tmpdir/b"
+done
 
 echo "1..$n"
 
