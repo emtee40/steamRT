@@ -1,0 +1,29 @@
+[constants]
+DEB_HOST_ARCH = 'i386'
+DEB_HOST_ARCH_ABI = 'base'
+DEB_HOST_ARCH_BITS = '32'
+DEB_HOST_ARCH_CPU = 'i386'
+DEB_HOST_ARCH_ENDIAN = 'little'
+DEB_HOST_ARCH_LIBC = 'gnu'
+DEB_HOST_ARCH_OS = 'linux'
+DEB_HOST_GNU_CPU = 'i686'
+DEB_HOST_GNU_SYSTEM = 'linux-gnu'
+DEB_HOST_GNU_TYPE = 'i686-linux-gnu'
+DEB_HOST_MULTIARCH = 'i386-linux-gnu'
+
+[binaries]
+ar = DEB_HOST_GNU_TYPE + '-ar'
+c = DEB_HOST_GNU_TYPE + '-gcc-8'
+cpp = DEB_HOST_GNU_TYPE + '-g++-8'
+objcopy = DEB_HOST_GNU_TYPE + '-objcopy'
+pkgconfig = DEB_HOST_GNU_TYPE + '-pkg-config'
+strip = DEB_HOST_GNU_TYPE + '-strip'
+
+[built-in options]
+libdir = 'lib/' + DEB_HOST_MULTIARCH
+
+[host_machine]
+system = DEB_HOST_ARCH_OS
+cpu_family = 'x86'
+cpu = DEB_HOST_GNU_CPU
+endian = DEB_HOST_ARCH_ENDIAN

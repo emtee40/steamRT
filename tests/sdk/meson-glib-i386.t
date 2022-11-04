@@ -30,7 +30,9 @@ n=0
 
 for compiler in \
     clang \
+    clang-7 \
     gcc \
+    gcc-8 \
 ; do
     meson setup \
         --cross-file "i686-linux-gnu-${compiler}.txt" \
