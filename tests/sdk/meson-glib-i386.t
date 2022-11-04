@@ -30,8 +30,35 @@ n=0
 
 for compiler in \
     clang \
+    clang-9 \
+    clang-11 \
+    clang-13 \
     gcc \
+    gcc-9 \
+    gcc-10 \
 ; do
+    case "$compiler" in
+        (clang | clang-11 | gcc | gcc-10)
+            # default version, guaranteed to be present in SDK
+            ;;
+
+        (gcc*)
+            if ! command -v "i686-linux-gnu-$compiler" >/dev/null; then
+                n=$((n + 1))
+                echo "ok $n # SKIP i686-linux-gnu-$compiler not in PATH"
+                continue
+            fi
+            ;;
+
+        (clang*)
+            if ! command -v "$compiler" >/dev/null; then
+                n=$((n + 1))
+                echo "ok $n # SKIP $compiler not in PATH"
+                continue
+            fi
+            ;;
+    esac
+
     meson setup \
         --cross-file "i686-linux-gnu-${compiler}.txt" \
         "$tmpdir/b" \
