@@ -29,7 +29,7 @@ export LC_ALL=C.UTF-8
 
 n=0
 
-meson --cross-file gcc-m32.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
+meson setup --cross-file gcc-m32.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
 ninja -v -C "$tmpdir/b"
 "$tmpdir/b/hello"
 ninja -v -C "$tmpdir/b" clean
@@ -37,7 +37,7 @@ n=$((n + 1))
 echo "ok $n"
 rm -fr "$tmpdir/b"
 
-meson --cross-file gcc-5-m32.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
+meson setup --cross-file gcc-5-m32.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
 ninja -v -C "$tmpdir/b"
 "$tmpdir/b/hello"
 ninja -v -C "$tmpdir/b" clean
@@ -45,7 +45,7 @@ n=$((n + 1))
 echo "ok $n"
 rm -fr "$tmpdir/b"
 
-meson --cross-file gcc-9-m32.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
+meson setup --cross-file gcc-9-m32.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
 ninja -v -C "$tmpdir/b"
 "$tmpdir/b/hello"
 ninja -v -C "$tmpdir/b" clean
