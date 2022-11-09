@@ -1,3 +1,15 @@
+steamrt (4.20221109.0) UNRELEASED; urgency=medium
+
+  * build: Drop compatibility with Meson older than 0.56
+  * tests: Use `meson setup` instead of leaving the `setup` verb implicit
+  * meson: Add cross-files for i686-linux-gnu cross-compiling
+  * meson: Add cross and native files for specific compiler versions
+  * pinning: Add an example
+  * pinning: Temporarily pin src:mpg123 from unstable (Closes: #1023493)
+  * pinning: Make cross-toolchain-base installable
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 10 Nov 2022 10:34:24 +0000
+
 steamrt (4.20221102.0) medic; urgency=medium
 
   * ABI: Add libflac12, remove libflac8
