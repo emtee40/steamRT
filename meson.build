@@ -8,7 +8,7 @@ project(
         'c_std=c99',
         'warning_level=3',
     ],
-    meson_version : '>=0.49.0',
+    meson_version : '>=0.56.0',
 )
 
 python = find_program('python3', required : true)
