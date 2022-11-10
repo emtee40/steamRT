@@ -9,6 +9,11 @@ Pin-Priority: 900
 # Pin: version 1.2.3
 # Pin-Priority: 900
 
+Explanation: https://bugs.debian.org/1023493
+Package: src:mpg123
+Pin: version 1.31.1-1
+Pin-Priority: 500
+
 Explanation: Prefer packages that are distributed from a Valve repository
 Package: *
 Pin: release o=Valve Software LLC
