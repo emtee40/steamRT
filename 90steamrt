@@ -14,6 +14,17 @@ Package: src:mpg123
 Pin: version 1.31.1-1
 Pin-Priority: 500
 
+Explanation: cross-toolchain-base in bookworm is out of sync with glibc 2.36,
+Explanation: temporarily upgrade to unstable
+Package: libc6-dev-i386-cross libc6-i386-cross
+Pin: version 2.36-3cross1
+Pin-Priority: 500
+
+Explanation: let's stick to one version of cross-toolchain-base
+Package: linux-libc-dev-i386-cross
+Pin: version 6.0.6-2cross1
+Pin-Priority: 500
+
 Explanation: Prefer packages that are distributed from a Valve repository
 Package: *
 Pin: release o=Valve Software LLC
