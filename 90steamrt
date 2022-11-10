@@ -3,6 +3,12 @@ Package: *
 Pin: release o=Valve Software LLC,n=medic
 Pin-Priority: 900
 
+# Example:
+# Explanation: pin some package from unstable to fix a bug
+# Package: src:foo
+# Pin: version 1.2.3
+# Pin-Priority: 900
+
 Explanation: Prefer packages that are distributed from a Valve repository
 Package: *
 Pin: release o=Valve Software LLC
