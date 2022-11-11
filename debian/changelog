@@ -1,13 +1,14 @@
-steamrt (4.20221109.0) UNRELEASED; urgency=medium
+steamrt (4.20221111.0) medic; urgency=medium
 
   * build: Drop compatibility with Meson older than 0.56
   * tests: Use `meson setup` instead of leaving the `setup` verb implicit
   * meson: Add cross-files for i686-linux-gnu cross-compiling
   * meson: Add cross and native files for specific compiler versions
   * pinning: Add an example
-  * pinning: Make cross-toolchain-base installable
+  * pinning: Take vulkan-loader and vulkan-tools from unstable.
+    These haven't quite migrated yet, but they should migrate next week.
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 10 Nov 2022 10:34:24 +0000
+ -- Simon McVittie <smcv@collabora.com>  Fri, 11 Nov 2022 12:53:25 +0000
 
 steamrt (4.20221102.0) medic; urgency=medium
 
