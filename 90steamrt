@@ -9,11 +9,6 @@ Pin-Priority: 900
 # Pin: version 1.2.3
 # Pin-Priority: 900
 
-Explanation: https://bugs.debian.org/1023493
-Package: src:mpg123
-Pin: version 1.31.1-1
-Pin-Priority: 500
-
 Explanation: cross-toolchain-base in bookworm is out of sync with glibc 2.36,
 Explanation: temporarily upgrade to unstable
 Package: libc6-dev-i386-cross libc6-i386-cross
