@@ -42,6 +42,7 @@ libc.so.6 libc6 #MINVER#
  GLIBC_2.33@GLIBC_2.33 0
  GLIBC_2.34@GLIBC_2.34 0
  GLIBC_2.35@GLIBC_2.35 0
+ GLIBC_2.36@GLIBC_2.36 0
  GLIBC_2.3@GLIBC_2.3 0
  GLIBC_2.4@GLIBC_2.4 0
  GLIBC_2.5@GLIBC_2.5 0
@@ -49,6 +50,7 @@ libc.so.6 libc6 #MINVER#
  GLIBC_2.7@GLIBC_2.7 0
  GLIBC_2.8@GLIBC_2.8 0
  GLIBC_2.9@GLIBC_2.9 0
+ GLIBC_ABI_DT_RELR@GLIBC_ABI_DT_RELR 0
  _Exit@GLIBC_2.1.1 0
  _Fork@GLIBC_2.34 0
  _IO_2_1_stderr_@GLIBC_2.1 0
@@ -910,6 +912,9 @@ libc.so.6 libc6 #MINVER#
  alphasort64@GLIBC_2.1 0
  alphasort64@GLIBC_2.2 0
  alphasort@GLIBC_2.0 0
+ arc4random@GLIBC_2.36 0
+ arc4random_buf@GLIBC_2.36 0
+ arc4random_uniform@GLIBC_2.36 0
  argp_err_exit_status@GLIBC_2.1 0
  argp_error@GLIBC_2.1 0
  argp_failure@GLIBC_2.1 0
@@ -964,6 +969,7 @@ libc.so.6 libc6 #MINVER#
  bzero@GLIBC_2.0 0
  c16rtomb@GLIBC_2.16 0
  c32rtomb@GLIBC_2.16 0
+ c8rtomb@GLIBC_2.36 0
  call_once@GLIBC_2.28 0
  call_once@GLIBC_2.34 0
  calloc@GLIBC_2.0 0
@@ -1255,6 +1261,7 @@ libc.so.6 libc6 #MINVER#
  frexpf@GLIBC_2.0 0
  frexpl@GLIBC_2.0 0
  fscanf@GLIBC_2.0 0
+ fsconfig@GLIBC_2.36 0
  fseek@GLIBC_2.0 0
  fseeko64@GLIBC_2.1 0
  fseeko@GLIBC_2.1 0
@@ -1263,6 +1270,9 @@ libc.so.6 libc6 #MINVER#
  fsetpos@GLIBC_2.0 0
  fsetpos@GLIBC_2.2 0
  fsetxattr@GLIBC_2.3 0
+ fsmount@GLIBC_2.36 0
+ fsopen@GLIBC_2.36 0
+ fspick@GLIBC_2.36 0
  fstat64@GLIBC_2.33 0
  fstat@GLIBC_2.33 0
  fstatat64@GLIBC_2.33 0
@@ -1736,6 +1746,7 @@ libc.so.6 libc6 #MINVER#
  mbrlen@GLIBC_2.0 0
  mbrtoc16@GLIBC_2.16 0
  mbrtoc32@GLIBC_2.16 0
+ mbrtoc8@GLIBC_2.36 0
  mbrtowc@GLIBC_2.0 0
  mbsinit@GLIBC_2.0 0
  mbsnrtowcs@GLIBC_2.0 0
@@ -1788,6 +1799,8 @@ libc.so.6 libc6 #MINVER#
  moncontrol@GLIBC_2.2 0
  monstartup@GLIBC_2.0 0
  mount@GLIBC_2.0 0
+ mount_setattr@GLIBC_2.36 0
+ move_mount@GLIBC_2.36 0
  mprobe@GLIBC_2.0 0
  mprotect@GLIBC_2.0 0
  mq_close@GLIBC_2.3.4 0
@@ -1882,6 +1895,7 @@ libc.so.6 libc6 #MINVER#
  open@GLIBC_2.0 0
  open_by_handle_at@GLIBC_2.14 0
  open_memstream@GLIBC_2.0 0
+ open_tree@GLIBC_2.36 0
  open_wmemstream@GLIBC_2.4 0
  openat64@GLIBC_2.4 0
  openat@GLIBC_2.4 0
@@ -1901,6 +1915,9 @@ libc.so.6 libc6 #MINVER#
  pclose@GLIBC_2.1 0
  perror@GLIBC_2.0 0
  personality@GLIBC_2.0 0
+ pidfd_getfd@GLIBC_2.36 0
+ pidfd_open@GLIBC_2.36 0
+ pidfd_send_signal@GLIBC_2.36 0
  pipe2@GLIBC_2.9 0
  pipe@GLIBC_2.0 0
  pivot_root@GLIBC_2.2.1 0
@@ -1968,6 +1985,8 @@ libc.so.6 libc6 #MINVER#
  printf_size_info@GLIBC_2.1 0
  prlimit64@GLIBC_2.13 0
  prlimit@GLIBC_2.13 0
+ process_madvise@GLIBC_2.36 0
+ process_mrelease@GLIBC_2.36 0
  process_vm_readv@GLIBC_2.15 0
  process_vm_writev@GLIBC_2.15 0
  profil@GLIBC_2.0 0
