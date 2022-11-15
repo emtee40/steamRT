@@ -88,3 +88,6 @@ libcurl-gnutls.so.4 libcurl3-gnutls #MINVER#
  curl_url_strerror@CURL_GNUTLS_3 0
  curl_version@CURL_GNUTLS_3 0
  curl_version_info@CURL_GNUTLS_3 0
+ curl_ws_meta@CURL_GNUTLS_3 0
+ curl_ws_recv@CURL_GNUTLS_3 0
+ curl_ws_send@CURL_GNUTLS_3 0
