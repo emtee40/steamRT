@@ -1,3 +1,15 @@
+steamrt (4.20221115.0) medic; urgency=medium
+
+  * Revert "pinning: Take vulkan-loader and vulkan-tools from unstable".
+    This is no longer needed since the affected packages migrated into
+    bookworm at the weekend.
+  * pinning: Update example to fix a multiarch subtlety
+  * ABI: Migrate from freeglut3 (GLUT 2.x) to libglut3.12 (GLUT 3.x)
+  * ABI: Update glibc expectations to 2.36
+  * ABI: Update libcurl expectations to 7.86.0
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 15 Nov 2022 16:29:08 +0000
+
 steamrt (4.20221111.0) medic; urgency=medium
 
   * build: Drop compatibility with Meson older than 0.56
