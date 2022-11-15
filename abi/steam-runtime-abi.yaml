@@ -9,8 +9,6 @@ architectures:
     dpkg_name: i386
 
 shared_libraries:
-  - libglut.so.3:
-      deb: freeglut3
   - libacl.so.1
   - libasound.so.2
   - libasyncns.so.0
@@ -295,6 +293,7 @@ shared_libraries:
         - '!*'
   - libGLU.so.1:
       deb: libglu1-mesa
+  - libglut.so.3.12
   - libgmp.so.10
   - libgnutls.so.30
   - libgomp.so.1

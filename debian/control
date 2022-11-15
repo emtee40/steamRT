@@ -202,7 +202,6 @@ Package: steamrt-libdevel
 Multi-Arch: same
 Architecture: any
 Depends:
- freeglut3-dev,
  libacl1-dev,
  libasound2-dev,
  libatk1.0-dev,
@@ -227,6 +226,7 @@ Depends:
  libgdk-pixbuf-2.0-dev,
  libgl-dev,
  libglew-dev,
+ libglut-dev,
  libglib2.0-dev,
  libglu1-mesa-dev,
  libgmp-dev,
