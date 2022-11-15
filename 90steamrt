@@ -5,7 +5,7 @@ Pin-Priority: 900
 
 # Example:
 # Explanation: pin some package from unstable to fix a bug
-# Package: src:foo
+# Package: src:foo:any
 # Pin: version 1.2.3
 # Pin-Priority: 900
 
