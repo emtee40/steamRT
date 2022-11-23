@@ -109,10 +109,12 @@ libdrm.so.2 libdrm2 #MINVER#
  drmModeAttachMode@Base 0
  drmModeConnectorGetPossibleCrtcs@Base 0
  drmModeConnectorSetProperty@Base 0
+ drmModeCreateDumbBuffer@Base 0
  drmModeCreateLease@Base 0
  drmModeCreatePropertyBlob@Base 0
  drmModeCrtcGetGamma@Base 0
  drmModeCrtcSetGamma@Base 0
+ drmModeDestroyDumbBuffer@Base 0
  drmModeDestroyPropertyBlob@Base 0
  drmModeDetachMode@Base 0
  drmModeDirtyFB@Base 0
@@ -143,6 +145,7 @@ libdrm.so.2 libdrm2 #MINVER#
  drmModeGetPropertyBlob@Base 0
  drmModeGetResources@Base 0
  drmModeListLessees@Base 0
+ drmModeMapDumbBuffer@Base 0
  drmModeMoveCursor@Base 0
  drmModeObjectGetProperties@Base 0
  drmModeObjectSetProperty@Base 0
