@@ -1,3 +1,10 @@
+steamrt (4.20221123.0) medic; urgency=medium
+
+  * SDK: Depend on pkgconf instead of transitional pkg-config
+  * ABI: Update expectations for libdrm 2.4.114
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 23 Nov 2022 13:19:35 +0000
+
 steamrt (4.20221115.0) medic; urgency=medium
 
   * Revert "pinning: Take vulkan-loader and vulkan-tools from unstable".
