@@ -1,3 +1,13 @@
+steamrt (3.20221124.0) sniper; urgency=medium
+
+  * ABI: Treat two symbols in newer libedit2 as private
+  * build: Drop compatibility with Meson older than 0.56
+  * tests: Use `meson setup` instead of leaving the `setup` verb implicit
+  * meson: Add cross-files for i686-linux-gnu cross-compiling
+  * meson: Add cross and native files for specific versions
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 24 Nov 2022 19:46:34 +0000
+
 steamrt (3.20221004.1) sniper; urgency=medium
 
   * Move glslang-dev to steamrt-libdevel-non-multiarch.
