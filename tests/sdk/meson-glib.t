@@ -31,10 +31,11 @@ rm -fr "$tmpdir/b"
 for compiler in \
     clang \
     clang-14 \
+    gcc \
     gcc-12 \
 ; do
     case "$compiler" in
-        (clang | gcc-12)
+        (clang | gcc | gcc-12)
             # default version, guaranteed to be present in SDK
             # TODO: When Debian 12 freezes, also check a specific clang
             # version here
