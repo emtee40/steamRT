@@ -41,7 +41,15 @@ for compiler in \
             # version here
             ;;
 
-        (*)
+        (gcc*)
+            if ! command -v "i686-linux-gnu-$compiler" >/dev/null; then
+                n=$((n + 1))
+                echo "ok $n # SKIP i686-linux-gnu-$compiler not in PATH"
+                continue
+            fi
+            ;;
+
+        (clang*)
             if ! command -v "$compiler" >/dev/null; then
                 n=$((n + 1))
                 echo "ok $n # SKIP $compiler not in PATH"
