@@ -1,3 +1,10 @@
+steamrt (2.20221130.0) soldier; urgency=medium
+
+  * ABI: Treat two symbols in newer libedit2 as private
+  * tests: Use `meson setup` instead of leaving the `setup` verb implicit
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 30 Nov 2022 12:32:46 +0000
+
 steamrt (2.20220906.0) soldier; urgency=medium
 
   * ABI: Don't treat curl_jmpenv as a public symbol.
