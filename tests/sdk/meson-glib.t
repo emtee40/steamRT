@@ -31,12 +31,13 @@ rm -fr "$tmpdir/b"
 for compiler in \
     clang \
     clang-7 \
+    gcc \
     gcc-5 \
     gcc-8 \
     gcc-9 \
 ; do
     case "$compiler" in
-        (clang | clang-7 | gcc-8)
+        (clang | clang-7 | gcc | gcc-8)
             # default version, guaranteed to be present in SDK
             ;;
 

@@ -1,0 +1,3 @@
+[binaries]
+c = '/usr/bin/gcc'
+cpp = '/usr/bin/g++'
