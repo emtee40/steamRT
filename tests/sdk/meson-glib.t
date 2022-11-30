@@ -20,61 +20,45 @@ export LC_ALL=C.UTF-8
 
 n=0
 
-meson "$tmpdir/b" "$(pwd)/examples/meson-glib"
-ninja -v -C "$tmpdir/b"
-"$tmpdir/b/hello"
-ninja -v -C "$tmpdir/b" clean
-n=$((n + 1))
-echo "ok $n"
-rm -fr "$tmpdir/b"
+for compiler in \
+    '' \
+    gcc \
+    gcc-4.9 \
+    gcc-5 \
+    gcc-9 \
+    clang \
+    clang-3.5 \
+    clang-4.0 \
+; do
+    case "$compiler" in
+        ('' | gcc | gcc-4.9 | clang | clang-3.5)
+            # default version, guaranteed to be present in SDK
+            ;;
 
-meson --native-file gcc-4.9.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
-ninja -v -C "$tmpdir/b"
-"$tmpdir/b/hello"
-ninja -v -C "$tmpdir/b" clean
-n=$((n + 1))
-echo "ok $n"
-rm -fr "$tmpdir/b"
+        (gcc-5 | gcc-9 | clang-4.0)
+            # explicitly included in SDK
+            ;;
 
-meson --native-file gcc-5.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
-ninja -v -C "$tmpdir/b"
-"$tmpdir/b/hello"
-ninja -v -C "$tmpdir/b" clean
-n=$((n + 1))
-echo "ok $n"
-rm -fr "$tmpdir/b"
+        (*)
+            if ! command -v "$compiler" >/dev/null; then
+                n=$((n + 1))
+                echo "ok $n # SKIP $compiler not in PATH"
+                continue
+            fi
+            ;;
+    esac
 
-meson --native-file gcc-9.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
-ninja -v -C "$tmpdir/b"
-"$tmpdir/b/hello"
-ninja -v -C "$tmpdir/b" clean
-n=$((n + 1))
-echo "ok $n"
-rm -fr "$tmpdir/b"
-
-meson --native-file clang.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
-ninja -v -C "$tmpdir/b"
-"$tmpdir/b/hello"
-ninja -v -C "$tmpdir/b" clean
-n=$((n + 1))
-echo "ok $n"
-rm -fr "$tmpdir/b"
-
-meson --native-file clang-3.5.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
-ninja -v -C "$tmpdir/b"
-"$tmpdir/b/hello"
-ninja -v -C "$tmpdir/b" clean
-n=$((n + 1))
-echo "ok $n"
-rm -fr "$tmpdir/b"
-
-meson --native-file clang-4.0.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
-ninja -v -C "$tmpdir/b"
-"$tmpdir/b/hello"
-ninja -v -C "$tmpdir/b" clean
-n=$((n + 1))
-echo "ok $n"
-rm -fr "$tmpdir/b"
+    meson setup \
+        ${compiler:+--native-file "${compiler}.txt"} \
+        "$tmpdir/b" \
+        "$(pwd)/examples/meson-glib"
+    ninja -v -C "$tmpdir/b"
+    "$tmpdir/b/hello"
+    ninja -v -C "$tmpdir/b" clean
+    n=$((n + 1))
+    echo "ok $n - ${compiler-default}"
+    rm -fr "$tmpdir/b"
+done
 
 echo "1..$n"
 
