@@ -1,3 +1,12 @@
+steamrt (3.20221130.0) sniper; urgency=medium
+
+  * meson: Really install version-specific cross and native files
+  * Add Meson cross-file for gcc, for completeness.
+    This is the default, but explicit is sometimes better than implicit.
+  * ABI: Update SDL expectations to 2.26.0
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 30 Nov 2022 14:23:10 +0000
+
 steamrt (3.20221124.0) sniper; urgency=medium
 
   * ABI: Treat two symbols in newer libedit2 as private
