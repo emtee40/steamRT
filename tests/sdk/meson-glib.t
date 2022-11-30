@@ -33,11 +33,12 @@ for compiler in \
     clang-9 \
     clang-11 \
     clang-13 \
+    gcc \
     gcc-9 \
     gcc-10 \
 ; do
     case "$compiler" in
-        (clang | clang-11 | gcc-10)
+        (clang | clang-11 | gcc | gcc-10)
             # default version, guaranteed to be present in SDK
             ;;
 
