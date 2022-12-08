@@ -18,6 +18,7 @@ lint:
     tags:
         - docker
         - linux
+        - x86_64
     image: docker.internal.steamos.cloud/steamos/package-builder:bullseye
     # Assume Gitlab-CI uses bash, not sh (bash is the default)
     script: |
