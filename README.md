@@ -25,8 +25,12 @@ How this fits into the overall Steam Runtime project
     but the choice of the actual packages to include is mostly delegated to
     `steamrt`.
 
-3. Turn the container runtime into a Steampipe depot.  This is controlled by
-    [steamlinuxruntime](https://gitlab.steamos.cloud/steamrt/steamlinuxruntime).
+3. Turn the container runtime into a Steampipe depot. This is controlled by
+    the `populate-depot` script and requires adding a copy of the
+    `pressure-vessel` container runtime launcher, both of which are part of
+    [steam-runtime-tools](https://gitlab.steamos.cloud/steamrt/steam-runtime-tools).
+    The dependencies for `pressure-vessel` are taken from
+    Steam Runtime 1 'scout'.
 
 Why is this Steam Runtime 2 when heavy was released first?
 ----------------------------------------------------------
