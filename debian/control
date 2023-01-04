@@ -220,7 +220,7 @@ Depends:
  libelf-dev,
  libexif-dev,
  libexpat1-dev,
- libffi-dev,
+ libffi-dev (>= 3.4.4),
  libfl-dev,
  libflac-dev,
  libfontconfig-dev,

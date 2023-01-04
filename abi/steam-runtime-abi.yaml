@@ -233,7 +233,7 @@ shared_libraries:
       deb: libexpat1
   - libexslt.so.0:
       deb: libxslt1.1
-  - libffi.so.7
+  - libffi.so.8
   - libFLAC.so.12
   - libfl.so.2:
       # Relies on host application providing yylex() symbol
