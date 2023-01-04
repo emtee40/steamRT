@@ -1,3 +1,15 @@
+steamrt (4.20230104.0) medic; urgency=medium
+
+  * ABI: Replace libffi.so.7 with libffi.so.8
+  * tests: Fix check for presence of i686-linux-gnu-gcc-* cross-compilers
+  * Add Meson cross-file for gcc, for completeness.
+    This is the default, but explicit is sometimes better than implicit.
+  * CI: Specifically use an x86_64 runner.
+    Future-proofing against non-x86 runners maybe becoming available
+    (infrastructure/tasks#75).
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 04 Jan 2023 18:40:17 +0000
+
 steamrt (4.20221123.0) medic; urgency=medium
 
   * SDK: Depend on pkgconf instead of transitional pkg-config
