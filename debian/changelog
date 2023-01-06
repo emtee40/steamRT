@@ -1,3 +1,13 @@
+steamrt (2.20230106.0) UNRELEASED; urgency=medium
+
+  * SDK: Add detached debug symbols for libatomic
+  * Update README for merge of s-r-t with SteamLinuxRuntime
+  * CI: Specifically use an x86_64 runner.
+    Future-proofing against non-x86 runners maybe becoming available
+    (infrastructure/tasks#75).
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 06 Jan 2023 18:45:35 +0000
+
 steamrt (2.20221130.0) soldier; urgency=medium
 
   * ABI: Treat two symbols in newer libedit2 as private
