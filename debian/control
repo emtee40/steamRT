@@ -172,6 +172,7 @@ Multi-Arch: same
 Architecture: any
 Section: debug
 Depends:
+ libatomic1-dbg,
  libc6-dbg,
  libffi6-dbg,
  libgcc1-dbg,
