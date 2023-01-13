@@ -2,6 +2,7 @@
 /*.debhelper.log
 /*.substvars
 /.debhelper/
+/autoconf2.69/
 /files
 /steamrt-container-host-compat.dirs
 /steamrt-container-host-compat.links
