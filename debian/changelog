@@ -1,5 +1,6 @@
-steamrt (2.20230113.0) UNRELEASED; urgency=medium
+steamrt (2.20230113.0) soldier; urgency=medium
 
+  * ABI: Update expectations for SDL 2.26.x
   * SDK: Add detached debug symbols for libatomic
   * SDK: Add an autoconf2.69 binary package for command-line compat.
     In later versions of Debian, the default autoconf is a newer version,
@@ -10,7 +11,7 @@ steamrt (2.20230113.0) UNRELEASED; urgency=medium
     Future-proofing against non-x86 runners maybe becoming available
     (infrastructure/tasks#75).
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 13 Jan 2023 15:34:03 +0000
+ -- Simon McVittie <smcv@collabora.com>  Fri, 13 Jan 2023 16:26:11 +0000
 
 steamrt (2.20221130.0) soldier; urgency=medium
 
