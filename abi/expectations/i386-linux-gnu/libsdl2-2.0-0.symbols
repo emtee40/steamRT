@@ -136,6 +136,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GameControllerGetProductVersion@Base 0
  SDL_GameControllerGetSensorData@Base 0
  SDL_GameControllerGetSensorDataRate@Base 0
+ SDL_GameControllerGetSensorDataWithTimestamp@Base 0
  SDL_GameControllerGetSerial@Base 0
  SDL_GameControllerGetStringForAxis@Base 0
  SDL_GameControllerGetStringForButton@Base 0
@@ -202,6 +203,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GetGrabbedWindow@Base 0
  SDL_GetHint@Base 0
  SDL_GetHintBoolean@Base 0
+ SDL_GetJoystickGUIDInfo@Base 0
  SDL_GetKeyFromName@Base 0
  SDL_GetKeyFromScancode@Base 0
  SDL_GetKeyName@Base 0
@@ -229,6 +231,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GetPowerInfo@Base 0
  SDL_GetPrefPath@Base 0
  SDL_GetPreferredLocales@Base 0
+ SDL_GetPrimarySelectionText@Base 0
  SDL_GetQueuedAudioSize@Base 0
  SDL_GetRGB@Base 0
  SDL_GetRGBA@Base 0
@@ -287,6 +290,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GetWindowPixelFormat@Base 0
  SDL_GetWindowPosition@Base 0
  SDL_GetWindowSize@Base 0
+ SDL_GetWindowSizeInPixels@Base 0
  SDL_GetWindowSurface@Base 0
  SDL_GetWindowTitle@Base 0
  SDL_GetWindowWMInfo@Base 0
@@ -335,6 +339,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_HasLSX@Base 0
  SDL_HasMMX@Base 0
  SDL_HasNEON@Base 0
+ SDL_HasPrimarySelectionText@Base 0
  SDL_HasRDTSC@Base 0
  SDL_HasSSE2@Base 0
  SDL_HasSSE3@Base 0
@@ -553,6 +558,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_ReportAssertion@Base 0
  SDL_ResetAssertionReport@Base 0
  SDL_ResetHint@Base 0
+ SDL_ResetHints@Base 0
  SDL_ResetKeyboard@Base 0
  SDL_RestoreWindow@Base 0
  SDL_SIMDAlloc@Base 0
@@ -570,6 +576,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_SensorClose@Base 0
  SDL_SensorFromInstanceID@Base 0
  SDL_SensorGetData@Base 0
+ SDL_SensorGetDataWithTimestamp@Base 0
  SDL_SensorGetDeviceInstanceID@Base 0
  SDL_SensorGetDeviceName@Base 0
  SDL_SensorGetDeviceNonPortableType@Base 0
@@ -594,6 +601,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_SetModState@Base 0
  SDL_SetPaletteColors@Base 0
  SDL_SetPixelFormatPalette@Base 0
+ SDL_SetPrimarySelectionText@Base 0
  SDL_SetRelativeMouseMode@Base 0
  SDL_SetRenderDrawBlendMode@Base 0
  SDL_SetRenderDrawColor@Base 0
@@ -783,6 +791,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_sqrtf@Base 0
  SDL_sscanf@Base 0
  SDL_strcasecmp@Base 0
+ SDL_strcasestr@Base 0
  SDL_strchr@Base 0
  SDL_strcmp@Base 0
  SDL_strdup@Base 0
