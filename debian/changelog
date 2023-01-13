@@ -1,3 +1,15 @@
+steamrt (1.h.20230113.0) UNRELEASED; urgency=medium
+
+  * SDK: Add an autoconf2.69 binary package for command-line compat.
+    In later versions of Debian, the default autoconf is a newer version,
+    while autoconf2.69 is a special older version used to build gcc. We can
+    easily be compatible with both.
+  * CI: Specifically use an x86_64 runner.
+    Future-proofing against non-x86 runners maybe becoming available
+    (infrastructure/tasks#75).
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 13 Jan 2023 16:28:43 +0000
+
 steamrt (1.h.20220907.1) heavy; urgency=medium
 
   * tests: Don't assert that binutils-2.30 is available in the i386 SDK
