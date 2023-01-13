@@ -1,3 +1,12 @@
+steamrt (3.20230113.0) sniper; urgency=medium
+
+  * CI: Specifically use an x86_64 runner.
+    Future-proofing against non-x86 runners maybe becoming available
+    (infrastructure/tasks#75).
+  * Update README for merge of s-r-t with SteamLinuxRuntime
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 13 Jan 2023 15:50:35 +0000
+
 steamrt (3.20221130.0) sniper; urgency=medium
 
   * meson: Really install version-specific cross and native files
