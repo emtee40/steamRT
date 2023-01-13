@@ -1,3 +1,16 @@
+steamrt (1.20230113.0) UNRELEASED; urgency=medium
+
+  * SDK: Add an autoconf2.69 binary package for command-line compat.
+    In later versions of Debian, the default autoconf is a newer version,
+    while autoconf2.69 is a special older version used to build gcc. We can
+    easily be compatible with both.
+  * CI: Specifically use an x86_64 runner.
+    Future-proofing against non-x86 runners maybe becoming available
+    (infrastructure/tasks#75).
+  * Update README for merge of s-r-t with SteamLinuxRuntime
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 13 Jan 2023 16:30:36 +0000
+
 steamrt (1.20220919.0) scout; urgency=medium
 
   * d/control: Build an empty usr-is-merged package.
