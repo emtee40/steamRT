@@ -1,12 +1,16 @@
-steamrt (2.20230106.0) UNRELEASED; urgency=medium
+steamrt (2.20230113.0) UNRELEASED; urgency=medium
 
   * SDK: Add detached debug symbols for libatomic
+  * SDK: Add an autoconf2.69 binary package for command-line compat.
+    In later versions of Debian, the default autoconf is a newer version,
+    while autoconf2.69 is a special older version used to build gcc. We can
+    easily be compatible with both.
   * Update README for merge of s-r-t with SteamLinuxRuntime
   * CI: Specifically use an x86_64 runner.
     Future-proofing against non-x86 runners maybe becoming available
     (infrastructure/tasks#75).
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 06 Jan 2023 18:45:35 +0000
+ -- Simon McVittie <smcv@collabora.com>  Fri, 13 Jan 2023 15:34:03 +0000
 
 steamrt (2.20221130.0) soldier; urgency=medium
 
