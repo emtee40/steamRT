@@ -12,6 +12,16 @@ Homepage: https://repo.steampowered.com/
 Vcs-Git: https://gitlab.steamos.cloud/steamrt/steamrt.git
 Vcs-Browser: https://gitlab.steamos.cloud/steamrt/steamrt
 
+Package: autoconf2.69
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ autoconf (>= 2.69),
+ autoconf (<< 2.70~),
+Description: Command-line compatibility with Debian's autoconf2.69 package
+ This metapackage provides autoconf2.69, etc. as compatibility symlinks
+ to the unversioned autoconf, etc. executables.
+
 Package: steamrt-container
 Architecture: any
 Section: misc
@@ -66,6 +76,7 @@ Depends:
  apt-utils,
  aptitude,
  autoconf,
+ autoconf2.69,
  automake,
  autopoint,
  bear,

@@ -9,6 +9,8 @@
 # Uncomment this to turn on verbose mode.
 #export DH_VERBOSE=1
 
+include /usr/share/dpkg/default.mk
+
 gcc_major = 8
 
 DESTDIR := $(CURDIR)/debian/tmp
@@ -69,6 +71,12 @@ override_dh_auto_test:
 override_dh_gencontrol:
 	python3 abi/generate-dependencies.py obj-$(DEB_HOST_GNU_TYPE)/abi/steam-runtime-abi.json
 	dh_gencontrol \
+		-pautoconf2.69 \
+		-- \
+		-v2.69-0steamrt$(DEB_VERSION_UPSTREAM) \
+		${NULL}
+	dh_gencontrol \
+		--remaining-packages \
 		-- \
 		-Vsteamrt:gcc-major=$(gcc_major) \
 		${NULL}
