@@ -1,3 +1,10 @@
+steamrt (4.20230116.0) medic; urgency=medium
+
+  * ABI: Replace libtiff.so.5 with libtiff.so.6
+  * ABI: Update expectations for SDL 2.26.x
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 16 Jan 2023 11:22:28 +0000
+
 steamrt (4.20230104.0) medic; urgency=medium
 
   * ABI: Replace libffi.so.7 with libffi.so.8
