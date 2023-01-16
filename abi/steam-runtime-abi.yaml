@@ -406,7 +406,7 @@ shared_libraries:
       # https://bugs.debian.org/923940
       hidden_dependencies:
         - libtheoradec.so.1
-  - libtiff.so.5
+  - libtiff.so.6
   - libtinfo.so.6:
       compare_by:
         - versions
