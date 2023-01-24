@@ -1,7 +1,7 @@
 #!/bin/sh
 # Copyright © 2016-2018 Simon McVittie
-# Copyright © 2018-2019 Collabora Ltd.
-# SPDX-License-Identifier: BSD-3-Clause
+# Copyright © 2018-2023 Collabora Ltd.
+# SPDX-License-Identifier: MIT
 
 set -e
 set -u
