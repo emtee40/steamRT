@@ -3,8 +3,7 @@
 # Copyright © 2018-2023 Collabora Ltd.
 # SPDX-License-Identifier: MIT
 
-set -e
-set -u
+set -eu
 
 if [ -z "${G_TEST_SRCDIR-}" ]; then
     me="$(readlink -f "$0")"
