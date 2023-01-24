@@ -11,6 +11,7 @@ if [ -z "${G_TEST_SRCDIR-}" ]; then
 fi
 
 cd "$G_TEST_SRCDIR/.."
+echo "TAP version 13"
 
 if [ "${PYFLAKES:=pyflakes3}" = false ] || \
         [ -z "$(command -v "$PYFLAKES")" ]; then

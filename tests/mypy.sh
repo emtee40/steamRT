@@ -13,6 +13,7 @@ fi
 cd "$G_TEST_SRCDIR/.."
 
 export MYPYPATH="${PYTHONPATH:="$(pwd)"}"
+echo "TAP version 13"
 
 i=0
 for script in \
