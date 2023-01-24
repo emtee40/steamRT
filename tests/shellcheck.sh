@@ -26,6 +26,7 @@ for shell_script in \
         tests/sdk/*.t \
         ; do
     n=$((n + 1))
+
     if shellcheck "$shell_script" >&2; then
         echo "ok $n - $shell_script"
     else
