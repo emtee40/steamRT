@@ -12,7 +12,7 @@ fi
 
 cd "$G_TEST_SRCDIR/.."
 
-export MYPYPATH="${PYTHONPATH:=$(pwd)}"
+export MYPYPATH="${PYTHONPATH:="$(pwd)"}"
 
 i=0
 for script in \
