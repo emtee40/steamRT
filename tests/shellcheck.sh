@@ -15,6 +15,7 @@ if [ -z "${G_TEST_SRCDIR-}" ]; then
 fi
 
 cd "$G_TEST_SRCDIR/.."
+echo "TAP version 13"
 
 n=0
 for shell_script in \
