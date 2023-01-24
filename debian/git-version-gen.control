@@ -1,2 +1,2 @@
-Build-Suffix: +srt
+Build-Suffix: +bsrt2
 Avoid-Build-Suffix: +vcs
