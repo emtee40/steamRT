@@ -42,6 +42,7 @@ shared_libraries:
   - libdatrie.so.1
   - libdconf.so.1
   - libdbus-1.so.3
+  - libelf.so.1
   - libexpat.so.1
   - libexpatw.so.1:
       deb: libexpat1
