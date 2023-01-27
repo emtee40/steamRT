@@ -1,14 +1,17 @@
-steamrt (1.h.20230113.0) UNRELEASED; urgency=medium
+steamrt (1.h.20230127.0) heavy; urgency=medium
 
+  * ABI: Make libelf.so.1 part of the supported ABI.
+    It's pulled in by some relatively basic executables from
+    steam-runtime-tools.
   * SDK: Add an autoconf2.69 binary package for command-line compat.
     In later versions of Debian, the default autoconf is a newer version,
     while autoconf2.69 is a special older version used to build gcc. We can
     easily be compatible with both.
-  * CI: Specifically use an x86_64 runner.
-    Future-proofing against non-x86 runners maybe becoming available
-    (infrastructure/tasks#75).
+  * d/git-version-gen.control: Fix expected build suffix
+  * CI: Specifically use an x86_64 runner (infrastructure/tasks#75)
+  * tests: Various improvements to lint scripts
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 13 Jan 2023 16:28:43 +0000
+ -- Simon McVittie <smcv@collabora.com>  Fri, 27 Jan 2023 19:41:07 +0000
 
 steamrt (1.h.20220907.1) heavy; urgency=medium
 
