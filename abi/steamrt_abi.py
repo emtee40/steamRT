@@ -1,7 +1,8 @@
-# Copyright 2019 Collabora Ltd.
+# Copyright 2019-2021 Collabora Ltd.
 # SPDX-License-Identifier: BSD-3-Clause
 # (See debian/copyright)
 
+import fnmatch
 import os
 try:
     from typing import (
@@ -72,6 +73,10 @@ class Library:
             self.public_symbols = v.get(
                 'public_symbols', []
             )                                       # type: List[str]
+            self.track_abi = v.get(
+                'track_abi',
+                ('public_symbols' in v or 'public_symbol_versions' in v),
+            )                                       # type: bool
 
         if not self.deb:
             # Derive the canonical package name from the SONAME according
@@ -91,6 +96,44 @@ class Library:
                 raise ValueError('Unexpected SONAME {}'.format(self.soname))
 
             self.deb = self.deb.lower().replace('_', '-')
+
+    def __is_public(
+        self,
+        s,          # type: str
+        v,          # type: str
+        patterns,   # type: List[str]
+    ) -> bool:
+        for pattern in patterns:
+            if pattern == '!':
+                # This indicates that all patterns after this point
+                # are guesswork, so we don't allow them here, only at
+                # runtime
+                break
+
+            if pattern.startswith('!'):
+                result = False
+                pattern = pattern[1:]
+            else:
+                result = True
+
+            if fnmatch.fnmatchcase(s + '@' + v, pattern):
+                return result
+
+            if fnmatch.fnmatchcase(s, pattern):
+                return result
+
+        raise RuntimeError(
+            'Cannot decide whether {} in {} is public or private'.format(
+                s,
+                self.soname,
+            )
+        )
+
+    def symbol_version_is_public(self, version: str) -> bool:
+        return self.__is_public(version, version, self.public_symbol_versions)
+
+    def symbol_is_public(self, symbol: str, version: str) -> bool:
+        return self.__is_public(symbol, version, self.public_symbols)
 
 
 class Architecture:
