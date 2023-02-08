@@ -67,6 +67,10 @@ Conflicts:
 Depends:
  flatpak-xdg-utils,
  steam-runtime-tools-bin (>= 0.20210331.0),
+Provides:
+ dconf-service,
+ dbus-session-bus,
+ dbus-system-bus,
 Description: Host system compatibility for Steam Runtime containers
  This package contains symbolic links and mount points to make the
  Steam Runtime more compatible with having parts of the library stack
