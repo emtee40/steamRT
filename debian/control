@@ -63,7 +63,9 @@ Conflicts:
  steam,
  steam-installer,
  steam-launcher,
+ xdg-utils,
 Depends:
+ flatpak-xdg-utils,
  steam-runtime-tools-bin (>= 0.20210331.0),
 Description: Host system compatibility for Steam Runtime containers
  This package contains symbolic links and mount points to make the
