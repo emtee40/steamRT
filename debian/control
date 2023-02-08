@@ -27,9 +27,10 @@ Architecture: any
 Section: misc
 Depends:
  curl,
- gdbserver,
  file,
  flatpak-xdg-utils,
+ gdbserver,
+ libcap2-bin,
  libx11-data,
  locales,
  pciutils,
