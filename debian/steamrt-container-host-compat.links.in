@@ -15,6 +15,9 @@ usr/bin/steam-runtime-urlopen           usr/bin/xdg-open
 # pressure-vessel brings in the host graphics drivers.
 usr/lib/locale                          usr/lib${DEB_HOST_ARCH_BITS}/locale
 
+# Implement xdg-email by talking to xdg-desktop-portal
+usr/libexec/flatpak-xdg-utils/xdg-email usr/bin/xdg-email
+
 # Create symlinks to support the non-standard Exherbo library paths
 [amd64] usr/lib/locale                  usr/x86_64-pc-linux-gnu/lib/locale
 [amd64] lib64/ld-linux-x86-64.so.2      usr/x86_64-pc-linux-gnu/lib/ld-linux-x86-64.so.2
