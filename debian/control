@@ -30,6 +30,7 @@ Section: misc
 Depends:
  curl,
  file,
+ libcap2-bin,
  locales,
  steam-runtime-tools-bin,
  steamrt-container-host-compat,
