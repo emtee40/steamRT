@@ -52,6 +52,7 @@ Pre-Depends:
 Conflicts:
  pulseaudio,
  steam,
+ steam-installer,
  steam-launcher,
 Depends:
  steam-runtime-tools-bin (>= 0.20210331.0),
