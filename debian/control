@@ -44,6 +44,7 @@ Depends:
  steamrt-container-host-compat,
  steamrt-customizations (>= ${source:Version}),
  steamrt-libs (= ${binary:Version}),
+ sudo,
  vainfo,
  vulkan-tools,
  waffle-utils,
