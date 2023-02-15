@@ -38,6 +38,7 @@ Depends:
  steamrt-container-host-compat,
  steamrt-customizations (>= ${source:Version}),
  steamrt-libs (= ${binary:Version}),
+ sudo,
  usr-is-merged,
  vainfo,
  vulkan-tools,
