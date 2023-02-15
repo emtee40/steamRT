@@ -42,6 +42,7 @@ Depends:
  steam-runtime-tools-minimal (>= 0.20210820.0),
  steamrt-container-host-compat,
  steamrt-libs (= ${binary:Version}),
+ sudo,
  vainfo,
  vainfo-1,
  vulkan-tools,
