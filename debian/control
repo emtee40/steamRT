@@ -33,6 +33,8 @@ Depends:
  libcap2-bin,
  libx11-data,
  locales,
+ mount,
+ passwd,
  pciutils,
  python3.5,
  realpath,
