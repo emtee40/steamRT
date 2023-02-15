@@ -32,6 +32,8 @@ Depends:
  file,
  libcap2-bin,
  locales,
+ mount,
+ passwd,
  steam-runtime-tools-bin,
  steamrt-container-host-compat,
  steamrt-customizations (>= ${source:Version}),
