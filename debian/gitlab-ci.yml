@@ -11,7 +11,7 @@ variables:
 
 build:
     variables:
-        BUILD_IMAGE: docker.internal.steamos.cloud/steamos/package-builder:buster
+        BUILD_IMAGE: registry.gitlab.steamos.cloud/steamrt/sniper/sdk:beta
 
 lint:
     stage: build
