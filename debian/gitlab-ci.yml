@@ -20,25 +20,31 @@ lint:
         - linux
         - x86_64
     image: ${CI_DEPENDENCY_PROXY_GROUP_IMAGE_PREFIX}/debian:bookworm-slim
-    # Assume Gitlab-CI uses bash, not sh (bash is the default)
     script: |
         set -eux
-        set -o pipefail
+
         export DEBIAN_FRONTEND=noninteractive
+        apt -y update
+        apt -y install \
+            meson \
+            mypy \
+            pycodestyle \
+            pyflakes3 \
+            python3-yaml \
+            shellcheck \
+            ${NULL+}
 
-        apt-get -y update
-        apt-get -y install meson mypy pycodestyle pyflakes3 python3-yaml shellcheck
+        meson setup _build
 
-        mkdir -p debian/tmp/artifacts
-        meson obj-lint
-        ninja -C obj-lint
-        meson test -C obj-lint --suite lint -v 2>&1 | tee debian/tmp/artifacts/lint.log
-
-        if grep -B10 '^not ok\b' debian/tmp/artifacts/lint.log; then
-            exit 1
+        if ! LINT_WARNINGS_ARE_ERRORS=1 meson test -C _build --suite=lint -v; then
+            exit 77
         fi
-    # Failure is just a warning, as long as the package build succeeds
-    allow_failure: true
     artifacts:
         paths:
-            - debian/tmp/artifacts/lint.log
+            - _build/meson-logs/*
+        reports:
+            junit: _build/meson-logs/testlog.junit.xml
+        when: always
+    needs: []   # no dependencies
+    allow_failure:
+        exit_codes: 77
