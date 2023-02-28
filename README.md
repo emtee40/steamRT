@@ -56,7 +56,7 @@ Some games also default to being run in this container on Linux desktop
 systems, for example Dota 2 since its January 2022 update.
 
 Since July 2021, the *Steam Linux Runtime* compatibility tool has the
-designe described here:
+design described here:
 <https://github.com/ValveSoftware/steam-runtime/blob/master/doc/possible-designs.md#2018-ld_library_path-scout-runtime--newer-platform--scout-again>.
 This is a Steam Runtime 2 'soldier' container, with the
 Steam Runtime 1 'scout' `LD_LIBRARY_PATH`-based runtime overlaid onto it
