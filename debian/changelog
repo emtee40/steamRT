@@ -1,6 +1,6 @@
-steamrt (1.20230113.0) UNRELEASED; urgency=medium
+steamrt (1.20230228.0) scout; urgency=medium
 
-  * Update README for merge of s-r-t with SteamLinuxRuntime
+  * Update and expand README
   * ABI: Update expected symbols for SDL 2.26.3
   * SDK: Add an autoconf2.69 binary package for command-line compatibility
     with later Debian releases
@@ -19,7 +19,7 @@ steamrt (1.20230113.0) UNRELEASED; urgency=medium
   * CI: Replace uses of deprecated SteamOS CI image with Steam Runtime 3
     'sniper' and plain Debian
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 28 Feb 2023 12:13:49 +0000
+ -- Simon McVittie <smcv@collabora.com>  Tue, 28 Feb 2023 13:02:13 +0000
 
 steamrt (1.20220919.0) scout; urgency=medium
 
