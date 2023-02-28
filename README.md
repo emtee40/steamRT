@@ -24,8 +24,8 @@ How this fits into the overall Steam Runtime project
 1. Build .deb packages for the content of the Steam Runtime.
     `steamrt` is one of these packages.
 
-2. For `scout` and `heavy` only: Put together the .deb packages into the
-    `LD_LIBRARY_PATH`-based Steam Runtime.
+2. Put together the .deb packages into the `LD_LIBRARY_PATH`-based
+    Steam Runtime.
     This step is done by the scripts in
     [steam-runtime](https://github.com/ValveSoftware/steam-runtime),
     but the choice of the actual packages to include is mostly delegated to
@@ -39,10 +39,24 @@ How this fits into the overall Steam Runtime project
     `steamrt`.
 
 In theory `heavy` could be used as a container runtime to run games, but
-`soldier` is a better thing to use for that.
+`soldier` or `sniper` is a better thing to use for that.
+
+Release notes
+-------------
+
+Release notes for heavy updates are available:
+<https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Heavy-release-notes>.
+The newest entries in these release notes will often describe beta
+releases that are not yet installed by default.
 
 Where can I get it?
 -------------------
+
+A copy of the `heavy` `LD_LIBRARY_PATH`-based Steam Runtime is included
+in Steam (specifically, it's in the
+`~/.steam/root/ubuntu12_64/steam-runtime-heavy` directory).
+This runtime is used internally by Steam and SteamVR, and is not intended
+to be used to run games or other third-party components.
 
 <https://repo.steampowered.com/steamrt-images-heavy/snapshots/> contains
 several versions of heavy. Each version's subdirectory contains:
