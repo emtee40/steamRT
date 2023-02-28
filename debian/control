@@ -433,7 +433,7 @@ Depends:
  libsdl-mixer1.2-dev,
  libsdl-ttf2.0-dev,
  libsdl1.2-dev,
- libsdl2-dev (>= 2.24.0),
+ libsdl2-dev (>= 2.26.3~),
  libsdl2-image-dev,
  libsdl2-mixer-dev,
  libsdl2-net-dev,
@@ -483,7 +483,7 @@ Architecture: any
 Section: libs
 Depends:
  ${steamrt:Libs},
- libsdl2-2.0-0 (>= 2.0.20~),
+ libsdl2-2.0-0 (>= 2.26.3~),
  libsteam-runtime-tools-0-0 (>= 0.20191112),
 Description: Library metapackage for Steam Runtime
  This metapackage provides the libraries and plugins available to games
