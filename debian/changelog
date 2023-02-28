@@ -1,15 +1,25 @@
 steamrt (1.20230113.0) UNRELEASED; urgency=medium
 
-  * SDK: Add an autoconf2.69 binary package for command-line compat.
-    In later versions of Debian, the default autoconf is a newer version,
-    while autoconf2.69 is a special older version used to build gcc. We can
-    easily be compatible with both.
+  * Update README for merge of s-r-t with SteamLinuxRuntime
+  * ABI: Update expected symbols for SDL 2.26.3
+  * SDK: Add an autoconf2.69 binary package for command-line compatibility
+    with later Debian releases
+  * container-host-compat: Add some Provides.
+    We want to be able to install clients into the container that would
+    ordinarily require a matching service, because in the Steam Runtime
+    use-case, we usually expect to get those services' sockets or bus names
+    imported into the container by pressure-vessel or Toolbx.
+  * container-host-compat: Also conflict with steam-installer
+  * container-host-compat: Create xdg-email from a package
+  * container: Include libcap2-bin, mount, passwd and sudo for Toolbx support
+  * tests: Improve lint scripts
   * CI: Specifically use an x86_64 runner.
     Future-proofing against non-x86 runners maybe becoming available
     (infrastructure/tasks#75).
-  * Update README for merge of s-r-t with SteamLinuxRuntime
+  * CI: Replace uses of deprecated SteamOS CI image with Steam Runtime 3
+    'sniper' and plain Debian
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 13 Jan 2023 16:30:36 +0000
+ -- Simon McVittie <smcv@collabora.com>  Tue, 28 Feb 2023 12:13:49 +0000
 
 steamrt (1.20220919.0) scout; urgency=medium
 
