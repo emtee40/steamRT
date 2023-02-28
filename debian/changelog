@@ -1,3 +1,19 @@
+steamrt (3.20230228.0) sniper; urgency=medium
+
+  * container-host-compat: Add some Provides.
+    We want to be able to install clients into the container that would
+    ordinarily require a matching service, because in the Steam Runtime
+    use-case, we usually expect to get those services' sockets or bus names
+    imported into the container by pressure-vessel or Toolbx.
+  * container-host-compat: Also conflict with steam-installer
+  * container-host-compat: Create xdg-email from a package
+  * container: Include libcap2-bin, mount, passwd and sudo for Toolbx support
+  * tests: Improve lint scripts
+  * CI: Replace deprecated SteamOS CI image with plain Debian
+  * d/git-version-gen.control: Fix expected build suffix
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 28 Feb 2023 13:20:44 +0000
+
 steamrt (3.20230113.0) sniper; urgency=medium
 
   * CI: Specifically use an x86_64 runner.
