@@ -1,4 +1,4 @@
-steamrt (4.20230116.1) UNRELEASED; urgency=medium
+steamrt (4.20230228.0) medic; urgency=medium
 
   * container-host-compat: Add some Provides.
     We want to be able to install clients into the container that would
@@ -11,7 +11,7 @@ steamrt (4.20230116.1) UNRELEASED; urgency=medium
   * tests: Improve lint scripts
   * CI: Replace deprecated SteamOS CI image with plain Debian
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 28 Feb 2023 11:45:21 +0000
+ -- Simon McVittie <smcv@collabora.com>  Tue, 28 Feb 2023 11:53:07 +0000
 
 steamrt (4.20230116.0) medic; urgency=medium
 
