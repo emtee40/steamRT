@@ -85,7 +85,7 @@ releases that are not yet installed by default.
 Where can I get it?
 -------------------
 
-The "Steam Linux Runtime - soldier" compatibility tool (app ID 1391110).
+The "Steam Linux Runtime - soldier" compatibility tool (app ID 1391110)
 is automatically downloaded to your Steam library as
 `common/SteamLinuxRuntime_soldier` when you select a version of Proton
 or "Steam Linux Runtime" that requires it.
@@ -115,7 +115,7 @@ several versions of soldier. Each version's subdirectory contains:
   which are published as a Docker image via
   <https://gitlab.steamos.cloud/steamrt/soldier/platform/>)
 * "SDK" container images for compiling your own software
-  (`*.Sdk-*-sysroot.tar.gz`, and `*.Sdk-*-sysroot.Dockerfile`, which can
+  (`*.Sdk-*-sysroot.tar.gz`, and `*.Sdk-*-sysroot.Dockerfile`,
   which are published as a Docker image via
   <https://gitlab.steamos.cloud/steamrt/soldier/sdk/>)
 
