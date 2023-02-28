@@ -1,3 +1,11 @@
+steamrt (1.h.20230228.0) heavy; urgency=medium
+
+  * container: Include libcap2-bin, mount, passwd and sudo for Toolbx support
+  * tests: Improve lint scripts
+  * CI: Replace deprecated SteamOS CI image with plain Debian
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 28 Feb 2023 13:04:50 +0000
+
 steamrt (1.h.20230127.0) heavy; urgency=medium
 
   * ABI: Make libelf.so.1 part of the supported ABI.
