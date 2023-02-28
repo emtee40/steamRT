@@ -6,9 +6,15 @@ of forming a `LD_LIBRARY_PATH` that merges the host OS's shared libraries
 with the shared libraries provided by Valve, it uses Linux namespace
 (container) technology to build a more predictable environment.
 
-At the time of writing, it is used as a runtime environment for Proton 5.13
-or later, which are compiled against the newer library stack and are
-incompatible with the older Steam Runtime 1 'scout'.
+soldier is used as a runtime environment for Proton 5.13 and later versions,
+which are compiled against the newer library stack and are incompatible
+with the older Steam Runtime 1 'scout'.
+
+It is also used as part of the "Steam Linux Runtime" compatibility tool, to
+run native Linux games that were designed for Steam Runtime 1 'scout'.
+Many native Linux games are run like this on the Steam Deck, and some
+games also use "Steam Linux Runtime" by default on desktop Linux, for
+example Dota 2 since January 2022.
 
 See <https://github.com/ValveSoftware/steam-runtime> for more information
 about the Steam Runtime.
@@ -68,28 +74,50 @@ multiple distro-dependent places), which is not really sustainable.
 Using namespace (container) technology to replace `/usr` with the
 runtime's libraries sidesteps both these problems.
 
+Release notes
+-------------
+
+Release notes for soldier updates are available:
+<https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Soldier-release-notes>.
+The newest entries in these release notes will often describe beta
+releases that are not yet installed by default.
+
 Where can I get it?
 -------------------
 
 The "Steam Linux Runtime - soldier" compatibility tool (app ID 1391110).
 is automatically downloaded to your Steam library as
 `common/SteamLinuxRuntime_soldier` when you select a version of Proton
-that requires it.
+or "Steam Linux Runtime" that requires it.
+
+A public beta version is available.
+To activate this, locate "Steam Linux Runtime - soldier" in your Steam
+library, open the Properties dialog, and select a beta branch from the
+Betas tab.
+Please report any regressions to
+<https://github.com/ValveSoftware/steam-runtime/issues>
+so that they can be fixed.
 
 If you need more,
 <https://repo.steampowered.com/steamrt-images-soldier/snapshots/> contains
 several versions of soldier. Each version's subdirectory contains:
 
 * source code in the `sources` subdirectory
-* container images that can run games
+* detached debug symbols in the `dbgsym` subdirectory
+* "Platform" container images that can run games
   (`*.Platform-*-runtime.tar.gz`, which can also be converted into Flatpak
   runtimes)
-* container images that can run games with debugging tools available
+* "SDK" container images that can run games with debugging tools available
   (`*.Sdk-*-runtime.tar.gz` and `*.Sdk-*-debug.tar.gz`,
   which can also be converted into Flatpak runtimes)
-* container images for compiling your own software
+* "Platform" container images for testing and QA
+  (`*.Platform-*-sysroot.tar.gz`, and `*.Platform-*-sysroot.Dockerfile`,
+  which are published as a Docker image via
+  <https://gitlab.steamos.cloud/steamrt/soldier/platform/>)
+* "SDK" container images for compiling your own software
   (`*.Sdk-*-sysroot.tar.gz`, and `*.Sdk-*-sysroot.Dockerfile`, which can
-  also be converted into a Docker image)
+  which are published as a Docker image via
+  <https://gitlab.steamos.cloud/steamrt/soldier/sdk/>)
 
 What's in this repository?
 --------------------------
@@ -101,9 +129,10 @@ dependencies on them.
 Developing software that runs in soldier
 ----------------------------------------
 
-Games that require soldier cannot yet be released on Steam. This
-will hopefully become possible in future, when the container runtime
-infrastructure is more robust.
+Native Linux games that require soldier cannot currently be released on Steam.
+The next-generation runtime for native Linux games is
+Steam Runtime 3 'sniper': for more details please see
+<https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/sniper/README.md>.
 
 A SDK environment is available as a Docker image.
 Please see <https://gitlab.steamos.cloud/steamrt/soldier/sdk> and
