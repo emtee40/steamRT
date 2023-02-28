@@ -9,6 +9,8 @@ namespace (container) technology to build a more predictable environment.
 It is structurally the same as the Steam Runtime 2 'soldier' environment
 used by Proton >= 5.13, but it is based on Debian 11 instead of Debian 10,
 so most of the included libraries are approximately 2 years newer.
+It is likely that future versions of Proton will move from soldier to
+sniper to take advantage of this newer base.
 
 See <https://github.com/ValveSoftware/steam-runtime> for more information
 about the Steam Runtime.
@@ -32,27 +34,44 @@ How this fits into the overall Steam Runtime project
     The dependencies for `pressure-vessel` are taken from
     Steam Runtime 1 'scout'.
 
+Release notes
+-------------
+
+Release notes for sniper updates are available:
+<https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Sniper-release-notes>.
+The newest entries in these release notes will often describe beta
+releases that are not yet installed by default.
+
 Where can I get it?
 -------------------
 
 The "Steam Linux Runtime - sniper" compatibility tool (app ID 1628350)
 can be added to your Steam library in the same way as older container
-runtimes. It will install into `steamapps/common/SteamLinuxRuntime_sniper`.
+runtimes.
+It will install into `steamapps/common/SteamLinuxRuntime_sniper`.
+Installing or upgrading a game that runs in the sniper environment will
+download this compatibility tool automatically.
 
 If you need more,
 <https://repo.steampowered.com/steamrt-images-sniper/snapshots/> contains
 several versions of sniper. Each version's subdirectory contains:
 
 * source code in the `sources` subdirectory
-* container images that can run games
+* detached debug symbols in the `dbgsym` subdirectory
+* "Platform" container images that can run games
   (`*.Platform-*-runtime.tar.gz`, which can also be converted into Flatpak
   runtimes)
-* container images that can run games with debugging tools available
+* "SDK" container images that can run games with debugging tools available
   (`*.Sdk-*-runtime.tar.gz` and `*.Sdk-*-debug.tar.gz`,
   which can also be converted into Flatpak runtimes)
-* container images for compiling your own software
-  (`*.Sdk-*-sysroot.tar.gz`, and `*.Sdk-*-sysroot.Dockerfile`, which can
-  also be converted into a Docker image)
+* "Platform" container images for testing and QA
+  (`*.Platform-*-sysroot.tar.gz`, and `*.Platform-*-sysroot.Dockerfile`,
+  which are published as a Docker image via
+  <https://gitlab.steamos.cloud/steamrt/sniper/platform/>)
+* "SDK" container images for compiling your own software
+  (`*.Sdk-*-sysroot.tar.gz`, and `*.Sdk-*-sysroot.Dockerfile`,
+  which are published as a Docker image via
+  <https://gitlab.steamos.cloud/steamrt/sniper/sdk/>)
 
 What's in this repository?
 --------------------------
@@ -64,14 +83,23 @@ dependencies on them.
 Developing software that runs in sniper
 ---------------------------------------
 
-Games that require sniper cannot yet be released on Steam. This
-will hopefully become possible in future, when the container runtime
-infrastructure is more robust.
-
 A SDK environment is available as an OCI image, suitable for use with
 OCI-compatible container tools such as Docker, Podman and Toolbx.
 Please see <https://gitlab.steamos.cloud/steamrt/sniper/sdk> for
 details.
+
+Native Linux games that require sniper can be released on Steam.
+The intention is that this will become available as a "self-service"
+feature via the Steamworks partner web interface, which can be used by
+any game that benefits from a newer library stack.
+However, as of early 2023, this mechanism is not yet ready, so configuring
+a game to run in sniper requires manual setup by a Valve developer.
+Please contact Valve for more information.
+
+Several open-source projects are early adopters for this feature:
+the Retroarch emulator environment uses this mechanism in all branches,
+while Battle for Wesnoth and Endless Sky use sniper on a non-default
+beta branch as of early 2023.
 
 Backporting policy
 ------------------
