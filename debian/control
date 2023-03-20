@@ -108,6 +108,7 @@ Depends:
  g++-i686-linux-gnu [amd64],
  gcc,
  gcc-${steamrt:gcc-major}-multilib,
+ gcc-12-monolithic,
  gcc-i686-linux-gnu [amd64],
  gdb,
  gdb-multiarch,
