@@ -1,0 +1,36 @@
+#!/bin/bash
+# Copyright © 2019-2023 Collabora Ltd.
+# SPDX-License-Identifier: BSD-3-Clause
+# (See debian/copyright)
+
+set -e
+set -u
+set -x
+
+# Test that we can use the mold linker.
+
+echo "1..2"
+
+tmpdir="$(mktemp -d)"
+cleanup () {
+    rm -fr "$tmpdir"
+}
+trap cleanup 0 INT QUIT ABRT PIPE TERM
+
+cp -a examples/make-glib/* "$tmpdir"
+
+make -C "$tmpdir" V=1 CFLAGS=-B/usr/libexec/mold
+strings "$tmpdir/hello" | grep mold >&2
+"$tmpdir/hello"
+make -C "$tmpdir" V=1 clean
+
+echo "ok 1"
+
+make -C "$tmpdir" V=1 CFLAGS=-fuse-ld=mold
+strings "$tmpdir/hello" | grep mold >&2
+"$tmpdir/hello"
+make -C "$tmpdir" V=1 clean
+
+echo "ok 2"
+
+# vim:set sw=4 sts=4 et ft=sh:
