@@ -1,5 +1,5 @@
 #!/bin/bash
-# Copyright © 2019-2020 Collabora Ltd.
+# Copyright © 2019-2023 Collabora Ltd.
 # SPDX-License-Identifier: BSD-3-Clause
 # (See debian/copyright)
 
@@ -37,13 +37,14 @@ for compiler in \
     gcc-5 \
     gcc-8 \
     gcc-9 \
+    gcc-12 \
 ; do
     case "$compiler" in
         ('' | clang | clang-7 | gcc | gcc-8)
             # default version, guaranteed to be present in SDK
             ;;
 
-        (gcc-5 | gcc-9)
+        (gcc-5 | gcc-9 | gcc-12)
             # explicitly included in SDK
             ;;
 

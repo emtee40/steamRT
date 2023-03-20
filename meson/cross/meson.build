@@ -9,6 +9,7 @@ if host_machine.cpu_family() in ['x86_64', 'x86']
         'gcc-8-m32.txt',
         'gcc-9-m32.txt',
         'gcc-m32.txt',
+        'gcc-12-m32.txt',
         'i686-linux-gnu-clang.txt',
         'i686-linux-gnu-clang-7.txt',
         'i686-linux-gnu-gcc.txt',

@@ -1,0 +1,6 @@
+[binaries]
+c = '/usr/bin/gcc-12'
+cpp = '/usr/bin/g++-12'
+ar = '/usr/lib/binutils-2.35/bin/ar'
+strip = '/usr/lib/binutils-2.35/bin/strip'
+pkgconfig = '/usr/bin/pkg-config'

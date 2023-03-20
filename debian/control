@@ -123,6 +123,8 @@ Depends:
  gcc-5-multilib,
  gcc-8-multilib,
  gcc-9-monolithic,
+ gcc-12-monolithic,
+ gcc-${steamrt:gcc-major}-multilib,
  gcc-i686-linux-gnu [amd64],
  gdb,
  gdb-multiarch,

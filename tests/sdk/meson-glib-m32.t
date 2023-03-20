@@ -1,5 +1,5 @@
 #!/bin/bash
-# Copyright © 2019-2020 Collabora Ltd.
+# Copyright © 2019-2023 Collabora Ltd.
 # SPDX-License-Identifier: BSD-3-Clause
 # (See debian/copyright)
 
@@ -34,6 +34,7 @@ for cross in \
     gcc-5-m32.txt \
     gcc-8-m32.txt \
     gcc-9-m32.txt \
+    gcc-12-m32.txt \
 ; do
     for aux in \
         '' \
