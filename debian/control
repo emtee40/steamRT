@@ -121,6 +121,7 @@ Depends:
  ltrace,
  make,
  meson,
+ mold [!i386],
  mount,
  nano,
  ninja-build,
