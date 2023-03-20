@@ -5,6 +5,10 @@ steamrt (3.20230419.0) UNRELEASED; urgency=medium
   * examples: Consistently respect typical compiler flags.
     This lets us exercise things like -fuse-ld=gold.
   * meson: Parameterize machine files
+  * SDK: Add and test gcc-12 backport (steamrt/tasks#258).
+    Like gcc-9 in scout and soldier, this version has been set up to use
+    statically-linked runtime libraries unconditionally.
+  * SDK: Add and test mold linker (steamrt/tasks#258)
 
  -- Simon McVittie <smcv@collabora.com>  Wed, 19 Apr 2023 14:29:28 +0100
 
