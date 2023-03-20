@@ -29,29 +29,20 @@ export LC_ALL=C.UTF-8
 
 n=0
 
-meson setup --cross-file gcc-m32.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
-ninja -v -C "$tmpdir/b"
-"$tmpdir/b/hello"
-ninja -v -C "$tmpdir/b" clean
-n=$((n + 1))
-echo "ok $n"
-rm -fr "$tmpdir/b"
-
-meson setup --cross-file gcc-5-m32.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
-ninja -v -C "$tmpdir/b"
-"$tmpdir/b/hello"
-ninja -v -C "$tmpdir/b" clean
-n=$((n + 1))
-echo "ok $n"
-rm -fr "$tmpdir/b"
-
-meson setup --cross-file gcc-9-m32.txt "$tmpdir/b" "$(pwd)/examples/meson-glib"
-ninja -v -C "$tmpdir/b"
-"$tmpdir/b/hello"
-ninja -v -C "$tmpdir/b" clean
-n=$((n + 1))
-echo "ok $n"
-rm -fr "$tmpdir/b"
+for cross in \
+    gcc-m32.txt \
+    gcc-5-m32.txt \
+    gcc-8-m32.txt \
+    gcc-9-m32.txt \
+; do
+    meson setup --cross-file "$cross" "$tmpdir/b" "$(pwd)/examples/meson-glib"
+    ninja -v -C "$tmpdir/b"
+    "$tmpdir/b/hello"
+    ninja -v -C "$tmpdir/b" clean
+    n=$((n + 1))
+    echo "ok $n"
+    rm -fr "$tmpdir/b"
+done
 
 echo "1..$n"
 
