@@ -20,6 +20,10 @@ steamrt (2.20230419.0) UNRELEASED; urgency=medium
   * SDK: Add and smoke-test binutils-2.35 backport
   * meson: Add and test native-file for binutils-2.35
   * meson: Add and test cross-file for using binutils-2.35 with gcc -m32
+  * SDK: Add and test gcc-12 backport.
+    Like gcc-9 in scout and soldier, this version has been set up to use
+    statically-linked runtime libraries unconditionally.
+  * SDK: Add and test mold linker
 
  -- Simon McVittie <smcv@collabora.com>  Wed, 19 Apr 2023 18:04:07 +0100
 
