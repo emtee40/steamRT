@@ -1,3 +1,10 @@
+steamrt (1.20230426.1) UNRELEASED; urgency=medium
+
+  * SDK: Add and test gcc-12 backport (steamrt/tasks#258)
+  * SDK: Add and test mold linker, currently 64-bit only
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 26 Apr 2023 12:56:38 +0100
+
 steamrt (1.20230426.0) scout; urgency=medium
 
   * meson: Use binutils 2.35 when using gcc-9 (steamrt/tasks#288)
