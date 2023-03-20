@@ -131,6 +131,7 @@ Depends:
  ltrace,
  make,
  meson,
+ mold [!i386],
  mount,
  ninja-build,
  passwd,
