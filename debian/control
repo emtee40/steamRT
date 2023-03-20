@@ -105,6 +105,7 @@ Depends:
  gcc-5,
  gcc-5-multilib,
  gcc-9-monolithic,
+ gcc-12-monolithic,
  gcc-multilib,
  gdb,
  gdbserver,
