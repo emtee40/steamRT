@@ -126,6 +126,7 @@ Depends:
  ltrace,
  make,
  meson,
+ mold,
  mount,
  nano,
  ninja-build,
