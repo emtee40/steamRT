@@ -1,3 +1,15 @@
+steamrt (1.20230323.0) UNRELEASED; urgency=medium
+
+  * SDK: Improve multiarch coverage (steamrt/tasks#258)
+    This moves various -dev packages from steamrt-libdevel-non-multiarch to
+    steamrt-libdevel, focusing on those that seem to be related to the Steam
+    client itself. Some have been updated with changes backported from
+    later Debian releases to be multiarch co-installable, while others were
+    already co-installable but had dependencies that were not.
+  * README: Fix a typo
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 23 Mar 2023 12:37:11 +0000
+
 steamrt (1.20230228.0) scout; urgency=medium
 
   * Update and expand README
