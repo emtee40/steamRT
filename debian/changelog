@@ -1,3 +1,13 @@
+steamrt (3.20230330.0) UNRELEASED; urgency=medium
+
+  * ABI: Add libraries required by Chromium and its various forks and
+    embedders (steam-runtime#579, steamrt/tasks#270)
+    - libcups.so.2
+    - Mozilla NSPR family (libnspr4.so etc.)
+    - Mozilla NSS family (libnss3.so etc.)
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 30 Mar 2023 13:05:35 +0100
+
 steamrt (3.20230228.0) sniper; urgency=medium
 
   * container-host-compat: Add some Provides.
