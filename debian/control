@@ -367,6 +367,8 @@ Depends:
  libfltk1.1-dev,
  libgcrypt20-dev,
  libgpg-error-dev,
+ libnspr4-dev,
+ libnss3-dev,
  ${misc:Depends},
  ${shlibs:Depends},
 Description: Development metapackage for steam-runtime - non-multiarch
