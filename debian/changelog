@@ -1,4 +1,4 @@
-steamrt (2.20230330.0) UNRELEASED; urgency=medium
+steamrt (2.20230330.0) soldier; urgency=medium
 
   * ABI: Add libcups.so.2, required by Chromium and its various forks and
     embedders (steam-runtime#579, steamrt/tasks#270)
@@ -9,7 +9,7 @@ steamrt (2.20230330.0) UNRELEASED; urgency=medium
   * SDK: Add libnspr4-dev, libnss3-dev (64-bit only)
   * README: Fix some typos
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 30 Mar 2023 17:47:10 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 30 Mar 2023 20:31:45 +0100
 
 steamrt (2.20230228.0) soldier; urgency=medium
 
