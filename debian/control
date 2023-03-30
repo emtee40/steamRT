@@ -254,6 +254,7 @@ Depends:
  libcapsule-dev,
  libcapsule-tools-relocatable,
  libcasefold-dev,
+ libcups2-dev,
  libcurl4-gnutls-dev,
  libdbus-1-dev,
  libear,
