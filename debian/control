@@ -220,6 +220,7 @@ Depends:
  libcapstone-dev,
  libcapsule-dev,
  libcapsule-tools-relocatable,
+ libcups2-dev,
  libcurl4-gnutls-dev,
  libdbus-1-dev,
  libear,
