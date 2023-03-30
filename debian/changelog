@@ -1,4 +1,4 @@
-steamrt (4.20230330.0) UNRELEASED; urgency=medium
+steamrt (4.20230330.0) medic; urgency=medium
 
   * ABI: Add libraries required by Chromium and its various forks and
     embedders (steam-runtime#579, steamrt/tasks#270)
@@ -8,7 +8,7 @@ steamrt (4.20230330.0) UNRELEASED; urgency=medium
   * SDK: Add libcups2-dev (both 32- and 64-bit)
   * SDK: Add libnspr4-dev, libnss3-dev (64-bit only)
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 30 Mar 2023 13:05:59 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 30 Mar 2023 20:33:36 +0100
 
 steamrt (4.20230228.0) medic; urgency=medium
 
