@@ -5,9 +5,11 @@ steamrt (2.20230330.0) UNRELEASED; urgency=medium
   * ABI: Add libnspr4.so to our ABI tracking.
     We already included libnspr4 in the runtime, but our diagnostic tools
     didn't validate that its main library can be loaded.
+  * SDK: Add libcups2-dev (both 32- and 64-bit)
+  * SDK: Add libnspr4-dev, libnss3-dev (64-bit only)
   * README: Fix some typos
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 30 Mar 2023 13:11:53 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 30 Mar 2023 17:47:10 +0100
 
 steamrt (2.20230228.0) soldier; urgency=medium
 
