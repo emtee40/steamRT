@@ -9,14 +9,24 @@ It's based on Debian 8 'jessie' so that it can (just about) still work with
 the version of glibc used in the oldest platforms we still try to support
 (SteamOS 2, Debian 8 and Ubuntu 14.04).
 
+* [General information about the `LD_LIBRARY_PATH` runtimes][ldlp]
+* [Release notes][]
+
 Wait, did you say 1½?
 ---------------------
 
-Yes. Version 2 of the Steam Runtime 2 was already under development at
-the time we discovered we needed some newer libraries for `steamwebhelper`.
+Yes. [Version 2 of the Steam Runtime][soldier] was already under development
+at the time we discovered we needed some newer libraries for `steamwebhelper`.
 
-It's also not a complete runtime (it doesn't have all the libraries
+heavy is also not a complete runtime (it doesn't have all the libraries
 you would need for games), so "... and a half" seems appropriate.
+
+Requirements
+------------
+
+The various Steam Runtime components share several
+[assumptions about the host distribution][distro assumptions] with
+the Steam client.
 
 How this fits into the overall Steam Runtime project
 ----------------------------------------------------
@@ -27,25 +37,23 @@ How this fits into the overall Steam Runtime project
 2. Put together the .deb packages into the `LD_LIBRARY_PATH`-based
     Steam Runtime.
     This step is done by the scripts in
-    [steam-runtime](https://github.com/ValveSoftware/steam-runtime),
+    [steam-runtime][steam-runtime],
     but the choice of the actual packages to include is mostly delegated to
     `steamrt`.
 
 3. Put together the .deb packages into a Flatpak-style container runtime.
     We don't use this to run games, only to produce a SDK environment.
-    This step is done by
-    [flatdeb-steam](https://gitlab.steamos.cloud/steamrt/flatdeb-steam),
+    This step is done by [flatdeb-steam][],
     but the choice of the actual packages to include is mostly delegated to
     `steamrt`.
 
-In theory `heavy` could be used as a container runtime to run games, but
-`soldier` or `sniper` is a better thing to use for that.
+In theory `heavy` could be used as a [container runtime][] to run games, but
+[`soldier`][soldier] or [`sniper`][soldier] is a better choice for that.
 
 Release notes
 -------------
 
-Release notes for heavy updates are available:
-<https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Heavy-release-notes>.
+[Release notes for heavy updates are available][Release notes].
 The newest entries in these release notes will often describe beta
 releases that are not yet installed by default.
 
@@ -68,7 +76,8 @@ several versions of heavy. Each version's subdirectory contains:
 * container images that can run games with debugging tools available
   (`*.Sdk-*-runtime.tar.gz` and `*.Sdk-*-debug.tar.gz`,
   which can also be converted into Flatpak runtimes)
-* container images for compiling your own software
+* container images for compiling `heavy`-dependent software such as
+  `steamwebhelper`
   (`*.Sdk-*-sysroot.tar.gz`, and `*.Sdk-*-sysroot.Dockerfile`, which can
   also be converted into a Docker image)
 
@@ -84,13 +93,20 @@ Developing software that runs in heavy
 
 Please don't.
 
+Older software (such as legacy games), and newer software that needs to run
+on as many platforms as possible (such as [pressure-vessel][]),
+should use [scout][] instead.
+
+Newer games and other software with modern dependencies
+(such as [Retroarch][]) can use [sniper][] instead.
+
 Backporting policy
 ------------------
 
 ### What we can backport into heavy
 
-This is mostly the same as scout, because the primary product for both
-scout and heavy is a `LD_LIBRARY_RUNTIME`-based runtime.
+This is mostly the same as [scout][], because the primary product for both
+scout and heavy is a [`LD_LIBRARY_RUNTIME`-based runtime][ldlp].
 
 In general, we can backport application-level libraries like Pipewire
 and SDL, subject to some conditions:
@@ -171,3 +187,21 @@ non-backwards-compatible changes while keeping the same SONAME.
 We generally should not backport bug-fixes and new features that have
 not been included in upstream's version control system, and preferably
 included in a formal release as well.
+
+<!-- References: -->
+
+[Guide for game developers]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/slr-for-game-developers.md
+[Platform]: https://gitlab.steamos.cloud/steamrt/heavy/platform
+[Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Heavy-release-notes
+[Retroarch]: https://github.com/libretro/RetroArch/issues/14266
+[SDK]: https://gitlab.steamos.cloud/steamrt/heavy/sdk
+[container runtime]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/container-runtime.md
+[distro assumptions]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/distro-assumptions.md
+[flatdeb-steam]: https://gitlab.steamos.cloud/steamrt/flatdeb-steam
+[ldlp]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/ld-library-path-runtime.md
+[pressure-vessel]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/pressure-vessel.md
+[scout]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/scout/README.md
+[soldier]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/soldier/README.md
+[sniper]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/sniper/README.md
+[steam-runtime-tools]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools
+[steam-runtime]: https://github.com/ValveSoftware/steam-runtime
