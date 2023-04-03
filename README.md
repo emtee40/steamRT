@@ -11,13 +11,26 @@ This has two uses:
     <https://github.com/ValveSoftware/steam-runtime/blob/master/doc/possible-designs.md#2018-ld_library_path-scout-runtime>
 
 * It supplies the build environment and bundled libraries for the
-    `pressure-vessel` tools that start the Steam Linux Runtime
+    [pressure-vessel][] tools that start the Steam Linux Runtime
     container. This is because we need the dependencies of
     `pressure-vessel` to be as old as possible, so that they work on
     as many systems as possible.
 
-See <https://github.com/ValveSoftware/steam-runtime> for more information
-about the Steam Runtime.
+Quick reference links:
+
+* [General information about the `LD_LIBRARY_PATH` runtimes][ldlp]
+* [General information about the container runtimes][container runtime]
+* Release notes: [scout library stack][Release notes],
+    [Steam Linux Runtime scout-on-soldier container][SLR release notes]
+* [SDK][]
+* [Guide for game developers][]
+
+Requirements
+------------
+
+The various Steam Runtime components share several
+[assumptions about the host distribution][distro assumptions] with
+the Steam client.
 
 How this fits into the overall Steam Runtime project
 ----------------------------------------------------
@@ -27,44 +40,54 @@ How this fits into the overall Steam Runtime project
 
 2. Put together the .deb packages into the `LD_LIBRARY_PATH`-based
     Steam Runtime.
-    This step is done by the scripts in
-    [steam-runtime](https://github.com/ValveSoftware/steam-runtime),
+    This step is done by the scripts in [steam-runtime][],
     but the choice of the actual packages to include is mostly delegated to
     `steamrt`.
 
 3. Also put together the .deb packages into a Flatpak-style container runtime,
     used for the Platform and SDK Docker images.
-    This step is done by
-    [flatdeb-steam](https://gitlab.steamos.cloud/steamrt/flatdeb-steam),
+    This step is done by [flatdeb-steam][],
     but the choice of the actual packages to include is mostly delegated to
     `steamrt`.
 
-The Steam Linux Runtime container
----------------------------------
+The Steam Linux Runtime (scout-on-soldier) container
+----------------------------------------------------
 
 The *Steam Linux Runtime* compatibility tool allows games that were compiled
 for the Steam Runtime 1 'scout' environment to be run in a container,
 providing them with a predictable library stack that minimizes changes and
 incompatibilities as the host OS is upgraded.
-It is a separate Steam depot, like games or Proton. The third-party
-SteamDB site tracks it as
-<https://steamdb.info/app/1070560/depots/>.
+It is a separate Steam depot, like games or Proton.
+The third-party SteamDB site tracks it as
+<https://steamdb.info/app/1070560/>.
 
 The Steam Deck automatically uses the Steam Linux Runtime container for
-the majority of native Linux games.
+many native Linux games.
 Some games also default to being run in this container on Linux desktop
-systems, for example Dota 2 since its January 2022 update.
+systems, for example [Dota 2][]
+since [its January 2022 update][Dota 2 scout SLR].
+This mechanism is not currently available for third-party games on
+desktop Linux, but users can opt-in to running specific games in the
+*Steam Linux Runtime* container via *Properties* → *Compatibility*.
 
-Since July 2021, the *Steam Linux Runtime* compatibility tool has the
-design described here:
+The compatibility tool is installed automatically whenever it is selected
+to run a game, and can also be installed by running this command:
+
+    steam steam://install/1070560
+
+Since July 2021, the *Steam Linux Runtime* compatibility tool consists of a
+[Steam Runtime 2 'soldier'][soldier]
+[container][container runtime],
+with the Steam Runtime 1 'scout'
+[`LD_LIBRARY_PATH`-based runtime][ldlp]
+overlaid onto it as an additional layer.
+This design is described in more detail here:
 <https://github.com/ValveSoftware/steam-runtime/blob/master/doc/possible-designs.md#2018-ld_library_path-scout-runtime--newer-platform--scout-again>.
-This is a Steam Runtime 2 'soldier' container, with the
-Steam Runtime 1 'scout' `LD_LIBRARY_PATH`-based runtime overlaid onto it
-as an additional layer.
 
 Older versions of the *Steam Linux Runtime* compatibility tool used a
-container based on Steam Runtime 1 'scout', originally announced here:
-<https://steamcommunity.com/app/221410/discussions/0/1638675549018366706/>
+[container runtime][]
+with purely Steam Runtime 1 'scout' libraries, originally announced in
+"[Steam for Linux client adds support for Linux namespaces][]"
 and described in more detail here:
 <https://github.com/ValveSoftware/steam-runtime/blob/master/doc/possible-designs.md#2018-ld_library_path-scout-runtime--2019-pressure-vessel-scout-platform>.
 However, this turned out to have poor game compatibility in practice,
@@ -72,28 +95,29 @@ because many games were not compiled in a "pure" scout environment and
 require newer library versions than what scout provides.
 In July 2021 it was replaced by the design described above.
 
-Release notes
--------------
+## <span id="release-notes">Release notes</span>
 
-Release notes for scout updates are available:
-<https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Scout-release-notes>.
+[Release notes for scout updates are available][Release notes].
 The newest entries in these release notes will often describe beta
-releases that are not yet installed by default.
+releases that are only available via the [Steam Client beta][], or
+sometimes planned releases that are not yet available to the public.
 
-The "Steam Linux Runtime" environment has its own release notes at
-<https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/SteamLinuxRuntime-container-release-notes>
-and is also affected by changes to the "Steam Linux Runtime - soldier"
-container as described in
-<https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Soldier-release-notes>.
+The "Steam Linux Runtime" environment has
+[its own release notes][SLR release notes],
+and is also affected by
+[changes to the "Steam Linux Runtime - soldier" container][soldier release notes].
 
 Where can I get it?
 -------------------
 
+### `LD_LIBRARY_PATH` runtime
+
 The `LD_LIBRARY_PATH`-based Steam Runtime is automatically downloaded as
 part of Steam.
 Because it is built into Steam, beta versions can be selected by
-opting in to the Steam Client beta:
-<https://developer.valvesoftware.com/wiki/Category:Beta_Releases>.
+opting in to the [Steam Client beta][].
+
+### Steam Linux Runtime (scout-on-soldier) container
 
 The Steam Linux Runtime container (app ID 1070560) will be downloaded
 automatically when you install or upgrade a game that requires it, such
@@ -115,11 +139,12 @@ your Steam library, opening the Properties dialog, and choosing a beta
 branch in the Betas tab.
 Beta versions of "Steam Linux Runtime - soldier" can be selected in a
 similar way.
-Please report any regressions to
-<https://github.com/ValveSoftware/steam-runtime/issues>
+Please report any regressions to the
+[Steam Runtime issue tracker][]
 so that they can be fixed.
 
-If you need more,
+### Additional files
+
 <https://repo.steampowered.com/steamrt-images-scout/snapshots/> contains
 several versions of scout. Each version's subdirectory contains:
 
@@ -133,12 +158,12 @@ several versions of scout. Each version's subdirectory contains:
   which can also be converted into Flatpak runtimes)
 * "Platform" container images for testing and QA
   (`*.Platform-*-sysroot.tar.gz`, and `*.Platform-*-sysroot.Dockerfile`,
-  which are published as a Docker image via
-  <https://gitlab.steamos.cloud/steamrt/scout/platform/>)
+  which are published as a Docker image via the
+  [steamrt/scout/platform Gitlab project][Platform])
 * "SDK" container images for compiling your own software
   (`*.Sdk-*-sysroot.tar.gz`, and `*.Sdk-*-sysroot.Dockerfile`,
-  which are published as a Docker image via
-  <https://gitlab.steamos.cloud/steamrt/scout/sdk/>)
+  which are published as a Docker image via the
+  [steamrt/scout/sdk Gitlab project][SDK])
 
 What's in this repository?
 --------------------------
@@ -189,9 +214,12 @@ which are only installed for the primary architecture (so the
 Developing software that runs in scout
 --------------------------------------
 
-A SDK environment is available as a Docker image.
-Please see <https://gitlab.steamos.cloud/steamrt/scout/sdk> and
-<https://github.com/ValveSoftware/steam-runtime>.
+A SDK environment is available as an OCI image, suitable for use with
+OCI-compatible container tools such as Docker, Podman and Toolbx.
+Please see [the SDK project][SDK] for more details.
+
+A [guide for game developers][] provides more information on how to debug
+processes in the Steam Linux Runtime (scout-on-soldier) environment.
 
 Backporting policy
 ------------------
@@ -278,3 +306,26 @@ non-backwards-compatible changes while keeping the same SONAME.
 We generally should not backport bug-fixes and new features that have
 not been included in upstream's version control system, and preferably
 included in a formal release as well.
+
+<!-- References: -->
+
+[Dota 2 scout SLR]: https://store.steampowered.com/news/app/570/view/4978168332488878344
+[Dota 2]: https://store.steampowered.com/app/570/Dota_2/
+[Guide for game developers]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/slr-for-game-developers.md
+[Platform]: https://gitlab.steamos.cloud/steamrt/scout/platform
+[Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Scout-release-notes
+[soldier release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Soldier-release-notes
+[SLR release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/SteamLinuxRuntime-container-release-notes
+[SDK]: https://gitlab.steamos.cloud/steamrt/scout/sdk
+[Steam Client beta]: https://developer.valvesoftware.com/wiki/Category:Beta_Releases
+[Steam Runtime issue tracker]: https://github.com/ValveSoftware/steam-runtime/issues
+[Steam for Linux client adds support for Linux namespaces]: https://steamcommunity.com/app/221410/discussions/0/1638675549018366706/
+[container runtime]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/container-runtime.md
+[distro assumptions]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/distro-assumptions.md
+[flatdeb-steam]: https://gitlab.steamos.cloud/steamrt/flatdeb-steam
+[ldlp]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/ld-library-path-runtime.md
+[pressure-vessel]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/pressure-vessel.md
+[scout]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/scout/README.md
+[soldier]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/soldier/README.md
+[steam-runtime]: https://github.com/ValveSoftware/steam-runtime
+[steam-runtime-tools]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools
