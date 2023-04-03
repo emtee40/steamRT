@@ -2,7 +2,8 @@ Steam Runtime 4 'medic' prototype
 ==================================
 
 Steam Runtime 4 'medic' is a possible future runtime environment for
-Steam. It's essentially the same as Steam Runtime 2 'soldier', but based
+Steam. It's essentially the same as [Steam Runtime 2 'soldier'][soldier]
+and [Steam Runtime 3 'sniper'][sniper], but based
 on a newer version of Debian (currently Debian 12 'bookworm', which is
 under development and is predicted to be released in mid 2023).
 
@@ -12,14 +13,44 @@ namespace (container) technology to build a more predictable environment.
 Steam Runtime 2 'soldier' works the same way.
 
 At the time of writing, no versions of 'medic' have been released:
-it's a development codename for a possible future runtime, superseding
-Steam Runtime 2 'soldier'. Depending what happens during development,
+it's a development codename for a possible future runtime.
+Depending what happens during development,
 it might be released at some point in the future, or it might be rebased
 on a newer version of Debian, or Steam Runtime 4 might be something
 completely different.
 
-See <https://github.com/ValveSoftware/steam-runtime> for more information
-about the Steam Runtime.
+* [General information about the container runtimes][container runtimes]
+* [Guide for game developers][]
+
+<!-- Not available yet: * [Release notes][] -->
+<!-- Not available yet: * [SDK][] -->
+
+Requirements
+------------
+
+The various Steam Runtime components share several
+[assumptions about the host distribution][distro assumptions] with
+the Steam client.
+
+How this fits into the overall Steam Runtime project
+----------------------------------------------------
+
+1. Build .deb packages for the content of the Steam Runtime.
+    `steamrt` is one of these packages.
+
+2. Put together the .deb packages into a Flatpak-style container runtime.
+    This step is done by [flatdeb-steam][],
+    but the choice of the actual packages to include is mostly delegated to
+    `steamrt`.
+
+3. Turn the container runtime into a Steampipe depot. This is controlled by
+    the `populate-depot` script and requires adding a copy of the
+    `pressure-vessel` container runtime launcher, both of which are part of
+    [steam-runtime-tools][].
+    The dependencies for `pressure-vessel` are taken from
+    [Steam Runtime 1 'scout'][scout]
+    to ensure that it can be run on any system that is able to run the
+    Steam client.
 
 Where can I get it?
 -------------------
@@ -59,8 +90,8 @@ Games that require medic cannot yet be released on Steam.
 
 A SDK environment is not yet available to the public.
 
-Release notes
--------------
+Known issues
+------------
 
 medic includes glibc >= 2.33, so using the SDK image in Docker will
 require runc 1.0.0-rc93 or later (Debian 11 or later, Ubuntu 18.04 or
@@ -71,7 +102,7 @@ Backporting policy
 
 ### What we can backport into medic
 
-This is a bit more liberal than scout, because we're using a container
+This is more liberal than [scout][], because we're using a container
 runtime.
 
 In general, we can backport application-level libraries like Pipewire
@@ -151,3 +182,16 @@ non-backwards-compatible changes while keeping the same SONAME.
 We generally should not backport bug-fixes and new features that have
 not been included in upstream's version control system, and preferably
 included in a formal release as well.
+
+<!-- References: -->
+
+[Guide for game developers]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/slr-for-game-developers.md
+[Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Medic-release-notes
+[SDK]: https://gitlab.steamos.cloud/steamrt/medic/sdk
+[container runtimes]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/container-runtime.md
+[distro assumptions]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/distro-assumptions.md
+[flatdeb-steam]: https://gitlab.steamos.cloud/steamrt/flatdeb-steam
+[scout]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/scout/README.md
+[sniper]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/sniper/README.md
+[soldier]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/soldier/README.md
+[steam-runtime-tools]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools
