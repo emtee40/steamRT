@@ -33,6 +33,25 @@ This repository mostly provides "metapackages". This is Debian jargon for
 a package that is (almost) empty, and pulls in desired packages by having
 dependencies on them.
 
+In the Steam Runtime, we are only interested in `amd64` (Debian's name for
+64-bit PCs, also known as `x86_64`) and `i386` (Debian's name for 32-bit
+PCs, also known as `i586`, `i686` or IA-32).
+
+The Platform container that is used to run games consists of:
+
+* `steamrt-container`
+* `steamrt-container-host-compat` (both `amd64` and `i386`)
+* `steamrt-libs` (both `amd64` and `i386`)
+
+The SDK container used for debugging and compilation is based on the
+Platform, and adds:
+
+* `steamrt-dev`
+* `steamrt-libdevel` (both `amd64` and `i386`)
+* `steamrt-libdevel-non-multiarch`
+* `steamrt-libdebug` (both `amd64` and `i386`)
+* `steamrt-libdebug-non-multiarch`
+
 Developing software that runs in medic
 --------------------------------------
 
