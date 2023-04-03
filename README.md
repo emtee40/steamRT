@@ -6,14 +6,24 @@ Instead of forming a `LD_LIBRARY_PATH` that merges the host OS's shared
 libraries with the shared libraries provided by Valve, it uses Linux
 namespace (container) technology to build a more predictable environment.
 
-It is structurally the same as the Steam Runtime 2 'soldier' environment
+It is structurally the same as the [Steam Runtime 2 'soldier'][soldier]
+environment
 used by Proton >= 5.13, but it is based on Debian 11 instead of Debian 10,
 so most of the included libraries are approximately 2 years newer.
 It is likely that future versions of Proton will move from soldier to
 sniper to take advantage of this newer base.
 
-See <https://github.com/ValveSoftware/steam-runtime> for more information
-about the Steam Runtime.
+* [General information about the container runtimes][container runtimes]
+* [Release notes][]
+* [SDK][]
+* [Guide for game developers][]
+
+Requirements
+------------
+
+The various Steam Runtime components share several
+[assumptions about the host distribution][distro assumptions] with
+the Steam client.
 
 How this fits into the overall Steam Runtime project
 ----------------------------------------------------
@@ -22,23 +32,23 @@ How this fits into the overall Steam Runtime project
     `steamrt` is one of these packages.
 
 2. Put together the .deb packages into a Flatpak-style container runtime.
-    This step is done by
-    [flatdeb-steam](https://gitlab.steamos.cloud/steamrt/flatdeb-steam),
+    This step is done by [flatdeb-steam][],
     but the choice of the actual packages to include is mostly delegated to
     `steamrt`.
 
 3. Turn the container runtime into a Steampipe depot. This is controlled by
     the `populate-depot` script and requires adding a copy of the
     `pressure-vessel` container runtime launcher, both of which are part of
-    [steam-runtime-tools](https://gitlab.steamos.cloud/steamrt/steam-runtime-tools).
+    [steam-runtime-tools][].
     The dependencies for `pressure-vessel` are taken from
-    Steam Runtime 1 'scout'.
+    [Steam Runtime 1 'scout'][scout]
+    to ensure that it can be run on any system that is able to run the
+    Steam client.
 
 Release notes
 -------------
 
-Release notes for sniper updates are available:
-<https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Sniper-release-notes>.
+[Release notes for sniper updates are available][Release notes].
 The newest entries in these release notes will often describe beta
 releases that are not yet installed by default.
 
@@ -49,10 +59,23 @@ The "Steam Linux Runtime - sniper" compatibility tool (app ID 1628350)
 can be added to your Steam library in the same way as older container
 runtimes.
 It will install into `steamapps/common/SteamLinuxRuntime_sniper`.
+The third-party SteamDB site tracks it as
+<https://steamdb.info/app/1628350/>.
+
 Installing or upgrading a game that runs in the sniper environment will
 download this compatibility tool automatically.
+It can also be installed by running this command:
 
-If you need more,
+    steam steam://install/1628350
+
+A public beta version is available.
+To activate this, locate "Steam Linux Runtime - sniper" in your Steam
+library, open the Properties dialog, and select a beta branch from the
+Betas tab.
+Please report any regressions as
+[Steam Runtime issues][]
+so that they can be fixed.
+
 <https://repo.steampowered.com/steamrt-images-sniper/snapshots/> contains
 several versions of sniper. Each version's subdirectory contains:
 
@@ -66,12 +89,12 @@ several versions of sniper. Each version's subdirectory contains:
   which can also be converted into Flatpak runtimes)
 * "Platform" container images for testing and QA
   (`*.Platform-*-sysroot.tar.gz`, and `*.Platform-*-sysroot.Dockerfile`,
-  which are published as a Docker image via
-  <https://gitlab.steamos.cloud/steamrt/sniper/platform/>)
+  which are published as a Docker image via the
+  [steamrt/sniper/platform Gitlab project][Platform])
 * "SDK" container images for compiling your own software
   (`*.Sdk-*-sysroot.tar.gz`, and `*.Sdk-*-sysroot.Dockerfile`,
-  which are published as a Docker image via
-  <https://gitlab.steamos.cloud/steamrt/sniper/sdk/>)
+  which are published as a Docker image via the
+  [steamrt/sniper/sdk Gitlab project][SDK])
 
 What's in this repository?
 --------------------------
@@ -104,8 +127,10 @@ Developing software that runs in sniper
 
 A SDK environment is available as an OCI image, suitable for use with
 OCI-compatible container tools such as Docker, Podman and Toolbx.
-Please see <https://gitlab.steamos.cloud/steamrt/sniper/sdk> for
-details.
+Please see [the SDK project][SDK] for more details.
+
+A [guide for game developers][] provides more information on how to build
+and debug games in the sniper environment.
 
 Native Linux games that require sniper can be released on Steam.
 The intention is that this will become available as a "self-service"
@@ -125,7 +150,7 @@ Backporting policy
 
 ### What we can backport into sniper
 
-This is a bit more liberal than scout, because we're using a container
+This is more liberal than [scout][], because we're using a container
 runtime.
 
 In general, we can backport application-level libraries like Pipewire
@@ -205,3 +230,17 @@ non-backwards-compatible changes while keeping the same SONAME.
 We generally should not backport bug-fixes and new features that have
 not been included in upstream's version control system, and preferably
 included in a formal release as well.
+
+<!-- References: -->
+
+[Guide for game developers]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/slr-for-game-developers.md
+[Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Sniper-release-notes
+[Platform]: https://gitlab.steamos.cloud/steamrt/sniper/platform
+[SDK]: https://gitlab.steamos.cloud/steamrt/sniper/sdk
+[Steam Runtime issues]: https://github.com/ValveSoftware/steam-runtime/issues
+[container runtimes]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/container-runtime.md
+[distro assumptions]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/distro-assumptions.md
+[flatdeb-steam]: https://gitlab.steamos.cloud/steamrt/flatdeb-steam
+[scout]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/scout/README.md
+[soldier]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/soldier/README.md
+[steam-runtime-tools]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools
