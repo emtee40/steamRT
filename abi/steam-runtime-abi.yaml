@@ -93,11 +93,13 @@ shared_libraries:
       deb: libpcre3
   - libpixman-1.so.0
   - libpng12.so.0
+  - libpulse.so.0
   - libquadmath.so.0
   - libselinux.so.1
   - libsqlite3.so.0
   - libstdc++.so.6
   - libthai.so.0
+  - libudev.so.1
   - libuuid.so.1
   - libvulkan.so.1
   - libX11.so.6
@@ -116,6 +118,7 @@ shared_libraries:
   - libXfixes.so.3
   - libXi.so.6
   - libXinerama.so.1
+  - libxkbcommon.so.0
   - libxml2.so.2:
       deb: libxml2
   - libXrandr.so.2
