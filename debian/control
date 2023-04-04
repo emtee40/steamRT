@@ -206,10 +206,15 @@ Architecture: any
 Multi-Arch: same
 Depends:
  glslang-dev,
+ libasound2-dev,
  libc6-dev,
  libcapsule-dev,
  libcapsule-tools-relocatable,
+ libdbus-1-dev,
+ libdrm-dev,
  libear,
+ libgbm-dev,
+ libgl1-mesa-dev,
  libglib2.0-dev,
  libncurses5-dev,
  libncursesw5-dev,
@@ -221,6 +226,10 @@ Depends:
  libva-dev,
  libvulkan-dev,
  libwaffle-dev,
+ libx11-dev,
+ libxext-dev,
+ libxrandr-dev,
+ libxss-dev,
  uuid-dev,
 Description: Development metapackage for steam-runtime - multiarch
  This metapackage provides development files to build games against
@@ -232,15 +241,10 @@ Description: Development metapackage for steam-runtime - multiarch
 Package: steamrt-libdevel-non-multiarch
 Architecture: any
 Depends:
- libasound2-dev,
  libatk-bridge2.0-dev,
  libatspi2.0-dev,
  libcups2-dev,
- libdbus-1-dev,
- libdrm-dev,
  libegl1-mesa-dev,
- libgbm-dev,
- libgl1-mesa-dev,
  libgles2-mesa-dev,
  libglew-dev,
  libglewmx-dev,
@@ -255,15 +259,10 @@ Depends:
  libnss3-dev,
  libpci-dev,
  libpulse-dev,
- libudev-dev,
- libx11-dev,
  libxcursor-dev,
- libxext-dev,
  libxfixes-dev,
  libxi-dev,
  libxkbcommon-dev,
- libxrandr-dev,
- libxss-dev,
  ${misc:Depends},
  ${shlibs:Depends},
 Description: Development metapackage for steam-runtime - non-multiarch
