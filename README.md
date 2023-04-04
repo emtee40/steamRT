@@ -1,20 +1,27 @@
 Steam Runtime 1 'scout'
 =======================
 
-scout is the traditional Steam Runtime, which has been used for the Steam
-client and all games since the initial public release of Steam for Linux.
+scout is the traditional Steam Runtime, which has been used for the
+Steam client and the majority of native Linux games since the initial
+public release of Steam for Linux.
 
-This has two uses:
+This has three uses:
 
 * It's the basis for the traditional `LD_LIBRARY_PATH`-based Steam Runtime,
     `~/.steam/steam/ubuntu12_32/steam-runtime`, described here:
-    <https://github.com/ValveSoftware/steam-runtime/blob/master/doc/possible-designs.md#2018-ld_library_path-scout-runtime>
+    <https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/ld-library-path-runtime.md>
+
+* It provides additional libraries for the Steam Linux Runtime
+    (scout-on-soldier) container, described below, to provide compatibility
+    for older games that were originally intended to run in the
+    `LD_LIBRARY_PATH`-based runtime.
 
 * It supplies the build environment and bundled libraries for the
-    [pressure-vessel][] tools that start the Steam Linux Runtime
-    container. This is because we need the dependencies of
-    `pressure-vessel` to be as old as possible, so that they work on
-    as many systems as possible.
+    [pressure-vessel][] tools that start the various Steam Linux Runtime
+    containers, both for scout-on-soldier and for the newer soldier
+    and sniper runtimes. This is because we need the dependencies of
+    `pressure-vessel` to be as old as possible, so that they work on as
+    many systems as possible.
 
 Quick reference links:
 
