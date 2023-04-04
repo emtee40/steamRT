@@ -1,3 +1,12 @@
+steamrt (1.h.20230404.0) UNRELEASED; urgency=medium
+
+  * README: Improve cross-references
+  * SDK: Add most of the libraries required by SDL (steamrt/tasks#271)
+  * SDK: Provide both amd64 and i386 -dev libraries where easy to do so
+  * ABI: Add most of the libraries required by SDL
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 04 Apr 2023 19:20:37 +0100
+
 steamrt (1.h.20230228.0) heavy; urgency=medium
 
   * container: Include libcap2-bin, mount, passwd and sudo for Toolbx support
