@@ -1,11 +1,13 @@
-steamrt (1.h.20230404.0) UNRELEASED; urgency=medium
+steamrt (1.h.20230405.0) UNRELEASED; urgency=medium
 
-  * README: Improve cross-references
-  * SDK: Add most of the libraries required by SDL (steamrt/tasks#271)
+  * Platform, SDK: Add most of the libraries required by SDL
+    (steamrt/tasks#271)
+  * Platform, SDK: Add a backport of the Pipewire client library
+    (steamrt/tasks#271)
   * SDK: Provide both amd64 and i386 -dev libraries where easy to do so
-  * ABI: Add most of the libraries required by SDL
+  * README: Improve cross-references
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 04 Apr 2023 19:20:37 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 05 Apr 2023 12:58:55 +0100
 
 steamrt (1.h.20230228.0) heavy; urgency=medium
 
