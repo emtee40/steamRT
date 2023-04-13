@@ -76,6 +76,7 @@ Depends:
  bear,
  binutils,
  binutils-2.30 [amd64],
+ binutils-2.35,
  bison,
  bsdmainutils,
  bubblewrap,
