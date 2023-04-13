@@ -92,6 +92,7 @@ Depends:
  autopoint,
  bear,
  binutils,
+ binutils-2.35,
  bison,
  bsdmainutils,
  bubblewrap,
@@ -241,6 +242,7 @@ Package: steamrt-libdevel
 Multi-Arch: same
 Architecture: any
 Depends:
+ binutils-2.35-for-host,
  freeglut3-dev,
  glslang-dev,
  libacl1-dev,
