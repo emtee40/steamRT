@@ -1,3 +1,13 @@
+steamrt (1.h.20230413.0) UNRELEASED; urgency=medium
+
+  * SDK: Add binutils-2.35 backport
+  * SDK: Add and test gcc-12 backport.
+    Like gcc-9, this version has been set up to use statically-linked runtime
+    libraries unconditionally.
+  * SDK: Add and test mold linker (64-bit only)
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 13 Apr 2023 20:15:48 +0100
+
 steamrt (1.h.20230405.0) heavy; urgency=medium
 
   * Platform, SDK: Add most of the libraries required by SDL
