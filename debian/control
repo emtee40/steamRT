@@ -88,7 +88,9 @@ Depends:
  autoconf2.69,
  automake-1.15,
  bear,
+ binutils,
  binutils-2.30,
+ binutils-2.35,
  bubblewrap,
  build-essential,
  busybox,
@@ -279,6 +281,7 @@ Multi-Arch: same
 Architecture: any
 Depends:
  binutils-2.30-for-host,
+ binutils-2.35-for-host,
  freeglut3-dev,
  glslang-dev,
  libappindicator-dev,
