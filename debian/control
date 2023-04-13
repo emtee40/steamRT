@@ -76,6 +76,7 @@ Depends:
  bear,
  binutils,
  binutils-2.30 [amd64],
+ binutils-2.35,
  bison,
  bsdmainutils,
  bubblewrap,
@@ -206,6 +207,7 @@ Package: steamrt-libdevel
 Architecture: any
 Multi-Arch: same
 Depends:
+ binutils-2.35-for-host,
  glslang-dev,
  libasound2-dev,
  libc6-dev,
