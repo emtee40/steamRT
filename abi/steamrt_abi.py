@@ -67,6 +67,9 @@ class Library:
                 'from_host_system', False)          # type: bool
             self.generate_dependency = v.get(
                 'generate_dependency', True)        # type: bool
+            self.multiarch = v.get(
+                'multiarch', False,
+            )                                       # type: bool
             self.public_symbol_versions = v.get(
                 'public_symbol_versions', []
             )                                       # type: List[str]
@@ -152,6 +155,7 @@ class Architecture:
             'dpkg_name',
             multiarch_tuple.split('-')[0]
         )   # type: str
+        self.subset = bool(data.get('subset', False))
 
 
 class AbiData:
