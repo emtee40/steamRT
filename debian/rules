@@ -51,7 +51,9 @@ override_dh_auto_test:
 	test "$$(gcc -dumpversion)" = $(gcc_major)
 
 override_dh_gencontrol:
-	python3 abi/generate-dependencies.py obj-$(DEB_HOST_GNU_TYPE)/abi/steam-runtime-abi.json
+	python3 abi/generate-dependencies.py \
+		$(DEB_HOST_MULTIARCH) \
+		obj-$(DEB_HOST_GNU_TYPE)/abi/steam-runtime-abi.json
 	dh_gencontrol \
 		-- \
 		-Vsteamrt:gcc-major=$(gcc_major) \
