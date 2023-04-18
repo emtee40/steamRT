@@ -157,18 +157,12 @@ def main() -> None:
             packages.setdefault(lib.deb, set()).add(lib.soname)
 
         for package, sonames in sorted(packages.items()):
-            for soname in sonames:
-                lib = abi.shared_libraries[soname]
-
-                if lib.check_loadable:
-                    break
-            else:   # didn't break
-                continue
-
             with open(
                 os.path.join(output_dir, package + '.symbols'),
                 'w'
             ) as writer:
+                done_any = False
+
                 logger.info(
                     'Generating: %s/%s',
                     multiarch_tuple, package + '.symbols',
@@ -178,6 +172,12 @@ def main() -> None:
                     lib = abi.shared_libraries[soname]
 
                     if not lib.check_loadable:
+                        continue
+
+                    if (
+                        abi.architectures[multiarch_tuple].subset
+                        and not lib.multiarch
+                    ):
                         continue
 
                     if not gensymbols(
@@ -191,6 +191,14 @@ def main() -> None:
                             package,
                         ))
                         writer.write('# No symbols listed here yet\n')
+
+                    done_any = True
+
+                if not done_any:
+                    logger.info('(Skipped: no content)')
+                    os.remove(
+                        os.path.join(output_dir, package + '.symbols'),
+                    )
 
 
 if __name__ == '__main__':

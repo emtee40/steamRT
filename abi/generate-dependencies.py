@@ -18,12 +18,19 @@ from steamrt_abi import AbiData
 
 
 def main() -> None:
-    abi = AbiData(sys.argv[1])
+    multiarch_tuple = sys.argv[1]
+    abi = AbiData(sys.argv[2])
 
     debs = set()    # type: Set[str]
 
     for lib in abi.shared_libraries.values():
-        if lib.generate_dependency:
+        if (
+            lib.generate_dependency
+            and (
+                lib.multiarch
+                or not abi.architectures[multiarch_tuple].subset
+            )
+        ):
             debs.add(lib.deb)
 
     for deb in abi.data['extra_debs']['libs']:

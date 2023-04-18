@@ -29,6 +29,12 @@ def main() -> None:
 
     for multiarch in multiarchs:
         for lib in abi.shared_libraries.values():
+            if (
+                abi.architectures[multiarch].subset
+                and not lib.multiarch
+            ):
+                continue
+
             for libdir in (
                 os.path.join('/lib', multiarch),
                 os.path.join('/usr/lib', multiarch),
