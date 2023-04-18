@@ -7,10 +7,12 @@ architectures:
     dpkg_name: amd64
   i386-linux-gnu:
     dpkg_name: i386
+    subset: true
 
 shared_libraries:
   - libacl.so.1
-  - libasound.so.2
+  - libasound.so.2:
+      multiarch: true
   - libasyncns.so.0
   - libatk-1.0.so.0:
       deb: libatk1.0-0
@@ -32,6 +34,7 @@ shared_libraries:
       deb: libc6
       from_host_system: true
       generate_dependency: false
+      multiarch: true
       public_symbol_versions:
         - '!GLIBC_PRIVATE'
         - 'GLIBC_*'
@@ -91,6 +94,7 @@ shared_libraries:
         - '!'
         - '!*'
   - libdbus-1.so.3:
+      multiarch: true
       public_symbol_versions:
         - '!LIBDBUS_PRIVATE_*'
         - 'LIBDBUS_1_3'
@@ -105,6 +109,7 @@ shared_libraries:
   - libdrm.so.2:
       compare_by:
         - symbols
+      multiarch: true
       public_symbols:
         - '!drmAllocCpy'
         - '!drmModeReplaceFB'
@@ -227,14 +232,16 @@ shared_libraries:
         - 'write_history'
         - '!'
         - '!*'
-  - libelf.so.1
+  - libelf.so.1:
+      multiarch: true   # for steam-runtime-tools
   - libexif.so.12
   - libexpat.so.1
   - libexpatw.so.1:
       deb: libexpat1
   - libexslt.so.0:
       deb: libxslt1.1
-  - libffi.so.8
+  - libffi.so.8:
+      multiarch: true   # for GLib
   - libFLAC.so.12
   - libfl.so.2:
       # Relies on host application providing yylex() symbol
@@ -246,12 +253,15 @@ shared_libraries:
       deb: libfltk1.1
   - libfltk_images.so.1.1:
       deb: libfltk1.1
-  - libfontconfig.so.1
-  - libfreetype.so.6
+  - libfontconfig.so.1:
+      multiarch: true
+  - libfreetype.so.6:
+      multiarch: true
   - libgcc_s.so.1:
       compare_by:
         - versions
         - symbols
+      multiarch: true
       public_symbols:
         - '*'
       public_symbol_versions:
@@ -260,11 +270,14 @@ shared_libraries:
   - libgdk_pixbuf-2.0.so.0
   - libGL.so.1:
       from_host_system: true
+      multiarch: true   # for steam-runtime-tools
   - libGLEW.so.2.2
   - libgio-2.0.so.0:
       deb: libglib2.0-0
+      multiarch: true
   - libglib-2.0.so.0:
       deb: libglib2.0-0
+      multiarch: true
       public_symbols:
         - '!glib__private__'
         - '!glib_gettext'
@@ -276,18 +289,21 @@ shared_libraries:
         - '!*'
   - libgmodule-2.0.so.0:
       deb: libglib2.0-0
+      multiarch: true
       public_symbols:
         - 'g_*'
         - '!'
         - '!*'
   - libgobject-2.0.so.0:
       deb: libglib2.0-0
+      multiarch: true
       public_symbols:
         - 'g_*'
         - '!'
         - '!*'
   - libgthread-2.0.so.0:
       deb: libglib2.0-0
+      multiarch: true
       public_symbols:
         - 'g_*'
         - '!'
@@ -295,14 +311,17 @@ shared_libraries:
   - libGLU.so.1:
       deb: libglu1-mesa
   - libglut.so.3.12
-  - libgmp.so.10
-  - libgnutls.so.30
+  - libgmp.so.10:
+      multiarch: true
+  - libgnutls.so.30:
+      multiarch: true
   - libgomp.so.1
   - libgpg-error.so.0
   - libgdk-3.so.0:
       deb: libgtk-3-0
   - libgtk-3.so.0
-  - libgudev-1.0.so.0
+  - libgudev-1.0.so.0:
+      multiarch: true
   - libibus-1.0.so.5
   - libICE.so.6
   - libidn2.so.0
@@ -313,11 +332,13 @@ shared_libraries:
       deb: libjack-jackd2-0
   - libjpeg.so.62:
       deb: libjpeg62-turbo
-  - libjson-glib-1.0.so.0
+  - libjson-glib-1.0.so.0:
+      multiarch: true   # for steam-runtime-tools
   - liblapack.so.3:
       deb: libopenblas0-pthread
   - liblcms2.so.2
-  - libmpg123.so.0
+  - libmpg123.so.0:
+      multiarch: true
   - libncurses.so.6
   - libform.so.6:
       deb: libncurses6
@@ -341,11 +362,14 @@ shared_libraries:
       aliases:
         - libOSMesa.so.6
       deb: libosmesa6
-  - libogg.so.0
+      multiarch: true
+  - libogg.so.0:
+      multiarch: true
   - libopenal.so.1
   - libopenblas.so.0:
       deb: libopenblas0-pthread
-  - libopus.so.0
+  - libopus.so.0:
+      multiarch: true
   - libopusfile.so.0
   - libopusurl.so.0:
       deb: libopusfile0
@@ -365,12 +389,15 @@ shared_libraries:
   - libplds4.so:
       deb: libnspr4
   - libpng16.so.16
-  - libpulse.so.0
+  - libpulse.so.0:
+      multiarch: true
   - libpulse-simple.so.0:
       deb: libpulse0
+      multiarch: true
   - libquadmath.so.0
   - libsamplerate.so.0
   - libSDL2-2.0.so.0:
+      multiarch: true
       public_symbols:
         - 'SDL_*'
         # https://github.com/libsdl-org/SDL/issues/3984 aka
@@ -387,13 +414,15 @@ shared_libraries:
   - libSDL2_mixer-2.0.so.0
   - libSDL2_net-2.0.so.0
   - libSDL2_ttf-2.0.so.0
-  - libselinux.so.1
+  - libselinux.so.1:
+      multiarch: true   # for GLib
   - libSM.so.6
   - libsmime3.so:
       deb: libnss3
   - libsndfile.so.1
   - libsoup-2.4.so.1:
       deb: libsoup2.4-1
+      multiarch: true
   - libspeex.so.1
   - libspeexdsp.so.1
   - libsqlite3.so.0
@@ -405,48 +434,64 @@ shared_libraries:
   - libstdc++.so.6:
       compare_by:
         - versions
-  - libsteam-runtime-tools-0.so.0
+  - libsteam-runtime-tools-0.so.0:
+      multiarch: true
   - libtasn1.so.6
   - libtbb.so.12
   - libtbbmalloc.so.2
   - libtbbmalloc_proxy.so.2:
       deb: libtbbmalloc2
-  - libtheora.so.0
+  - libtheora.so.0:
+      multiarch: true
   - libtheoradec.so.1:
       deb: libtheora0
+      multiarch: true
   - libtheoraenc.so.1:
       deb: libtheora0
       # https://bugs.debian.org/923940
       hidden_dependencies:
         - libtheoradec.so.1
+      multiarch: true
   - libtiff.so.6
   - libtinfo.so.6:
       compare_by:
         - versions
   - libtic.so.6:
       deb: libtinfo6
-  - libudev.so.1
-  - libusb-1.0.so.0
+  - libudev.so.1:
+      multiarch: true
+  - libusb-1.0.so.0:
+      multiarch: true
   - libuuid.so.1
   - libv4l2.so.0:
       deb: libv4l-0
+      multiarch: true
   - libva-drm.so.2
   - libva-glx.so.2
-  - libva-x11.so.2
+  - libva-x11.so.2:
+      multiarch: true   # for steam-runtime-tools
   - libva-wayland.so.2
-  - libva.so.2
-  - libvdpau.so.1
+  - libva.so.2:
+      multiarch: true   # for steam-runtime-tools
+  - libvdpau.so.1:
+      multiarch: true   # for steam-runtime-tools
   - libvorbis.so.0:
       deb: libvorbis0a
-  - libvorbisenc.so.2
+      multiarch: true
+  - libvorbisenc.so.2:
+      multiarch: true
   - libvorbisfile.so.3
-  - libvpx.so.7
-  - libvulkan.so.1
-  - libwaffle-1.so.0
+  - libvpx.so.7:
+      multiarch: true
+  - libvulkan.so.1:
+      multiarch: true
+  - libwaffle-1.so.0:
+      multiarch: true   # for steam-runtime-tools
   - libwayland-client.so.0:
       compare_by:
         - name
         - symbols
+      multiarch: true
       public_symbols:
         # Removed in 2017
         - '!wl_map_for_each'
@@ -474,8 +519,10 @@ shared_libraries:
         - '!'
         - '!*'
   - libwrap.so.0
-  - libX11.so.6
-  - libX11-xcb.so.1
+  - libX11.so.6:
+      multiarch: true
+  - libX11-xcb.so.1:
+      multiarch: true
   - libXau.so.6
   - libXaw.so.7:
       aliases:
@@ -537,6 +584,7 @@ shared_libraries:
   - libxcb.so.1:
       compare_by:
         - symbols
+      multiarch: true
       public_symbols:
         - '*'
   - libXNVCtrl.so.0:
@@ -549,30 +597,41 @@ shared_libraries:
         - '!NV_ID'
         - '!'
         - '!*'
-  - libXcomposite.so.1
-  - libXcursor.so.1
+  - libXcomposite.so.1:
+      multiarch: true
+  - libXcursor.so.1:
+      multiarch: true
   - libXdamage.so.1
   - libXdmcp.so.6
-  - libXext.so.6
-  - libXfixes.so.3
+  - libXext.so.6:
+      multiarch: true
+  - libXfixes.so.3:
+      multiarch: true
   - libXft.so.2
-  - libXi.so.6
-  - libXinerama.so.1
+  - libXi.so.6:
+      multiarch: true
+  - libXinerama.so.1:
+      multiarch: true
   - libxml2.so.2:
       deb: libxml2
   - libXmu.so.6
   - libXpm.so.4
   - libXpresent.so.1
-  - libXrandr.so.2
-  - libXrender.so.1
+  - libXrandr.so.2:
+      multiarch: true
+  - libXrender.so.1:
+      multiarch: true
   - libxslt.so.1:
       deb: libxslt1.1
-  - libXss.so.1
+  - libXss.so.1:
+      multiarch: true
   - libXt.so.6
   - libXtst.so.6
-  - libXxf86vm.so.1
+  - libXxf86vm.so.1:
+      multiarch: true
   - libz.so.1:
       deb: zlib1g
+      multiarch: true
 
 extra_debs:
   libs:

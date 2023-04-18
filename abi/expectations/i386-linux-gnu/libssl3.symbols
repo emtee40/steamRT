@@ -1,4 +1,0 @@
-libcrypto.so.3 libssl3 #MINVER#
-# No symbols listed here yet
-libssl.so.3 libssl3 #MINVER#
-# No symbols listed here yet
