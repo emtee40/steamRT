@@ -462,6 +462,8 @@ shared_libraries:
         - 'wl_*'
         - '!'
         - '!*'
+  - libwayland-cursor.so.0:
+      multiarch: true
   - libwebp.so.7:
       compare_by:
         - name
