@@ -22,6 +22,7 @@ n=0
 
 for compiler in \
     '' \
+    binutils-2.35 \
     gcc \
     gcc-4.6 \
     gcc-4.8 \
@@ -38,6 +39,10 @@ for compiler in \
             ;;
 
         (gcc-4.6 | gcc-4.8 | gcc-5 | gcc-9 | clang-3.4 | clang-3.6 | clang-3.8)
+            # explicitly included in SDK
+            ;;
+
+        (binutils-2.35)
             # explicitly included in SDK
             ;;
 

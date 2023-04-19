@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: BSD-3-Clause
 
 install_data(
+    'binutils-2.35.txt',
     'clang-3.4.txt',
     'clang-3.6.txt',
     'clang-3.8.txt',
