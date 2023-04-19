@@ -17,8 +17,11 @@ steamrt (2.20230419.0) UNRELEASED; urgency=medium
     This lets us exercise things like -fuse-ld=gold.
   * meson: Parameterize machine files
   * tests: Parameterize testing gcc* -m32
+  * SDK: Add and smoke-test binutils-2.35 backport
+  * meson: Add and test native-file for binutils-2.35
+  * meson: Add and test cross-file for using binutils-2.35 with gcc -m32
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 19 Apr 2023 18:03:03 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 Apr 2023 18:04:07 +0100
 
 steamrt (2.20230330.0) soldier; urgency=medium
 
