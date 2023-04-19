@@ -8,4 +8,4 @@ clean:
 	rm -f hello
 
 hello: hello.cxx
-	$(CXX) -o $@ $<
+	$(CXX) $(CPPFLAGS) $(CXXFLAGS) $(LDFLAGS) -o $@ $<

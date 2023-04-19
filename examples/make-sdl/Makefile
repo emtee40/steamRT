@@ -12,4 +12,4 @@ clean:
 	rm -f hello
 
 hello: hello.c
-	$(CC) -o $@ $< $(SDL_CFLAGS) $(SDL_LIBS)
+	$(CC) $(CPPFLAGS) $(CFLAGS) $(LDFLAGS) -o $@ $< $(SDL_CFLAGS) $(SDL_LIBS)
