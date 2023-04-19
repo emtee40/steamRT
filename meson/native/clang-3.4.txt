@@ -1,3 +1,6 @@
+[constants]
+clang_suffix = '-3.4'
+
 [binaries]
-c = '/usr/bin/clang-3.4'
-cpp = '/usr/bin/clang++-3.4'
+c = 'clang' + clang_suffix
+cpp = 'clang++' + clang_suffix
