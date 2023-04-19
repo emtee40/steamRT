@@ -36,6 +36,7 @@ for cross in \
     gcc-4.8-m32.txt \
     gcc-5-m32.txt \
     gcc-9-m32.txt \
+    gcc-12-m32.txt \
 ; do
     for aux in \
         '' \

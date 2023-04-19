@@ -9,6 +9,7 @@ if host_machine.cpu_family() in ['x86_64', 'x86']
         'gcc-4.8-m32.txt',
         'gcc-5-m32.txt',
         'gcc-9-m32.txt',
+        'gcc-12-m32.txt',
         'gcc-m32.txt',
         install_dir : get_option('datadir') / 'meson' / 'cross',
     )

@@ -1,0 +1,23 @@
+[constants]
+binutils_suffix = '-2.35'
+gcc_suffix = '-12'
+
+[binaries]
+c = 'gcc' + gcc_suffix
+cpp = 'g++' + gcc_suffix
+
+addr2line = 'addr2line' + binutils_suffix
+ar = 'ar' + binutils_suffix
+as = 'as' + binutils_suffix
+dwp = 'dwp' + binutils_suffix
+elfedit = 'elfedit' + binutils_suffix
+gold = 'gold' + binutils_suffix
+gprof = 'gprof' + binutils_suffix
+nm = 'nm' + binutils_suffix
+objcopy = 'objcopy' + binutils_suffix
+objdump = 'objdump' + binutils_suffix
+ranlib = 'ranlib' + binutils_suffix
+readelf = 'readelf' + binutils_suffix
+size = 'size' + binutils_suffix
+strings = 'strings' + binutils_suffix
+strip = 'strip' + binutils_suffix
