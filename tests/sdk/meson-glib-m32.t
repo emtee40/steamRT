@@ -36,13 +36,22 @@ for cross in \
     gcc-5-m32.txt \
     gcc-9-m32.txt \
 ; do
-    meson setup --cross-file "$cross" "$tmpdir/b" "$(pwd)/examples/meson-glib"
-    ninja -v -C "$tmpdir/b"
-    "$tmpdir/b/hello"
-    ninja -v -C "$tmpdir/b" clean
-    n=$((n + 1))
-    echo "ok $n"
-    rm -fr "$tmpdir/b"
+    for aux in \
+        '' \
+        binutils-2.35.txt \
+    ; do
+        meson setup \
+            --cross-file "$cross" \
+            ${aux:+--cross-file "$aux"} \
+            "$tmpdir/b" \
+            "$(pwd)/examples/meson-glib"
+        ninja -v -C "$tmpdir/b"
+        "$tmpdir/b/hello"
+        ninja -v -C "$tmpdir/b" clean
+        n=$((n + 1))
+        echo "ok $n - $cross ${aux-default}"
+        rm -fr "$tmpdir/b"
+    done
 done
 
 echo "1..$n"
