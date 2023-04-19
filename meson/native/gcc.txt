@@ -1,3 +1,6 @@
+[constants]
+gcc_suffix = ''
+
 [binaries]
-c = '/usr/bin/gcc'
-cpp = '/usr/bin/g++'
+c = 'gcc' + gcc_suffix
+cpp = 'g++' + gcc_suffix
