@@ -1,3 +1,18 @@
+steamrt (1.20230419.0) UNRELEASED; urgency=medium
+
+  * README: Improve cross-references
+  * README: Mention scout-on-soldier more prominently
+  * examples: Consistently respect typical compiler flags.
+    This lets us exercise things like -fuse-ld=gold.
+  * meson: Use non-deprecated section for built-in options.
+    Meson 0.56.0 deprecated use of [properties] for these.
+  * meson: Parameterize machine files
+  * Add Meson native-file for gcc, for completeness.
+    This is the default, but explicit is sometimes better than implicit.
+  * tests: Parameterize testing gcc* -m32
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 Apr 2023 18:06:49 +0100
+
 steamrt (1.20230323.0) scout; urgency=medium
 
   * SDK: Improve multiarch coverage (steamrt/tasks#264).
