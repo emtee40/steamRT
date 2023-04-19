@@ -1,3 +1,13 @@
+steamrt (4.20230419.0) UNRELEASED; urgency=medium
+
+  * README: Indicate how our metapackages fit together
+  * README: Improve cross-references
+  * examples: Consistently respect typical compiler flags.
+    This lets us exercise things like -fuse-ld=gold.
+  * meson: Parameterize machine files
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 Apr 2023 14:04:28 +0100
+
 steamrt (4.20230330.0) medic; urgency=medium
 
   * ABI: Add libraries required by Chromium and its various forks and
