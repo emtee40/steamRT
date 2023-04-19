@@ -1,7 +1,7 @@
 # Copyright © 2019-2022 Collabora Ltd.
 # SPDX-License-Identifier: BSD-3-Clause
 
-CXXFLAGS = -fuse-ld=gold -pthread -Wl,-Bsymbolic
+CXXFLAGS += -fuse-ld=gold -pthread -Wl,-Bsymbolic
 
 all: hello
 
@@ -9,4 +9,4 @@ clean:
 	rm -f hello
 
 hello: hello.cxx
-	$(CXX) $(CXXFLAGS) -o $@ $<
+	$(CXX) $(CPPFLAGS) $(CXXFLAGS) $(LDFLAGS) -o $@ $<
