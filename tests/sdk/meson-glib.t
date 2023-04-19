@@ -29,6 +29,8 @@ echo "ok $n"
 rm -fr "$tmpdir/b"
 
 for compiler in \
+    '' \
+    binutils-2.35 \
     clang \
     clang-7 \
     gcc \
@@ -37,11 +39,15 @@ for compiler in \
     gcc-9 \
 ; do
     case "$compiler" in
-        (clang | clang-7 | gcc | gcc-8)
+        ('' | clang | clang-7 | gcc | gcc-8)
             # default version, guaranteed to be present in SDK
             ;;
 
         (gcc-5 | gcc-9)
+            # explicitly included in SDK
+            ;;
+
+        (binutils-2.35)
             # explicitly included in SDK
             ;;
 
@@ -55,14 +61,14 @@ for compiler in \
     esac
 
     meson setup \
-        --native-file "${compiler}.txt" \
+        ${compiler:+--native-file "${compiler}.txt"} \
         "$tmpdir/b" \
         "$(pwd)/examples/meson-glib"
     ninja -v -C "$tmpdir/b"
     "$tmpdir/b/hello"
     ninja -v -C "$tmpdir/b" clean
     n=$((n + 1))
-    echo "ok $n"
+    echo "ok $n - ${compiler:-default}"
     rm -fr "$tmpdir/b"
 done
 
