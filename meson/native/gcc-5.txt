@@ -1,6 +1,6 @@
+[constants]
+gcc_suffix = '-5'
+
 [binaries]
-c = '/usr/bin/gcc-5'
-cpp = '/usr/bin/g++-5'
-ar = '/usr/bin/ar'
-strip = '/usr/bin/strip'
-pkgconfig = '/usr/bin/pkg-config'
+c = 'gcc' + gcc_suffix
+cpp = 'g++' + gcc_suffix

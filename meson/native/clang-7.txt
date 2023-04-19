@@ -1,3 +1,6 @@
+[constants]
+clang_suffix = '-7'
+
 [binaries]
-c = '/usr/bin/clang-7'
-cpp = '/usr/bin/clang++-7'
+c = 'clang' + clang_suffix
+cpp = 'clang++' + clang_suffix

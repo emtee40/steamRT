@@ -1,3 +1,6 @@
+[constants]
+gcc_suffix = '-8'
+
 [binaries]
-c = '/usr/bin/gcc-8'
-cpp = '/usr/bin/g++-8'
+c = 'gcc' + gcc_suffix
+cpp = 'g++' + gcc_suffix
