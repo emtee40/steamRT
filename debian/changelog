@@ -1,27 +1,28 @@
-steamrt (2.20230419.0) UNRELEASED; urgency=medium
+steamrt (2.20230419.0) soldier; urgency=medium
 
   * README: Indicate how our metapackages fit together
   * README: Improve cross-references
-  * meson: Add cross-files for i686-linux-gnu cross-compiling.
+  * SDK: Add Meson cross-files for i686-linux-gnu cross-compiling.
     Debian is generally moving away from multilib (-m32) and towards true
     cross-compilation as the recommended way to build 32-bit binaries
     in a 64-bit container.
-  * meson: Add cross and native files for specific versions.
+  * SDK: Add Meson cross and native files for specific versions.
     gcc 8 and clang 7 are the defaults and are installed in soldier by
     default.
+  * SDK: Add Meson native-file for gcc, for completeness.
+    This is the default, but explicit is sometimes better than implicit.
   * meson: Use non-deprecated section for built-in options.
     Meson 0.56.0 deprecated use of [properties] for these.
-  * Add Meson native-file for gcc, for completeness.
-    This is the default, but explicit is sometimes better than implicit.
   * examples: Consistently respect typical compiler flags.
     This lets us exercise things like -fuse-ld=gold.
   * meson: Parameterize machine files
   * tests: Parameterize testing gcc* -m32
-  * SDK: Add and smoke-test binutils-2.35 backport
-  * meson: Add and test native-file for binutils-2.35
-  * meson: Add and test cross-file for using binutils-2.35 with gcc -m32
+  * SDK: Add and smoke-test binutils-2.35 backport from Debian 12
+    (steamrt/tasks#258)
+    - meson: Add and test native-file for binutils-2.35
+    - meson: Add and test cross-file for using binutils-2.35 with gcc -m32
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 19 Apr 2023 18:04:07 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 Apr 2023 18:25:40 +0100
 
 steamrt (2.20230330.0) soldier; urgency=medium
 
