@@ -10,8 +10,11 @@ steamrt (1.20230419.0) UNRELEASED; urgency=medium
   * Add Meson native-file for gcc, for completeness.
     This is the default, but explicit is sometimes better than implicit.
   * tests: Parameterize testing gcc* -m32
+  * SDK: Add and smoke-test binutils-2.35 backport
+  * meson: Add and test native-file for binutils-2.35
+  * meson: Add and test cross-file for using binutils-2.35 with gcc -m32
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 19 Apr 2023 18:06:49 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 Apr 2023 18:08:34 +0100
 
 steamrt (1.20230323.0) scout; urgency=medium
 
