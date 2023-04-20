@@ -1,4 +1,4 @@
-steamrt (3.20230419.0) UNRELEASED; urgency=medium
+steamrt (3.20230420.0) sniper; urgency=medium
 
   * README: Indicate how our metapackages fit together
   * README: Improve cross-references
@@ -6,7 +6,7 @@ steamrt (3.20230419.0) UNRELEASED; urgency=medium
     This lets us exercise things like -fuse-ld=gold.
   * meson: Parameterize machine files
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 19 Apr 2023 14:29:28 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 20 Apr 2023 12:48:06 +0100
 
 steamrt (3.20230330.0) sniper; urgency=medium
 
