@@ -19,6 +19,7 @@ trap cleanup 0 INT QUIT ABRT PIPE TERM
 export LC_ALL=C.UTF-8
 
 n=0
+failed=
 
 for compiler in \
     '' \
@@ -33,6 +34,8 @@ for compiler in \
     clang-3.6 \
     clang-3.8 \
 ; do
+    n=$((n + 1))
+
     case "$compiler" in
         ('' | gcc | clang)
             # default version, guaranteed to be present in SDK
@@ -48,25 +51,34 @@ for compiler in \
 
         (*)
             if ! command -v "$compiler" >/dev/null; then
-                n=$((n + 1))
                 echo "ok $n # SKIP $compiler not in PATH"
                 continue
             fi
             ;;
     esac
 
-    meson setup \
-        ${compiler:+--native-file "${compiler}.txt"} \
-        "$tmpdir/b" \
-        "$(pwd)/examples/meson-glib"
-    ninja -v -C "$tmpdir/b"
-    "$tmpdir/b/hello"
-    ninja -v -C "$tmpdir/b" clean
-    n=$((n + 1))
-    echo "ok $n - ${compiler-default}"
+    if \
+        meson setup \
+            ${compiler:+--native-file "${compiler}.txt"} \
+            "$tmpdir/b" \
+            "$(pwd)/examples/meson-glib" \
+        && ninja -v -C "$tmpdir/b" \
+        && "$tmpdir/b/hello" \
+        && ninja -v -C "$tmpdir/b" clean \
+    ; then
+        echo "ok $n - ${compiler:-default}"
+    else
+        echo "not ok $n - ${compiler:-default}"
+        failed=1
+    fi
+
     rm -fr "$tmpdir/b"
 done
 
 echo "1..$n"
+
+if [ -n "$failed" ]; then
+    exit 1
+fi
 
 # vim:set sw=4 sts=4 et ft=sh:
