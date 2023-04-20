@@ -19,4 +19,4 @@ strings = 'strings' + binutils_suffix
 strip = 'strip' + binutils_suffix
 
 [built-in options]
-c_link_args = ['-B', '/usr/lib/binutils-2.35/bin']
+c_link_args = ['-m32', '-B', '/usr/lib/binutils-2.35/bin']
