@@ -1,3 +1,10 @@
+steamrt (3.20230420.1) UNRELEASED; urgency=medium
+
+  * meson: Add cross-files for gcc-9 -m32 and gcc-10 -m32, for completeness
+  * tests: Run all Meson tests, even if one fails
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 20 Apr 2023 14:17:23 +0100
+
 steamrt (3.20230420.0) sniper; urgency=medium
 
   * README: Indicate how our metapackages fit together
