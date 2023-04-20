@@ -5,6 +5,8 @@
 if host_machine.cpu_family() in ['x86_64', 'x86']
     install_data(
         'gcc-m32.txt',
+        'gcc-9-m32.txt',
+        'gcc-10-m32.txt',
         'i686-linux-gnu-clang.txt',
         'i686-linux-gnu-clang-9.txt',
         'i686-linux-gnu-clang-11.txt',
