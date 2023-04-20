@@ -37,10 +37,6 @@ strings = DEB_HOST_GNU_TYPE + '-strings' + binutils_suffix
 strip = DEB_HOST_GNU_TYPE + '-strip' + binutils_suffix
 
 [built-in options]
-c_args = ['--target=' + DEB_HOST_GNU_TYPE]
-cpp_args = ['--target=' + DEB_HOST_GNU_TYPE]
-c_link_args = ['--target=' + DEB_HOST_GNU_TYPE]
-cpp_link_args = ['--target=' + DEB_HOST_GNU_TYPE]
 libdir = 'lib/' + DEB_HOST_MULTIARCH
 
 [host_machine]
