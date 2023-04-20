@@ -1,3 +1,13 @@
+steamrt (4.20230420.1) UNRELEASED; urgency=medium
+
+  * build: Stop compensating for an old Meson bug
+  * meson: Add gcc-12-m32 cross-file for completeness
+  * meson: Parameterize remaining machine files
+  * tests: Finalize expected default compiler versions for Debian 12
+  * tests: Run all Meson tests, even if one fails
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 20 Apr 2023 14:16:34 +0100
+
 steamrt (4.20230420.0) medic; urgency=medium
 
   * README: Indicate how our metapackages fit together
