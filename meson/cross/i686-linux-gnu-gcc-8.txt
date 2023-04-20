@@ -17,8 +17,8 @@ binutils_suffix = ''
 pkgconfig = DEB_HOST_GNU_TYPE + '-pkg-config'
 exe_wrapper = 'env'
 
-c = 'gcc' + gcc_suffix
-cpp = 'g++' + gcc_suffix
+c = DEB_HOST_GNU_TYPE + '-gcc' + gcc_suffix
+cpp = DEB_HOST_GNU_TYPE + '-g++' + gcc_suffix
 
 addr2line = DEB_HOST_GNU_TYPE + '-addr2line' + binutils_suffix
 ar = DEB_HOST_GNU_TYPE + '-ar' + binutils_suffix
