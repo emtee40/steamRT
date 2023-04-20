@@ -1,3 +1,16 @@
+steamrt (2.20230420.0) soldier; urgency=medium
+
+  * meson: Stop passing --target to i686-linux-gnu-gcc*
+    Copy/paste error from i686-linux-gnu-clang*.
+  * meson: Use architecture-prefixed cross-gcc where intended.
+    Copy/paste error from their clang equivalents.
+  * meson: binutils-2.35 needs -m32 to link i386 code
+  * tests: Run all Meson tests, even if one fails
+  * meson/cross: Don't use version-suffixed binutils-2.30 on soldier
+    soldier's binutils is version 2.31 anyway.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 20 Apr 2023 14:57:19 +0100
+
 steamrt (2.20230419.0) soldier; urgency=medium
 
   * README: Indicate how our metapackages fit together
