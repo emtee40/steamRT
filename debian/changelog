@@ -1,9 +1,9 @@
-steamrt (1.20230420.0) UNRELEASED; urgency=medium
+steamrt (1.20230420.0) scout; urgency=medium
 
   * meson: binutils-2.35 needs -m32 to link i386 code
   * tests: Run all Meson tests, even if one fails
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 20 Apr 2023 14:27:07 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 20 Apr 2023 17:35:09 +0100
 
 steamrt (1.20230419.0) scout; urgency=medium
 
