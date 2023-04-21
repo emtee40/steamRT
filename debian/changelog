@@ -1,3 +1,11 @@
+steamrt (3.20230421.0) UNRELEASED; urgency=medium
+
+  * SDK: Provide ld-2.35, etc. symlinks for command-line compatibility
+    with soldier
+    - SDK: Add Meson native- and cross-files for binutils-2.35
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 21 Apr 2023 18:03:05 +0100
+
 steamrt (3.20230420.1) sniper; urgency=medium
 
   * meson: Add cross-files for gcc-9 -m32 and gcc-10 -m32, for completeness
