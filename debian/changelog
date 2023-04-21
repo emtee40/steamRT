@@ -1,3 +1,22 @@
+steamrt (1.h.20230421.0) UNRELEASED; urgency=medium
+
+  * SDK: Improve Meson machine files
+    - Add Meson native-file for gcc, for completeness.
+      This is the default, but explicit is sometimes better than implicit.
+    - Use non-deprecated section for built-in options.
+      Meson 0.56.0 deprecated use of [properties] for these.
+    - Parameterize machine files
+  * SDK: Add and test binutils-2.35 backport (steamrt/tasks#258)
+    - Add and test native-file for binutils-2.35
+    - Add and test cross-file for using binutils-2.35 with gcc -m32
+  * Improve tests
+    - examples: Consistently respect typical compiler flags.
+      This lets us exercise things like -fuse-ld=gold.
+    - Run all Meson tests, even if one fails
+    - Parameterize testing gcc* -m32
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 21 Apr 2023 10:41:31 +0100
+
 steamrt (1.h.20230405.0) heavy; urgency=medium
 
   * Platform, SDK: Add most of the libraries required by SDL
