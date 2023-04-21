@@ -1,0 +1,24 @@
+# Existing symlink target               Name of symlink
+# ------------------------------------- -----------------------------------
+
+usr/bin/addr2line                       usr/bin/addr2line-2.35
+usr/bin/ar                              usr/bin/ar-2.35
+usr/bin/as                              usr/bin/as-2.35
+usr/bin/c++filt                         usr/bin/c++filt-2.35
+usr/bin/dwp                             usr/bin/dwp-2.35
+usr/bin/elfedit                         usr/bin/elfedit-2.35
+usr/bin/gold                            usr/bin/gold-2.35
+usr/bin/gprof                           usr/bin/gprof-2.35
+usr/bin/ld                              usr/bin/ld-2.35
+usr/bin/ld.bfd                          usr/bin/ld.bfd-2.35
+usr/bin/ld.bfd                          usr/lib/compat-ld-2.35/ld
+usr/bin/ld.gold                         usr/bin/ld.gold-2.35
+usr/bin/ld.gold                         usr/lib/gold-ld-2.35/ld
+usr/bin/nm                              usr/bin/nm-2.35
+usr/bin/objcopy                         usr/bin/objcopy-2.35
+usr/bin/objdump                         usr/bin/objdump-2.35
+usr/bin/ranlib                          usr/bin/ranlib-2.35
+usr/bin/readelf                         usr/bin/readelf-2.35
+usr/bin/size                            usr/bin/size-2.35
+usr/bin/strings                         usr/bin/strings-2.35
+usr/bin/strip                           usr/bin/strip-2.35

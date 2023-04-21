@@ -81,7 +81,8 @@ Depends:
  automake,
  autopoint,
  bear,
- binutils,
+ binutils (>= 2.35.2),
+ binutils (<< 2.36~),
  bison,
  bsdextrautils,
  bsdutils,
@@ -159,6 +160,12 @@ Depends:
  zip,
  ${misc:Depends},
  ${shlibs:Depends},
+Provides:
+ binutils-2.35 (= 2.35.2-0~steamrt${binary:Version}),
+Conflicts:
+ binutils-2.35,
+Replaces:
+ binutils-2.35,
 Suggests:
  steamrt-libdebug (= ${binary:Version}),
  steamrt-libdebug-non-multiarch (= ${binary:Version}),
@@ -209,6 +216,8 @@ Package: steamrt-libdevel
 Multi-Arch: same
 Architecture: any
 Depends:
+ binutils-for-host (>= 2.35.2),
+ binutils-for-host (<< 2.36~),
  freeglut3-dev,
  libacl1-dev,
  libasound2-dev,
@@ -354,6 +363,16 @@ Depends:
  x11proto-dev,
  xtrans-dev,
  zlib1g-dev,
+Provides:
+ binutils-2.35-for-host (= 2.35.2-0~steamrt${binary:Version}),
+ binutils-2.35-i686-linux-gnu (= 2.35.2-0~steamrt${binary:Version}) [i386],
+ binutils-2.35-x86-64-linux-gnu (= 2.35.2-0~steamrt${binary:Version}) [amd64],
+Conflicts:
+ binutils-2.35-i386-linux-gnu [i386],
+ binutils-2.35-x86-64-linux-gnu [amd64],
+Replaces:
+ binutils-2.35-i386-linux-gnu [i386],
+ binutils-2.35-x86-64-linux-gnu [amd64],
 Description: Development metapackage for steam-runtime - multiarch
  This metapackage provides development files to build games against
  libraries in the Steam Runtime. The libraries depended on by this
