@@ -35,37 +35,43 @@ for compiler in \
     gcc-9 \
     gcc-10 \
 ; do
-    n=$((n + 1))
+    for aux in \
+        '' \
+        binutils-2.35.txt \
+    ; do
+        n=$((n + 1))
 
-    case "$compiler" in
-        (gcc | gcc-10)
-            # default version, guaranteed to be present in SDK
-            ;;
+        case "$compiler" in
+            (gcc | gcc-10)
+                # default version, guaranteed to be present in SDK
+                ;;
 
-        (*)
-            if ! command -v "$compiler" >/dev/null; then
-                echo "ok $n # SKIP $compiler not in PATH"
-                continue
-            fi
-            ;;
-    esac
+            (*)
+                if ! command -v "$compiler" >/dev/null; then
+                    echo "ok $n # SKIP $compiler not in PATH"
+                    continue
+                fi
+                ;;
+        esac
 
-    if \
-        meson setup \
-            --cross-file "${compiler}-m32.txt" \
-            "$tmpdir/b" \
-            "$(pwd)/examples/meson-glib" \
-        && ninja -v -C "$tmpdir/b" \
-        && "$tmpdir/b/hello" \
-        && ninja -v -C "$tmpdir/b" clean \
-    ; then
-        echo "ok $n - $compiler"
-    else
-        echo "not ok $n - $compiler"
-        failed=1
-    fi
+        if \
+            meson setup \
+                --cross-file "${compiler}-m32.txt" \
+                ${aux:+--cross-file "$aux"} \
+                "$tmpdir/b" \
+                "$(pwd)/examples/meson-glib" \
+            && ninja -v -C "$tmpdir/b" \
+            && "$tmpdir/b/hello" \
+            && ninja -v -C "$tmpdir/b" clean \
+        ; then
+            echo "ok $n - $compiler ${aux:-default}"
+        else
+            echo "not ok $n - $compiler ${aux:-default}"
+            failed=1
+        fi
 
-    rm -fr "$tmpdir/b"
+        rm -fr "$tmpdir/b"
+    done
 done
 
 echo "1..$n"

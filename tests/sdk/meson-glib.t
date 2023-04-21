@@ -23,6 +23,7 @@ failed=
 
 for compiler in \
     '' \
+    binutils-2.35 \
     clang \
     clang-9 \
     clang-11 \
@@ -36,6 +37,10 @@ for compiler in \
     case "$compiler" in
         ('' | clang | clang-11 | gcc | gcc-10)
             # default version, guaranteed to be present in SDK
+            ;;
+
+        (binutils-2.35)
+            # explicitly included in SDK
             ;;
 
         (*)
