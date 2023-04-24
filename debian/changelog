@@ -1,4 +1,4 @@
-steamrt (4.20230420.2) UNRELEASED; urgency=medium
+steamrt (4.20230424.0) medic; urgency=medium
 
   * ABI, SDK: Cut down the number of i386 libraries.
     The more 32-bit libraries we ship, the more likely we are to have ABI
@@ -15,7 +15,7 @@ steamrt (4.20230420.2) UNRELEASED; urgency=medium
     to Steam Runtime 4 'medic'.
   * ABI: Explicitly require libwayland-cursor.so.0
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 20 Apr 2023 19:02:24 +0100
+ -- Simon McVittie <smcv@collabora.com>  Mon, 24 Apr 2023 14:18:38 +0100
 
 steamrt (4.20230420.1) medic; urgency=medium
 
