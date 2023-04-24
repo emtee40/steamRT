@@ -1,10 +1,10 @@
-steamrt (3.20230421.0) UNRELEASED; urgency=medium
+steamrt (3.20230424.0) sniper; urgency=medium
 
   * SDK: Provide ld-2.35, etc. symlinks for command-line compatibility
     with soldier
     - SDK: Add Meson native- and cross-files for binutils-2.35
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 21 Apr 2023 18:03:05 +0100
+ -- Simon McVittie <smcv@collabora.com>  Mon, 24 Apr 2023 11:33:49 +0100
 
 steamrt (3.20230420.1) sniper; urgency=medium
 
