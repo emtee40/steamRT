@@ -1,3 +1,9 @@
+steamrt (2.20230425.0) soldier; urgency=medium
+
+  * meson: Use binutils 2.35 when using gcc-9 (steamrt/tasks#288)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 25 Apr 2023 15:34:42 +0100
+
 steamrt (2.20230420.0) soldier; urgency=medium
 
   * meson: Stop passing --target to i686-linux-gnu-gcc*
