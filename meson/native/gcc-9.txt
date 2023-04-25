@@ -1,5 +1,5 @@
 [constants]
-binutils_suffix = '-2.30'
+binutils_suffix = '-2.35'
 gcc_suffix = '-9'
 
 [binaries]
