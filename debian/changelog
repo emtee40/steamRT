@@ -1,4 +1,4 @@
-steamrt (1.h.20230421.0) UNRELEASED; urgency=medium
+steamrt (1.h.20230425.0) heavy; urgency=medium
 
   * SDK: Improve Meson machine files
     - Add Meson native-file for gcc, for completeness.
@@ -15,7 +15,7 @@ steamrt (1.h.20230421.0) UNRELEASED; urgency=medium
     - Run all Meson tests, even if one fails
     - Parameterize testing gcc* -m32
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 21 Apr 2023 10:41:31 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 25 Apr 2023 16:52:33 +0100
 
 steamrt (1.h.20230405.0) heavy; urgency=medium
 
