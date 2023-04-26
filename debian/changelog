@@ -1,10 +1,10 @@
-steamrt (1.h.20230426.0) UNRELEASED; urgency=medium
+steamrt (1.h.20230426.0) heavy; urgency=medium
 
   * SDK: Use binutils 2.35 when using gcc-9 (steamrt/tasks#288)
   * tests: Check that our binutils-2.35 backport works for both amd64
     and i386
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 26 Apr 2023 12:34:34 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 26 Apr 2023 12:46:33 +0100
 
 steamrt (1.h.20230425.0) heavy; urgency=medium
 
