@@ -9,6 +9,9 @@ set -x
 
 # Test that we can compile some simple C++ projects using make and g++-9.
 
+# Also check that our binutils backport works
+binutils_suffix="-2.35"
+
 tmpdir="$(mktemp -d)"
 cleanup () {
     rm -fr "$tmpdir"
@@ -24,8 +27,8 @@ for dir in cxx cxx2; do
     cp -a examples/"$dir"/* "$tmpdir"
 
     make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX"
-    strip-2.30 "$tmpdir/hello"
-    objdump-2.30 -T -x "$tmpdir/hello" >&2
+    "strip$binutils_suffix" "$tmpdir/hello"
+    "objdump$binutils_suffix" -T -x "$tmpdir/hello" >&2
     "$tmpdir/hello"
     make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" clean
 
