@@ -10,20 +10,8 @@ set -x
 # Test that we can compile a simple C++ project using make and g++-9
 # with the -m32 option.
 
-case "$(dpkg --print-architecture)" in
-    (amd64)
-        # Check that our binutils backport works
-        binutils_suffix="-2.30"
-        ;;
-    (i386)
-        # Our binutils backport isn't available on i386 yet
-        binutils_suffix=""
-        ;;
-    (*)
-        echo "1..0 # SKIP - not x86"
-        exit 0
-        ;;
-esac
+# Also check that our binutils backport works
+binutils_suffix="-2.35"
 
 tmpdir="$(mktemp -d)"
 cleanup () {
