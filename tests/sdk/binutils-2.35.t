@@ -63,6 +63,19 @@ for tool in \
         not_ok "${tool}-2.35 --version"
     fi
 
+    if other=$("/usr/lib/binutils-2.35/bin/${tool}" --version 2>&1); then
+        if [ "$other" = "$ver" ]; then
+            ok "/usr/lib/binutils-2.35/bin/${tool} --version"
+        else
+            diff_output "${tool}-2.35" "$ver" \
+                "/usr/lib/binutils-2.35/bin/${tool}" "$other"
+            not_ok "${tool} --version output differs"
+        fi
+    else
+        echo "$other" | sed -e 's/^/# /'
+        not_ok "/usr/lib/binutils-2.35/bin/${tool} --version"
+    fi
+
     case "$(dpkg --print-architecture)" in
         (amd64)
             gnu_type=x86_64-linux-gnu
@@ -80,6 +93,13 @@ for tool in \
     else
         echo "$ver" | sed -e 's/^/# /'
         not_ok "${gnu_type}-${tool}-2.35 --version"
+    fi
+
+    if ver=$("/usr/lib/binutils-2.35/bin/${gnu_type}-${tool}" --version 2>&1); then
+        ok "/usr/lib/binutils-2.35/bin/${gnu_type}-${tool} --version"
+    else
+        echo "$ver" | sed -e 's/^/# /'
+        not_ok "/usr/lib/binutils-2.35/bin/${gnu_type}-${tool} --version"
     fi
 done
 
