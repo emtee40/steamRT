@@ -1,3 +1,12 @@
+steamrt (3.20230501.0) UNRELEASED; urgency=medium
+
+  * SDK: Provide /usr/lib/binutils-2.35/bin symlinks.
+    This provides better command-line compatibility with scout, soldier
+    and heavy. (steamrt/tasks#288)
+  * tests: Assert that /usr/lib/binutils-2.35/bin/* are available
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 01 May 2023 13:59:34 +0100
+
 steamrt (3.20230424.0) sniper; urgency=medium
 
   * SDK: Provide ld-2.35, etc. symlinks for command-line compatibility
