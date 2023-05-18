@@ -660,8 +660,8 @@ extra_debs:
     - libsteam-runtime-shim-libcurl4
     - libsteam-runtime-tools-0-helpers
     - libtxc-dxtn-s2tc0
-    - vainfo-multiarch
     - vainfo-1-multiarch
+    - vainfo-multiarch
     - vulkan-tools-multiarch
     - waffle-utils-multiarch
 
