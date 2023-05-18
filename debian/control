@@ -22,6 +22,34 @@ Description: Command-line compatibility with Debian's autoconf2.69 package
  This metapackage provides autoconf2.69, etc. as compatibility symlinks
  to the unversioned autoconf, etc. executables.
 
+Package: libsdl1.2debian
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends:
+ libsdl1.2-compat-shim (>= ${steamrt:SDL12-Version}~),
+ ${misc:Depends},
+ ${shlibs:Depends},
+Pre-Depends:
+ ${misc:Pre-Depends},
+Description: SDL 1.2 binary compatibility library - transitional package
+ This metapackage arranges for sdl12-compat to be installed as a
+ replacement for the legacy SDL 1.2 library.
+
+Package: libsdl1.2-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends:
+ libsdl1.2-compat-dev (>= ${steamrt:SDL12-Version}~),
+ ${misc:Depends},
+ ${shlibs:Depends},
+Pre-Depends:
+ ${misc:Pre-Depends},
+Description: SDL 1.2 binary compatibility library - transitional package
+ This metapackage arranges for sdl12-compat to be installed as a
+ replacement for the legacy SDL 1.2 development files.
+
 Package: steamrt-container
 Architecture: any
 Section: misc
@@ -472,7 +500,7 @@ Depends:
  libsdl-image1.2-dev,
  libsdl-mixer1.2-dev,
  libsdl-ttf2.0-dev,
- libsdl1.2-dev,
+ libsdl1.2-compat-dev,
  libselinux1-dev,
  libsndfile1-dev,
  libsqlite3-dev,
