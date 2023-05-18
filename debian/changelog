@@ -1,3 +1,11 @@
+steamrt (1.20230518.0) UNRELEASED; urgency=medium
+
+  * ABI: Sort extra packages in LC_ALL=C order
+  * ABI: Switch to sdl12-compat as our implementation of the SDL 1.2 ABI
+    (steamrt/tasks#39)
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 18 May 2023 18:43:15 +0100
+
 steamrt (1.20230426.0) scout; urgency=medium
 
   * meson: Use binutils 2.35 when using gcc-9 (steamrt/tasks#288)
