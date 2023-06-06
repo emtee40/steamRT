@@ -101,6 +101,13 @@ override_dh_gencontrol:
 		-v2.69-0steamrt$(DEB_VERSION_UPSTREAM) \
 		${NULL}
 	dh_gencontrol \
+		-plibsdl1.2debian \
+		-plibsdl1.2-dev \
+		-- \
+		-v1.2.15-5+steamrt1.2.$(DEB_VERSION_UPSTREAM) \
+		-Vsteamrt:SDL12-Version=1.2.62 \
+		${NULL}
+	dh_gencontrol \
 		--remaining-packages \
 		${NULL}
 
