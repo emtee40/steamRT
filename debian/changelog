@@ -1,10 +1,19 @@
-steamrt (1.20230606.0) UNRELEASED; urgency=medium
+steamrt (1.20230606.0) scout; urgency=medium
 
   * ABI: Sort extra packages in LC_ALL=C order
   * ABI: Switch to sdl12-compat as our implementation of the SDL 1.2 ABI
     (steamrt/tasks#39)
+  * d/control, d/rules: Take over libsdl1.2debian, -dev from src:libsdl1.2.
+    Because scout's version of dpkg doesn't support versioned Provides, we
+    need to generate transitional packages that will satisfy the versioned
+    dependency from libsdl-image1.2 and friends.
+    The version number of these transitional packages is carefully chosen
+    to make it possible to revert this change by releasing libsdl1.2
+    version 1.2.15-5+steamrt1.3 and a corresponding new revision of
+    sdl12-compat, if it turns out to have been a larger compatibility break
+    than expected.
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 18 May 2023 18:43:15 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 06 Jun 2023 15:53:17 +0100
 
 steamrt (1.20230426.0) scout; urgency=medium
 
