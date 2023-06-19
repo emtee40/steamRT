@@ -11,9 +11,17 @@ project(
     meson_version : '>=0.56.0',
 )
 
+major_version = '4'
+codename = 'medic'
+
+data_config = configuration_data()
+data_config.set('codename', codename)
+data_config.set('major_version', major_version)
+
 python = find_program('python3', required : true)
 
 subdir('abi')
+subdir('apt')
 subdir('fonts')
 subdir('meson')
 subdir('pulseaudio')
