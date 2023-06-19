@@ -1,4 +1,4 @@
-steamrt (4.20230619.0) UNRELEASED; urgency=medium
+steamrt (4.20230619.0) medic; urgency=medium
 
   * build: Generate 90steamrt from a template.
     This will let us reuse more code from Steam Runtime 4 in Steam Runtime 5.
@@ -6,8 +6,9 @@ steamrt (4.20230619.0) UNRELEASED; urgency=medium
   * README.md, d/README.source: Make wording more generic.
     This will let us reuse more of it without modifications for
     Steam Runtime v5.
+  * README.md: Update to reflect Debian 12 release
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 19 Jun 2023 12:24:42 +0100
+ -- Simon McVittie <smcv@collabora.com>  Mon, 19 Jun 2023 13:30:45 +0100
 
 steamrt (4.20230424.0) medic; urgency=medium
 
