@@ -637,7 +637,6 @@ extra_debs:
   libs:
     - dconf-gsettings-backend
     - libasound2-plugins
-    - libcapsule-tools-relocatable
     - libdecor-0-plugin-1-cairo
     - libgl1-mesa-dri
     - libnss-myhostname
