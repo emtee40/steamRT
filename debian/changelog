@@ -1,3 +1,10 @@
+steamrt (5.20230619.0) UNRELEASED; urgency=medium
+
+  * Start a new branch for Steam Runtime 5, provisionally based on the
+    future Debian 13 'trixie' release
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 19 Jun 2023 13:34:27 +0100
+
 steamrt (4.20230619.0) medic; urgency=medium
 
   * build: Generate 90steamrt from a template.

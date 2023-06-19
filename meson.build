@@ -11,8 +11,8 @@ project(
     meson_version : '>=0.56.0',
 )
 
-major_version = '4'
-codename = 'medic'
+major_version = '5'
+codename = 'steamrt' + major_version
 
 data_config = configuration_data()
 data_config.set('codename', codename)

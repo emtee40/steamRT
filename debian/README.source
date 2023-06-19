@@ -7,7 +7,7 @@ Adding a library to the SDK
 Suppose you want to add `libfoo-dev` to the SDK.
 
 Install `libfoo-dev` in a container/chroot for this branch, and check what
-other packages it pulls in, and where they came from (`medic` or `bookworm`).
+other packages it pulls in, and where they came from (`steamrt5` or `trixie`).
 Check that those packages have acceptable licensing terms.
 
 Check whether you can install `libfoo-dev:amd64` and `libfoo-dev:i386`
@@ -28,7 +28,7 @@ Suppose you want to add `libFoo.so.1` to the runtime.
 
 Install `libfoo1` (or whatever is the right package name) in this branch's
 container/chroot, and check what other packages it pulls in, and where
-they came from (`medic` or `bookworm`).  Check that those packages have
+they came from (`steamrt5` or `trixie`).  Check that those packages have
 acceptable licensing terms.
 
 Edit `abi/steam-runtime-abi.yaml` and add the new library and each of its
@@ -63,16 +63,16 @@ This branch of the container runtime is not yet supported by Steam.
 
 Build the runtime using CI or `flatdeb-steam`, as before.
 Various artifacts are produced, but the only one we need here is
-`com.valvesoftware.SteamRuntime.Platform-amd64,i386-medic-runtime.tar.gz`.
+`com.valvesoftware.SteamRuntime.Platform-amd64,i386-steamrt5-runtime.tar.gz`.
 
-Unpack it into an empty directory, for example `~/tmp/medic`, so that
-you have `~/tmp/medic/metadata` and `~/tmp/medic/files/bin/env`.
+Unpack it into an empty directory, for example `~/tmp/steamrt5`, so that
+you have `~/tmp/steamrt5/metadata` and `~/tmp/steamrt5/files/bin/env`.
 Create a directory on the same filesystem that can be used for temporary
 copies and logs, for example `~/tmp/pressure-vessel-var`.
 
 Download a pressure-vessel relocatable release from
 <https://repo.steampowered.com/pressure-vessel/snapshots/> and unpack it
-into a directory, or use the one included in `SteamLinuxRuntime_medic`,
+into a directory, or use the one included in `SteamLinuxRuntime_steamrt5`,
 or build your own.
 
 Then run a command like:
@@ -81,7 +81,7 @@ Then run a command like:
 $ .../pressure-vessel/bin/pressure-vessel-wrap \
     --variable-dir ~/tmp/pressure-vessel-var \
     --copy-runtime \
-    --runtime ~/tmp/medic \
+    --runtime ~/tmp/steamrt5 \
     -- \
     xterm
 ```
@@ -91,19 +91,19 @@ Testing a new container runtime SDK
 
 Build the runtime using CI or `flatdeb-steam`. Various artifacts are
 produced, but the ones we'll need here are
-`com.valvesoftware.SteamRuntime.Sdk-amd64,i386-medic-sysroot.tar.gz`
-and `com.valvesoftware.SteamRuntime.Sdk-amd64,i386-medic-sysroot.Dockerfile`.
+`com.valvesoftware.SteamRuntime.Sdk-amd64,i386-steamrt5-sysroot.tar.gz`
+and `com.valvesoftware.SteamRuntime.Sdk-amd64,i386-steamrt5-sysroot.Dockerfile`.
 Download them into a new, empty directory and `cd` into that directory.
 
 For Docker users:
 
-    $ sudo docker build -t steamrt4_amd64:latest -f *.Dockerfile .
+    $ sudo docker build -t steamrt5_amd64:latest -f *.Dockerfile .
 
-Then you can use the `steamrt4_amd64` Docker image for builds.
+Then you can use the `steamrt5_amd64` Docker image for builds.
 
 For Podman users: it's the same as Docker, but use `podman build` instead
 of `sudo docker build`.
 
 For `schroot` users:
 
-    $ /path/to/steam-runtime/setup_chroot.sh --suite=medic --amd64 --tarball *-sysroot.tar.gz
+    $ /path/to/steam-runtime/setup_chroot.sh --suite=steamrt5 --amd64 --tarball *-sysroot.tar.gz

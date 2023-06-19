@@ -1,22 +1,22 @@
-Steam Runtime 4 'medic' prototype
-==================================
+Steam Runtime 5 prototype
+=========================
 
-Steam Runtime 4 'medic' is a possible future runtime environment for
+Steam Runtime 5 is a possible future runtime environment for
 Steam. It's essentially the same as [Steam Runtime 2 'soldier'][soldier]
 and [Steam Runtime 3 'sniper'][sniper], but based
-on a newer version of Debian (currently Debian 12 'bookworm', released
-in June 2023).
+on a newer version of Debian (currently Debian 13 'trixie', which is
+under development and is predicted to be released in mid 2025).
 
 Instead of forming a `LD_LIBRARY_PATH` that merges the host OS's shared
 libraries with the shared libraries provided by Valve, it uses Linux
 namespace (container) technology to build a more predictable environment.
 Steam Runtime 2 'soldier' works the same way.
 
-At the time of writing, no versions of 'medic' have been released:
+At the time of writing, no versions of steamrt5 have been released:
 it's a development codename for a possible future runtime.
 Depending what happens during development,
 it might be released at some point in the future, or it might be rebased
-on a newer version of Debian, or Steam Runtime 4 might be something
+on a newer version of Debian, or Steam Runtime 5 might be something
 completely different.
 
 * [General information about the container runtimes][container runtimes]
@@ -188,8 +188,8 @@ included in a formal release as well.
 <!-- References: -->
 
 [Guide for game developers]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/slr-for-game-developers.md
-[Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Medic-release-notes
-[SDK]: https://gitlab.steamos.cloud/steamrt/medic/sdk
+[Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/SteamRT-5-release-notes
+[SDK]: https://gitlab.steamos.cloud/steamrt/steamrt5/sdk
 [container runtimes]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/container-runtime.md
 [distro assumptions]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/distro-assumptions.md
 [flatdeb-steam]: https://gitlab.steamos.cloud/steamrt/flatdeb-steam
