@@ -1,3 +1,10 @@
+steamrt (5.20230619.1) steamrt5; urgency=medium
+
+  * Platform, SDK: Drop libcapsule.
+    We don't actually need this any more, steam-runtime-tools bundles a copy.
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 19 Jun 2023 18:31:07 +0100
+
 steamrt (5.20230619.0) steamrt5; urgency=medium
 
   * Start a new branch for Steam Runtime 5, provisionally based on the
