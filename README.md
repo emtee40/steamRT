@@ -4,8 +4,8 @@ Steam Runtime 4 'medic' prototype
 Steam Runtime 4 'medic' is a possible future runtime environment for
 Steam. It's essentially the same as [Steam Runtime 2 'soldier'][soldier]
 and [Steam Runtime 3 'sniper'][sniper], but based
-on a newer version of Debian (currently Debian 12 'bookworm', which is
-under development and is predicted to be released in mid 2023).
+on a newer version of Debian (currently Debian 12 'bookworm', released
+in June 2023).
 
 Instead of forming a `LD_LIBRARY_PATH` that merges the host OS's shared
 libraries with the shared libraries provided by Valve, it uses Linux
