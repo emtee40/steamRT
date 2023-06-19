@@ -55,7 +55,7 @@ How this fits into the overall Steam Runtime project
 Where can I get it?
 -------------------
 
-Builds of 'medic' are not yet available.
+Builds from this branch are not yet available.
 
 What's in this repository?
 --------------------------
@@ -83,24 +83,26 @@ Platform, and adds:
 * `steamrt-libdebug` (both `amd64` and `i386`)
 * `steamrt-libdebug-non-multiarch`
 
-Developing software that runs in medic
---------------------------------------
+Developing software that runs in this container runtime
+-------------------------------------------------------
 
-Games that require medic cannot yet be released on Steam.
+Games that require this branch of the Steam Runtime cannot yet be
+released on Steam.
 
 A SDK environment is not yet available to the public.
 
 Known issues
 ------------
 
-medic includes glibc >= 2.33, so using the SDK image in Docker will
-require runc 1.0.0-rc93 or later (Debian 11 or later, Ubuntu 18.04 or
-later) or a version of Docker that vendors it (20.10.0 or later).
+This branch of the container runtime includes glibc >= 2.33, so using the
+SDK image in Docker will require runc 1.0.0-rc93 or later (Debian 11 or
+later, Ubuntu 18.04 or later) or a version of Docker that vendors it
+(20.10.0 or later).
 
 Backporting policy
 ------------------
 
-### What we can backport into medic
+### What we can backport into the container runtimes
 
 This is more liberal than [scout][], because we're using a container
 runtime.
