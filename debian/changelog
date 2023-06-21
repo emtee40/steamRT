@@ -1,3 +1,10 @@
+steamrt (5.20230621.0) steamrt5; urgency=medium
+
+  * dpkg: Exclude GNOME help files from container runtime.
+    This should avoid having to patch zenity in future.
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 21 Jun 2023 14:53:10 +0100
+
 steamrt (5.20230619.1) steamrt5; urgency=medium
 
   * Platform, SDK: Drop libcapsule.
