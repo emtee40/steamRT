@@ -22,6 +22,7 @@ python = find_program('python3', required : true)
 
 subdir('abi')
 subdir('apt')
+subdir('dpkg')
 subdir('fonts')
 subdir('meson')
 subdir('pulseaudio')
