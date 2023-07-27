@@ -1,3 +1,9 @@
+steamrt (5.20230727.0) steamrt5; urgency=medium
+
+  * d/rules: gcc 13 is now the default for trixie
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 27 Jul 2023 20:19:18 +0100
+
 steamrt (5.20230621.0) steamrt5; urgency=medium
 
   * dpkg: Exclude GNOME help files from container runtime.
