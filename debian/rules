@@ -9,7 +9,7 @@
 # Uncomment this to turn on verbose mode.
 #export DH_VERBOSE=1
 
-gcc_major = 12
+gcc_major = 13
 gcc_major_plus_one = $(shell expr $(gcc_major) + 1)
 
 DESTDIR := $(CURDIR)/debian/tmp

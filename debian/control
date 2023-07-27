@@ -4,8 +4,8 @@ Priority: extra
 Maintainer: Scott Ludwig <scottlu@valvesoftware.com>
 Build-Depends:
  debhelper-compat (= 13),
- gcc (>= 4:12),
- gcc (<< 4:13),
+ gcc (>= 4:13),
+ gcc (<< 4:14),
  libc6-dev (>= 2.36),
  meson (>= 0.56),
  python3:native,
