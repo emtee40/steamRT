@@ -1,3 +1,11 @@
+steamrt (5.20230728.0) steamrt5; urgency=medium
+
+  * ABI: Don't generate expectations for primary-architecture-only libraries
+    on secondary architectures
+  * ABI: Update expectations
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 28 Jul 2023 14:05:23 +0100
+
 steamrt (5.20230727.0) steamrt5; urgency=medium
 
   * d/rules: gcc 13 is now the default for trixie
