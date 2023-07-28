@@ -1,3 +1,9 @@
+steamrt (1.20230728.0) scout; urgency=medium
+
+  * ABI: Update expected symbols for SDL 2.28.x
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 28 Jul 2023 13:59:47 +0100
+
 steamrt (1.20230606.0) scout; urgency=medium
 
   * ABI: Sort extra packages in LC_ALL=C order
