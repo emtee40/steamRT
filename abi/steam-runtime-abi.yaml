@@ -521,7 +521,22 @@ shared_libraries:
         - versions
   - libtic.so.5:
       deb: libtinfo5
-  - libudev.so.0
+  - libudev.so.0:
+      public_symbols:
+        - 'udev_*'
+        - '!'
+        - '!*'
+  - libudev.so.1:
+      compare_by:
+        - versions
+      public_symbol_versions:
+        - 'LIBUDEV_*'
+        - '!'
+        - '!*'
+      public_symbols:
+        - 'udev_*'
+        - '!'
+        - '!*'
   - libusb-1.0.so.0
   - libuuid.so.1
   - libva-drm.so.1
