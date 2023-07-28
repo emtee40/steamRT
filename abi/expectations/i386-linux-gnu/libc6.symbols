@@ -43,6 +43,7 @@ libc.so.6 libc6 #MINVER#
  GLIBC_2.34@GLIBC_2.34 0
  GLIBC_2.35@GLIBC_2.35 0
  GLIBC_2.36@GLIBC_2.36 0
+ GLIBC_2.37@GLIBC_2.37 0
  GLIBC_2.3@GLIBC_2.3 0
  GLIBC_2.4@GLIBC_2.4 0
  GLIBC_2.5@GLIBC_2.5 0
@@ -497,6 +498,7 @@ libc.so.6 libc6 #MINVER#
  __poll_chk@GLIBC_2.16 0
  __posix_getopt@GLIBC_2.10 0
  __ppoll64@GLIBC_2.34 0
+ __ppoll64_chk@GLIBC_2.37 0
  __ppoll_chk@GLIBC_2.16 0
  __prctl_time64@GLIBC_2.34 0
  __pread64@GLIBC_2.1 0

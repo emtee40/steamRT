@@ -71,6 +71,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_DestroySemaphore@Base 0
  SDL_DestroyTexture@Base 0
  SDL_DestroyWindow@Base 0
+ SDL_DestroyWindowSurface@Base 0
  SDL_DetachThread@Base 0
  SDL_DisableScreenSaver@Base 0
  SDL_DuplicateSurface@Base 0
@@ -348,6 +349,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_HasSSE@Base 0
  SDL_HasScreenKeyboardSupport@Base 0
  SDL_HasSurfaceRLE@Base 0
+ SDL_HasWindowSurface@Base 0
  SDL_HideWindow@Base 0
  SDL_Init@Base 0
  SDL_InitSubSystem@Base 0

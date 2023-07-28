@@ -5,6 +5,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_aligned_alloc0@Base 0
  g_aligned_alloc@Base 0
  g_aligned_free@Base 0
+ g_aligned_free_sized@Base 0
  g_allocator_free@Base 0
  g_allocator_new@Base 0
  g_array_append_vals@Base 0
@@ -14,6 +15,8 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_array_get_element_size@Base 0
  g_array_insert_vals@Base 0
  g_array_new@Base 0
+ g_array_new_take@Base 0
+ g_array_new_take_zero_terminated@Base 0
  g_array_prepend_vals@Base 0
  g_array_ref@Base 0
  g_array_remove_index@Base 0
@@ -126,6 +129,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_blow_chunks@Base 0
  g_bookmark_file_add_application@Base 0
  g_bookmark_file_add_group@Base 0
+ g_bookmark_file_copy@Base 0
  g_bookmark_file_error_quark@Base 0
  g_bookmark_file_free@Base 0
  g_bookmark_file_get_added@Base 0
@@ -426,6 +430,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_format_size_full@Base 0
  g_fprintf@Base 0
  g_free@Base 0
+ g_free_sized@Base 0
  g_freopen@Base 0
  g_fsync@Base 0
  g_get_application_name@Base 0
@@ -467,7 +472,9 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_hash_table_foreach_steal@Base 0
  g_hash_table_get_keys@Base 0
  g_hash_table_get_keys_as_array@Base 0
+ g_hash_table_get_keys_as_ptr_array@Base 0
  g_hash_table_get_values@Base 0
+ g_hash_table_get_values_as_ptr_array@Base 0
  g_hash_table_insert@Base 0
  g_hash_table_iter_get_hash_table@Base 0
  g_hash_table_iter_init@Base 0
@@ -487,6 +494,8 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_hash_table_size@Base 0
  g_hash_table_steal@Base 0
  g_hash_table_steal_all@Base 0
+ g_hash_table_steal_all_keys@Base 0
+ g_hash_table_steal_all_values@Base 0
  g_hash_table_steal_extended@Base 0
  g_hash_table_unref@Base 0
  g_hmac_copy@Base 0
@@ -869,6 +878,21 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_option_group_set_translation_domain@Base 0
  g_option_group_unref@Base 0
  g_parse_debug_string@Base 0
+ g_path_buf_clear@Base 0
+ g_path_buf_clear_to_path@Base 0
+ g_path_buf_copy@Base 0
+ g_path_buf_equal@Base 0
+ g_path_buf_free@Base 0
+ g_path_buf_free_to_path@Base 0
+ g_path_buf_init@Base 0
+ g_path_buf_init_from_path@Base 0
+ g_path_buf_new@Base 0
+ g_path_buf_new_from_path@Base 0
+ g_path_buf_pop@Base 0
+ g_path_buf_push@Base 0
+ g_path_buf_set_extension@Base 0
+ g_path_buf_set_filename@Base 0
+ g_path_buf_to_path@Base 0
  g_path_get_basename@Base 0
  g_path_get_dirname@Base 0
  g_path_is_absolute@Base 0
@@ -909,8 +933,12 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_ptr_array_insert@Base 0
  g_ptr_array_is_null_terminated@Base 0
  g_ptr_array_new@Base 0
+ g_ptr_array_new_from_array@Base 0
+ g_ptr_array_new_from_null_terminated_array@Base 0
  g_ptr_array_new_full@Base 0
  g_ptr_array_new_null_terminated@Base 0
+ g_ptr_array_new_take@Base 0
+ g_ptr_array_new_take_null_terminated@Base 0
  g_ptr_array_new_with_free_func@Base 0
  g_ptr_array_ref@Base 0
  g_ptr_array_remove@Base 0
@@ -922,6 +950,8 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_ptr_array_set_size@Base 0
  g_ptr_array_sized_new@Base 0
  g_ptr_array_sort@Base 0
+ g_ptr_array_sort_values@Base 0
+ g_ptr_array_sort_values_with_data@Base 0
  g_ptr_array_sort_with_data@Base 0
  g_ptr_array_steal@Base 0
  g_ptr_array_steal_index@Base 0
@@ -1290,6 +1320,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_string_equal@Base 0
  g_string_erase@Base 0
  g_string_free@Base 0
+ g_string_free_and_steal@Base 0
  g_string_free_to_bytes@Base 0
  g_string_hash@Base 0
  g_string_insert@Base 0
@@ -1848,6 +1879,7 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_binding_group_new@Base 0
  g_binding_group_set_source@Base 0
  g_binding_unbind@Base 0
+ g_bookmark_file_get_type@Base 0
  g_boxed_copy@Base 0
  g_boxed_free@Base 0
  g_boxed_type_register_static@Base 0
