@@ -1,3 +1,10 @@
+steamrt (4.20230728.0) medic; urgency=medium
+
+  * ABI: Don't generate expectations for primary-architecture-only libraries
+  * ABI: Update expected symbols for SDL 2.28.x
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 28 Jul 2023 14:04:17 +0100
+
 steamrt (4.20230619.0) medic; urgency=medium
 
   * build: Generate 90steamrt from a template.
