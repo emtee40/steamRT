@@ -1,3 +1,10 @@
+steamrt (1.20230801.0) scout; urgency=medium
+
+  * ABI: Pull in both libudev.so.1 and libudev0-shim (steamrt/tasks#313)
+  * ABI: Check for expected ABI of libudev.so.1 and libudev.so.0
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 01 Aug 2023 17:42:52 +0100
+
 steamrt (1.20230728.0) scout; urgency=medium
 
   * ABI: Update expected symbols for SDL 2.28.x
