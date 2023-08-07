@@ -9,8 +9,10 @@
 # Uncomment this to turn on verbose mode.
 #export DH_VERBOSE=1
 
-gcc_major = 13
+gcc_major = $(shell gcc -dumpversion)
 gcc_major_plus_one = $(shell expr $(gcc_major) + 1)
+clang_major = $(shell clang -dumpversion | cut -d. -f1)
+clang_major_plus_one = $(shell expr $(clang_major) + 1)
 
 DESTDIR := $(CURDIR)/debian/tmp
 
@@ -46,10 +48,6 @@ override_dh_link:
 	done
 	dh_link
 
-override_dh_auto_test:
-	dh_auto_test
-	test "$$(gcc -dumpversion)" = $(gcc_major)
-
 override_dh_gencontrol:
 	python3 abi/generate-dependencies.py \
 		$(DEB_HOST_MULTIARCH) \
@@ -58,4 +56,6 @@ override_dh_gencontrol:
 		-- \
 		-Vsteamrt:gcc-major=$(gcc_major) \
 		-Vsteamrt:gcc-major-plus-one=$(gcc_major_plus_one) \
+		-Vsteamrt:clang-major=$(clang_major) \
+		-Vsteamrt:clang-major-plus-one=$(clang_major_plus_one) \
 		${NULL}

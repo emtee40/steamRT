@@ -10,15 +10,15 @@ DEB_HOST_GNU_CPU = 'i686'
 DEB_HOST_GNU_SYSTEM = 'linux-gnu'
 DEB_HOST_GNU_TYPE = 'i686-linux-gnu'
 DEB_HOST_MULTIARCH = 'i386-linux-gnu'
-gcc_suffix = '-12'
+gcc_suffix = '-@VERSION@'
 binutils_suffix = ''
 
 [binaries]
 pkgconfig = DEB_HOST_GNU_TYPE + '-pkg-config'
 exe_wrapper = 'env'
 
-c = 'gcc' + gcc_suffix
-cpp = 'g++' + gcc_suffix
+c = DEB_HOST_GNU_TYPE + '-gcc' + gcc_suffix
+cpp = DEB_HOST_GNU_TYPE + '-g++' + gcc_suffix
 
 addr2line = DEB_HOST_GNU_TYPE + '-addr2line' + binutils_suffix
 ar = DEB_HOST_GNU_TYPE + '-ar' + binutils_suffix
@@ -37,10 +37,6 @@ strings = DEB_HOST_GNU_TYPE + '-strings' + binutils_suffix
 strip = DEB_HOST_GNU_TYPE + '-strip' + binutils_suffix
 
 [built-in options]
-c_args = ['-m32']
-cpp_args = ['-m32']
-c_link_args = ['-m32']
-cpp_link_args = ['-m32']
 libdir = 'lib/' + DEB_HOST_MULTIARCH
 
 [host_machine]
@@ -48,4 +44,3 @@ system = DEB_HOST_ARCH_OS
 cpu_family = 'x86'
 cpu = DEB_HOST_GNU_CPU
 endian = DEB_HOST_ARCH_ENDIAN
-

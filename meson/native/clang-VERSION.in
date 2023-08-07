@@ -1,5 +1,5 @@
 [constants]
-clang_suffix = '-14'
+clang_suffix = '-@VERSION@'
 
 [binaries]
 c = 'clang' + clang_suffix

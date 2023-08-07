@@ -1,5 +1,5 @@
 [constants]
-gcc_suffix = '-12'
+gcc_suffix = '-@VERSION@'
 
 [binaries]
 c = 'gcc' + gcc_suffix

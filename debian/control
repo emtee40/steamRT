@@ -3,6 +3,8 @@ Section: devel
 Priority: extra
 Maintainer: Scott Ludwig <scottlu@valvesoftware.com>
 Build-Depends:
+ clang (>= 1:14),
+ clang (<< 1:15),
  debhelper-compat (= 13),
  gcc (>= 4:13),
  gcc (<< 4:14),
@@ -94,7 +96,8 @@ Depends:
  busybox,
  bzip2,
  ccache,
- clang,
+ clang (>= 1:${steamrt:clang-major}),
+ clang (<< 1:${steamrt:clang-major-plus-one}),
  cmake,
  cpio,
  curl,

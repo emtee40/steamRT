@@ -1,5 +1,5 @@
 #!/bin/bash
-# Copyright © 2019-2020 Collabora Ltd.
+# Copyright © 2019-2023 Collabora Ltd.
 # SPDX-License-Identifier: BSD-3-Clause
 # (See debian/copyright)
 
@@ -30,14 +30,16 @@ export LC_ALL=C.UTF-8
 n=0
 failed=
 
+gcc_major=$(gcc -dumpversion)
+
 for compiler in \
     gcc \
-    gcc-12 \
+    "gcc-${gcc_major}" \
 ; do
     n=$((n + 1))
 
     case "$compiler" in
-        (gcc | gcc-12)
+        (gcc | "gcc-${gcc_major}")
             # default version, guaranteed to be present in SDK
             ;;
 
