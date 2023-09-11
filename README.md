@@ -6,12 +6,13 @@ Instead of forming a `LD_LIBRARY_PATH` that merges the host OS's shared
 libraries with the shared libraries provided by Valve, it uses Linux
 namespace (container) technology to build a more predictable environment.
 
+This runtime is used for Proton 8.0 or newer, and for some native Linux
+games such as Dota 2 (since mid 2023), Endless Sky and Retroarch.
+
 It is structurally the same as the [Steam Runtime 2 'soldier'][soldier]
-environment
-used by Proton >= 5.13, but it is based on Debian 11 instead of Debian 10,
-so most of the included libraries are approximately 2 years newer.
-It is likely that future versions of Proton will move from soldier to
-sniper to take advantage of this newer base.
+environment used by Proton 5.13, 6.3 and 7.0, but it is based on Debian 11
+instead of Debian 10, so most of the included libraries are approximately
+2 years newer.
 
 * [General information about the container runtimes][container runtimes]
 * [Release notes][]
@@ -140,7 +141,8 @@ However, as of early 2023, this mechanism is not yet ready, so configuring
 a game to run in sniper requires manual setup by a Valve developer.
 Please contact Valve for more information.
 
-Several open-source projects are early adopters for this feature:
+Valve's Dota 2 is a prominent game that requires sniper.
+Several open-source projects are also early adopters for this feature:
 the Retroarch emulator environment uses this mechanism in all branches,
 while Battle for Wesnoth and Endless Sky use sniper on a non-default
 beta branch as of early 2023.
