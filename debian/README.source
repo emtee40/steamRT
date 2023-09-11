@@ -103,7 +103,7 @@ There are currently three interesting use-cases for soldier:
     Windows-only game that uses one of these Proton versions by default).
     These Proton versions run in a `soldier` container.
 
-* Configure a native Linux game to use the `Steam Linux Runtime`
+* Configure a native Linux game to use the `Steam Linux Runtime 1.0 (scout)`
     compatibility tool. This runs `scout` games in a `soldier` container,
     with a few libraries from `scout` and the rest from `soldier`.
 

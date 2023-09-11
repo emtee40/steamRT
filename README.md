@@ -10,11 +10,12 @@ soldier is used as a runtime environment for Proton 5.13 and later versions,
 which are compiled against the newer library stack and are incompatible
 with the older Steam Runtime 1 'scout'.
 
-It is also used as part of the "Steam Linux Runtime" compatibility tool, to
+It is also used as part of the "Steam Linux Runtime 1.0 (scout)"
+compatibility tool, to
 run native Linux games that were designed for [Steam Runtime 1 'scout'][scout].
 Many native Linux games are run like this on the Steam Deck, and some
-games also use "Steam Linux Runtime" by default on desktop Linux, for
-example Dota 2 since January 2022.
+games also use "Steam Linux Runtime 1.0 (scout)" by default on desktop
+Linux. For example, Dota 2 did this between January 2022 and mid 2023.
 
 * [General information about the container runtimes][container runtimes]
 * [Release notes][]
@@ -94,10 +95,10 @@ releases that are not yet installed by default.
 Where can I get it?
 -------------------
 
-The "Steam Linux Runtime - soldier" compatibility tool (app ID 1391110)
+The "Steam Linux Runtime 2.0 (soldier)" compatibility tool (app ID 1391110)
 is automatically downloaded to your Steam library as
 `common/SteamLinuxRuntime_soldier` when you select a version of Proton
-or "Steam Linux Runtime" that requires it.
+or "Steam Linux Runtime 1.0 (scout)" that requires it.
 The third-party SteamDB site tracks it as
 <https://steamdb.info/app/1391110/>.
 
@@ -106,7 +107,7 @@ It can also be installed by running this command:
     steam steam://install/1391110
 
 A public beta version is available.
-To activate this, locate "Steam Linux Runtime - soldier" in your Steam
+To activate this, locate "Steam Linux Runtime 2.0 (soldier)" in your Steam
 library, open the Properties dialog, and select a beta branch from the
 Betas tab.
 Please report any regressions as
@@ -177,7 +178,7 @@ processes in the soldier environment.
 Because native Linux games on Steam cannot target soldier directly, this
 is mainly useful when debugging a native Linux game that was compiled for
 [scout][] under the
-[Steam Linux Runtime (scout-on-soldier)][scout-on-soldier]
+[Steam Linux Runtime 1.0 (scout)][scout-on-soldier]
 compatibility tool, or when debugging Proton.
 
 Backporting policy
