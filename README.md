@@ -11,8 +11,8 @@ This has three uses:
     `~/.steam/steam/ubuntu12_32/steam-runtime`, described here:
     <https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/ld-library-path-runtime.md>
 
-* It provides additional libraries for the Steam Linux Runtime
-    (scout-on-soldier) container, described below, to provide compatibility
+* It provides additional libraries for the Steam Linux Runtime 1.0 (scout)
+    container, described below, to provide compatibility
     for older games that were originally intended to run in the
     `LD_LIBRARY_PATH`-based runtime.
 
@@ -28,7 +28,7 @@ Quick reference links:
 * [General information about the `LD_LIBRARY_PATH` runtimes][ldlp]
 * [General information about the container runtimes][container runtime]
 * Release notes: [scout library stack][Release notes],
-    [Steam Linux Runtime scout-on-soldier container][SLR release notes]
+    [Steam Linux Runtime 1.0 (scout) container][SLR release notes]
 * [SDK][]
 * [Guide for game developers][]
 
@@ -57,10 +57,11 @@ How this fits into the overall Steam Runtime project
     but the choice of the actual packages to include is mostly delegated to
     `steamrt`.
 
-The Steam Linux Runtime (scout-on-soldier) container
-----------------------------------------------------
+The Steam Linux Runtime 1.0 (scout) container
+---------------------------------------------
 
-The *Steam Linux Runtime* compatibility tool allows games that were compiled
+The *Steam Linux Runtime 1.0 (scout)* compatibility tool allows games
+that were compiled
 for the Steam Runtime 1 'scout' environment to be run in a container,
 providing them with a predictable library stack that minimizes changes and
 incompatibilities as the host OS is upgraded.
@@ -68,21 +69,22 @@ It is a separate Steam depot, like games or Proton.
 The third-party SteamDB site tracks it as
 <https://steamdb.info/app/1070560/>.
 
-The Steam Deck automatically uses the Steam Linux Runtime container for
-many native Linux games.
+The Steam Deck automatically uses the Steam Linux Runtime 1.0 (scout)
+container for many native Linux games.
 Some games also default to being run in this container on Linux desktop
 systems, for example [Dota 2][]
-since [its January 2022 update][Dota 2 scout SLR].
+between [its January 2022 update][Dota 2 scout SLR] and mid 2023.
 This mechanism is not currently available for third-party games on
 desktop Linux, but users can opt-in to running specific games in the
-*Steam Linux Runtime* container via *Properties* → *Compatibility*.
+*Steam Linux Runtime 1.0 (scout)* container via *Properties* → *Compatibility*.
 
 The compatibility tool is installed automatically whenever it is selected
 to run a game, and can also be installed by running this command:
 
     steam steam://install/1070560
 
-Since July 2021, the *Steam Linux Runtime* compatibility tool consists of a
+Since July 2021, the *Steam Linux Runtime 1.0 (scout)* compatibility tool
+consists of a
 [Steam Runtime 2 'soldier'][soldier]
 [container][container runtime],
 with the Steam Runtime 1 'scout'
@@ -91,8 +93,8 @@ overlaid onto it as an additional layer.
 This design is described in more detail here:
 <https://github.com/ValveSoftware/steam-runtime/blob/master/doc/possible-designs.md#2018-ld_library_path-scout-runtime--newer-platform--scout-again>.
 
-Older versions of the *Steam Linux Runtime* compatibility tool used a
-[container runtime][]
+Older versions of the *Steam Linux Runtime 1.0 (scout)* compatibility tool
+used a [container runtime][]
 with purely Steam Runtime 1 'scout' libraries, originally announced in
 "[Steam for Linux client adds support for Linux namespaces][]"
 and described in more detail here:
@@ -109,10 +111,10 @@ The newest entries in these release notes will often describe beta
 releases that are only available via the [Steam Client beta][], or
 sometimes planned releases that are not yet available to the public.
 
-The "Steam Linux Runtime" environment has
+The "Steam Linux Runtime 1.0 (scout)" environment has
 [its own release notes][SLR release notes],
 and is also affected by
-[changes to the "Steam Linux Runtime - soldier" container][soldier release notes].
+[changes to the "Steam Linux Runtime 2.0 (soldier)" container][soldier release notes].
 
 Where can I get it?
 -------------------
@@ -124,31 +126,35 @@ part of Steam.
 Because it is built into Steam, beta versions can be selected by
 opting in to the [Steam Client beta][].
 
-### Steam Linux Runtime (scout-on-soldier) container
+### Steam Linux Runtime 1.0 (scout) container
 
-The Steam Linux Runtime container (app ID 1070560) will be downloaded
-automatically when you install or upgrade a game that requires it, such
-as Dota 2.
+The Steam Linux Runtime 1.0 (scout) container, app ID 1070560,
+will be downloaded
+automatically when you install or upgrade a game that requires it.
 It will be downloaded to your Steam library as `common/SteamLinuxRuntime`.
-This container requires the "Steam Linux Runtime - soldier" compatibility
+This container requires the "Steam Linux Runtime 2.0 (soldier)" compatibility
 tool, which will be downloaded automatically as
 `common/SteamLinuxRuntime_soldier`.
 
-To run other games in this container, select the "Steam Linux Runtime"
-compatibility tool in the game's properties.
+To run other games in this container, select the
+"Steam Linux Runtime 1.0 (scout)" compatibility tool in the game's properties.
+If that name is not available, look for "Steam Linux Runtime" instead.
 It will be downloaded automatically if not already present.
 This option is only available for native Linux games that were compiled
 against Steam Runtime 1 'scout'.
 
-A beta version of the "Steam Linux Runtime" compatibility tool can be
-selected by locating the "Steam Linux Runtime" compatibility tool in
-your Steam library, opening the Properties dialog, and choosing a beta
-branch in the Betas tab.
-Beta versions of "Steam Linux Runtime - soldier" can be selected in a
+A beta version of the "Steam Linux Runtime 1.0 (scout)" compatibility tool
+can be selected by locating the "Steam Linux Runtime 1.0 (scout)"
+compatibility tool in your Steam library, opening the Properties dialog,
+and choosing a beta branch in the Betas tab.
+Beta versions of "Steam Linux Runtime 2.0 (soldier)" can be selected in a
 similar way.
 Please report any regressions to the
 [Steam Runtime issue tracker][]
 so that they can be fixed.
+
+Before September 2023, the displayed name for this tool was
+"Steam Linux Runtime", which might still appear in some contexts.
 
 ### Additional files
 
@@ -226,7 +232,7 @@ OCI-compatible container tools such as Docker, Podman and Toolbx.
 Please see [the SDK project][SDK] for more details.
 
 A [guide for game developers][] provides more information on how to debug
-processes in the Steam Linux Runtime (scout-on-soldier) environment.
+processes in the Steam Linux Runtime 1.0 (scout) environment.
 
 Backporting policy
 ------------------
@@ -322,7 +328,7 @@ included in a formal release as well.
 [Platform]: https://gitlab.steamos.cloud/steamrt/scout/platform
 [Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Scout-release-notes
 [soldier release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Soldier-release-notes
-[SLR release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/SteamLinuxRuntime-container-release-notes
+[SLR release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Steam-Linux-Runtime-1.0-(scout)-release-notes
 [SDK]: https://gitlab.steamos.cloud/steamrt/scout/sdk
 [Steam Client beta]: https://developer.valvesoftware.com/wiki/Category:Beta_Releases
 [Steam Runtime issue tracker]: https://github.com/ValveSoftware/steam-runtime/issues
