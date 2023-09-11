@@ -55,7 +55,7 @@ releases that are not yet installed by default.
 Where can I get it?
 -------------------
 
-The "Steam Linux Runtime - sniper" compatibility tool (app ID 1628350)
+The "Steam Linux Runtime 3.0 (sniper)" compatibility tool (app ID 1628350)
 can be added to your Steam library in the same way as older container
 runtimes.
 It will install into `steamapps/common/SteamLinuxRuntime_sniper`.
@@ -69,7 +69,7 @@ It can also be installed by running this command:
     steam steam://install/1628350
 
 A public beta version is available.
-To activate this, locate "Steam Linux Runtime - sniper" in your Steam
+To activate this, locate "Steam Linux Runtime 3.0 (sniper)" in your Steam
 library, open the Properties dialog, and select a beta branch from the
 Betas tab.
 Please report any regressions as
