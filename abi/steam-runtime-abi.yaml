@@ -467,7 +467,7 @@ shared_libraries:
   - libSDL_ttf-2.0.so.0:
       deb: libsdl-ttf2.0-0
   - libSDL-1.2.so.0:
-      deb: libsdl1.2-compat-shim
+      deb: libsdl1.2debian
   - libSDL2-2.0.so.0:
       public_symbols:
         - 'SDL_*'
@@ -671,8 +671,6 @@ extra_debs:
     - libgl1-mesa-dri
     - libgtk2.0-common
     - libpipewire-0.3-modules
-    - libsdl1.2-compat
-    - libsdl1.2debian
     - libspa-0.2-modules
     - libsteam-runtime-shim-libcurl4
     - libsteam-runtime-tools-0-helpers
