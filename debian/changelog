@@ -1,3 +1,14 @@
+steamrt (1.20230912.0) scout; urgency=medium
+
+  * Update documentation for relabelling of SLR compatibility tools
+    (steamrt/tasks#320)
+  * Depend on a version of libsdl1.2{debian,-dev} where those names have
+    been taken over by sdl12-compat
+  * d/control, d/rules: Provide compatibility with newer libfreetype
+    packaging, making backports more straightforward
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 12 Sep 2023 21:56:52 +0100
+
 steamrt (1.20230801.0) scout; urgency=medium
 
   * ABI: Pull in both libudev.so.1 and libudev0-shim (steamrt/tasks#313)
