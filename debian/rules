@@ -73,6 +73,11 @@ override_dh_gencontrol:
 		$(DEB_HOST_MULTIARCH) \
 		obj-$(DEB_HOST_GNU_TYPE)/abi/steam-runtime-abi.json
 	dh_gencontrol \
+		-plibegl-dev -plibgles-dev \
+		-- \
+		-v1.1.0-0steamrt$(DEB_VERSION_UPSTREAM) \
+		${NULL}
+	dh_gencontrol \
 		-pautoconf2.69 \
 		-- \
 		-v2.69-0steamrt$(DEB_VERSION_UPSTREAM) \
