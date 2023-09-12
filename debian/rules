@@ -78,6 +78,11 @@ override_dh_gencontrol:
 		-v1.1.0-0steamrt$(DEB_VERSION_UPSTREAM) \
 		${NULL}
 	dh_gencontrol \
+		-plibfreetype-dev \
+		-- \
+		-v2.9.1-0steamrt$(DEB_VERSION_UPSTREAM) \
+		${NULL}
+	dh_gencontrol \
 		-pautoconf2.69 \
 		-- \
 		-v2.69-0steamrt$(DEB_VERSION_UPSTREAM) \

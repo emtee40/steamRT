@@ -32,6 +32,16 @@ Description: Compatibility with older Debian's libegl1-mesa-dev package
  This compatibility metapackage provides a -dev package name used in
  newer Debian suites.
 
+Package: libfreetype-dev
+Architecture: any
+Multi-Arch: same
+Depends:
+ libfreetype6-dev,
+ ${misc:Depends},
+Description: Compatibility with older Debian's libfreetype6-dev package
+ This compatibility metapackage provides a -dev package name used in
+ newer Debian suites.
+
 Package: libgles-dev
 Architecture: any
 Multi-Arch: same
