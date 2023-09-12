@@ -1,3 +1,9 @@
+steamrt (2.20230912.0) UNRELEASED; urgency=medium
+
+  * README: Update for relabelling of SLR compat tools
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 12 Sep 2023 14:12:34 +0100
+
 steamrt (2.20230728.0) soldier; urgency=medium
 
   * ABI: Update ABI expectations for SDL 2.28.x
