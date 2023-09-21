@@ -1,8 +1,16 @@
-steamrt (2.20230912.0) UNRELEASED; urgency=medium
+steamrt (2.20230921.0) soldier; urgency=medium
 
   * README: Update for relabelling of SLR compat tools
+  * d/control, d/rules: Be compatible with newer libglvnd -dev packages.
+    Newer source packages like src:libsdl2 preferentially build-depend on
+    libegl-dev, libgles-dev rather than libegl1-mesa-dev, libgles2-mesa-dev.
+    We can reduce backporting delta by adding these shim packages which
+    depend on the right thing.
+    We don't need to do this for libgl-dev, because libgl1-mesa-dev already
+    Provides that name.
+  * d/control, d/rules: Provide compatibility with newer libfreetype
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 12 Sep 2023 14:12:34 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 21 Sep 2023 14:11:10 +0100
 
 steamrt (2.20230728.0) soldier; urgency=medium
 
