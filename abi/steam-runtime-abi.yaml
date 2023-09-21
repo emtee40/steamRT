@@ -218,6 +218,7 @@ shared_libraries:
         - '!vis'
         - '!wcsdup'
         - '_el_fn_complete'
+        - '_el_fn_sh_complete'
         - '_rl_*'
         - 'add_history'
         - 'append_history'
