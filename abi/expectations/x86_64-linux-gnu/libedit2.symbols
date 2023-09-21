@@ -1,5 +1,6 @@
 libedit.so.2 libedit2 #MINVER#
  _el_fn_complete@Base 0
+ _el_fn_sh_complete@Base 0
  _rl_abort_internal@Base 0
  _rl_complete_mark_directories@Base 0
  _rl_completion_prefix_display_length@Base 0
