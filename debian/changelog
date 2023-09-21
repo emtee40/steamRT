@@ -1,3 +1,12 @@
+steamrt (3.20230921.0) sniper; urgency=medium
+
+  * README: Adjust labelling of the compatibility tool.
+    It's now labelled Steam Linux Runtime 3.0 (sniper) in the Steam library.
+    steamrt/tasks#320
+  * README: Update uses of sniper
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 21 Sep 2023 14:04:34 +0100
+
 steamrt (3.20230728.0) sniper; urgency=medium
 
   * ABI: Update ABI expectations for SDL 2.28.x
