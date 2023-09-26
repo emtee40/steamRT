@@ -50,7 +50,6 @@ shared_libraries:
         - '!*'
   - libBrokenLocale.so.1: *libc6
   - libanl.so.1: *libc6
-  - libcrypt.so.1: *libc6
   - libdl.so.2: *libc6
   - libm.so.6: *libc6
   - libnsl.so.1: *libc6
@@ -64,6 +63,16 @@ shared_libraries:
       from_host_system: true
       generate_dependency: false
   - libutil.so.1: *libc6
+  - libcrypt.so.1:
+      deb: libcrypt1
+      public_symbol_versions:
+        - 'XCRYPT_*'
+        - '!GLIBC_PRIVATE'
+        - 'GLIBC_*'
+        - '!'
+        - '!*'
+      public_symbols:
+        - '*'
   - libcups.so.2
   - libcurl.so.4:
       public_symbol_versions:
