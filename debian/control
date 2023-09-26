@@ -508,6 +508,7 @@ Architecture: any
 Section: libs
 Depends:
  ${steamrt:Libs},
+ libglib2.0-0 (>= 2.32.4-0ubuntu1.4+steamrt1.3~),
  libsdl1.2debian (>= 1.2.64-5~),
  libsdl2-2.0-0 (>= 2.28.0~),
  libsteam-runtime-tools-0-0 (>= 0.20191112),
