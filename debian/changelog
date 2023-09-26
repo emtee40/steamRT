@@ -1,3 +1,13 @@
+steamrt (2.20230926.0) UNRELEASED; urgency=medium
+
+  * ABI: Expect to use xcrypt for libcrypt.so.1.
+    soldier is based on Debian 10, which used glibc libcrypt.so.1, but that
+    could make it break when running against a newer glibc on a host system
+    that does not have libcrypt.so.1 (like a default Arch installation).
+    Set it up to use a backport of libcrypt1 instead. (steamrt/tasks#332)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 26 Sep 2023 17:36:22 +0100
+
 steamrt (2.20230921.0) soldier; urgency=medium
 
   * README: Update for relabelling of SLR compat tools
