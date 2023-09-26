@@ -58,6 +58,12 @@ shared_libraries:
         - '!*@GCC_*'
         - '!'
         - '!*'
+      # This is hard-coded in capsule-capture-libs, and is only duplicated
+      # here for consistency
+      compare_by:
+        - versions
+        - symbols
+        - name
   - libBrokenLocale.so.1: *libc6
   - libanl.so.1: *libc6
   - libdl.so.2: *libc6
