@@ -1,3 +1,15 @@
+steamrt (1.20230926.0) UNRELEASED; urgency=medium
+
+  * ABI: Expect to use xcrypt for libcrypt.so.1.
+    scout is based on Ubuntu 12.04, which used glibc libcrypt.so.1, but that
+    could make it break when running against a newer glibc on a host system
+    that does not have libcrypt.so.1 (like a default Arch installation).
+    Set it up to use a backport of libcrypt1 instead. (steamrt/tasks#332)
+  * ABI: Expect GLib to contain g_type_check_instance_is_fundamentally_a().
+    (Followup for ValveSoftware/steam-for-linux#10002)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 26 Sep 2023 17:18:41 +0100
+
 steamrt (1.20230912.0) scout; urgency=medium
 
   * Update documentation for relabelling of SLR compatibility tools
