@@ -1,3 +1,13 @@
+steamrt (5.20230926.0) steamrt5; urgency=medium
+
+  * ABI: Track ABI of libcrypt.so.1 explicitly.
+    libcrypt.so.1 has moved from glibc to being a separate package built by
+    libxcrypt in most distributions, so it's important that we keep track
+    of which one we have. It has explicit ABI control, both in glibc and in
+    libxcrypt, so we can track its symbols exactly. (steamrt/tasks#332)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 26 Sep 2023 15:56:40 +0100
+
 steamrt (5.20230921.0) steamrt5; urgency=medium
 
   * d/control: Update expected version of clang
