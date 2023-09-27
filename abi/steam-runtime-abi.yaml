@@ -347,7 +347,10 @@ shared_libraries:
   - libibus-1.0.so.5
   - libICE.so.6
   - libidn2.so.0
-  - libitm.so.1
+  - libitm.so.1:
+      hidden_dependencies:
+        # On at least some OSs, for example Arch, for __gxx_personality_v0
+        - libstdc++.so.6
   - libjack.so.0:
       deb: libjack-jackd2-0
   - libjacknet.so.0:
