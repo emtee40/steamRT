@@ -1,3 +1,20 @@
+steamrt (3.20230928.0) sniper; urgency=medium
+
+  * ABI: Track ABI of libcrypt.so.1 explicitly.
+    libcrypt.so.1 has moved from glibc to being a separate package built by
+    libxcrypt in most distributions, so it's important that we keep track
+    of which one we have. It has explicit ABI control, both in glibc and in
+    libxcrypt, so we can track its symbols exactly.
+    (steamrt/tasks#332)
+  * ABI: Make glibc comparison order consistent with libcapsule
+  * ABI: Make libcrypt comparison order consistent with libcapsule
+  * ABI: Load libstdc++.so.6 when testing whether libitm.so.1 can be loaded.
+    On Debian, libitm.so.1 is self-contained, but on Arch it has an
+    unresolved symbol related to C++ exception handling, which can be
+    satisfied by loading libstdc++.so.6.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 28 Sep 2023 18:56:23 +0100
+
 steamrt (3.20230921.0) sniper; urgency=medium
 
   * README: Adjust labelling of the compatibility tool.
