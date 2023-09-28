@@ -1,3 +1,14 @@
+steamrt (5.20230928.0) steamrt5; urgency=medium
+
+  * ABI: Make glibc comparison order consistent with libcapsule
+  * ABI: Make libcrypt comparison order consistent with libcapsule
+  * ABI: Load libstdc++.so.6 when testing whether libitm.so.1 can be loaded.
+    On Debian, libitm.so.1 is self-contained, but on Arch it has an
+    unresolved symbol related to C++ exception handling, which can be
+    satisfied by loading libstdc++.so.6.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 28 Sep 2023 18:38:23 +0100
+
 steamrt (5.20230926.0) steamrt5; urgency=medium
 
   * ABI: Track ABI of libcrypt.so.1 explicitly.
