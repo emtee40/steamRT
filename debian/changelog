@@ -1,4 +1,4 @@
-steamrt (1.20230926.0) UNRELEASED; urgency=medium
+steamrt (1.20230928.0) UNRELEASED; urgency=medium
 
   * ABI: Expect to use xcrypt for libcrypt.so.1.
     scout is based on Ubuntu 12.04, which used glibc libcrypt.so.1, but that
@@ -7,8 +7,14 @@ steamrt (1.20230926.0) UNRELEASED; urgency=medium
     Set it up to use a backport of libcrypt1 instead. (steamrt/tasks#332)
   * ABI: Expect GLib to contain g_type_check_instance_is_fundamentally_a().
     (Followup for ValveSoftware/steam-for-linux#10002)
+  * ABI: Make glibc comparison order consistent with libcapsule
+  * ABI: Make libcrypt comparison order consistent with libcapsule
+  * ABI: Load libstdc++.so.6 when testing whether libitm.so.1 can be loaded.
+    On Debian, libitm.so.1 is self-contained, but on Arch it has an
+    unresolved symbol related to C++ exception handling, which can be
+    satisfied by loading libstdc++.so.6.
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 26 Sep 2023 17:18:41 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 28 Sep 2023 19:04:53 +0100
 
 steamrt (1.20230912.0) scout; urgency=medium
 
