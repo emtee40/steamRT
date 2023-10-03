@@ -1,4 +1,4 @@
-steamrt (1.20230928.0) UNRELEASED; urgency=medium
+steamrt (1.20231003.0) scout; urgency=medium
 
   * ABI: Expect to use xcrypt for libcrypt.so.1.
     scout is based on Ubuntu 12.04, which used glibc libcrypt.so.1, but that
@@ -14,7 +14,7 @@ steamrt (1.20230928.0) UNRELEASED; urgency=medium
     unresolved symbol related to C++ exception handling, which can be
     satisfied by loading libstdc++.so.6.
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 28 Sep 2023 19:04:53 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 03 Oct 2023 14:02:59 +0100
 
 steamrt (1.20230912.0) scout; urgency=medium
 
