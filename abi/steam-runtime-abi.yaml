@@ -26,10 +26,6 @@ shared_libraries:
         - libbz2.so.1
   - libcairo.so.2
   - libcap.so.2
-  - libCg.so
-  - libCgGL.so:
-      hidden_dependencies:
-        - libGL.so.1
   - libc.so.6: &libc6
       deb: libc6
       from_host_system: true
