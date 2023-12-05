@@ -381,11 +381,6 @@ shared_libraries:
   - libnss3.so
   - libnssutil3.so:
       deb: libnss3
-  - libOSMesa.so.8:
-      aliases:
-        - libOSMesa.so.6
-      deb: libosmesa6
-      multiarch: true
   - libogg.so.0:
       multiarch: true
   - libopenal.so.1
