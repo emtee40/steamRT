@@ -1,3 +1,16 @@
+steamrt (5.20231206.0) UNRELEASED; urgency=medium
+
+  * ABI: Don't install libCg, libCgGL.
+    These are mainly used by older native Linux games, which can/should
+    stay on sniper or scout. They are not generally used by newer native
+    Linux games or by Proton. (steamrt/tasks#364)
+  * ABI: Don't pull in libedit.
+    We previously had this because Mesa is dynamically linked to it, but that
+    dependency goes away when Mesa is statically linked to libLLVM.
+    (steamrt/tasks#364)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 05 Dec 2023 20:30:28 +0000
+
 steamrt (5.20230928.0) steamrt5; urgency=medium
 
   * ABI: Make glibc comparison order consistent with libcapsule
