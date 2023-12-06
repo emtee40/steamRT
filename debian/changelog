@@ -1,4 +1,4 @@
-steamrt (4.20231206.0) UNRELEASED; urgency=medium
+steamrt (4.20231206.0) medic; urgency=medium
 
   * ABI: Don't install libCg, libCgGL.
     These are mainly used by older native Linux games, which can/should
@@ -9,7 +9,7 @@ steamrt (4.20231206.0) UNRELEASED; urgency=medium
     dependency goes away when Mesa is statically linked to libLLVM.
     (steamrt/tasks#364)
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 05 Dec 2023 20:30:28 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 06 Dec 2023 16:49:32 +0000
 
 steamrt (4.20230928.0) medic; urgency=medium
 
