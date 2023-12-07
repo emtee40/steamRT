@@ -63,6 +63,7 @@ libdrm_amdgpu.so.1 libdrm-amdgpu1 #MINVER#
  amdgpu_query_firmware_version@Base 0
  amdgpu_query_gds_info@Base 0
  amdgpu_query_gpu_info@Base 0
+ amdgpu_query_gpuvm_fault_info@Base 0
  amdgpu_query_heap_info@Base 0
  amdgpu_query_hw_ip_count@Base 0
  amdgpu_query_hw_ip_info@Base 0

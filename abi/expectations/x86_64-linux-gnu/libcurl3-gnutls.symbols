@@ -30,6 +30,7 @@ libcurl-gnutls.so.4 libcurl3-gnutls #MINVER#
  curl_global_init@CURL_GNUTLS_3 0
  curl_global_init_mem@CURL_GNUTLS_3 0
  curl_global_sslset@CURL_GNUTLS_3 0
+ curl_global_trace@CURL_GNUTLS_3 0
  curl_maprintf@CURL_GNUTLS_3 0
  curl_mfprintf@CURL_GNUTLS_3 0
  curl_mime_addpart@CURL_GNUTLS_3 0
@@ -51,6 +52,7 @@ libcurl-gnutls.so.4 libcurl3-gnutls #MINVER#
  curl_multi_assign@CURL_GNUTLS_3 0
  curl_multi_cleanup@CURL_GNUTLS_3 0
  curl_multi_fdset@CURL_GNUTLS_3 0
+ curl_multi_get_handles@CURL_GNUTLS_3 0
  curl_multi_info_read@CURL_GNUTLS_3 0
  curl_multi_init@CURL_GNUTLS_3 0
  curl_multi_perform@CURL_GNUTLS_3 0

@@ -191,6 +191,7 @@ libdrm.so.2 libdrm2 #MINVER#
  drmSwitchToContext@Base 0
  drmSyncobjCreate@Base 0
  drmSyncobjDestroy@Base 0
+ drmSyncobjEventfd@Base 0
  drmSyncobjExportSyncFile@Base 0
  drmSyncobjFDToHandle@Base 0
  drmSyncobjHandleToFD@Base 0

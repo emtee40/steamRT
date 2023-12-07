@@ -1,4 +1,5 @@
 libdrm_nouveau.so.2 libdrm-nouveau2 #MINVER#
+ nouveau_bo_make_global@Base 0
  nouveau_bo_map@Base 0
  nouveau_bo_name_get@Base 0
  nouveau_bo_name_ref@Base 0
