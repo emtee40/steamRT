@@ -236,6 +236,7 @@ Depends:
  libffi-dev (>= 3.4.4),
  libfl-dev,
  libflac-dev [!i386],
+ libfltk1.3-dev [!i386],
  libfontconfig-dev,
  libfreetype-dev,
  libgdk-pixbuf-2.0-dev [!i386],
@@ -372,7 +373,6 @@ Package: steamrt-libdevel-non-multiarch
 Architecture: any
 Depends:
  glslang-dev,
- libfltk1.1-dev [!i386],
  libgcrypt20-dev [!i386],
  libgpg-error-dev [!i386],
  libnspr4-dev [!i386],
