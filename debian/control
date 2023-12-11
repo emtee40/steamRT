@@ -240,7 +240,6 @@ Depends:
  libfreetype-dev,
  libgdk-pixbuf-2.0-dev [!i386],
  libgl-dev,
- libglew-dev [!i386],
  libglut-dev [!i386],
  libglib2.0-dev,
  libglu1-mesa-dev [!i386],

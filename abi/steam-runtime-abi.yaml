@@ -285,7 +285,6 @@ shared_libraries:
   - libGL.so.1:
       from_host_system: true
       multiarch: true   # for steam-runtime-tools
-  - libGLEW.so.2.2
   - libgio-2.0.so.0:
       deb: libglib2.0-0
       multiarch: true
