@@ -391,9 +391,6 @@ shared_libraries:
   - libpangoft2-1.0.so.0
   - libpangoxft-1.0.so.0
   - libpci.so.3
-  - libpcre.so.3
-  - libpcreposix.so.3:
-      deb: libpcre3
   - libpipewire-0.3.so.0
   - libpixman-1.so.0
   - libplc4.so:
