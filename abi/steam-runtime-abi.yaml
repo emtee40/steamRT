@@ -342,10 +342,6 @@ shared_libraries:
       hidden_dependencies:
         # On at least some OSs, for example Arch, for __gxx_personality_v0
         - libstdc++.so.6
-  - libjack.so.0:
-      deb: libjack-jackd2-0
-  - libjacknet.so.0:
-      deb: libjack-jackd2-0
   - libjpeg.so.62:
       deb: libjpeg62-turbo
   - libjson-glib-1.0.so.0:
