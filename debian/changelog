@@ -1,4 +1,4 @@
-steamrt (4.20231211.0) UNRELEASED; urgency=medium
+steamrt (4.20231211.0) medic; urgency=medium
 
   * ABI, SDK: Remove various libraries to minimize runtime size
     (steamrt/tasks#364)
@@ -17,7 +17,7 @@ steamrt (4.20231211.0) UNRELEASED; urgency=medium
   * ABI, SDK: Standardize on the OpenSSL flavour of libcurl to minimize
     runtime size (steamrt/tasks#364)
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 11 Dec 2023 12:52:16 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 11 Dec 2023 17:28:12 +0000
 
 steamrt (4.20231206.0) medic; urgency=medium
 
