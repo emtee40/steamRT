@@ -301,7 +301,6 @@ Depends:
  libvulkan-dev,
  libwaffle-dev,
  libwebp-dev [!i386],
- libwrap0-dev [!i386],
  libx11-dev,
  libx11-xcb-dev,
  libxau-dev [!i386],
