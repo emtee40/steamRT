@@ -252,7 +252,6 @@ Depends:
  libidn2-dev [!i386],
  libisl-dev,
  libibus-1.0-dev [!i386],
- libjack-jackd2-dev [!i386],
  libjpeg62-turbo-dev [!i386],
  libjson-glib-dev,
  liblcms2-dev [!i386],
