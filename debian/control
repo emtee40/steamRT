@@ -303,7 +303,6 @@ Depends:
  libx11-dev,
  libx11-xcb-dev,
  libxau-dev [!i386],
- libxaw7-dev [!i386],
  libxcb-composite0-dev [!i386],
  libxcb-damage0-dev [!i386],
  libxcb-dpms0-dev [!i386],
