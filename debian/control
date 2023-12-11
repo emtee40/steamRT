@@ -284,7 +284,6 @@ Depends:
  libselinux1-dev,
  libsm-dev [!i386],
  libsndfile1-dev [!i386],
- libsoup2.4-dev,
  libspa-0.2-dev,
  libspeex-dev [!i386],
  libspeexdsp-dev [!i386],
