@@ -1,3 +1,24 @@
+steamrt (5.20231211.0) UNRELEASED; urgency=medium
+
+  * ABI, SDK: Remove various libraries to minimize runtime size
+    (steamrt/tasks#364)
+    - FreeGLUT
+    - GLEW
+    - GLU
+    - FLTK
+    - libjack
+    - libsoup
+    - libwrap (TCP-Wrappers)
+    - libXaw (removed from SDK only, still present in ABI because xterm
+      requires it)
+    - libxslt
+    - pcre3 (legacy PCRE 8.x)
+    - SDL2_net
+  * ABI, SDK: Standardize on the OpenSSL flavour of libcurl to minimize
+    runtime size (steamrt/tasks#364)
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 11 Dec 2023 12:52:16 +0000
+
 steamrt (5.20231208.0) steamrt5; urgency=medium
 
   * ABI, SDK: Upgrade libfltk to version 1.3
