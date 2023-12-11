@@ -96,6 +96,9 @@ shared_libraries:
         - '!'
         - '!*'
   - libcurl-gnutls.so.4:
+      check_loadable: false
+      from_host_system: true
+      generate_dependency: false
       deb: libcurl3-gnutls
       aliases:
         - libcurl-gnutls.so.3
