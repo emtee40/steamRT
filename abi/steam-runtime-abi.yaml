@@ -266,13 +266,6 @@ shared_libraries:
   - libfl.so.2:
       # Relies on host application providing yylex() symbol
       check_loadable: false
-  - libfltk.so.1.1
-  - libfltk_forms.so.1.1:
-      deb: libfltk1.1
-  - libfltk_gl.so.1.1:
-      deb: libfltk1.1
-  - libfltk_images.so.1.1:
-      deb: libfltk1.1
   - libfontconfig.so.1:
       multiarch: true
   - libfreetype.so.6:
