@@ -236,7 +236,6 @@ Depends:
  libffi-dev (>= 3.4.4),
  libfl-dev,
  libflac-dev [!i386],
- libfltk1.3-dev [!i386],
  libfontconfig-dev,
  libfreetype-dev,
  libgdk-pixbuf-2.0-dev [!i386],
