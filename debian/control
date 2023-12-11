@@ -278,7 +278,6 @@ Depends:
  libsdl2-dev (>= 2.26.0~),
  libsdl2-image-dev [!i386],
  libsdl2-mixer-dev [!i386],
- libsdl2-net-dev [!i386],
  libsdl2-ttf-dev [!i386],
  libselinux1-dev,
  libsm-dev [!i386],
