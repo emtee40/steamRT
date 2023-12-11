@@ -517,7 +517,6 @@ shared_libraries:
         - 'WebP*'
         - '!'
         - '!*'
-  - libwrap.so.0
   - libX11.so.6:
       multiarch: true
   - libX11-xcb.so.1:
