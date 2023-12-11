@@ -320,7 +320,6 @@ shared_libraries:
         - '!*'
   - libGLU.so.1:
       deb: libglu1-mesa
-  - libglut.so.3.12
   - libgmp.so.10:
       multiarch: true
   - libgnutls.so.30:
