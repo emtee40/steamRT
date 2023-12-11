@@ -258,8 +258,6 @@ shared_libraries:
   - libexpat.so.1
   - libexpatw.so.1:
       deb: libexpat1
-  - libexslt.so.0:
-      deb: libxslt1.1
   - libffi.so.8:
       multiarch: true   # for GLib
   - libFLAC.so.12
@@ -625,8 +623,6 @@ shared_libraries:
       multiarch: true
   - libXrender.so.1:
       multiarch: true
-  - libxslt.so.1:
-      deb: libxslt1.1
   - libXss.so.1:
       multiarch: true
   - libXt.so.6
