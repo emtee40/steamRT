@@ -270,7 +270,6 @@ Depends:
  libp11-kit-dev [!i386],
  libpango1.0-dev [!i386],
  libpci-dev [!i386],
- libpcre3-dev [!i386],
  libpipewire-0.3-dev [!i386],
  libpixman-1-dev [!i386],
  libpng-dev [!i386],
