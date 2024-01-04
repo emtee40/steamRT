@@ -66,7 +66,7 @@ in Steam (specifically, it's in the
 This runtime is used internally by Steam and SteamVR, and is not intended
 to be used to run games or other third-party components.
 
-<https://repo.steampowered.com/steamrt-images-heavy/snapshots/> contains
+<https://repo.steampowered.com/steamrt1.5/images/> contains
 several versions of heavy. Each version's subdirectory contains:
 
 * source code in the `sources` subdirectory
