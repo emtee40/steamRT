@@ -114,7 +114,7 @@ Please report any regressions as
 [Steam Runtime issues][]
 so that they can be fixed.
 
-<https://repo.steampowered.com/steamrt-images-soldier/snapshots/> contains
+<https://repo.steampowered.com/steamrt2/images/> contains
 several versions of soldier. Each version's subdirectory contains:
 
 * source code in the `sources` subdirectory
