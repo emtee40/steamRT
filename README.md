@@ -48,7 +48,7 @@ How this fits into the overall Steam Runtime project
     `steamrt`.
 
 In theory `heavy` could be used as a [container runtime][] to run games, but
-[`soldier`][soldier] or [`sniper`][soldier] is a better choice for that.
+[`sniper`][sniper] is a better choice for that.
 
 Release notes
 -------------
