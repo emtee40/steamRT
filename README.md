@@ -7,7 +7,12 @@ libraries with the shared libraries provided by Valve, it uses Linux
 namespace (container) technology to build a more predictable environment.
 
 This runtime is used for Proton 8.0 or newer, and for some native Linux
-games such as Dota 2 (since mid 2023), Endless Sky and Retroarch.
+games such as
+Battle for Wesnoth,
+Counter-Strike 2,
+Dota 2,
+Endless Sky and
+Retroarch.
 
 It is structurally the same as the [Steam Runtime 2 'soldier'][soldier]
 environment used by Proton 5.13, 6.3 and 7.0, but it is based on Debian 11
@@ -137,15 +142,21 @@ Native Linux games that require sniper can be released on Steam.
 The intention is that this will become available as a "self-service"
 feature via the Steamworks partner web interface, which can be used by
 any game that benefits from a newer library stack.
-However, as of early 2023, this mechanism is not yet ready, so configuring
+However, as of early 2024, this mechanism is not yet ready, so configuring
 a game to run in sniper requires manual setup by a Valve developer.
 Please contact Valve for more information.
 
-Valve's Dota 2 is a prominent game that requires sniper.
-Several open-source projects are also early adopters for this feature:
-the Retroarch emulator environment uses this mechanism in all branches,
-while Battle for Wesnoth and Endless Sky use sniper on a non-default
-beta branch as of early 2023.
+Early adopters of the sniper runtime include the Valve games
+Counter-Strike 2 and
+Dota 2,
+and the third-party games
+Battle for Wesnoth,
+Endless Sky and
+Retroarch.
+As of early 2024, all of these games use sniper for all branches.
+It is also possible to set up a game so that it will use sniper for a
+beta branch, but not for its default branch, to prepare for a graceful
+transition from scout to sniper.
 
 Backporting policy
 ------------------
