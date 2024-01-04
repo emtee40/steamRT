@@ -82,7 +82,7 @@ Please report any regressions as
 [Steam Runtime issues][]
 so that they can be fixed.
 
-<https://repo.steampowered.com/steamrt-images-sniper/snapshots/> contains
+<https://repo.steampowered.com/steamrt3/images/> contains
 several versions of sniper. Each version's subdirectory contains:
 
 * source code in the `sources` subdirectory
