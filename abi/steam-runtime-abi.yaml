@@ -484,7 +484,7 @@ shared_libraries:
   - libvorbisenc.so.2:
       multiarch: true
   - libvorbisfile.so.3
-  - libvpx.so.7:
+  - libvpx.so.8:
       multiarch: true
   - libvulkan.so.1:
       multiarch: true
