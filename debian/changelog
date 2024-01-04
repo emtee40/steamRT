@@ -1,3 +1,9 @@
+steamrt (5.20240104.0) steamrt5; urgency=medium
+
+  * ABI: Replace libvpx.so.7 with libvpx.so.8
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 04 Jan 2024 20:00:12 +0000
+
 steamrt (5.20231211.0) steamrt5; urgency=medium
 
   * ABI, SDK: Remove various libraries to minimize runtime size
