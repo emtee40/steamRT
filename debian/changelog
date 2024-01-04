@@ -1,3 +1,9 @@
+steamrt (3.20240104.0) sniper; urgency=medium
+
+  * README: Documentation updates
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 04 Jan 2024 18:25:19 +0000
+
 steamrt (3.20230928.0) sniper; urgency=medium
 
   * ABI: Track ABI of libcrypt.so.1 explicitly.
