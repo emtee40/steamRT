@@ -162,7 +162,7 @@ Before September 2023, the displayed name for this tool was
 
 ### Additional files
 
-<https://repo.steampowered.com/steamrt-images-scout/snapshots/> contains
+<https://repo.steampowered.com/steamrt1/images/> contains
 several versions of scout. Each version's subdirectory contains:
 
 * source code in the `sources` subdirectory
