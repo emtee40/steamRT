@@ -93,6 +93,8 @@ overlaid onto it as an additional layer.
 This design is described in more detail here:
 <https://github.com/ValveSoftware/steam-runtime/blob/master/doc/possible-designs.md#2018-ld_library_path-scout-runtime--newer-platform--scout-again>.
 
+<details><summary>Historical information</summary>
+
 Older versions of the *Steam Linux Runtime 1.0 (scout)* compatibility tool
 used a [container runtime][]
 with purely Steam Runtime 1 'scout' libraries, originally announced in
@@ -103,6 +105,8 @@ However, this turned out to have poor game compatibility in practice,
 because many games were not compiled in a "pure" scout environment and
 require newer library versions than what scout provides.
 In July 2021 it was replaced by the design described above.
+
+</details>
 
 ## <span id="release-notes">Release notes</span>
 
