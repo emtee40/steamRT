@@ -1,3 +1,9 @@
+steamrt (2.20240104.0) soldier; urgency=medium
+
+  * README: Update images URL
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 04 Jan 2024 18:27:20 +0000
+
 steamrt (2.20230928.0) soldier; urgency=medium
 
   * ABI: Expect to use xcrypt for libcrypt.so.1.
