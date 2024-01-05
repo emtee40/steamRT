@@ -6,9 +6,11 @@ of forming a `LD_LIBRARY_PATH` that merges the host OS's shared libraries
 with the shared libraries provided by Valve, it uses Linux namespace
 (container) technology to build a more predictable environment.
 
-soldier is used as a runtime environment for Proton 5.13 and later versions,
+soldier is used as a runtime environment for Proton 5.13, 6.3 and 7.0,
 which are compiled against the newer library stack and are incompatible
 with the older Steam Runtime 1 'scout'.
+For Proton 8.0+ it has been superseded by newer container runtimes
+like [sniper][].
 
 It is also used as part of the "Steam Linux Runtime 1.0 (scout)"
 compatibility tool, to
