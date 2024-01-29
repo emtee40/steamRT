@@ -637,6 +637,16 @@ shared_libraries:
       multiarch: true
   - libSDL2_ttf-2.0.so.0:
       multiarch: true
+  - libSDL3.so.0:
+      public_symbols:
+        - 'SDL_*'
+        - '!'
+        - '!*'
+      public_symbol_versions:
+        - 'SDL3_0.0.0'
+        - '!'
+        - '*'
+      multiarch: true
   - libselinux.so.1:
       multiarch: true
   - libSM.so.6:
