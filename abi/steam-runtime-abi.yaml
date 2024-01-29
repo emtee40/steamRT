@@ -925,6 +925,7 @@ extra_debs:
     - libgl1-mesa-dri
     - libgtk2.0-common
     - libnss-myhostname
+    - libsdl2-compat
     - libsteam-runtime-tools-0-helpers
     - pipewire
     - vainfo-multiarch
