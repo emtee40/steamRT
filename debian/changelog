@@ -1,3 +1,13 @@
+steamrt (2.20240802.0) UNRELEASED; urgency=medium
+
+  * ABI: Add SDL 3 prereleases (steamrt/tasks#217)
+  * ABI: Add libsdl2-compat.
+    This allows running SDL 2 games with SDL 3 on an opt-in basis, by
+    setting SDL_DYNAMIC_API to a suitable value. (steamrt/tasks#217)
+  * d/control: Add SDL 3 development files (steamrt/tasks#217)
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 02 Aug 2024 15:57:48 +0100
+
 steamrt (2.20240801.0) soldier; urgency=medium
 
   * ABI: Add a new libedit public symbol.
