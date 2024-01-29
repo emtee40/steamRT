@@ -991,6 +991,7 @@ extra_debs:
     - libdecor-0-plugin-1-cairo
     - libgl1-mesa-dri
     - libnss-myhostname
+    - libsdl2-compat
     - libsteam-runtime-tools-0-helpers
     - pipewire
 
