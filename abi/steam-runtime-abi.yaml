@@ -505,6 +505,8 @@ shared_libraries:
         - '!'
         - '!*'
       multiarch: true
+  - libSDL3.so.0:
+      multiarch: true
   - libselinux.so.1:
       multiarch: true
   - libSM.so.6:
