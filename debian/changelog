@@ -1,3 +1,14 @@
+steamrt (5.20240209.0) steamrt5; urgency=medium
+
+  * Install GSettings schemas for ibus backends.
+    steamwebhelper wants access to these from inside the sniper container.
+    Add them to steamrt5 too, for feature parity.
+    For now this is the version from Debian 12; we can update to a
+    version from Debian 13 when it stabilizes.
+    (steamrt/tasks#398)
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 09 Feb 2024 20:07:42 +0000
+
 steamrt (5.20240104.0) steamrt5; urgency=medium
 
   * ABI: Replace libvpx.so.7 with libvpx.so.8
