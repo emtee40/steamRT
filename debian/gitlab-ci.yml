@@ -22,6 +22,7 @@ lint:
         export DEBIAN_FRONTEND=noninteractive
         apt -y update
         apt -y install \
+            libglib2.0-dev \
             meson \
             mypy \
             pycodestyle \
