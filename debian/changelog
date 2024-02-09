@@ -1,10 +1,11 @@
-steamrt (4.20240209.0) UNRELEASED; urgency=medium
+steamrt (4.20240209.0) medic; urgency=medium
 
   * Install GSettings schemas for ibus backends.
-    steamwebhelper wants access to these from inside the sniper container.
+    steamwebhelper wants access to these from inside the sniper container;
+    add equivalent schemas from Debian 12 to medic, for feature parity.
     (steamrt/tasks#398)
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 09 Feb 2024 20:03:16 +0000
+ -- Simon McVittie <smcv@collabora.com>  Fri, 09 Feb 2024 20:03:45 +0000
 
 steamrt (4.20231211.0) medic; urgency=medium
 
