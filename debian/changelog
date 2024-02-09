@@ -1,3 +1,11 @@
+steamrt (3.20240209.0) UNRELEASED; urgency=medium
+
+  * Install GSettings schemas for ibus backends.
+    steamwebhelper wants access to these from inside the sniper container.
+    (steamrt/tasks#398)
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 09 Feb 2024 17:41:18 +0000
+
 steamrt (3.20240104.0) sniper; urgency=medium
 
   * README: Documentation updates
