@@ -7,6 +7,7 @@ Build-Depends:
  gcc (>= 4:12),
  gcc (<< 4:13),
  libc6-dev (>= 2.36),
+ libglib2.0-dev,
  meson (>= 0.56),
  python3:native,
  python3-yaml:native,
@@ -58,6 +59,8 @@ Pre-Depends:
  dpkg (>= 1.15.4),
  libc6,
 Conflicts:
+ ibus-anthy,
+ ibus-hangul,
  pulseaudio,
  steam,
  steam-installer,
