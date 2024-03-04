@@ -144,7 +144,9 @@ feature via the Steamworks partner web interface, which can be used by
 any game that benefits from a newer library stack.
 However, as of early 2024, this mechanism is not yet ready, so configuring
 a game to run in sniper requires manual setup by a Valve developer.
-Please contact Valve for more information.
+To request this, please open an issue in the
+[Steam Runtime issue tracker][Steam Runtime issues]
+(note that issues in this tracker are visible to the public).
 
 Early adopters of the sniper runtime include the Valve games
 Counter-Strike 2 and
