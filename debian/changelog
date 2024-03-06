@@ -1,3 +1,14 @@
+steamrt (3.20240306.0) UNRELEASED; urgency=medium
+
+  * data: Add ibus-table GSettings schema.
+    Taken from ibus-table in Debian 11.
+    Required by the steamwebhelper for the Cangjie input method.
+    (steamrt/tasks#412)
+  * README: Clarify how to ask Valve to sniper-enable a game
+    (steamrt/steamrt#29)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 06 Mar 2024 17:14:12 +0000
+
 steamrt (3.20240209.0) sniper; urgency=medium
 
   * Install GSettings schemas for ibus backends.
