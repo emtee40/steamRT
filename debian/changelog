@@ -1,3 +1,11 @@
+steamrt (4.20240306.0) medic; urgency=medium
+
+  * data: Add ibus-table GSettings schema, for feature parity with sniper.
+    Taken from ibus-table in Debian 12.
+    (steamrt/tasks#412)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 06 Mar 2024 18:37:55 +0000
+
 steamrt (4.20240209.0) medic; urgency=medium
 
   * Install GSettings schemas for ibus backends.
