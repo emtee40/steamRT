@@ -1,4 +1,4 @@
-steamrt (3.20240306.0) UNRELEASED; urgency=medium
+steamrt (3.20240306.0) sniper; urgency=medium
 
   * data: Add ibus-table GSettings schema.
     Taken from ibus-table in Debian 11.
@@ -7,7 +7,7 @@ steamrt (3.20240306.0) UNRELEASED; urgency=medium
   * README: Clarify how to ask Valve to sniper-enable a game
     (steamrt/steamrt#29)
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 06 Mar 2024 17:14:12 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 06 Mar 2024 18:31:09 +0000
 
 steamrt (3.20240209.0) sniper; urgency=medium
 
