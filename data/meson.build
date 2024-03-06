@@ -6,6 +6,7 @@ gnome = import('gnome')
 schemas = [
     'org.freedesktop.ibus.engine.anthy.gschema.xml',
     'org.freedesktop.ibus.engine.hangul.gschema.xml',
+    'org.freedesktop.ibus.engine.table.gschema.xml',
 ]
 
 install_data(
