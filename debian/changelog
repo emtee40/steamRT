@@ -1,3 +1,10 @@
+steamrt (3.20240307.0) sniper; urgency=medium
+
+  * Temporarily patch in SteamOS-specific ibus-anthy settings.
+    (steamrt/tasks#415)
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 07 Mar 2024 19:19:42 +0000
+
 steamrt (3.20240306.0) sniper; urgency=medium
 
   * data: Add ibus-table GSettings schema.
