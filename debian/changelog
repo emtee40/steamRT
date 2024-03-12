@@ -1,3 +1,11 @@
+steamrt (1.20240312.0) UNRELEASED; urgency=medium
+
+  * Platform, LD_LIBRARY_PATH: Add lsof (steamrt/tasks#419)
+  * README: De-emphasize historical information
+  * README: Update canonical images URL
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 12 Mar 2024 20:29:18 +0000
+
 steamrt (1.20231003.0) scout; urgency=medium
 
   * ABI: Expect to use xcrypt for libcrypt.so.1.
