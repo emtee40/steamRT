@@ -324,6 +324,7 @@ Depends:
  libxcb-xf86dri0-dev [!i386],
  libxcb-xfixes0-dev [!i386],
  libxcb-xinerama0-dev [!i386],
+ libxcb-xinput-dev [!i386],
  libxcb-xkb-dev [!i386],
  libxcb-xtest0-dev [!i386],
  libxcb-xv0-dev [!i386],
