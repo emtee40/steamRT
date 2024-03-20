@@ -1,3 +1,19 @@
+steamrt (4.20240320.0) medic; urgency=medium
+
+  * ABI: Add libxcb-xinput.so.0 (ValveSoftware/steam-runtime#657)
+  * SDK: Add libxcb-xinput-dev (ValveSoftware/steam-runtime#657)
+  * ABI: Track expected symbols in remaining xcb libraries.
+    The xcb family of libraries sometimes add new symbols without increasing
+    the minor ABI version, so we have to be prepared to compare them by
+    listing their symbols rather than by using the ABI version.
+    We did this for some libraries in this family already: complete the set.
+  * libxcb-xkb.so.1: Explicitly exclude symbols that were removed upstream.
+    These were removed long ago, so versions available in the wild probably
+    don't have them, but it's best to be consistent.
+  * ABI: Update expectations for SDL 2.30
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 20 Mar 2024 13:36:01 +0000
+
 steamrt (4.20240306.0) medic; urgency=medium
 
   * data: Add ibus-table GSettings schema, for feature parity with sniper.
