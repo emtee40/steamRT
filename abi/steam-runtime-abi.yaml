@@ -504,10 +504,34 @@ shared_libraries:
   - libXaw.so.7:
       aliases:
         - libXaw7.so.7
-  - libxcb-composite.so.0
-  - libxcb-damage.so.0
-  - libxcb-dpms.so.0
-  - libxcb-dri2.so.0
+  - libxcb-composite.so.0:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'xcb_composite_*'
+        - '!'
+        - '!*'
+  - libxcb-damage.so.0:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'xcb_damage_*'
+        - '!'
+        - '!*'
+  - libxcb-dpms.so.0:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'xcb_dpms_*'
+        - '!'
+        - '!*'
+  - libxcb-dri2.so.0:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'xcb_dri2_*'
+        - '!'
+        - '!*'
   - libxcb-dri3.so.0:
       compare_by:
         - symbols
@@ -528,32 +552,62 @@ shared_libraries:
         - symbols
       public_symbols:
         - '*'
-  - libxcb-record.so.0
+  - libxcb-record.so.0:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'xcb_record_*'
+        - '!'
+        - '!*'
   - libxcb-render.so.0:
       compare_by:
         - symbols
       public_symbols:
         - '*'
-  - libxcb-res.so.0
+  - libxcb-res.so.0:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'xcb_res_*'
+        - '!'
+        - '!*'
   - libxcb-screensaver.so.0
   - libxcb-shape.so.0:
       compare_by:
         - symbols
       public_symbols:
         - '*'
-  - libxcb-shm.so.0
+  - libxcb-shm.so.0:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'xcb_shm_*'
+        - '!'
+        - '!*'
   - libxcb-sync.so.1:
       compare_by:
         - symbols
       public_symbols:
         - '*'
-  - libxcb-xf86dri.so.0
+  - libxcb-xf86dri.so.0:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'xcb_xf86dri_*'
+        - '!'
+        - '!*'
   - libxcb-xfixes.so.0:
       compare_by:
         - symbols
       public_symbols:
         - '*'
-  - libxcb-xinerama.so.0
+  - libxcb-xinerama.so.0:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'xcb_xinerama_*'
+        - '!'
+        - '!*'
   - libxcb-xinput.so.0:
       compare_by:
         - symbols
@@ -561,10 +615,34 @@ shared_libraries:
         - 'xcb_input_*'
         - '!'
         - '!*'
-  - libxcb-xkb.so.1
-  - libxcb-xtest.so.0
-  - libxcb-xv.so.0
-  - libxcb-xvmc.so.0
+  - libxcb-xkb.so.1:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'xcb_xkb_*'
+        - '!'
+        - '!*'
+  - libxcb-xtest.so.0:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'xcb_test_*'
+        - '!'
+        - '!*'
+  - libxcb-xv.so.0:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'xcb_xv_*'
+        - '!'
+        - '!*'
+  - libxcb-xvmc.so.0:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'xcb_xvmc_*'
+        - '!'
+        - '!*'
   - libxcb.so.1:
       compare_by:
         - symbols
