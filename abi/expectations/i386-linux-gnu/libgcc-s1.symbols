@@ -1,6 +1,7 @@
 libgcc_s.so.1 libgcc-s1 #MINVER#
  GCC_12.0.0@GCC_12.0.0 0
  GCC_13.0.0@GCC_13.0.0 0
+ GCC_14.0.0@GCC_14.0.0 0
  GCC_3.0@GCC_3.0 0
  GCC_3.3.1@GCC_3.3.1 0
  GCC_3.3@GCC_3.3 0
@@ -108,6 +109,7 @@ libgcc_s.so.1 libgcc-s1 #MINVER#
  __gcc_personality_v0@GCC_3.3.1 0
  __getf2@GCC_4.4.0 0
  __gttf2@GCC_4.4.0 0
+ __hardcfr_check@GCC_14.0.0 0
  __letf2@GCC_4.4.0 0
  __lshrdi3@GCC_3.0 0
  __lttf2@GCC_4.4.0 0
@@ -141,6 +143,9 @@ libgcc_s.so.1 libgcc-s1 #MINVER#
  __register_frame_info_table@GLIBC_2.0 0
  __register_frame_info_table_bases@GCC_3.0 0
  __register_frame_table@GLIBC_2.0 0
+ __strub_enter@GCC_14.0.0 0
+ __strub_leave@GCC_14.0.0 0
+ __strub_update@GCC_14.0.0 0
  __subtf3@GCC_4.4.0 0
  __subvdi3@GCC_3.0 0
  __subvsi3@GCC_3.0 0

@@ -1,6 +1,7 @@
 libgcc_s.so.1 libgcc-s1 #MINVER#
  GCC_12.0.0@GCC_12.0.0 0
  GCC_13.0.0@GCC_13.0.0 0
+ GCC_14.0.0@GCC_14.0.0 0
  GCC_3.0@GCC_3.0 0
  GCC_3.3.1@GCC_3.3.1 0
  GCC_3.3@GCC_3.3 0
@@ -57,6 +58,7 @@ libgcc_s.so.1 libgcc-s1 #MINVER#
  __deregister_frame_info_bases@GCC_3.0 0
  __divdc3@GCC_4.0.0 0
  __divhc3@GCC_12.0.0 0
+ __divmodbitint4@GCC_14.0.0 0
  __divmodti4@GCC_7.0.0 0
  __divsc3@GCC_4.0.0 0
  __divtc3@GCC_4.0.0 0
@@ -80,8 +82,10 @@ libgcc_s.so.1 libgcc-s1 #MINVER#
  __extendxftf2@GCC_4.3.0 0
  __ffsdi2@GCC_3.0 0
  __ffsti2@GCC_3.0 0
+ __fixdfbitint@GCC_14.0.0 0
  __fixdfti@GCC_3.0 0
  __fixhfti@GCC_12.0.0 0
+ __fixsfbitint@GCC_14.0.0 0
  __fixsfti@GCC_3.0 0
  __fixtfdi@GCC_4.3.0 0
  __fixtfsi@GCC_4.3.0 0
@@ -97,6 +101,8 @@ libgcc_s.so.1 libgcc-s1 #MINVER#
  __fixunsxfdi@GCC_3.0 0
  __fixunsxfti@GCC_3.0 0
  __fixxfti@GCC_3.0 0
+ __floatbitintdf@GCC_14.0.0 0
+ __floatbitintsf@GCC_14.0.0 0
  __floatditf@GCC_4.3.0 0
  __floatsitf@GCC_4.3.0 0
  __floattibf@GCC_13.0.0 0
@@ -113,15 +119,19 @@ libgcc_s.so.1 libgcc-s1 #MINVER#
  __floatuntisf@GCC_4.2.0 0
  __floatuntitf@GCC_4.3.0 0
  __floatuntixf@GCC_4.2.0 0
+ __gcc_nested_func_ptr_created@GCC_14.0.0 0
+ __gcc_nested_func_ptr_deleted@GCC_14.0.0 0
  __gcc_personality_v0@GCC_3.3.1 0
  __getf2@GCC_4.3.0 0
  __gttf2@GCC_3.0 0
  __gttf2@GCC_4.3.0 0
+ __hardcfr_check@GCC_14.0.0 0
  __letf2@GCC_4.3.0 0
  __lshrti3@GCC_3.0 0
  __lttf2@GCC_3.0 0
  __lttf2@GCC_4.3.0 0
  __modti3@GCC_3.0 0
+ __mulbitint3@GCC_14.0.0 0
  __muldc3@GCC_4.0.0 0
  __mulhc3@GCC_12.0.0 0
  __mulsc3@GCC_4.0.0 0
@@ -156,6 +166,9 @@ libgcc_s.so.1 libgcc-s1 #MINVER#
  __register_frame_info_table@GCC_3.0 0
  __register_frame_info_table_bases@GCC_3.0 0
  __register_frame_table@GCC_3.0 0
+ __strub_enter@GCC_14.0.0 0
+ __strub_leave@GCC_14.0.0 0
+ __strub_update@GCC_14.0.0 0
  __subtf3@GCC_4.3.0 0
  __subvdi3@GCC_3.0 0
  __subvsi3@GCC_3.0 0
