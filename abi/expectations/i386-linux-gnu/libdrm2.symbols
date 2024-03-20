@@ -74,6 +74,7 @@ libdrm.so.2 libdrm2 #MINVER#
  drmGetLock@Base 0
  drmGetMagic@Base 0
  drmGetMap@Base 0
+ drmGetNodeTypeFromDevId@Base 0
  drmGetNodeTypeFromFd@Base 0
  drmGetPrimaryDeviceNameFromFd@Base 0
  drmGetRenderDeviceNameFromFd@Base 0
@@ -107,6 +108,7 @@ libdrm.so.2 libdrm2 #MINVER#
  drmModeAtomicMerge@Base 0
  drmModeAtomicSetCursor@Base 0
  drmModeAttachMode@Base 0
+ drmModeCloseFB@Base 0
  drmModeConnectorGetPossibleCrtcs@Base 0
  drmModeConnectorSetProperty@Base 0
  drmModeCreateDumbBuffer@Base 0
