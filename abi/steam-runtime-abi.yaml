@@ -578,6 +578,13 @@ shared_libraries:
       public_symbols:
         - '*'
   - libxcb-xinerama.so.0
+  - libxcb-xinput.so.0:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'xcb_input_*'
+        - '!'
+        - '!*'
   - libxcb-xkb.so.1
   - libxcb-xtest.so.0
   - libxcb-xv.so.0
