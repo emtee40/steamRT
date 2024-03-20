@@ -275,7 +275,7 @@ Depends:
  libpng-dev [!i386],
  libpulse-dev,
  libsamplerate0-dev [!i386],
- libsdl2-dev (>= 2.26.0~),
+ libsdl2-dev (>= 2.30.1~),
  libsdl2-image-dev [!i386],
  libsdl2-mixer-dev [!i386],
  libsdl2-ttf-dev [!i386],
@@ -384,7 +384,7 @@ Section: libs
 Depends:
  ${steamrt:Libs},
  libdrm2 (>= 2.4.114~),
- libsdl2-2.0-0 (>= 2.26.0~),
+ libsdl2-2.0-0 (>= 2.30.1~),
  libsteam-runtime-tools-0-0 (>= 0.20191112),
 Description: Library metapackage for Steam Runtime
  This metapackage provides the libraries and plugins available to games
