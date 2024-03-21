@@ -1,3 +1,10 @@
+steamrt (5.20240321.0) steamrt5; urgency=medium
+
+  * Platform: Add steam-runtime-tools-ui
+    (steamrt/tasks#376, steamrt/tasks#421)
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 21 Mar 2024 18:58:45 +0000
+
 steamrt (5.20240320.0) steamrt5; urgency=medium
 
   * ABI: Update expectations for SDL 2.30
