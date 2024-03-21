@@ -1,3 +1,10 @@
+steamrt (2.20240321.0) soldier; urgency=medium
+
+  * Platform: Add steam-runtime-tools-ui
+    (steamrt/tasks#376, steamrt/tasks#421)
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 21 Mar 2024 18:42:33 +0000
+
 steamrt (2.20240320.0) soldier; urgency=medium
 
   * README: Clarify which Proton versions use soldier
