@@ -1,3 +1,10 @@
+steamrt (1.20240321.0) scout; urgency=medium
+
+  * Platform: Add steam-runtime-tools-ui
+    (steamrt/tasks#376, steamrt/tasks#421)
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 21 Mar 2024 18:40:05 +0000
+
 steamrt (1.20240313.0) scout; urgency=medium
 
   * Platform, LD_LIBRARY_PATH: Add lsof (steamrt/tasks#419)
