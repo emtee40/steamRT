@@ -12,6 +12,7 @@ architectures:
 shared_libraries:
   - libacl.so.1
   - libasound.so.2:
+      deb: libasound2t64
       multiarch: true
   - libasyncns.so.0
   - libatk-1.0.so.0:
@@ -84,6 +85,7 @@ shared_libraries:
         - name
   - libcups.so.2
   - libcurl.so.4:
+      deb: libcurl4t64
       public_symbol_versions:
         - 'CURL_OPENSSL_4'
         - '!HIDDEN'
@@ -99,7 +101,7 @@ shared_libraries:
       check_loadable: false
       from_host_system: true
       generate_dependency: false
-      deb: libcurl3-gnutls
+      deb: libcurl3t64-gnutls
       aliases:
         - libcurl-gnutls.so.3
       public_symbol_versions:
@@ -264,7 +266,8 @@ shared_libraries:
       deb: libexpat1
   - libffi.so.8:
       multiarch: true   # for GLib
-  - libFLAC.so.12
+  - libFLAC.so.12:
+      deb: libflac12t64
   - libfl.so.2:
       # Relies on host application providing yylex() symbol
       check_loadable: false
@@ -287,10 +290,10 @@ shared_libraries:
       from_host_system: true
       multiarch: true   # for steam-runtime-tools
   - libgio-2.0.so.0:
-      deb: libglib2.0-0
+      deb: libglib2.0-0t64
       multiarch: true
   - libglib-2.0.so.0:
-      deb: libglib2.0-0
+      deb: libglib2.0-0t64
       multiarch: true
       public_symbols:
         - '!glib__private__'
@@ -302,21 +305,21 @@ shared_libraries:
         - '!'
         - '!*'
   - libgmodule-2.0.so.0:
-      deb: libglib2.0-0
+      deb: libglib2.0-0t64
       multiarch: true
       public_symbols:
         - 'g_*'
         - '!'
         - '!*'
   - libgobject-2.0.so.0:
-      deb: libglib2.0-0
+      deb: libglib2.0-0t64
       multiarch: true
       public_symbols:
         - 'g_*'
         - '!'
         - '!*'
   - libgthread-2.0.so.0:
-      deb: libglib2.0-0
+      deb: libglib2.0-0t64
       multiarch: true
       public_symbols:
         - 'g_*'
@@ -325,6 +328,7 @@ shared_libraries:
   - libgmp.so.10:
       multiarch: true
   - libgnutls.so.30:
+      deb: libgnutls30t64
       multiarch: true
   - libgomp.so.1
   - libgpg-error.so.0
@@ -348,6 +352,7 @@ shared_libraries:
       deb: libopenblas0-pthread
   - liblcms2.so.2
   - libmpg123.so.0:
+      deb: libmpg123-0t64
       multiarch: true
   - libncurses.so.6
   - libform.so.6:
@@ -395,7 +400,8 @@ shared_libraries:
       deb: libnspr4
   - libplds4.so:
       deb: libnspr4
-  - libpng16.so.16
+  - libpng16.so.16:
+      deb: libpng16-16t64
   - libpulse.so.0:
       multiarch: true
   - libpulse-simple.so.0:
@@ -430,8 +436,9 @@ shared_libraries:
   - libspeexdsp.so.1
   - libsqlite3.so.0
   - libcrypto.so.3:
-      deb: libssl3
-  - libssl.so.3
+      deb: libssl3t64
+  - libssl.so.3:
+      deb: libssl3t64
   - libssl3.so:
       deb: libnss3
   - libstdc++.so.6:
@@ -725,7 +732,8 @@ shared_libraries:
       multiarch: true
   - libXss.so.1:
       multiarch: true
-  - libXt.so.6
+  - libXt.so.6:
+      deb: libxt6t64
   - libXtst.so.6
   - libXxf86vm.so.1:
       multiarch: true
