@@ -1,3 +1,9 @@
+steamrt (5.20240430.0) steamrt5; urgency=medium
+
+  * ABI: Update package names for 64-bit time_t transition
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 30 Apr 2024 20:10:07 +0100
+
 steamrt (5.20240321.0) steamrt5; urgency=medium
 
   * Platform: Add steam-runtime-tools-ui
