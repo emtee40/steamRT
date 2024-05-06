@@ -1,0 +1,4 @@
+#!/bin/sh
+# Copyright 2024 Collabora Ltd.
+# SPDX-License-Identifier: BSD-3-Clause
+exec g++ -m32 "$@"
