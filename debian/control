@@ -116,7 +116,6 @@ Depends:
  flip,
  g++,
  g++-${steamrt:gcc-major}-multilib,
- g++-i686-linux-gnu [amd64],
  gcc (>= 4:${steamrt:gcc-major}),
  gcc (<< 4:${steamrt:gcc-major-plus-one}),
  gcc-${steamrt:gcc-major}-multilib,
@@ -153,6 +152,7 @@ Depends:
  scons,
  spirv-tools,
  steamrt-container (= ${binary:Version}),
+ steamrt-g++-i686-linux-gnu (= ${binary:Version}) [amd64],
  steamrt-libdevel (= ${binary:Version}),
  steamrt-libdevel-non-multiarch (= ${binary:Version}),
  steamrt-libs (= ${binary:Version}),
@@ -187,6 +187,18 @@ Depends:
 Description: Steam Runtime customizations
  This package installs various Steam Runtime specific files, mostly
  configuration changes.
+
+Package: steamrt-g++-i686-linux-gnu
+Architecture: amd64
+Depends:
+ g++,
+ ${misc:Depends},
+ ${shlibs:Depends},
+Conflicts: g++-i686-linux-gnu
+Replaces: g++-i686-linux-gnu
+Description: i686 cross compiler wrapper
+ This package implements i686-linux-gnu-g++ as a wrapper around g++ -m32,
+ working around transient uninstallability in Debian testing/unstable.
 
 Package: steamrt-libdebug
 Multi-Arch: same
