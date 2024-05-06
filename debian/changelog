@@ -1,4 +1,4 @@
-steamrt (5.20240506.0) UNRELEASED; urgency=medium
+steamrt (5.20240506.0) steamrt5; urgency=medium
 
   * ABI: Further updates for the time64 transition
   * SDK: Temporarily replace g++-i686-linux-gnu with a g++ -m32 wrapper.
@@ -6,7 +6,7 @@ steamrt (5.20240506.0) UNRELEASED; urgency=medium
     because libc6-dev-i386-cross needs updating for the glibc 2.38
     transition (see Debian#1067370).
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 06 May 2024 12:29:58 +0100
+ -- Simon McVittie <smcv@collabora.com>  Mon, 06 May 2024 15:28:21 +0100
 
 steamrt (5.20240430.0) steamrt5; urgency=medium
 
