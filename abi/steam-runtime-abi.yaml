@@ -16,7 +16,7 @@ shared_libraries:
       multiarch: true
   - libasyncns.so.0
   - libatk-1.0.so.0:
-      deb: libatk1.0-0
+      deb: libatk1.0-0t64
   - libatomic.so.1
   - libattr.so.1
   - libblas.so.3:
@@ -83,7 +83,8 @@ shared_libraries:
         - versions
         - symbols
         - name
-  - libcups.so.2
+  - libcups.so.2:
+      deb: libcups2t64
   - libcurl.so.4:
       deb: libcurl4t64
       public_symbol_versions:
@@ -259,6 +260,7 @@ shared_libraries:
         - '!'
         - '!*'
   - libelf.so.1:
+      deb: libelf1t64
       multiarch: true   # for steam-runtime-tools
   - libexif.so.12
   - libexpat.so.1
@@ -333,8 +335,9 @@ shared_libraries:
   - libgomp.so.1
   - libgpg-error.so.0
   - libgdk-3.so.0:
-      deb: libgtk-3-0
-  - libgtk-3.so.0
+      deb: libgtk-3-0t64
+  - libgtk-3.so.0:
+      deb: libgtk-3-0t64
   - libgudev-1.0.so.0:
       multiarch: true
   - libibus-1.0.so.5
@@ -394,7 +397,8 @@ shared_libraries:
   - libpangoft2-1.0.so.0
   - libpangoxft-1.0.so.0
   - libpci.so.3
-  - libpipewire-0.3.so.0
+  - libpipewire-0.3.so.0:
+      deb: libpipewire-0.3-0t64
   - libpixman-1.so.0
   - libplc4.so:
       deb: libnspr4
@@ -474,7 +478,7 @@ shared_libraries:
       multiarch: true
   - libuuid.so.1
   - libv4l2.so.0:
-      deb: libv4l-0
+      deb: libv4l-0t64
       multiarch: true
   - libva-drm.so.2
   - libva-glx.so.2
