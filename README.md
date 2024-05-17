@@ -14,6 +14,9 @@ Dota 2,
 Endless Sky and
 Retroarch.
 
+It's also used internally by Steam to run the `steamwebhelper` process
+that provides most of Steam's user interface.
+
 It is structurally the same as the [Steam Runtime 2 'soldier'][soldier]
 environment used by Proton 5.13, 6.3 and 7.0, but it is based on Debian 11
 instead of Debian 10, so most of the included libraries are approximately

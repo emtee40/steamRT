@@ -83,9 +83,70 @@ extra packages, you'll need to provide the library in the SDK (see above).
 Testing a new sniper runtime
 ----------------------------
 
-### Within Steam
+### Within Steam, for games
 
-The sniper runtime is not yet supported by Steam.
+Build the runtime using CI or `flatdeb-steam`.
+Various artifacts are produced, but the one we need here is
+either `SteamLinuxRuntime_sniper.tar.xz` or
+`com.valvesoftware.SteamRuntime.Platform-amd64,i386-sniper-runtime.tar.gz`.
+
+If you have downloaded `SteamLinuxRuntime_sniper.tar.xz`, you can replace
+the entire `steamapps/common/SteamLinuxRuntime_sniper` directory:
+
+```
+$ common=/path/to/steamapps/common
+$ rm -fr "$common"/SteamLinuxRuntime_sniper
+$ tar -C "$common" -xf SteamLinuxRuntime_sniper.tar.xz
+```
+
+This will replace everything in the SLR directory, including pressure-vessel.
+
+Or if you only downloaded
+`com.valvesoftware.SteamRuntime.Platform-amd64,i386-sniper-runtime.tar.gz`,
+you can modify an existing copy of SLR to use it, keeping the existing
+pressure-vessel and helper scripts:
+
+```
+$ common=/path/to/steamapps/common
+$ rm -fr "$common"/SteamLinuxRuntime_sniper/sniper_test
+$ mkdir "$common"/SteamLinuxRuntime_sniper/sniper_test
+$ tar -C "$common"/SteamLinuxRuntime_sniper/sniper_test \
+    -xf com.valvesoftware.SteamRuntime.Platform-amd64,i386-sniper-runtime.tar.gz
+$ sed -i -e 's,^dir=,dir=sniper_test,' "$common"/SteamLinuxRuntime_sniper/run
+$ sed -i -e 's,^dir=,dir=sniper_test,' "$common"/SteamLinuxRuntime_sniper/run-in-sniper
+```
+
+You can use multiple subdirectories of `SteamLinuxRuntime_sniper`
+to keep different runtime versions available, but for compatibility
+with old versions of the runtime, their names cannot start with either
+`sniper_0.` or `sniper_before_`.  A name starting with `sniper_test`
+or `sniper_platform` is recommended.
+
+There are currently two interesting use-cases for sniper games:
+
+* Configure a Windows game to use the `Proton Experimental`
+    compatibility tool, or Proton version 8 or newer (or run a
+    Windows-only game that uses one of these Proton versions by default).
+    These Proton versions run in a `sniper` container.
+
+* Launch a game that was developed against sniper, such as
+    Counter-Strike 2, Dota 2 or Retroarch.
+
+In both cases, it can be useful to launch Steam with the environment
+variable `PRESSURE_VESSEL_SHELL=instead`, or set the game's launch options
+to `PRESSURE_VESSEL_SHELL=instead %command%`. This provides an easy way to
+confirm that you are using the runtime you think you are using: its version
+number appears in the shell prompt. Type `"$@"` to run the game.
+
+It is often also useful to set the game's Launch Options to:
+
+```
+steam-runtime-launch-options -- %command%
+```
+
+### Within Steam, for `steamwebhelper`
+
+This use-case is not yet documented here.
 
 ### Outside Steam
 
