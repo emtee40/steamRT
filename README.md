@@ -1,13 +1,17 @@
 Steam Runtime 1½ 'heavy'
 ========================
 
-heavy is a miniature Steam Runtime used to run Steam's embedded web
+heavy is a miniature Steam Runtime formerly used to run Steam's embedded web
 browser (`steamwebhelper`). It is not intended to be used by games, or
 by untrusted web content.
 
 It's based on Debian 8 'jessie' so that it can (just about) still work with
 the version of glibc used in the oldest platforms we still try to support
 (SteamOS 2, Debian 8 and Ubuntu 14.04).
+
+Since February 2024, `steamwebhelper` requires
+[Steam Linux Runtime 3.0 'sniper'][sniper] instead, and heavy is no
+longer in active use.
 
 * [General information about the `LD_LIBRARY_PATH` runtimes][ldlp]
 * [Release notes][]
@@ -65,6 +69,7 @@ in Steam (specifically, it's in the
 `~/.steam/root/ubuntu12_64/steam-runtime-heavy` directory).
 This runtime is used internally by Steam and SteamVR, and is not intended
 to be used to run games or other third-party components.
+It is likely to be deleted from future Steam releases.
 
 <https://repo.steampowered.com/steamrt1.5/images/> contains
 several versions of heavy. Each version's subdirectory contains:
