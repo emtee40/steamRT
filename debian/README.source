@@ -89,6 +89,18 @@ Proton.
 `STEAM_RUNTIME_SCOUT` is used for native Linux games that run under the
 `Steam Linux Runtime 1.0 (scout)` compatibility tool.
 
+It can be useful to set the Launch Options of each test game to:
+
+```
+steam-runtime-launch-options -- %command%
+```
+
+so that you will be given the choice between different versions of the
+`LD_LIBRARY_PATH` runtime, and different versions of
+`Steam Linux Runtime 1.0 (scout)`, every time you launch the game -
+this is often more convenient than going into the game's Properties
+every time you want to switch between runtimes.
+
 Alternatively, you can overwrite the following files in
 `~/.steam/root/ubuntu12_32/` with the versions from the new runtime,
 then run Steam with the unsupported parameter that makes it skip the
