@@ -86,22 +86,17 @@ Testing a new soldier runtime
 ### Within Steam
 
 Build the runtime using CI or `flatdeb-steam`.
-Various artifacts are produced, but the ones we need here are
-`com.valvesoftware.SteamRuntime.Platform-amd64,i386-soldier-runtime.tar.gz`
-and optionally `steam-container-runtime.tar.gz`.
+Various artifacts are produced, but the one we need here is
+either `SteamLinuxRuntime_soldier.tar.xz` or
+`com.valvesoftware.SteamRuntime.Platform-amd64,i386-soldier-runtime.tar.gz`.
 
-If you have downloaded `steam-container-runtime.tar.gz`, you can replace
+If you have downloaded `SteamLinuxRuntime_soldier.tar.xz`, you can replace
 the entire `steamapps/common/SteamLinuxRuntime_soldier` directory:
 
 ```
 $ common=/path/to/steamapps/common
-$ rm -fr "$common"/SteamLinuxRuntime_soldier/*
-$ tar --strip-components=2 \
-    -C "$common/SteamLinuxRuntime_soldier" \
-    -xf steam-container-runtime.tar.gz \
-    steam-container-runtime/depot
-$ tar -C "$common"/SteamLinuxRuntime_soldier/soldier_platform_* \
-    -xf com.valvesoftware.SteamRuntime.Platform-amd64,i386-soldier-runtime.tar.gz
+$ rm -fr "$common"/SteamLinuxRuntime_soldier
+$ tar -C "$common" -xf SteamLinuxRuntime_soldier.tar.xz
 ```
 
 This will replace everything in the SLR directory, including pressure-vessel.
@@ -127,7 +122,7 @@ with old versions of the runtime, their names cannot start with either
 `soldier_0.` or `soldier_before_`.  A name starting with `soldier_test`
 or `soldier_platform` is recommended.
 
-There are currently three interesting use-cases for soldier:
+There are currently two interesting use-cases for soldier:
 
 * Configure a Windows game to use the `Proton Experimental`
     compatibility tool, or Proton version 5.13 or newer (or run a
@@ -138,15 +133,17 @@ There are currently three interesting use-cases for soldier:
     compatibility tool. This runs `scout` games in a `soldier` container,
     with a few libraries from `scout` and the rest from `soldier`.
 
-* Run a native Linux game that has done its own unsupported workarounds to
-    find and use a `soldier` runtime. Retroarch is currently the only
-    known example.
-
 In both cases, it can be useful to launch Steam with the environment
 variable `PRESSURE_VESSEL_SHELL=instead`, or set the game's launch options
 to `PRESSURE_VESSEL_SHELL=instead %command%`. This provides an easy way to
 confirm that you are using the runtime you think you are using: its version
 number appears in the shell prompt. Type `"$@"` to run the game.
+
+It is often also useful to set the game's Launch Options to:
+
+```
+steam-runtime-launch-options -- %command%
+```
 
 ### Outside Steam
 
