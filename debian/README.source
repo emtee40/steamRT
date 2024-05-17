@@ -150,20 +150,4 @@ replace `amd64,i386` with `i386`, replace `steamrt_scout_amd64` with
 Committing a new version to Steam
 ---------------------------------
 
-Overwrite the following files in `ubuntu12_32/` with the versions from the
-new runtime:
-
-* `steam-runtime.checksum` (rename from `steam-runtime.tar.xz.checksum`)
-* `steam-runtime.tar.xz.part0` (first part of `steam-runtime.tar.xz`)
-* `steam-runtime.tar.xz.part1` (second part, or truncate to 0 bytes)
-* `steam-runtime.tar.xz.part2` (third part, or truncate to 0 bytes)
-
-The `.partN` files will be concatenated by the client to form the new
-`steam-runtime.tar.xz`.
-
-After committing the new version, remember to trigger the
-`scout/record-steam-main-branch` Jenkins job, setting `CI_SOURCE_VERSION`
-to the new version number.
-
-There is a Valve-internal CI job that can do all this automatically
-when triggered.
+Please see the release checklist or Valve-internal documentation for details.
