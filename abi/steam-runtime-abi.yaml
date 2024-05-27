@@ -400,6 +400,13 @@ shared_libraries:
   - libpulse-simple.so.0:
       deb: libpulse0
       multiarch: true
+  - libQt5Core.so.5:
+      deb: libqt5core5a
+  - libQt5Gui.so.5
+  - libQt5Network.so.5
+  - libQt5OpenGL.so.5
+  - libQt5PrintSupport.so.5
+  - libQt5Widgets.so.5
   - libquadmath.so.0
   - libsamplerate.so.0
   - libSDL2-2.0.so.0:
