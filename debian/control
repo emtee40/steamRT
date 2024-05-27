@@ -387,6 +387,8 @@ Depends:
  libdrm2 (>= 2.4.114~),
  libsdl2-2.0-0 (>= 2.30.1~),
  libsteam-runtime-tools-0-0 (>= 0.20191112),
+ qt5-gtk-platformtheme [!i386],
+ qt5-image-formats-plugins [!i386],
 Description: Library metapackage for Steam Runtime
  This metapackage provides the libraries and plugins available to games
  in the Steam Runtime.
