@@ -7,29 +7,43 @@ architectures:
     dpkg_name: amd64
   i386-linux-gnu:
     dpkg_name: i386
+    subset: true
 
 shared_libraries:
   - libglut.so.3:
       deb: freeglut3
-  - libacl.so.1
-  - libasound.so.2
-  - libasyncns.so.0
+      multiarch: true
+  - libacl.so.1:
+      multiarch: true
+  - libasound.so.2:
+      multiarch: true
+  - libasyncns.so.0:
+      multiarch: true
   - libatk-1.0.so.0:
       deb: libatk1.0-0
-  - libatomic.so.1
-  - libattr.so.1
+      multiarch: true
+  - libatomic.so.1:
+      multiarch: true
+  - libattr.so.1:
+      multiarch: true
   - libblas.so.3:
       deb: libopenblas0-pthread
+      multiarch: true
   - libbz2.so.1.0:
       deb: libbz2-1.0
       aliases:
         - libbz2.so.1
-  - libcairo.so.2
-  - libcap.so.2
-  - libCg.so
+      multiarch: true
+  - libcairo.so.2:
+      multiarch: true
+  - libcap.so.2:
+      multiarch: true
+  - libCg.so:
+      multiarch: true
   - libCgGL.so:
       hidden_dependencies:
         - libGL.so.1
+      multiarch: true
   - libc.so.6: &libc6
       deb: libc6
       from_host_system: true
@@ -54,6 +68,7 @@ shared_libraries:
         - versions
         - symbols
         - name
+      multiarch: true
   - libBrokenLocale.so.1: *libc6
   - libanl.so.1: *libc6
   - libdl.so.2: *libc6
@@ -68,6 +83,7 @@ shared_libraries:
       check_loadable: false
       from_host_system: true
       generate_dependency: false
+      multiarch: true
   - libutil.so.1: *libc6
   - libcrypt.so.1:
       deb: libcrypt1
@@ -85,7 +101,9 @@ shared_libraries:
         - versions
         - symbols
         - name
-  - libcups.so.2
+      multiarch: true
+  - libcups.so.2:
+      multiarch: true
   - libcurl.so.4:
       public_symbol_versions:
         - 'CURL_OPENSSL_4'
@@ -98,6 +116,7 @@ shared_libraries:
         - '!Curl_*'
         - '!'
         - '!*'
+      multiarch: true
   - libcurl-gnutls.so.4:
       deb: libcurl3-gnutls
       aliases:
@@ -113,6 +132,7 @@ shared_libraries:
         - '!Curl_*'
         - '!'
         - '!*'
+      multiarch: true
   - libdbus-1.so.3:
       public_symbol_versions:
         - '!LIBDBUS_PRIVATE_*'
@@ -125,6 +145,7 @@ shared_libraries:
         - 'dbus_*'
         - '!'
         - '!*'
+      multiarch: true
   - libdrm.so.2:
       compare_by:
         - symbols
@@ -135,6 +156,7 @@ shared_libraries:
         - 'drm*'
         - '!'
         - '*'
+      multiarch: true
   - libdrm_amdgpu.so.1:
       compare_by:
         - name
@@ -143,6 +165,7 @@ shared_libraries:
         - 'amdgpu_*'
         - '!'
         - '*'
+      multiarch: true
   - libdrm_intel.so.1:
       compare_by:
         - name
@@ -152,6 +175,7 @@ shared_libraries:
         - 'drm_intel_*'
         - '!'
         - '*'
+      multiarch: true
   - libdrm_nouveau.so.2:
       compare_by:
         - name
@@ -163,6 +187,7 @@ shared_libraries:
         - 'nouveau_*'
         - '!'
         - '*'
+      multiarch: true
   - libdrm_radeon.so.1:
       compare_by:
         - name
@@ -172,6 +197,7 @@ shared_libraries:
         - 'radeon_*'
         - '!'
         - '*'
+      multiarch: true
   - libedit.so.2:
       compare_by:
         - symbols
@@ -250,27 +276,42 @@ shared_libraries:
         - 'write_history'
         - '!'
         - '!*'
-  - libelf.so.1
-  - libexif.so.12
-  - libexpat.so.1
+      multiarch: true
+  - libelf.so.1:
+      multiarch: true
+  - libexif.so.12:
+      multiarch: true
+  - libexpat.so.1:
+      multiarch: true
   - libexpatw.so.1:
       deb: libexpat1
+      multiarch: true
   - libexslt.so.0:
       deb: libxslt1.1
-  - libffi.so.7
-  - libFLAC.so.8
+      multiarch: true
+  - libffi.so.7:
+      multiarch: true
+  - libFLAC.so.8:
+      multiarch: true
   - libfl.so.2:
       # Relies on host application providing yylex() symbol
       check_loadable: false
-  - libfltk.so.1.1
+      multiarch: true
+  - libfltk.so.1.1:
+      multiarch: true
   - libfltk_forms.so.1.1:
       deb: libfltk1.1
+      multiarch: true
   - libfltk_gl.so.1.1:
       deb: libfltk1.1
+      multiarch: true
   - libfltk_images.so.1.1:
       deb: libfltk1.1
-  - libfontconfig.so.1
-  - libfreetype.so.6
+      multiarch: true
+  - libfontconfig.so.1:
+      multiarch: true
+  - libfreetype.so.6:
+      multiarch: true
   - libgcc_s.so.1:
       compare_by:
         - versions
@@ -279,13 +320,19 @@ shared_libraries:
         - '*'
       public_symbol_versions:
         - '*'
-  - libgcrypt.so.20
-  - libgdk_pixbuf-2.0.so.0
+      multiarch: true
+  - libgcrypt.so.20:
+      multiarch: true
+  - libgdk_pixbuf-2.0.so.0:
+      multiarch: true
   - libGL.so.1:
       from_host_system: true
-  - libGLEW.so.2.1
+      multiarch: true
+  - libGLEW.so.2.1:
+      multiarch: true
   - libgio-2.0.so.0:
       deb: libglib2.0-0
+      multiarch: true
   - libglib-2.0.so.0:
       deb: libglib2.0-0
       public_symbols:
@@ -297,104 +344,163 @@ shared_libraries:
         - 'glib_*'
         - '!'
         - '!*'
+      multiarch: true
   - libgmodule-2.0.so.0:
       deb: libglib2.0-0
       public_symbols:
         - 'g_*'
         - '!'
         - '!*'
+      multiarch: true
   - libgobject-2.0.so.0:
       deb: libglib2.0-0
       public_symbols:
         - 'g_*'
         - '!'
         - '!*'
+      multiarch: true
   - libgthread-2.0.so.0:
       deb: libglib2.0-0
       public_symbols:
         - 'g_*'
         - '!'
         - '!*'
+      multiarch: true
   - libGLU.so.1:
       deb: libglu1-mesa
-  - libgmp.so.10
-  - libgnutls.so.30
-  - libgomp.so.1
-  - libgpg-error.so.0
+      multiarch: true
+  - libgmp.so.10:
+      multiarch: true
+  - libgnutls.so.30:
+      multiarch: true
+  - libgomp.so.1:
+      multiarch: true
+  - libgpg-error.so.0:
+      multiarch: true
   - libgdk-3.so.0:
       deb: libgtk-3-0
-  - libgtk-3.so.0
-  - libgudev-1.0.so.0
-  - libibus-1.0.so.5
-  - libICE.so.6
-  - libidn2.so.0
+      multiarch: true
+  - libgtk-3.so.0:
+      multiarch: true
+  - libgudev-1.0.so.0:
+      multiarch: true
+  - libibus-1.0.so.5:
+      multiarch: true
+  - libICE.so.6:
+      multiarch: true
+  - libidn2.so.0:
+      multiarch: true
   - libitm.so.1:
       hidden_dependencies:
         # On at least some OSs, for example Arch, for __gxx_personality_v0
         - libstdc++.so.6
+      multiarch: true
   - libjack.so.0:
       deb: libjack-jackd2-0
+      multiarch: true
   - libjacknet.so.0:
       deb: libjack-jackd2-0
+      multiarch: true
   - libjpeg.so.62:
       deb: libjpeg62-turbo
-  - libjson-glib-1.0.so.0
+      multiarch: true
+  - libjson-glib-1.0.so.0:
+      multiarch: true
   - liblapack.so.3:
       deb: libopenblas0-pthread
-  - liblcms2.so.2
-  - libmpg123.so.0
-  - libncurses.so.6
+      multiarch: true
+  - liblcms2.so.2:
+      multiarch: true
+  - libmpg123.so.0:
+      multiarch: true
+  - libncurses.so.6:
+      multiarch: true
   - libform.so.6:
       deb: libncurses6
+      multiarch: true
   - libpanel.so.6:
       deb: libncurses6
+      multiarch: true
   - libmenu.so.6:
       deb: libncurses6
-  - libncursesw.so.6
+      multiarch: true
+  - libncursesw.so.6:
+      multiarch: true
   - libformw.so.6:
       deb: libncursesw6
+      multiarch: true
   - libpanelw.so.6:
       deb: libncursesw6
+      multiarch: true
   - libmenuw.so.6:
       deb: libncursesw6
-  - libnotify.so.4
-  - libnspr4.so
-  - libnss3.so
+      multiarch: true
+  - libnotify.so.4:
+      multiarch: true
+  - libnspr4.so:
+      multiarch: true
+  - libnss3.so:
+      multiarch: true
   - libnssutil3.so:
       deb: libnss3
+      multiarch: true
   - libOSMesa.so.8:
       aliases:
         - libOSMesa.so.6
       deb: libosmesa6
-  - libogg.so.0
-  - libopenal.so.1
+      multiarch: true
+  - libogg.so.0:
+      multiarch: true
+  - libopenal.so.1:
+      multiarch: true
   - libopenblas.so.0:
       deb: libopenblas0-pthread
-  - libopus.so.0
-  - libopusfile.so.0
+      multiarch: true
+  - libopus.so.0:
+      multiarch: true
+  - libopusfile.so.0:
+      multiarch: true
   - libopusurl.so.0:
       deb: libopusfile0
-  - libp11-kit.so.0
-  - libpango-1.0.so.0
-  - libpangocairo-1.0.so.0
-  - libpangoft2-1.0.so.0
-  - libpangoxft-1.0.so.0
-  - libpci.so.3
-  - libpcre.so.3
+      multiarch: true
+  - libp11-kit.so.0:
+      multiarch: true
+  - libpango-1.0.so.0:
+      multiarch: true
+  - libpangocairo-1.0.so.0:
+      multiarch: true
+  - libpangoft2-1.0.so.0:
+      multiarch: true
+  - libpangoxft-1.0.so.0:
+      multiarch: true
+  - libpci.so.3:
+      multiarch: true
+  - libpcre.so.3:
+      multiarch: true
   - libpcreposix.so.3:
       deb: libpcre3
-  - libpipewire-0.3.so.0
-  - libpixman-1.so.0
+      multiarch: true
+  - libpipewire-0.3.so.0:
+      multiarch: true
+  - libpixman-1.so.0:
+      multiarch: true
   - libplc4.so:
       deb: libnspr4
+      multiarch: true
   - libplds4.so:
       deb: libnspr4
-  - libpng16.so.16
-  - libpulse.so.0
+      multiarch: true
+  - libpng16.so.16:
+      multiarch: true
+  - libpulse.so.0:
+      multiarch: true
   - libpulse-simple.so.0:
       deb: libpulse0
-  - libquadmath.so.0
-  - libsamplerate.so.0
+      multiarch: true
+  - libquadmath.so.0:
+      multiarch: true
+  - libsamplerate.so.0:
+      multiarch: true
   - libSDL2-2.0.so.0:
       public_symbols:
         - 'SDL_*'
@@ -408,67 +514,111 @@ shared_libraries:
         - '!zxdg_*'
         - '!'
         - '!*'
-  - libSDL2_image-2.0.so.0
-  - libSDL2_mixer-2.0.so.0
-  - libSDL2_net-2.0.so.0
-  - libSDL2_ttf-2.0.so.0
-  - libselinux.so.1
-  - libSM.so.6
+      multiarch: true
+  - libSDL2_image-2.0.so.0:
+      multiarch: true
+  - libSDL2_mixer-2.0.so.0:
+      multiarch: true
+  - libSDL2_net-2.0.so.0:
+      multiarch: true
+  - libSDL2_ttf-2.0.so.0:
+      multiarch: true
+  - libselinux.so.1:
+      multiarch: true
+  - libSM.so.6:
+      multiarch: true
   - libsmime3.so:
       deb: libnss3
-  - libsndfile.so.1
+      multiarch: true
+  - libsndfile.so.1:
+      multiarch: true
   - libsoup-2.4.so.1:
       deb: libsoup2.4-1
-  - libspeex.so.1
-  - libspeexdsp.so.1
-  - libsqlite3.so.0
+      multiarch: true
+  - libspeex.so.1:
+      multiarch: true
+  - libspeexdsp.so.1:
+      multiarch: true
+  - libsqlite3.so.0:
+      multiarch: true
   - libcrypto.so.1.1:
       deb: libssl1.1
-  - libssl.so.1.1
+      multiarch: true
+  - libssl.so.1.1:
+      multiarch: true
   - libssl3.so:
       deb: libnss3
+      multiarch: true
   - libstdc++.so.6:
       compare_by:
         - versions
-  - libsteam-runtime-tools-0.so.0
-  - libtasn1.so.6
-  - libtbb.so.2
+      multiarch: true
+  - libsteam-runtime-tools-0.so.0:
+      multiarch: true
+  - libtasn1.so.6:
+      multiarch: true
+  - libtbb.so.2:
+      multiarch: true
   - libtbbmalloc.so.2:
       deb: libtbb2
+      multiarch: true
   - libtbbmalloc_proxy.so.2:
       deb: libtbb2
-  - libtheora.so.0
+      multiarch: true
+  - libtheora.so.0:
+      multiarch: true
   - libtheoradec.so.1:
       deb: libtheora0
+      multiarch: true
   - libtheoraenc.so.1:
       deb: libtheora0
       # https://bugs.debian.org/923940
       hidden_dependencies:
         - libtheoradec.so.1
-  - libtiff.so.5
+      multiarch: true
+  - libtiff.so.5:
+      multiarch: true
   - libtinfo.so.6:
       compare_by:
         - versions
+      multiarch: true
   - libtic.so.6:
       deb: libtinfo6
-  - libudev.so.1
-  - libusb-1.0.so.0
-  - libuuid.so.1
+      multiarch: true
+  - libudev.so.1:
+      multiarch: true
+  - libusb-1.0.so.0:
+      multiarch: true
+  - libuuid.so.1:
+      multiarch: true
   - libv4l2.so.0:
       deb: libv4l-0
-  - libva-drm.so.2
-  - libva-glx.so.2
-  - libva-x11.so.2
-  - libva-wayland.so.2
-  - libva.so.2
-  - libvdpau.so.1
+      multiarch: true
+  - libva-drm.so.2:
+      multiarch: true
+  - libva-glx.so.2:
+      multiarch: true
+  - libva-x11.so.2:
+      multiarch: true
+  - libva-wayland.so.2:
+      multiarch: true
+  - libva.so.2:
+      multiarch: true
+  - libvdpau.so.1:
+      multiarch: true
   - libvorbis.so.0:
       deb: libvorbis0a
-  - libvorbisenc.so.2
-  - libvorbisfile.so.3
-  - libvpx.so.6
-  - libvulkan.so.1
-  - libwaffle-1.so.0
+      multiarch: true
+  - libvorbisenc.so.2:
+      multiarch: true
+  - libvorbisfile.so.3:
+      multiarch: true
+  - libvpx.so.6:
+      multiarch: true
+  - libvulkan.so.1:
+      multiarch: true
+  - libwaffle-1.so.0:
+      multiarch: true
   - libwayland-client.so.0:
       compare_by:
         - name
@@ -488,6 +638,7 @@ shared_libraries:
         - 'wl_*'
         - '!'
         - '!*'
+      multiarch: true
   - libwebp.so.6:
       compare_by:
         - name
@@ -497,13 +648,19 @@ shared_libraries:
         - 'WebP*'
         - '!'
         - '!*'
-  - libwrap.so.0
-  - libX11.so.6
-  - libX11-xcb.so.1
-  - libXau.so.6
+      multiarch: true
+  - libwrap.so.0:
+      multiarch: true
+  - libX11.so.6:
+      multiarch: true
+  - libX11-xcb.so.1:
+      multiarch: true
+  - libXau.so.6:
+      multiarch: true
   - libXaw.so.7:
       aliases:
         - libXaw7.so.7
+      multiarch: true
   - libxcb-composite.so.0:
       compare_by:
         - symbols
@@ -511,6 +668,7 @@ shared_libraries:
         - 'xcb_composite_*'
         - '!'
         - '!*'
+      multiarch: true
   - libxcb-damage.so.0:
       compare_by:
         - symbols
@@ -518,6 +676,7 @@ shared_libraries:
         - 'xcb_damage_*'
         - '!'
         - '!*'
+      multiarch: true
   - libxcb-dpms.so.0:
       compare_by:
         - symbols
@@ -525,6 +684,7 @@ shared_libraries:
         - 'xcb_dpms_*'
         - '!'
         - '!*'
+      multiarch: true
   - libxcb-dri2.so.0:
       compare_by:
         - symbols
@@ -532,26 +692,31 @@ shared_libraries:
         - 'xcb_dri2_*'
         - '!'
         - '!*'
+      multiarch: true
   - libxcb-dri3.so.0:
       compare_by:
         - symbols
       public_symbols:
         - '*'
+      multiarch: true
   - libxcb-glx.so.0:
       compare_by:
         - symbols
       public_symbols:
         - '*'
+      multiarch: true
   - libxcb-present.so.0:
       compare_by:
         - symbols
       public_symbols:
         - '*'
+      multiarch: true
   - libxcb-randr.so.0:
       compare_by:
         - symbols
       public_symbols:
         - '*'
+      multiarch: true
   - libxcb-record.so.0:
       compare_by:
         - symbols
@@ -559,11 +724,13 @@ shared_libraries:
         - 'xcb_record_*'
         - '!'
         - '!*'
+      multiarch: true
   - libxcb-render.so.0:
       compare_by:
         - symbols
       public_symbols:
         - '*'
+      multiarch: true
   - libxcb-res.so.0:
       compare_by:
         - symbols
@@ -571,12 +738,15 @@ shared_libraries:
         - 'xcb_res_*'
         - '!'
         - '!*'
-  - libxcb-screensaver.so.0
+      multiarch: true
+  - libxcb-screensaver.so.0:
+      multiarch: true
   - libxcb-shape.so.0:
       compare_by:
         - symbols
       public_symbols:
         - '*'
+      multiarch: true
   - libxcb-shm.so.0:
       compare_by:
         - symbols
@@ -584,11 +754,13 @@ shared_libraries:
         - 'xcb_shm_*'
         - '!'
         - '!*'
+      multiarch: true
   - libxcb-sync.so.1:
       compare_by:
         - symbols
       public_symbols:
         - '*'
+      multiarch: true
   - libxcb-xf86dri.so.0:
       compare_by:
         - symbols
@@ -596,11 +768,13 @@ shared_libraries:
         - 'xcb_xf86dri_*'
         - '!'
         - '!*'
+      multiarch: true
   - libxcb-xfixes.so.0:
       compare_by:
         - symbols
       public_symbols:
         - '*'
+      multiarch: true
   - libxcb-xinerama.so.0:
       compare_by:
         - symbols
@@ -608,6 +782,7 @@ shared_libraries:
         - 'xcb_xinerama_*'
         - '!'
         - '!*'
+      multiarch: true
   - libxcb-xinput.so.0:
       compare_by:
         - symbols
@@ -615,6 +790,7 @@ shared_libraries:
         - 'xcb_input_*'
         - '!'
         - '!*'
+      multiarch: true
   - libxcb-xkb.so.1:
       compare_by:
         - symbols
@@ -637,6 +813,7 @@ shared_libraries:
         - 'xcb_xkb_*'
         - '!'
         - '!*'
+      multiarch: true
   - libxcb-xtest.so.0:
       compare_by:
         - symbols
@@ -644,6 +821,7 @@ shared_libraries:
         - 'xcb_test_*'
         - '!'
         - '!*'
+      multiarch: true
   - libxcb-xv.so.0:
       compare_by:
         - symbols
@@ -651,6 +829,7 @@ shared_libraries:
         - 'xcb_xv_*'
         - '!'
         - '!*'
+      multiarch: true
   - libxcb-xvmc.so.0:
       compare_by:
         - symbols
@@ -658,11 +837,13 @@ shared_libraries:
         - 'xcb_xvmc_*'
         - '!'
         - '!*'
+      multiarch: true
   - libxcb.so.1:
       compare_by:
         - symbols
       public_symbols:
         - '*'
+      multiarch: true
   - libXNVCtrl.so.0:
       compare_by:
         - symbols
@@ -673,30 +854,52 @@ shared_libraries:
         - '!NV_ID'
         - '!'
         - '!*'
-  - libXcomposite.so.1
-  - libXcursor.so.1
-  - libXdamage.so.1
-  - libXdmcp.so.6
-  - libXext.so.6
-  - libXfixes.so.3
-  - libXft.so.2
-  - libXi.so.6
-  - libXinerama.so.1
+      multiarch: true
+  - libXcomposite.so.1:
+      multiarch: true
+  - libXcursor.so.1:
+      multiarch: true
+  - libXdamage.so.1:
+      multiarch: true
+  - libXdmcp.so.6:
+      multiarch: true
+  - libXext.so.6:
+      multiarch: true
+  - libXfixes.so.3:
+      multiarch: true
+  - libXft.so.2:
+      multiarch: true
+  - libXi.so.6:
+      multiarch: true
+  - libXinerama.so.1:
+      multiarch: true
   - libxml2.so.2:
       deb: libxml2
-  - libXmu.so.6
-  - libXpm.so.4
-  - libXpresent.so.1
-  - libXrandr.so.2
-  - libXrender.so.1
+      multiarch: true
+  - libXmu.so.6:
+      multiarch: true
+  - libXpm.so.4:
+      multiarch: true
+  - libXpresent.so.1:
+      multiarch: true
+  - libXrandr.so.2:
+      multiarch: true
+  - libXrender.so.1:
+      multiarch: true
   - libxslt.so.1:
       deb: libxslt1.1
-  - libXss.so.1
-  - libXt.so.6
-  - libXtst.so.6
-  - libXxf86vm.so.1
+      multiarch: true
+  - libXss.so.1:
+      multiarch: true
+  - libXt.so.6:
+      multiarch: true
+  - libXtst.so.6:
+      multiarch: true
+  - libXxf86vm.so.1:
+      multiarch: true
   - libz.so.1:
       deb: zlib1g
+      multiarch: true
 
 extra_debs:
   libs:
