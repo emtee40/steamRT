@@ -406,6 +406,7 @@ shared_libraries:
   - libQt5Network.so.5
   - libQt5OpenGL.so.5
   - libQt5PrintSupport.so.5
+  - libQt5Svg.so.5
   - libQt5Widgets.so.5
   - libquadmath.so.0
   - libsamplerate.so.0
