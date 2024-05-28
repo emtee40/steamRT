@@ -421,6 +421,7 @@ shared_libraries:
       deb: libqt5opengl5t64
   - libQt5PrintSupport.so.5:
       deb: libqt5printsupport5t64
+  - libQt5Svg.so.5
   - libQt5Widgets.so.5:
       deb: libqt5widgets5t64
   - libquadmath.so.0
