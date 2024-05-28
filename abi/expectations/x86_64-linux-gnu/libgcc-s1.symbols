@@ -87,6 +87,7 @@ libgcc_s.so.1 libgcc-s1 #MINVER#
  __fixhfti@GCC_12.0.0 0
  __fixsfbitint@GCC_14.0.0 0
  __fixsfti@GCC_3.0 0
+ __fixtfbitint@GCC_14.0.0 0
  __fixtfdi@GCC_4.3.0 0
  __fixtfsi@GCC_4.3.0 0
  __fixtfti@GCC_4.3.0 0
@@ -100,9 +101,14 @@ libgcc_s.so.1 libgcc-s1 #MINVER#
  __fixunstfti@GCC_4.3.0 0
  __fixunsxfdi@GCC_3.0 0
  __fixunsxfti@GCC_3.0 0
+ __fixxfbitint@GCC_14.0.0 0
  __fixxfti@GCC_3.0 0
+ __floatbitintbf@GCC_14.0.0 0
  __floatbitintdf@GCC_14.0.0 0
+ __floatbitinthf@GCC_14.0.0 0
  __floatbitintsf@GCC_14.0.0 0
+ __floatbitinttf@GCC_14.0.0 0
+ __floatbitintxf@GCC_14.0.0 0
  __floatditf@GCC_4.3.0 0
  __floatsitf@GCC_4.3.0 0
  __floattibf@GCC_13.0.0 0
