@@ -1,3 +1,10 @@
+steamrt (5.20240528.1) UNRELEASED; urgency=medium
+
+  * ABI: Add Qt 5 base libraries (x86_64 only) (steamrt/tasks#450)
+  * d/control: Add some basic Qt 5 plugins
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 28 May 2024 12:06:50 +0100
+
 steamrt (5.20240528.0) steamrt5; urgency=medium
 
   * ABI: Update expectations
