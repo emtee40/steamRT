@@ -34,6 +34,7 @@ libc.so.6 libc6 #MINVER#
  GLIBC_2.34@GLIBC_2.34 0
  GLIBC_2.35@GLIBC_2.35 0
  GLIBC_2.36@GLIBC_2.36 0
+ GLIBC_2.38@GLIBC_2.38 0
  GLIBC_2.3@GLIBC_2.3 0
  GLIBC_2.4@GLIBC_2.4 0
  GLIBC_2.5@GLIBC_2.5 0
@@ -294,6 +295,38 @@ libc.so.6 libc6 #MINVER#
  __isnanf128@GLIBC_2.34 0
  __isnanf@GLIBC_2.2.5 0
  __isnanl@GLIBC_2.2.5 0
+ __isoc23_fscanf@GLIBC_2.38 0
+ __isoc23_fwscanf@GLIBC_2.38 0
+ __isoc23_scanf@GLIBC_2.38 0
+ __isoc23_sscanf@GLIBC_2.38 0
+ __isoc23_strtoimax@GLIBC_2.38 0
+ __isoc23_strtol@GLIBC_2.38 0
+ __isoc23_strtol_l@GLIBC_2.38 0
+ __isoc23_strtoll@GLIBC_2.38 0
+ __isoc23_strtoll_l@GLIBC_2.38 0
+ __isoc23_strtoul@GLIBC_2.38 0
+ __isoc23_strtoul_l@GLIBC_2.38 0
+ __isoc23_strtoull@GLIBC_2.38 0
+ __isoc23_strtoull_l@GLIBC_2.38 0
+ __isoc23_strtoumax@GLIBC_2.38 0
+ __isoc23_swscanf@GLIBC_2.38 0
+ __isoc23_vfscanf@GLIBC_2.38 0
+ __isoc23_vfwscanf@GLIBC_2.38 0
+ __isoc23_vscanf@GLIBC_2.38 0
+ __isoc23_vsscanf@GLIBC_2.38 0
+ __isoc23_vswscanf@GLIBC_2.38 0
+ __isoc23_vwscanf@GLIBC_2.38 0
+ __isoc23_wcstoimax@GLIBC_2.38 0
+ __isoc23_wcstol@GLIBC_2.38 0
+ __isoc23_wcstol_l@GLIBC_2.38 0
+ __isoc23_wcstoll@GLIBC_2.38 0
+ __isoc23_wcstoll_l@GLIBC_2.38 0
+ __isoc23_wcstoul@GLIBC_2.38 0
+ __isoc23_wcstoul_l@GLIBC_2.38 0
+ __isoc23_wcstoull@GLIBC_2.38 0
+ __isoc23_wcstoull_l@GLIBC_2.38 0
+ __isoc23_wcstoumax@GLIBC_2.38 0
+ __isoc23_wscanf@GLIBC_2.38 0
  __isoc99_fscanf@GLIBC_2.7 0
  __isoc99_fwscanf@GLIBC_2.7 0
  __isoc99_scanf@GLIBC_2.7 0
@@ -518,6 +551,8 @@ libc.so.6 libc6 #MINVER#
  __strerror_r@GLIBC_2.2.5 0
  __strfmon_l@GLIBC_2.2.5 0
  __strftime_l@GLIBC_2.3 0
+ __strlcat_chk@GLIBC_2.38 0
+ __strlcpy_chk@GLIBC_2.38 0
  __strncasecmp_l@GLIBC_2.2.5 0
  __strncat_chk@GLIBC_2.3.4 0
  __strncpy_chk@GLIBC_2.3.4 0
@@ -592,6 +627,8 @@ libc.so.6 libc6 #MINVER#
  __wcscoll_l@GLIBC_2.2.5 0
  __wcscpy_chk@GLIBC_2.4 0
  __wcsftime_l@GLIBC_2.3 0
+ __wcslcat_chk@GLIBC_2.38 0
+ __wcslcpy_chk@GLIBC_2.38 0
  __wcsncasecmp_l@GLIBC_2.2.5 0
  __wcsncat_chk@GLIBC_2.4 0
  __wcsncpy_chk@GLIBC_2.4 0
@@ -2333,6 +2370,8 @@ libc.so.6 libc6 #MINVER#
  strfry@GLIBC_2.2.5 0
  strftime@GLIBC_2.2.5 0
  strftime_l@GLIBC_2.3 0
+ strlcat@GLIBC_2.38 0
+ strlcpy@GLIBC_2.38 0
  strlen@GLIBC_2.2.5 0
  strncasecmp@GLIBC_2.2.5 0
  strncasecmp_l@GLIBC_2.3 0
@@ -2606,6 +2645,8 @@ libc.so.6 libc6 #MINVER#
  wcsdup@GLIBC_2.2.5 0
  wcsftime@GLIBC_2.2.5 0
  wcsftime_l@GLIBC_2.3 0
+ wcslcat@GLIBC_2.38 0
+ wcslcpy@GLIBC_2.38 0
  wcslen@GLIBC_2.2.5 0
  wcsncasecmp@GLIBC_2.2.5 0
  wcsncasecmp_l@GLIBC_2.3 0
@@ -2766,6 +2807,7 @@ libm.so.6 libc6 #MINVER#
  GLIBC_2.31@GLIBC_2.31 0
  GLIBC_2.32@GLIBC_2.32 0
  GLIBC_2.35@GLIBC_2.35 0
+ GLIBC_2.38@GLIBC_2.38 0
  GLIBC_2.4@GLIBC_2.4 0
  _LIB_VERSION@GLIBC_2.2.5 0
  __acos_finite@GLIBC_2.15 0
@@ -3467,12 +3509,14 @@ libm.so.6 libc6 #MINVER#
  fminmagf@GLIBC_2.25 0
  fminmagl@GLIBC_2.25 0
  fmod@GLIBC_2.2.5 0
+ fmod@GLIBC_2.38 0
  fmodf128@GLIBC_2.26 0
  fmodf32@GLIBC_2.27 0
  fmodf32x@GLIBC_2.27 0
  fmodf64@GLIBC_2.27 0
  fmodf64x@GLIBC_2.27 0
  fmodf@GLIBC_2.2.5 0
+ fmodf@GLIBC_2.38 0
  fmodl@GLIBC_2.2.5 0
  fmul@GLIBC_2.28 0
  fmull@GLIBC_2.28 0
