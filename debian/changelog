@@ -1,8 +1,10 @@
-steamrt (4.20240528.0) UNRELEASED; urgency=medium
+steamrt (4.20240529.0) UNRELEASED; urgency=medium
 
   * Documentation updates
+  * ABI: Add Qt 5 base libraries (steamrt/tasks#450)
+  * d/control: Add some basic Qt 5 plugins (steamrt/tasks#450)
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 28 May 2024 11:26:22 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 28 May 2024 11:40:41 +0100
 
 steamrt (4.20240321.0) medic; urgency=medium
 
