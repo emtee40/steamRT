@@ -1,3 +1,12 @@
+steamrt (3.20240717.0) UNRELEASED; urgency=medium
+
+  * ABI: Add vkd3d runtime libraries (steamrt/tasks#268)
+  * ABI: Add DXVK Native runtime libraries (steamrt/tasks#268)
+  * SDK: Add vkd3d compiler and development files (steamrt/tasks#268)
+  * SDK: Add libdxvk-native-dev (steamrt/tasks#268)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 17 Jul 2024 14:39:29 +0100
+
 steamrt (3.20240619.0) sniper; urgency=medium
 
   [ Simon McVittie ]
