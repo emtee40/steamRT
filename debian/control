@@ -237,6 +237,7 @@ Depends:
  libcups2-dev,
  libcurl4-gnutls-dev,
  libdbus-1-dev,
+ libdxvk-native-dev,
  libear,
  libelf-dev,
  libexif-dev,
