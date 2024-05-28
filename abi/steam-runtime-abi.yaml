@@ -503,6 +503,9 @@ shared_libraries:
       multiarch: true   # for steam-runtime-tools
   - libvdpau.so.1:
       multiarch: true   # for steam-runtime-tools
+  - libvkd3d-shader.so.1
+  - libvkd3d-utils.so.1
+  - libvkd3d.so.1
   - libvorbis.so.0:
       deb: libvorbis0a
       multiarch: true
