@@ -1,8 +1,11 @@
-steamrt (5.20240528.0) UNRELEASED; urgency=medium
+steamrt (5.20240528.0) steamrt5; urgency=medium
 
+  * ABI: Update expectations
+  * SDK: Revert "Temporarily replace g++-i686-linux-gnu with a g++ -m32
+    wrapper"
   * Documentation updates
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 28 May 2024 11:26:57 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 28 May 2024 11:50:18 +0100
 
 steamrt (5.20240506.0) steamrt5; urgency=medium
 
