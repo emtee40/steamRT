@@ -198,6 +198,16 @@ shared_libraries:
         - '!'
         - '*'
       multiarch: true
+  - libdxvk_dxgi.so.0:
+      multiarch: true
+  - libdxvk_d3d8.so.0:
+      multiarch: true
+  - libdxvk_d3d9.so.0:
+      multiarch: true
+  - libdxvk_d3d10core.so.0:
+      multiarch: true
+  - libdxvk_d3d11.so.0:
+      multiarch: true
   - libedit.so.2:
       compare_by:
         - symbols
