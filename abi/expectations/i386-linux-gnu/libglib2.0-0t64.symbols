@@ -240,6 +240,7 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_clear_pointer@Base 0
  g_clear_slist@Base 0
  g_close@Base 0
+ g_closefrom@Base 0
  g_completion_add_items@Base 0
  g_completion_clear_items@Base 0
  g_completion_complete@Base 0
@@ -364,7 +365,9 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_date_time_new_from_timeval_local@Base 0
  g_date_time_new_from_timeval_utc@Base 0
  g_date_time_new_from_unix_local@Base 0
+ g_date_time_new_from_unix_local_usec@Base 0
  g_date_time_new_from_unix_utc@Base 0
+ g_date_time_new_from_unix_utc_usec@Base 0
  g_date_time_new_local@Base 0
  g_date_time_new_now@Base 0
  g_date_time_new_now_local@Base 0
@@ -375,6 +378,7 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_date_time_to_timeval@Base 0
  g_date_time_to_timezone@Base 0
  g_date_time_to_unix@Base 0
+ g_date_time_to_unix_usec@Base 0
  g_date_time_to_utc@Base 0
  g_date_time_unref@Base 0
  g_date_to_struct_tm@Base 0
@@ -391,7 +395,9 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_dir_make_tmp@Base 0
  g_dir_open@Base 0
  g_dir_read_name@Base 0
+ g_dir_ref@Base 0
  g_dir_rewind@Base 0
+ g_dir_unref@Base 0
  g_direct_equal@Base 0
  g_direct_hash@Base 0
  g_dngettext@Base 0
@@ -410,6 +416,7 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_error_new@Base 0
  g_error_new_literal@Base 0
  g_error_new_valist@Base 0
+ g_fdwalk_set_cloexec@Base 0
  g_file_error_from_errno@Base 0
  g_file_error_quark@Base 0
  g_file_get_contents@Base 0
@@ -691,6 +698,7 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_log_structured_standard@Base 0
  g_log_variant@Base 0
  g_log_writer_default@Base 0
+ g_log_writer_default_set_debug_domains@Base 0
  g_log_writer_default_set_use_stderr@Base 0
  g_log_writer_default_would_drop@Base 0
  g_log_writer_format_fields@Base 0
@@ -698,6 +706,7 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_log_writer_journald@Base 0
  g_log_writer_standard_streams@Base 0
  g_log_writer_supports_color@Base 0
+ g_log_writer_syslog@Base 0
  g_logv@Base 0
  g_lstat@Base 0
  g_main_context_acquire@Base 0
@@ -845,7 +854,9 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_once_impl@Base 0
  g_once_init_enter@Base 0
  g_once_init_enter_impl@Base 0
+ g_once_init_enter_pointer@Base 0
  g_once_init_leave@Base 0
+ g_once_init_leave_pointer@Base 0
  g_open@Base 0
  g_option_context_add_group@Base 0
  g_option_context_add_main_entries@Base 0
@@ -908,8 +919,11 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_pattern_spec_match_string@Base 0
  g_pattern_spec_new@Base 0
  g_pointer_bit_lock@Base 0
+ g_pointer_bit_lock_and_get@Base 0
+ g_pointer_bit_lock_mask_ptr@Base 0
  g_pointer_bit_trylock@Base 0
  g_pointer_bit_unlock@Base 0
+ g_pointer_bit_unlock_and_set@Base 0
  g_poll@Base 0
  g_prefix_error@Base 0
  g_prefix_error_literal@Base 0
@@ -1367,6 +1381,7 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_strv_builder_end@Base 0
  g_strv_builder_new@Base 0
  g_strv_builder_ref@Base 0
+ g_strv_builder_take@Base 0
  g_strv_builder_unref@Base 0
  g_strv_contains@Base 0
  g_strv_equal@Base 0
@@ -1429,6 +1444,7 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_test_trap_has_passed@Base 0
  g_test_trap_reached_timeout@Base 0
  g_test_trap_subprocess@Base 0
+ g_test_trap_subprocess_with_envp@Base 0
  g_thread_create@Base 0
  g_thread_create_full@Base 0
  g_thread_error_quark@Base 0
@@ -1960,6 +1976,7 @@ libgobject-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_closure_unref@Base 0
  g_date_get_type@Base 0
  g_date_time_get_type@Base 0
+ g_dir_get_type@Base 0
  g_enum_complete_type_info@Base 0
  g_enum_get_value@Base 0
  g_enum_get_value_by_name@Base 0
@@ -1976,6 +1993,7 @@ libgobject-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_gstring_get_type@Base 0
  g_gtype_get_type@Base 0
  g_hash_table_get_type@Base 0
+ g_hmac_get_type@Base 0
  g_initially_unowned_get_type@Base 0
  g_io_channel_get_type@Base 0
  g_io_condition_get_type@Base 0
@@ -2068,6 +2086,7 @@ libgobject-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_param_spec_override@Base 0
  g_param_spec_param@Base 0
  g_param_spec_pointer@Base 0
+ g_param_spec_pool_free@Base 0
  g_param_spec_pool_insert@Base 0
  g_param_spec_pool_list@Base 0
  g_param_spec_pool_list_owned@Base 0
@@ -2101,6 +2120,7 @@ libgobject-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_pointer_type_register_static@Base 0
  g_pollfd_get_type@Base 0
  g_ptr_array_get_type@Base 0
+ g_rand_get_type@Base 0
  g_regex_get_type@Base 0
  g_signal_accumulator_first_wins@Base 0
  g_signal_accumulator_true_handled@Base 0
@@ -2159,6 +2179,7 @@ libgobject-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_source_set_closure@Base 0
  g_source_set_dummy_callback@Base 0
  g_strdup_value_contents@Base 0
+ g_strv_builder_get_type@Base 0
  g_strv_get_type@Base 0
  g_thread_get_type@Base 0
  g_time_zone_get_type@Base 0
@@ -2321,6 +2342,7 @@ libgobject-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_value_set_uint@Base 0
  g_value_set_ulong@Base 0
  g_value_set_variant@Base 0
+ g_value_steal_string@Base 0
  g_value_take_boxed@Base 0
  g_value_take_object@Base 0
  g_value_take_param@Base 0
