@@ -1,3 +1,9 @@
+steamrt (3.20240529.0) UNRELEASED; urgency=medium
+
+  * ABI: Add Qt 5 core libraries (x86_64 only) (steamrt/tasks#450)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 29 May 2024 13:18:42 +0100
+
 steamrt (3.20240528.0) sniper; urgency=medium
 
   * ABI: Add scaffolding to allow primary-architecture-only libraries
