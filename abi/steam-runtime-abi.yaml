@@ -615,6 +615,12 @@ shared_libraries:
       multiarch: true
   - libvdpau.so.1:
       multiarch: true
+  - libvkd3d-shader.so.1:
+      multiarch: true
+  - libvkd3d-utils.so.1:
+      multiarch: true
+  - libvkd3d.so.1:
+      multiarch: true
   - libvorbis.so.0:
       deb: libvorbis0a
       multiarch: true
