@@ -1,8 +1,10 @@
-steamrt (3.20240528.0) UNRELEASED; urgency=medium
+steamrt (3.20240528.0) sniper; urgency=medium
 
+  * ABI: Add scaffolding to allow primary-architecture-only libraries
+    (steamrt/tasks#450)
   * Documentation updates
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 28 May 2024 11:29:21 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 28 May 2024 17:52:20 +0100
 
 steamrt (3.20240321.0) sniper; urgency=medium
 
