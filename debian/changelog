@@ -1,3 +1,9 @@
+steamrt (3.20240529.1) UNRELEASED; urgency=medium
+
+  * ABI: Add libQt5Multimedia.so.5 (steamrt/tasks#450)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 29 May 2024 16:12:48 +0100
+
 steamrt (3.20240529.0) sniper; urgency=medium
 
   * ABI: Add Qt 5 core libraries (x86_64 only) (steamrt/tasks#450)
