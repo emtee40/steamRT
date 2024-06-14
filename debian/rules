@@ -32,6 +32,8 @@ SUBST += -e '/^\[i386\]/d'
 endif
 
 %:
+	echo "The heavy runtime is no longer used or maintained"
+	exit 1
 	dh $@
 
 # We open-code the Meson clean, configure, build, test, install steps
