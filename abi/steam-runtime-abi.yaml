@@ -853,6 +853,8 @@ shared_libraries:
       public_symbols:
         - '*'
       multiarch: true
+  - libxkbcommon-x11.so.0:
+      multiarch: true
   - libXNVCtrl.so.0:
       compare_by:
         - symbols
