@@ -406,6 +406,7 @@ Depends:
  libxft-dev,
  libxi-dev,
  libxinerama-dev,
+ libxkbcommon-x11-dev,
  libxml2-dev,
  libxmu-dev,
  libxpm-dev,
