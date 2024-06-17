@@ -1,3 +1,14 @@
+steamrt (3.20240617.0) UNRELEASED; urgency=medium
+
+  [ Simon McVittie ]
+  * d/changelog: Remove trailing whitespace from historical entries
+
+  [ Ryan Gonzalez ]
+  * ABI: Add libxkbcommon-x11.so.0 (steamrt/tasks#467)
+  * SDK: Add libxkbcommon-x11-dev (steamrt/tasks#467)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 Jun 2024 11:35:59 +0100
+
 steamrt (3.20240529.0) sniper; urgency=medium
 
   * ABI: Add Qt 5 core libraries (x86_64 only) (steamrt/tasks#450)
