@@ -55,6 +55,7 @@ libdrm_amdgpu.so.1 libdrm-amdgpu1 #MINVER#
  amdgpu_cs_wait_semaphore@Base 0
  amdgpu_device_deinitialize@Base 0
  amdgpu_device_get_fd@Base 0
+ amdgpu_device_initialize2@Base 0
  amdgpu_device_initialize@Base 0
  amdgpu_find_bo_by_cpu_mapping@Base 0
  amdgpu_get_marketing_name@Base 0
@@ -73,6 +74,10 @@ libdrm_amdgpu.so.1 libdrm-amdgpu1 #MINVER#
  amdgpu_query_video_caps_info@Base 0
  amdgpu_read_mm_registers@Base 0
  amdgpu_va_get_start_addr@Base 0
+ amdgpu_va_manager_alloc@Base 0
+ amdgpu_va_manager_deinit@Base 0
+ amdgpu_va_manager_init@Base 0
+ amdgpu_va_range_alloc2@Base 0
  amdgpu_va_range_alloc@Base 0
  amdgpu_va_range_free@Base 0
  amdgpu_va_range_query@Base 0
