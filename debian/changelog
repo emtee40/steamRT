@@ -1,4 +1,4 @@
-steamrt (5.20240619.0) UNRELEASED; urgency=medium
+steamrt (5.20240619.0) steamrt5; urgency=medium
 
   * d/changelog: Remove trailing whitespace from historical entries
   * ABI: Bump SONAME from libvpx.so.8 to libvpx.so.9 (steamrt/tasks#473)
@@ -6,8 +6,9 @@ steamrt (5.20240619.0) UNRELEASED; urgency=medium
   * ABI: Update expectations for libdrm_amdgpu.so.1
   * ABI: Add libxkbcommon-x11.so.0 (64-bit only) (steamrt/tasks#467)
   * SDK: Add libxkbcommon-x11-dev (64-bit only) (steamrt/tasks#467)
+  * d/gitlab-ci.yml: Fix CI
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 19 Jun 2024 12:46:10 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 Jun 2024 15:01:35 +0100
 
 steamrt (5.20240529.0) steamrt5; urgency=medium
 
