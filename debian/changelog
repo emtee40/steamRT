@@ -1,4 +1,4 @@
-steamrt (2.20240619.0) UNRELEASED; urgency=medium
+steamrt (2.20240619.0) soldier; urgency=medium
 
   [ Simon McVittie ]
   * Documentation updates
@@ -8,7 +8,7 @@ steamrt (2.20240619.0) UNRELEASED; urgency=medium
   * ABI: Add libxkbcommon-x11.so.0 (steamrt/tasks#467)
   * SDK: Add libxkbcommon-x11-dev (steamrt/tasks#467)
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 19 Jun 2024 11:38:36 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 Jun 2024 15:49:52 +0100
 
 steamrt (2.20240321.0) soldier; urgency=medium
 
