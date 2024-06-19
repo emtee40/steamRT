@@ -341,6 +341,7 @@ Depends:
  libxft-dev [!i386],
  libxi-dev,
  libxinerama-dev,
+ libxkbcommon-x11-dev [!i386],
  libxml2-dev [!i386],
  libxmu-dev [!i386],
  libxpm-dev [!i386],
