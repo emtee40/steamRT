@@ -1,4 +1,4 @@
-steamrt (3.20240617.0) UNRELEASED; urgency=medium
+steamrt (3.20240619.0) sniper; urgency=medium
 
   [ Simon McVittie ]
   * d/changelog: Remove trailing whitespace from historical entries
@@ -7,7 +7,7 @@ steamrt (3.20240617.0) UNRELEASED; urgency=medium
   * ABI: Add libxkbcommon-x11.so.0 (steamrt/tasks#467)
   * SDK: Add libxkbcommon-x11-dev (steamrt/tasks#467)
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 19 Jun 2024 11:35:59 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 Jun 2024 15:43:33 +0100
 
 steamrt (3.20240529.0) sniper; urgency=medium
 
