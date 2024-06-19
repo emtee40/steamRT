@@ -65,6 +65,7 @@ libcurl.so.4 libcurl4t64 #MINVER#
  curl_multi_strerror@CURL_OPENSSL_4 0
  curl_multi_timeout@CURL_OPENSSL_4 0
  curl_multi_wait@CURL_OPENSSL_4 0
+ curl_multi_waitfds@CURL_OPENSSL_4 0
  curl_multi_wakeup@CURL_OPENSSL_4 0
  curl_mvaprintf@CURL_OPENSSL_4 0
  curl_mvfprintf@CURL_OPENSSL_4 0
