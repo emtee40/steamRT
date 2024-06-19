@@ -1,8 +1,14 @@
-steamrt (2.20240528.0) UNRELEASED; urgency=medium
+steamrt (2.20240619.0) UNRELEASED; urgency=medium
 
+  [ Simon McVittie ]
   * Documentation updates
+  * d/changelog: Remove trailing whitespace from historical entries
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 28 May 2024 11:29:58 +0100
+  [ Ryan Gonzalez ]
+  * ABI: Add libxkbcommon-x11.so.0 (steamrt/tasks#467)
+  * SDK: Add libxkbcommon-x11-dev (steamrt/tasks#467)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 19 Jun 2024 11:38:36 +0100
 
 steamrt (2.20240321.0) soldier; urgency=medium
 
