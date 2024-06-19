@@ -714,6 +714,7 @@ shared_libraries:
       multiarch: true
       public_symbols:
         - '*'
+  - libxkbcommon-x11.so.0
   - libXNVCtrl.so.0:
       compare_by:
         - symbols
