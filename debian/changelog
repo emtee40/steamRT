@@ -1,3 +1,12 @@
+steamrt (5.20240717.0) UNRELEASED; urgency=medium
+
+  * ABI: Add DXVK Native (steamrt/tasks#268)
+  * ABI: Add vkd3d runtime libraries (steamrt/tasks#268)
+  * SDK: Add libdxvk-native-dev (steamrt/tasks#268)
+  * SDK: Add vkd3d compiler and development files (steamrt/tasks#268)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 28 May 2024 20:13:38 +0100
+
 steamrt (5.20240619.0) steamrt5; urgency=medium
 
   * d/changelog: Remove trailing whitespace from historical entries
