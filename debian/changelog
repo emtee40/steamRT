@@ -1,11 +1,11 @@
-steamrt (4.20240717.0) UNRELEASED; urgency=medium
+steamrt (4.20240717.0) medic; urgency=medium
 
   * ABI: Add DXVK Native (steamrt/tasks#268)
   * ABI: Add vkd3d runtime libraries (steamrt/tasks#268)
   * SDK: Add libdxvk-native-dev (steamrt/tasks#268)
   * SDK: Add vkd3d compiler and development files (steamrt/tasks#268)
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 28 May 2024 19:50:45 +0100
+ -- Simon McVittie <smcv@collabora.com>  Wed, 17 Jul 2024 19:22:36 +0100
 
 steamrt (4.20240619.0) medic; urgency=medium
 
