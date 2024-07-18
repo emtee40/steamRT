@@ -1,3 +1,11 @@
+steamrt (4.20240718.0) medic; urgency=medium
+
+  * ABI: Remove remaining references to libcurl-gnutls.
+    We no longer ship this in medic, so there's certainly no need for the
+    libcurl-gnutls.so.3 alias. (steamrt/tasks#367)
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 18 Jul 2024 18:04:33 +0100
+
 steamrt (4.20240717.0) medic; urgency=medium
 
   * ABI: Add DXVK Native (steamrt/tasks#268)
