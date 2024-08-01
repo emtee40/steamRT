@@ -1,3 +1,11 @@
+steamrt (4.20240801.0) medic; urgency=medium
+
+  * ABI: Add a new libedit public symbol.
+    This avoids "warning: we are assuming "_el_fn_sh_complete" to be
+    private, but it's just a guess" on e.g. Ubuntu 24.04.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 01 Aug 2024 20:03:56 +0100
+
 steamrt (4.20240718.0) medic; urgency=medium
 
   * ABI: Remove remaining references to libcurl-gnutls.
