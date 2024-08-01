@@ -1,3 +1,11 @@
+steamrt (3.20240801.0) sniper; urgency=medium
+
+  * ABI: Add a new libedit public symbol.
+    This avoids "warning: we are assuming "_el_fn_sh_complete" to be
+    private, but it's just a guess" on e.g. Ubuntu 24.04.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 01 Aug 2024 20:05:33 +0100
+
 steamrt (3.20240717.0) sniper; urgency=medium
 
   * ABI: Add vkd3d runtime libraries (steamrt/tasks#268)
