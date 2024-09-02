@@ -35,6 +35,7 @@ libc.so.6 libc6 #MINVER#
  GLIBC_2.35@GLIBC_2.35 0
  GLIBC_2.36@GLIBC_2.36 0
  GLIBC_2.38@GLIBC_2.38 0
+ GLIBC_2.39@GLIBC_2.39 0
  GLIBC_2.3@GLIBC_2.3 0
  GLIBC_2.4@GLIBC_2.4 0
  GLIBC_2.5@GLIBC_2.5 0
@@ -1720,8 +1721,11 @@ libc.so.6 libc6 #MINVER#
  perror@GLIBC_2.2.5 0
  personality@GLIBC_2.2.5 0
  pidfd_getfd@GLIBC_2.36 0
+ pidfd_getpid@GLIBC_2.39 0
  pidfd_open@GLIBC_2.36 0
  pidfd_send_signal@GLIBC_2.36 0
+ pidfd_spawn@GLIBC_2.39 0
+ pidfd_spawnp@GLIBC_2.39 0
  pipe2@GLIBC_2.9 0
  pipe@GLIBC_2.2.5 0
  pivot_root@GLIBC_2.2.5 0
@@ -1756,6 +1760,7 @@ libc.so.6 libc6 #MINVER#
  posix_spawn_file_actions_destroy@GLIBC_2.2.5 0
  posix_spawn_file_actions_init@GLIBC_2.2.5 0
  posix_spawnattr_destroy@GLIBC_2.2.5 0
+ posix_spawnattr_getcgroup_np@GLIBC_2.39 0
  posix_spawnattr_getflags@GLIBC_2.2.5 0
  posix_spawnattr_getpgroup@GLIBC_2.2.5 0
  posix_spawnattr_getschedparam@GLIBC_2.2.5 0
@@ -1763,6 +1768,7 @@ libc.so.6 libc6 #MINVER#
  posix_spawnattr_getsigdefault@GLIBC_2.2.5 0
  posix_spawnattr_getsigmask@GLIBC_2.2.5 0
  posix_spawnattr_init@GLIBC_2.2.5 0
+ posix_spawnattr_setcgroup_np@GLIBC_2.39 0
  posix_spawnattr_setflags@GLIBC_2.2.5 0
  posix_spawnattr_setpgroup@GLIBC_2.2.5 0
  posix_spawnattr_setschedparam@GLIBC_2.2.5 0
@@ -2333,6 +2339,76 @@ libc.so.6 libc6 #MINVER#
  statvfs64@GLIBC_2.2.5 0
  statvfs@GLIBC_2.2.5 0
  statx@GLIBC_2.28 0
+ stdc_bit_ceil_uc@GLIBC_2.39 0
+ stdc_bit_ceil_ui@GLIBC_2.39 0
+ stdc_bit_ceil_ul@GLIBC_2.39 0
+ stdc_bit_ceil_ull@GLIBC_2.39 0
+ stdc_bit_ceil_us@GLIBC_2.39 0
+ stdc_bit_floor_uc@GLIBC_2.39 0
+ stdc_bit_floor_ui@GLIBC_2.39 0
+ stdc_bit_floor_ul@GLIBC_2.39 0
+ stdc_bit_floor_ull@GLIBC_2.39 0
+ stdc_bit_floor_us@GLIBC_2.39 0
+ stdc_bit_width_uc@GLIBC_2.39 0
+ stdc_bit_width_ui@GLIBC_2.39 0
+ stdc_bit_width_ul@GLIBC_2.39 0
+ stdc_bit_width_ull@GLIBC_2.39 0
+ stdc_bit_width_us@GLIBC_2.39 0
+ stdc_count_ones_uc@GLIBC_2.39 0
+ stdc_count_ones_ui@GLIBC_2.39 0
+ stdc_count_ones_ul@GLIBC_2.39 0
+ stdc_count_ones_ull@GLIBC_2.39 0
+ stdc_count_ones_us@GLIBC_2.39 0
+ stdc_count_zeros_uc@GLIBC_2.39 0
+ stdc_count_zeros_ui@GLIBC_2.39 0
+ stdc_count_zeros_ul@GLIBC_2.39 0
+ stdc_count_zeros_ull@GLIBC_2.39 0
+ stdc_count_zeros_us@GLIBC_2.39 0
+ stdc_first_leading_one_uc@GLIBC_2.39 0
+ stdc_first_leading_one_ui@GLIBC_2.39 0
+ stdc_first_leading_one_ul@GLIBC_2.39 0
+ stdc_first_leading_one_ull@GLIBC_2.39 0
+ stdc_first_leading_one_us@GLIBC_2.39 0
+ stdc_first_leading_zero_uc@GLIBC_2.39 0
+ stdc_first_leading_zero_ui@GLIBC_2.39 0
+ stdc_first_leading_zero_ul@GLIBC_2.39 0
+ stdc_first_leading_zero_ull@GLIBC_2.39 0
+ stdc_first_leading_zero_us@GLIBC_2.39 0
+ stdc_first_trailing_one_uc@GLIBC_2.39 0
+ stdc_first_trailing_one_ui@GLIBC_2.39 0
+ stdc_first_trailing_one_ul@GLIBC_2.39 0
+ stdc_first_trailing_one_ull@GLIBC_2.39 0
+ stdc_first_trailing_one_us@GLIBC_2.39 0
+ stdc_first_trailing_zero_uc@GLIBC_2.39 0
+ stdc_first_trailing_zero_ui@GLIBC_2.39 0
+ stdc_first_trailing_zero_ul@GLIBC_2.39 0
+ stdc_first_trailing_zero_ull@GLIBC_2.39 0
+ stdc_first_trailing_zero_us@GLIBC_2.39 0
+ stdc_has_single_bit_uc@GLIBC_2.39 0
+ stdc_has_single_bit_ui@GLIBC_2.39 0
+ stdc_has_single_bit_ul@GLIBC_2.39 0
+ stdc_has_single_bit_ull@GLIBC_2.39 0
+ stdc_has_single_bit_us@GLIBC_2.39 0
+ stdc_leading_ones_uc@GLIBC_2.39 0
+ stdc_leading_ones_ui@GLIBC_2.39 0
+ stdc_leading_ones_ul@GLIBC_2.39 0
+ stdc_leading_ones_ull@GLIBC_2.39 0
+ stdc_leading_ones_us@GLIBC_2.39 0
+ stdc_leading_zeros_uc@GLIBC_2.39 0
+ stdc_leading_zeros_ui@GLIBC_2.39 0
+ stdc_leading_zeros_ul@GLIBC_2.39 0
+ stdc_leading_zeros_ull@GLIBC_2.39 0
+ stdc_leading_zeros_us@GLIBC_2.39 0
+ stdc_trailing_ones_uc@GLIBC_2.39 0
+ stdc_trailing_ones_ui@GLIBC_2.39 0
+ stdc_trailing_ones_ul@GLIBC_2.39 0
+ stdc_trailing_ones_ull@GLIBC_2.39 0
+ stdc_trailing_ones_us@GLIBC_2.39 0
+ stdc_trailing_zeros_uc@GLIBC_2.39 0
+ stdc_trailing_zeros_ui@GLIBC_2.39 0
+ stdc_trailing_zeros_ul@GLIBC_2.39 0
+ stdc_trailing_zeros_ull@GLIBC_2.39 0
+ stdc_trailing_zeros_us@GLIBC_2.39 0
  stderr@GLIBC_2.2.5 0
  stdin@GLIBC_2.2.5 0
  stdout@GLIBC_2.2.5 0
@@ -2808,6 +2884,8 @@ libm.so.6 libc6 #MINVER#
  GLIBC_2.32@GLIBC_2.32 0
  GLIBC_2.35@GLIBC_2.35 0
  GLIBC_2.38@GLIBC_2.38 0
+ GLIBC_2.39@GLIBC_2.39 0
+ GLIBC_2.40@GLIBC_2.40 0
  GLIBC_2.4@GLIBC_2.4 0
  _LIB_VERSION@GLIBC_2.2.5 0
  __acos_finite@GLIBC_2.15 0
@@ -3257,6 +3335,7 @@ libm.so.6 libc6 #MINVER#
  erff@GLIBC_2.2.5 0
  erfl@GLIBC_2.2.5 0
  exp10@GLIBC_2.2.5 0
+ exp10@GLIBC_2.39 0
  exp10f128@GLIBC_2.26 0
  exp10f32@GLIBC_2.27 0
  exp10f32x@GLIBC_2.27 0
@@ -3265,6 +3344,14 @@ libm.so.6 libc6 #MINVER#
  exp10f@GLIBC_2.2.5 0
  exp10f@GLIBC_2.32 0
  exp10l@GLIBC_2.2.5 0
+ exp10m1@GLIBC_2.40 0
+ exp10m1f128@GLIBC_2.40 0
+ exp10m1f32@GLIBC_2.40 0
+ exp10m1f32x@GLIBC_2.40 0
+ exp10m1f64@GLIBC_2.40 0
+ exp10m1f64x@GLIBC_2.40 0
+ exp10m1f@GLIBC_2.40 0
+ exp10m1l@GLIBC_2.40 0
  exp2@GLIBC_2.2.5 0
  exp2@GLIBC_2.29 0
  exp2f128@GLIBC_2.26 0
@@ -3275,6 +3362,14 @@ libm.so.6 libc6 #MINVER#
  exp2f@GLIBC_2.2.5 0
  exp2f@GLIBC_2.27 0
  exp2l@GLIBC_2.2.5 0
+ exp2m1@GLIBC_2.40 0
+ exp2m1f128@GLIBC_2.40 0
+ exp2m1f32@GLIBC_2.40 0
+ exp2m1f32x@GLIBC_2.40 0
+ exp2m1f64@GLIBC_2.40 0
+ exp2m1f64x@GLIBC_2.40 0
+ exp2m1f@GLIBC_2.40 0
+ exp2m1l@GLIBC_2.40 0
  exp@GLIBC_2.2.5 0
  exp@GLIBC_2.29 0
  expf128@GLIBC_2.26 0
@@ -3660,6 +3755,14 @@ libm.so.6 libc6 #MINVER#
  log10f64x@GLIBC_2.27 0
  log10f@GLIBC_2.2.5 0
  log10l@GLIBC_2.2.5 0
+ log10p1@GLIBC_2.40 0
+ log10p1f128@GLIBC_2.40 0
+ log10p1f32@GLIBC_2.40 0
+ log10p1f32x@GLIBC_2.40 0
+ log10p1f64@GLIBC_2.40 0
+ log10p1f64x@GLIBC_2.40 0
+ log10p1f@GLIBC_2.40 0
+ log10p1l@GLIBC_2.40 0
  log1p@GLIBC_2.2.5 0
  log1pf128@GLIBC_2.26 0
  log1pf32@GLIBC_2.27 0
@@ -3678,6 +3781,14 @@ libm.so.6 libc6 #MINVER#
  log2f@GLIBC_2.2.5 0
  log2f@GLIBC_2.27 0
  log2l@GLIBC_2.2.5 0
+ log2p1@GLIBC_2.40 0
+ log2p1f128@GLIBC_2.40 0
+ log2p1f32@GLIBC_2.40 0
+ log2p1f32x@GLIBC_2.40 0
+ log2p1f64@GLIBC_2.40 0
+ log2p1f64x@GLIBC_2.40 0
+ log2p1f@GLIBC_2.40 0
+ log2p1l@GLIBC_2.40 0
  log@GLIBC_2.2.5 0
  log@GLIBC_2.29 0
  logb@GLIBC_2.2.5 0
@@ -3696,6 +3807,14 @@ libm.so.6 libc6 #MINVER#
  logf@GLIBC_2.2.5 0
  logf@GLIBC_2.27 0
  logl@GLIBC_2.2.5 0
+ logp1@GLIBC_2.40 0
+ logp1f128@GLIBC_2.40 0
+ logp1f32@GLIBC_2.40 0
+ logp1f32x@GLIBC_2.40 0
+ logp1f64@GLIBC_2.40 0
+ logp1f64x@GLIBC_2.40 0
+ logp1f@GLIBC_2.40 0
+ logp1l@GLIBC_2.40 0
  lrint@GLIBC_2.2.5 0
  lrintf128@GLIBC_2.26 0
  lrintf32@GLIBC_2.27 0

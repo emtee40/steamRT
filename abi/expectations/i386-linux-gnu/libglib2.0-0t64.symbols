@@ -1218,6 +1218,7 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_slist_sort@Base 0
  g_slist_sort_with_data@Base 0
  g_snprintf@Base 0
+ g_sort_array@Base 0
  g_source_add_child_source@Base 0
  g_source_add_poll@Base 0
  g_source_add_unix_fd@Base 0
@@ -1383,6 +1384,7 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_strv_builder_ref@Base 0
  g_strv_builder_take@Base 0
  g_strv_builder_unref@Base 0
+ g_strv_builder_unref_to_strv@Base 0
  g_strv_contains@Base 0
  g_strv_equal@Base 0
  g_strv_length@Base 0
