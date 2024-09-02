@@ -32,6 +32,13 @@ terms.
 Common tasks
 ============
 
+Updating shared library expectations
+------------------------------------
+
+1. Make the source tree available in a steamrt5 chroot or container
+2. In the container: `./abi/maintainer-generate-expectations.py`
+3. Check and commit the generated files in `abi/expectations/`
+
 Adding a library to the SDK
 ---------------------------
 
@@ -78,7 +85,8 @@ Also set `multiarch: true` for the library's entry in
 
 After editing `abi/steam-runtime-abi.yaml`, regenerate
 the `abi/expectations` directory by running
-`abi/maintainer-generate-expectations.py` in this branch's chroot or container.
+`abi/maintainer-generate-expectations.py` in this branch's chroot or container,
+the same as in section "Updating shared library expectations".
 
 If you want to be able to compile against this library without downloading
 extra packages, you'll need to provide the library in the SDK (see above).
