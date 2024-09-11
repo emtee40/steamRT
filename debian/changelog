@@ -1,3 +1,11 @@
+steamrt (4.20240911.0) UNRELEASED; urgency=medium
+
+  * ABI: Track expected symbols found in libxkbcommon{,-x11}
+    (steamrt/tasks#530)
+  * ABI: Tell libcapsule how to compare libxkbcommon{,-x11}.so.0
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 11 Sep 2024 18:50:30 +0100
+
 steamrt (4.20240801.0) medic; urgency=medium
 
   * ABI: Add a new libedit public symbol.
