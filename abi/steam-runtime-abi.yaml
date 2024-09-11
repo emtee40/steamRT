@@ -704,7 +704,24 @@ shared_libraries:
       multiarch: true
       public_symbols:
         - '*'
-  - libxkbcommon-x11.so.0
+  - libxkbcommon.so.0:
+      public_symbol_versions:
+        - 'V_*'
+        - '!'
+        - '*'
+      public_symbols:
+        - 'xkb_*'
+        - '!'
+        - '!*'
+  - libxkbcommon-x11.so.0:
+      public_symbol_versions:
+        - 'V_*'
+        - '!'
+        - '*'
+      public_symbols:
+        - 'xkb_x11_*'
+        - '!'
+        - '!*'
   - libXNVCtrl.so.0:
       compare_by:
         - symbols
