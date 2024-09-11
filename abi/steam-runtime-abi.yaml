@@ -705,6 +705,10 @@ shared_libraries:
       public_symbols:
         - '*'
   - libxkbcommon.so.0:
+      compare_by:
+        - versions  # 0.5.0+
+        - name      # only works for 1.8.0+
+        - symbols
       public_symbol_versions:
         - 'V_*'
         - '!'
@@ -714,6 +718,10 @@ shared_libraries:
         - '!'
         - '!*'
   - libxkbcommon-x11.so.0:
+      compare_by:
+        - versions  # 0.5.0+
+        - name      # only works for 1.8.0+
+        - symbols
       public_symbol_versions:
         - 'V_*'
         - '!'
