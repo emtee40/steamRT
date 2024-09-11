@@ -1,3 +1,11 @@
+steamrt (5.20240911.0) UNRELEASED; urgency=medium
+
+  * ABI: Track expected symbols found in libxkbcommon{,-x11}
+    (steamrt/tasks#530)
+  * ABI: Tell libcapsule how to compare libxkbcommon{,-x11}.so.0
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 11 Sep 2024 19:04:03 +0100
+
 steamrt (5.20240902.0) steamrt5; urgency=medium
 
   * Temporarily replace g++-i686-linux-gnu with a g++ -m32 wrapper.
