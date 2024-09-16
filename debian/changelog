@@ -1,10 +1,10 @@
-steamrt (2.20240911.0) UNRELEASED; urgency=medium
+steamrt (2.20240916.0) soldier; urgency=medium
 
   * ABI: Track expected symbols found in libxkbcommon{,-x11}
     (steamrt/tasks#530)
   * ABI: Tell libcapsule how to compare libxkbcommon{,-x11}.so.0
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 11 Sep 2024 18:46:47 +0100
+ -- Simon McVittie <smcv@collabora.com>  Mon, 16 Sep 2024 15:45:03 +0100
 
 steamrt (2.20240801.0) soldier; urgency=medium
 
