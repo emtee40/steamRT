@@ -142,14 +142,13 @@ A [guide for game developers][] provides more information on how to build
 and debug games in the sniper environment.
 
 Native Linux games that require sniper can be released on Steam.
-The intention is that this will become available as a "self-service"
+Since October 2024, this is available as a "self-service"
 feature via the Steamworks partner web interface, which can be used by
 any game that benefits from a newer library stack.
-However, as of early 2024, this mechanism is not yet ready, so configuring
-a game to run in sniper requires manual setup by a Valve developer.
-To request this, please open an issue in the
-[Steam Runtime issue tracker][Steam Runtime issues]
-(note that issues in this tracker are visible to the public).
+To use this feature, your app must first set up a Launch Option that
+supports Linux.
+Once that is set up, you can use the Installation → Linux Runtime
+menu item to select a runtime.
 
 Early adopters of the sniper runtime include the Valve games
 Counter-Strike 2 and
