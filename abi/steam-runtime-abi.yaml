@@ -660,6 +660,16 @@ shared_libraries:
         - '!'
         - '*'
       multiarch: true
+  - libSDL3_ttf.so.0:
+      public_symbols:
+        - 'TTF_*'
+        - '!'
+        - '!*'
+      public_symbol_versions:
+        - 'SDL3_ttf_0.0.0'
+        - '!'
+        - '*'
+      multiarch: true
   - libselinux.so.1:
       multiarch: true
   - libSM.so.6:
