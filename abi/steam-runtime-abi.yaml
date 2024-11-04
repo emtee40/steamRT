@@ -476,6 +476,7 @@ shared_libraries:
   - libpixman-1.so.0
   - libpng12.so.0
   - libpulse.so.0
+  - libpulse-mainloop-glib.so.0
   - libpulse-simple.so.0:
       deb: libpulse0
   - libroken.so.18:
