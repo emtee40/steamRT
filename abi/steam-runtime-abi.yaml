@@ -395,6 +395,8 @@ shared_libraries:
       deb: libpng16-16t64
   - libpulse.so.0:
       multiarch: true
+  - libpulse-mainloop-glib.so.0:
+      multiarch: true
   - libpulse-simple.so.0:
       deb: libpulse0
       multiarch: true
