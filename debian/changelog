@@ -1,3 +1,10 @@
+steamrt (3.20241104.0) UNRELEASED; urgency=medium
+
+  * ABI: Add libpulse-mainloop-glib.so.0 (steamrt/tasks#585)
+  * Documentation updates
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 04 Nov 2024 18:26:37 +0000
+
 steamrt (3.20240916.0) sniper; urgency=medium
 
   * ABI: Track expected symbols found in libxkbcommon{,-x11}
