@@ -1,8 +1,9 @@
-steamrt (1.20240528.0) UNRELEASED; urgency=medium
+steamrt (1.20241104.0) UNRELEASED; urgency=medium
 
+  * ABI: Add libpulse-mainloop-glib.so.0 (steamrt/tasks#585)
   * Documentation updates
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 28 May 2024 11:30:58 +0100
+ -- Simon McVittie <smcv@collabora.com>  Mon, 04 Nov 2024 18:30:56 +0000
 
 steamrt (1.20240321.0) scout; urgency=medium
 
