@@ -16,15 +16,24 @@ shared_libraries:
   - libasyncns.so.0
   - libatk-1.0.so.0:
       deb: libatk1.0-0
+  - libatk-bridge-2.0.so.0:
+      deb: libatk-bridge2.0-0
+  - libatspi.so.0:
+      deb: libatspi2.0-0
   - libatomic.so.1
   - libattr.so.1
+  - libavahi-client.so.3
+  - libavahi-common.so.3
   - libblas.so.3:
       deb: libopenblas-base
+  - libblkid.so.1
+  - libbsd.so.0
   - libbz2.so.1.0:
       deb: libbz2-1.0
       aliases:
         - libbz2.so.1
   - libcairo.so.2
+  - libcairo-gobject.so.2
   - libcap.so.2
   - libCg.so
   - libCgGL.so:
@@ -69,6 +78,7 @@ shared_libraries:
       from_host_system: true
       generate_dependency: false
   - libutil.so.1: *libc6
+  - libcom_err.so.2
   - libcrypt.so.1:
       deb: libcrypt1
       public_symbol_versions:
@@ -113,6 +123,7 @@ shared_libraries:
         - '!Curl_*'
         - '!'
         - '!*'
+  - libdatrie.so.1
   - libdbus-1.so.3:
       public_symbol_versions:
         - '!LIBDBUS_PRIVATE_*'
@@ -126,6 +137,8 @@ shared_libraries:
         - '!'
         - '!*'
   - libdbus-glib-1.so.2
+  - libdconf.so.1
+  - libdecor-0.so.0
   - libdrm.so.2:
       compare_by:
         - symbols
@@ -253,6 +266,7 @@ shared_libraries:
         - '!'
         - '!*'
   - libelf.so.1
+  - libepoxy.so.0
   - libexif.so.12
   - libexpat.so.1
   - libexpatw.so.1:
@@ -273,6 +287,7 @@ shared_libraries:
       deb: libfltk1.1
   - libfontconfig.so.1
   - libfreetype.so.6
+  - libfribidi.so.0
   - libgcc_s.so.1:
       compare_by:
         - versions
@@ -328,6 +343,7 @@ shared_libraries:
   - libgnutls.so.30
   - libgomp.so.1
   - libgpg-error.so.0
+  - libgraphite2.so.3
   - libgdk-3.so.0:
       deb: libgtk-3-0
   - libgdk-x11-2.0.so.0:
@@ -336,8 +352,22 @@ shared_libraries:
   - libgtk-x11-2.0.so.0:
       deb: libgtk2.0-0
   - libgudev-1.0.so.0
+  - libharfbuzz.so.0:
+      deb: libharfbuzz0b
   - libhogweed.so.4
   - libibus-1.0.so.5
+  - libicudata.so.63:
+      deb: libicu63
+  - libicui18n.so.63:
+      deb: libicu63
+  - libicuio.so.63:
+      deb: libicu63
+  - libicutest.so.63:
+      deb: libicu63
+  - libicutu.so.63:
+      deb: libicu63
+  - libicuuc.so.63:
+      deb: libicu63
   - libICE.so.6
   - libidn2.so.0
   - libitm.so.1:
@@ -348,13 +378,19 @@ shared_libraries:
       deb: libjack-jackd2-0
   - libjacknet.so.0:
       deb: libjack-jackd2-0
+  - libjackserver.so.0:
+      deb: libjack-jackd2-0
   - libjpeg.so.62:
       deb: libjpeg62-turbo
   - libjson-glib-1.0.so.0
+  - libkeyutils.so.1
   - liblapack.so.3:
       deb: libopenblas-base
   - liblcms2.so.2
+  - liblz4.so.1
+  - liblzma.so.5
   - libmpg123.so.0
+  - libmount.so.1
   - libncurses.so.5
   - libform.so.5:
       deb: libncurses5
@@ -393,6 +429,7 @@ shared_libraries:
   - libpangoft2-1.0.so.0
   - libpangoxft-1.0.so.0
   - libpci.so.3
+  - libpciaccess.so.0
   - libpcre.so.3
   - libpcreposix.so.3:
       deb: libpcre3
@@ -403,6 +440,8 @@ shared_libraries:
   - libplds4.so:
       deb: libnspr4
   - libpng16.so.16
+  - libproxy.so.1:
+      deb: libproxy1v5
   - libpulse.so.0
   - libpulse-mainloop-glib.so.0
   - libpulse-simple.so.0:
@@ -438,6 +477,7 @@ shared_libraries:
   - libsqlite3.so.0
   - libcrypto.so.1.1:
       deb: libssl1.1
+  - libssh2.so.1
   - libssl.so.1.1
   - libssl3.so:
       deb: libnss3
@@ -445,12 +485,14 @@ shared_libraries:
       compare_by:
         - versions
   - libsteam-runtime-tools-0.so.0
+  - libsystemd.so.0
   - libtasn1.so.6
   - libtbb.so.2
   - libtbbmalloc.so.2:
       deb: libtbb2
   - libtbbmalloc_proxy.so.2:
       deb: libtbb2
+  - libthai.so.0
   - libtheora.so.0
   - libtheoradec.so.1:
       deb: libtheora0
@@ -466,6 +508,7 @@ shared_libraries:
   - libtic.so.5:
       deb: libtinfo5
   - libudev.so.1
+  - libunistring.so.2
   - libusb-1.0.so.0
   - libuuid.so.1
   - libv4l2.so.0:
@@ -502,6 +545,8 @@ shared_libraries:
         - 'wl_*'
         - '!'
         - '!*'
+  - libwayland-cursor.so.0
+  - libwayland-egl.so.1
   - libwebp.so.6:
       compare_by:
         - name
@@ -511,6 +556,7 @@ shared_libraries:
         - 'WebP*'
         - '!'
         - '!*'
+  - libwebpdemux.so.2
   - libwrap.so.0
   - libX11.so.6
   - libX11-xcb.so.1
@@ -728,6 +774,7 @@ shared_libraries:
   - libXpresent.so.1
   - libXrandr.so.2
   - libXrender.so.1
+  - libxshmfence.so.1
   - libxslt.so.1:
       deb: libxslt1.1
   - libXss.so.1
@@ -736,6 +783,7 @@ shared_libraries:
   - libXxf86vm.so.1
   - libz.so.1:
       deb: zlib1g
+  - libzstd.so.1
 
 extra_debs:
   libs:
