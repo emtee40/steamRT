@@ -26,8 +26,31 @@ shared_libraries:
       multiarch: true
   - libattr.so.1:
       multiarch: true
+  - libatk-bridge-2.0.so.0:
+      deb: libatk-bridge2.0-0
+      multiarch: true
+  - libatspi.so.0:
+      deb: libatspi2.0-0
+      multiarch: true
+  - libavahi-client.so.3:
+      multiarch: true
+  - libavahi-common.so.3:
+      multiarch: true
   - libblas.so.3:
       deb: libopenblas0-pthread
+      multiarch: true
+  - libblkid.so.1:
+      multiarch: true
+  - libbrotlicommon.so.1:
+      deb: libbrotli1
+      multiarch: true
+  - libbrotlidec.so.1:
+      deb: libbrotli1
+      multiarch: true
+  - libbrotlienc.so.1:
+      deb: libbrotli1
+      multiarch: true
+  - libbsd.so.0:
       multiarch: true
   - libbz2.so.1.0:
       deb: libbz2-1.0
@@ -35,6 +58,8 @@ shared_libraries:
         - libbz2.so.1
       multiarch: true
   - libcairo.so.2:
+      multiarch: true
+  - libcairo-gobject.so.2:
       multiarch: true
   - libcap.so.2:
       multiarch: true
@@ -85,6 +110,7 @@ shared_libraries:
       generate_dependency: false
       multiarch: true
   - libutil.so.1: *libc6
+  - libcom_err.so.2
   - libcrypt.so.1:
       deb: libcrypt1
       public_symbol_versions:
@@ -133,6 +159,8 @@ shared_libraries:
         - '!'
         - '!*'
       multiarch: true
+  - libdatrie.so.1:
+      multiarch: true
   - libdbus-1.so.3:
       public_symbol_versions:
         - '!LIBDBUS_PRIVATE_*'
@@ -145,6 +173,12 @@ shared_libraries:
         - 'dbus_*'
         - '!'
         - '!*'
+      multiarch: true
+  - libdconf.so.1:
+      multiarch: true
+  - libdecor-0.so.0:
+      multiarch: true
+  - libdeflate.so.0:
       multiarch: true
   - libdrm.so.2:
       compare_by:
@@ -290,6 +324,8 @@ shared_libraries:
       multiarch: true
   - libelf.so.1:
       multiarch: true
+  - libepoxy.so.0:
+      multiarch: true
   - libexif.so.12:
       multiarch: true
   - libexpat.so.1:
@@ -322,6 +358,8 @@ shared_libraries:
   - libfontconfig.so.1:
       multiarch: true
   - libfreetype.so.6:
+      multiarch: true
+  - libfribidi.so.0:
       multiarch: true
   - libgcc_s.so.1:
       compare_by:
@@ -388,6 +426,8 @@ shared_libraries:
       multiarch: true
   - libgpg-error.so.0:
       multiarch: true
+  - libgraphite2.so.3:
+      multiarch: true
   - libgdk-3.so.0:
       deb: libgtk-3-0
       multiarch: true
@@ -395,9 +435,29 @@ shared_libraries:
       multiarch: true
   - libgudev-1.0.so.0:
       multiarch: true
+  - libharfbuzz.so.0:
+      deb: libharfbuzz0b
   - libibus-1.0.so.5:
       multiarch: true
   - libICE.so.6:
+      multiarch: true
+  - libicudata.so.67:
+      deb: libicu67
+      multiarch: true
+  - libicui18n.so.67:
+      deb: libicu67
+      multiarch: true
+  - libicuio.so.67:
+      deb: libicu67
+      multiarch: true
+  - libicutest.so.67:
+      deb: libicu67
+      multiarch: true
+  - libicutu.so.67:
+      deb: libicu67
+      multiarch: true
+  - libicuuc.so.67:
+      deb: libicu67
       multiarch: true
   - libidn2.so.0:
       multiarch: true
@@ -412,10 +472,15 @@ shared_libraries:
   - libjacknet.so.0:
       deb: libjack-jackd2-0
       multiarch: true
+  - libjackserver.so.0:
+      deb: libjack-jackd2-0
+      multiarch: true
   - libjpeg.so.62:
       deb: libjpeg62-turbo
       multiarch: true
   - libjson-glib-1.0.so.0:
+      multiarch: true
+  - libkeyutils.so.1:
       multiarch: true
   - liblapack.so.3:
       deb: libopenblas0-pthread
@@ -443,6 +508,8 @@ shared_libraries:
   - libpanelw.so.6:
       deb: libncursesw6
       multiarch: true
+  - libmd.so.0:
+      multiarch: true
   - libmenuw.so.6:
       deb: libncursesw6
       multiarch: true
@@ -451,6 +518,12 @@ shared_libraries:
   - libnspr4.so:
       multiarch: true
   - libnss3.so:
+      multiarch: true
+  - liblz4.so.1:
+      multiarch: true
+  - liblzma.so.5:
+      multiarch: true
+  - libmount.so.1:
       multiarch: true
   - libnssutil3.so:
       deb: libnss3
@@ -486,10 +559,14 @@ shared_libraries:
       multiarch: true
   - libpci.so.3:
       multiarch: true
+  - libpciaccess.so.0:
+      multiarch: true
   - libpcre.so.3:
       multiarch: true
   - libpcreposix.so.3:
       deb: libpcre3
+      multiarch: true
+  - libpcre2-8.so.0:
       multiarch: true
   - libpipewire-0.3.so.0:
       multiarch: true
@@ -502,6 +579,9 @@ shared_libraries:
       deb: libnspr4
       multiarch: true
   - libpng16.so.16:
+      multiarch: true
+  - libproxy.so.1:
+      deb: libproxy1v5
       multiarch: true
   - libpulse.so.0:
       multiarch: true
@@ -566,6 +646,8 @@ shared_libraries:
   - libcrypto.so.1.1:
       deb: libssl1.1
       multiarch: true
+  - libssh2.so.1:
+      multiarch: true
   - libssl.so.1.1:
       multiarch: true
   - libssl3.so:
@@ -577,6 +659,8 @@ shared_libraries:
       multiarch: true
   - libsteam-runtime-tools-0.so.0:
       multiarch: true
+  - libsystemd.so.0:
+      multiarch: true
   - libtasn1.so.6:
       multiarch: true
   - libtbb.so.2:
@@ -586,6 +670,8 @@ shared_libraries:
       multiarch: true
   - libtbbmalloc_proxy.so.2:
       deb: libtbb2
+      multiarch: true
+  - libthai.so.0:
       multiarch: true
   - libtheora.so.0:
       multiarch: true
@@ -608,6 +694,8 @@ shared_libraries:
       deb: libtinfo6
       multiarch: true
   - libudev.so.1:
+      multiarch: true
+  - libunistring.so.2:
       multiarch: true
   - libusb-1.0.so.0:
       multiarch: true
@@ -667,6 +755,10 @@ shared_libraries:
         - '!'
         - '!*'
       multiarch: true
+  - libwayland-cursor.so.0:
+      multiarch: true
+  - libwayland-egl.so.1:
+      multiarch: true
   - libwebp.so.6:
       compare_by:
         - name
@@ -676,6 +768,8 @@ shared_libraries:
         - 'WebP*'
         - '!'
         - '!*'
+      multiarch: true
+  - libwebpdemux.so.2:
       multiarch: true
   - libwrap.so.0:
       multiarch: true
@@ -942,6 +1036,8 @@ shared_libraries:
       multiarch: true
   - libXrender.so.1:
       multiarch: true
+  - libxshmfence.so.1:
+      multiarch: true
   - libxslt.so.1:
       deb: libxslt1.1
       multiarch: true
@@ -955,6 +1051,8 @@ shared_libraries:
       multiarch: true
   - libz.so.1:
       deb: zlib1g
+      multiarch: true
+  - libzstd.so.1:
       multiarch: true
 
 extra_debs:
