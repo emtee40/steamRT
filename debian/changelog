@@ -1,3 +1,20 @@
+steamrt (2.20241107.0) UNRELEASED; urgency=medium
+
+  * ABI: Add various libraries to the list that we guarantee to provide.
+    In practice all of these were already included in the Platform, so this
+    change makes no difference to the size of the Platform; it only
+    formalizes these libraries being part of our ABI, and arranges for
+    steam-runtime-system-info to check for their presence.
+    (steamrt/tasks#588)
+  * SDK: Explicitly depend on some -dev packages that are indirectly
+    required.
+    If the dependencies of other packages reduce to a point where these
+    -dev packages are no longer installed, we probably still want to
+    install them, to avoid buildability regressions.
+    (steamrt/tasks#588)
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 07 Nov 2024 15:12:29 +0000
+
 steamrt (2.20241105.0) soldier; urgency=medium
 
   * ABI: Add libpulse-mainloop-glib.so.0 (steamrt/tasks#585)
