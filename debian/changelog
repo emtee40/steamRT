@@ -1,3 +1,19 @@
+steamrt (5.20241107.0) UNRELEASED; urgency=medium
+
+  * ABI: Add various libraries to the list that we guarantee to provide.
+    In practice all of these were already included in the Platform,
+    so this change makes no difference to the size of the Platform; it
+    only formalizes these libraries being part of our ABI, and arranges
+    for steam-runtime-system-info to check for their presence.
+    Compared with soldier/sniper/medic, this is a considerably reduced
+    list of libraries with only the ones we can easily assume will still
+    be needed later. We can add more libraries after we reach the Debian
+    13 freeze, at which point the set of dependencies will be reasonably
+    stable.
+    (steamrt/tasks#588)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 06 Nov 2024 19:50:50 +0000
+
 steamrt (5.20241105.0) steamrt5; urgency=medium
 
   * ABI: Add libpulse-mainloop-glib.so.0 (steamrt/tasks#585)
