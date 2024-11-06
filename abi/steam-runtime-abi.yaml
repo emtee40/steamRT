@@ -26,6 +26,8 @@ shared_libraries:
       aliases:
         - libbz2.so.1
   - libcairo.so.2
+  - libcairo-gobject.so.2
+  - libcairo-script-interpreter.so.2
   - libcap.so.2
   - libc.so.6: &libc6
       deb: libc6
@@ -111,6 +113,7 @@ shared_libraries:
         - 'dbus_*'
         - '!'
         - '!*'
+  - libdecor-0.so.0
   - libdrm.so.2:
       compare_by:
         - symbols
@@ -327,6 +330,8 @@ shared_libraries:
       deb: libgtk-3-0t64
   - libgudev-1.0.so.0:
       multiarch: true
+  - libharfbuzz.so.0:
+      deb: libharfbuzz0b
   - libibus-1.0.so.5
   - libICE.so.6
   - libidn2.so.0
@@ -453,6 +458,7 @@ shared_libraries:
         - versions
   - libsteam-runtime-tools-0.so.0:
       multiarch: true
+  - libsystemd.so.0
   - libtasn1.so.6
   - libtbb.so.12
   - libtbbmalloc.so.2
