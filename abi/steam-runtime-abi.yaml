@@ -16,15 +16,30 @@ shared_libraries:
   - libasyncns.so.0
   - libatk-1.0.so.0:
       deb: libatk1.0-0
+  - libatk-bridge-2.0.so.0:
+      deb: libatk-bridge2.0-0
+  - libatspi.so.0:
+      deb: libatspi2.0-0
   - libatomic.so.1
   - libattr.so.1
+  - libavahi-client.so.3
+  - libavahi-common.so.3
   - libblas.so.3:
       deb: libopenblas0-pthread
+  - libblkid.so.1
+  - libbrotlicommon.so.1:
+      deb: libbrotli1
+  - libbrotlidec.so.1:
+      deb: libbrotli1
+  - libbrotlienc.so.1:
+      deb: libbrotli1
+  - libbsd.so.0
   - libbz2.so.1.0:
       deb: libbz2-1.0
       aliases:
         - libbz2.so.1
   - libcairo.so.2
+  - libcairo-gobject.so.2
   - libcap.so.2
   - libc.so.6: &libc6
       deb: libc6
@@ -66,6 +81,7 @@ shared_libraries:
       from_host_system: true
       generate_dependency: false
   - libutil.so.1: *libc6
+  - libcom_err.so.2
   - libcrypt.so.1:
       deb: libcrypt1
       public_symbol_versions:
@@ -95,6 +111,7 @@ shared_libraries:
         - '!Curl_*'
         - '!'
         - '!*'
+  - libdatrie.so.1
   - libdbus-1.so.3:
       multiarch: true
       public_symbol_versions:
@@ -108,6 +125,9 @@ shared_libraries:
         - 'dbus_*'
         - '!'
         - '!*'
+  - libdconf.so.1
+  - libdecor-0.so.0
+  - libdeflate.so.0
   - libdrm.so.2:
       compare_by:
         - symbols
@@ -245,6 +265,7 @@ shared_libraries:
         - '!*'
   - libelf.so.1:
       multiarch: true   # for steam-runtime-tools
+  - libepoxy.so.0
   - libexif.so.12
   - libexpat.so.1
   - libexpatw.so.1:
@@ -259,6 +280,7 @@ shared_libraries:
       multiarch: true
   - libfreetype.so.6:
       multiarch: true
+  - libfribidi.so.0
   - libgcc_s.so.1:
       compare_by:
         - versions
@@ -315,12 +337,27 @@ shared_libraries:
       multiarch: true
   - libgomp.so.1
   - libgpg-error.so.0
+  - libgraphite2.so.3
   - libgdk-3.so.0:
       deb: libgtk-3-0
   - libgtk-3.so.0
   - libgudev-1.0.so.0:
       multiarch: true
+  - libharfbuzz.so.0:
+      deb: libharfbuzz0b
   - libibus-1.0.so.5
+  - libicudata.so.72:
+      deb: libicu72
+  - libicui18n.so.72:
+      deb: libicu72
+  - libicuio.so.72:
+      deb: libicu72
+  - libicutest.so.72:
+      deb: libicu72
+  - libicutu.so.72:
+      deb: libicu72
+  - libicuuc.so.72:
+      deb: libicu72
   - libICE.so.6
   - libidn2.so.0
   - libitm.so.1:
@@ -331,9 +368,15 @@ shared_libraries:
       deb: libjpeg62-turbo
   - libjson-glib-1.0.so.0:
       multiarch: true   # for steam-runtime-tools
+  - libkeyutils.so.1
   - liblapack.so.3:
       deb: libopenblas0-pthread
   - liblcms2.so.2
+  - liblz4.so.1
+  - liblzma.so.5
+  - libmd.so.0
+  - libmng.so.1
+  - libmount.so.1
   - libmpg123.so.0:
       multiarch: true
   - libncurses.so.6
@@ -376,6 +419,8 @@ shared_libraries:
   - libpangoft2-1.0.so.0
   - libpangoxft-1.0.so.0
   - libpci.so.3
+  - libpciaccess.so.0
+  - libpcre2-8.so.0
   - libpipewire-0.3.so.0
   - libpixman-1.so.0
   - libplc4.so:
@@ -429,6 +474,7 @@ shared_libraries:
   - libsqlite3.so.0
   - libcrypto.so.3:
       deb: libssl3
+  - libssh2.so.1
   - libssl.so.3
   - libssl3.so:
       deb: libnss3
@@ -437,11 +483,13 @@ shared_libraries:
         - versions
   - libsteam-runtime-tools-0.so.0:
       multiarch: true
+  - libsystemd.so.0
   - libtasn1.so.6
   - libtbb.so.12
   - libtbbmalloc.so.2
   - libtbbmalloc_proxy.so.2:
       deb: libtbbmalloc2
+  - libthai.so.0
   - libtheora.so.0:
       multiarch: true
   - libtheoradec.so.1:
@@ -461,6 +509,7 @@ shared_libraries:
       deb: libtinfo6
   - libudev.so.1:
       multiarch: true
+  - libunistring.so.2
   - libusb-1.0.so.0:
       multiarch: true
   - libuuid.so.1
@@ -513,6 +562,7 @@ shared_libraries:
         - '!*'
   - libwayland-cursor.so.0:
       multiarch: true
+  - libwayland-egl.so.1
   - libwebp.so.7:
       compare_by:
         - name
@@ -522,6 +572,7 @@ shared_libraries:
         - 'WebP*'
         - '!'
         - '!*'
+  - libwebpdemux.so.2
   - libX11.so.6:
       multiarch: true
   - libX11-xcb.so.1:
@@ -752,13 +803,16 @@ shared_libraries:
       multiarch: true
   - libXss.so.1:
       multiarch: true
+  - libxshmfence.so.1
   - libXt.so.6
   - libXtst.so.6
   - libXxf86vm.so.1:
       multiarch: true
+  - libxxhash.so.0
   - libz.so.1:
       deb: zlib1g
       multiarch: true
+  - libzstd.so.1
 
 extra_debs:
   libs:
