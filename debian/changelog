@@ -1,4 +1,4 @@
-steamrt (4.20241107.0) UNRELEASED; urgency=medium
+steamrt (4.20241107.0) medic; urgency=medium
 
   * ABI: Add various libraries to the list that we guarantee to provide.
     In practice all of these were already included in the Platform,
@@ -13,7 +13,7 @@ steamrt (4.20241107.0) UNRELEASED; urgency=medium
     install them, to avoid buildability regressions.
     (steamrt/tasks#588)
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 07 Nov 2024 15:09:34 +0000
+ -- Simon McVittie <smcv@collabora.com>  Thu, 07 Nov 2024 20:15:39 +0000
 
 steamrt (4.20241105.0) medic; urgency=medium
 
