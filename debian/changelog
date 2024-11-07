@@ -1,4 +1,4 @@
-steamrt (5.20241107.0) UNRELEASED; urgency=medium
+steamrt (5.20241107.0) steamrt5; urgency=medium
 
   * ABI: Add various libraries to the list that we guarantee to provide.
     In practice all of these were already included in the Platform,
@@ -21,7 +21,7 @@ steamrt (5.20241107.0) UNRELEASED; urgency=medium
     13 freeze.
     (steamrt/tasks#588)
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 07 Nov 2024 15:13:49 +0000
+ -- Simon McVittie <smcv@collabora.com>  Thu, 07 Nov 2024 20:16:50 +0000
 
 steamrt (5.20241105.0) steamrt5; urgency=medium
 
