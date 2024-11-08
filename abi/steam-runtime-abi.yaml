@@ -563,9 +563,41 @@ shared_libraries:
         - '!'
         - '!*'
   - libwayland-cursor.so.0:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - 'wl_cursor_*'
+        - '!'
+        - '!*'
       multiarch: true
-  - libwayland-egl.so.1
-  - libwayland-server.so.0
+  - libwayland-egl.so.1:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - 'wl_egl_*'
+        - '!'
+        - '!*'
+  - libwayland-server.so.0:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        # Removed in 2017
+        - '!wl_map_for_each'
+        - '!wl_map_init'
+        - '!wl_map_insert_at'
+        - '!wl_map_insert_new'
+        - '!wl_map_lookup'
+        - '!wl_map_lookup_flags'
+        - '!wl_map_release'
+        - '!wl_map_remove'
+        - '!wl_map_reserve_new'
+        # wl_* is public API, except as above
+        - 'wl_*'
+        - '!'
+        - '!*'
   - libwebp.so.7:
       compare_by:
         - name
