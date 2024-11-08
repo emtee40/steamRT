@@ -791,6 +791,15 @@ shared_libraries:
         - '!'
         - '!*'
       multiarch: true
+  - libxcb-cursor.so.0:
+      compare_by:
+        - symbols
+        - name
+      public_symbols:
+        - 'xcb_cursor_*'
+        - '!'
+        - 'xcb_*'
+        - '!*'
   - libxcb-damage.so.0:
       compare_by:
         - symbols
@@ -821,12 +830,51 @@ shared_libraries:
       public_symbols:
         - '*'
       multiarch: true
+  - libxcb-ewmh.so.2:
+      compare_by:
+        - symbols
+        - name
+      public_symbols:
+        - 'xcb_ewmh_*'
+        - '!'
+        - 'xcb_*'
+        - '!*'
   - libxcb-glx.so.0:
       compare_by:
         - symbols
       public_symbols:
         - '*'
       multiarch: true
+  - libxcb-icccm.so.4:
+      compare_by:
+        - symbols
+        - name
+      public_symbols:
+        - 'xcb_icccm_*'
+        - '!'
+        - 'xcb_*'
+        - '!*'
+  - libxcb-image.so.0:
+      compare_by:
+        - symbols
+        - name
+      public_symbols:
+        - 'xcb_create_pixmap_from_bitmap_data'
+        - 'xcb_image_*'
+        - '!'
+        - 'xcb_*'
+        - '!*'
+  - libxcb-keysyms.so.1:
+      compare_by:
+        - symbols
+        - name
+      public_symbols:
+        - 'xcb_is_*_key'
+        - 'xcb_key_*'
+        - 'xcb_refresh_keyboard_mapping'
+        - '!'
+        - 'xcb_*'
+        - '!*'
   - libxcb-present.so.0:
       compare_by:
         - symbols
@@ -853,6 +901,15 @@ shared_libraries:
       public_symbols:
         - '*'
       multiarch: true
+  - libxcb-render-util.so.0:
+      compare_by:
+        - symbols
+        - name
+      public_symbols:
+        - 'xcb_render_util_*'
+        - '!'
+        - 'xcb_*'
+        - '!*'
   - libxcb-res.so.0:
       compare_by:
         - symbols
@@ -883,6 +940,14 @@ shared_libraries:
       public_symbols:
         - '*'
       multiarch: true
+  - libxcb-util.so.1:
+      compare_by:
+        - symbols
+        - name
+      public_symbols:
+        - 'xcb_*'
+        - '!'
+        - '!*'
   - libxcb-xf86dri.so.0:
       compare_by:
         - symbols
