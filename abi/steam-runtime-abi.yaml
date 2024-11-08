@@ -860,6 +860,7 @@ shared_libraries:
       multiarch: true
   - libXinerama.so.1:
       multiarch: true
+  - libxkbfile.so.1
   - libxml2.so.2:
       deb: libxml2
   - libXmu.so.6
