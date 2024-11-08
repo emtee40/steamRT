@@ -592,6 +592,7 @@ shared_libraries:
         - '!'
         - '!*'
   - libwebpdemux.so.2
+  - libwebpmux.so.3
   - libwrap.so.0
   - libX11.so.6
   - libX11-xcb.so.1
