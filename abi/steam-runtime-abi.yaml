@@ -549,6 +549,7 @@ shared_libraries:
         - '!*'
   - libwayland-cursor.so.0
   - libwayland-egl.so.1
+  - libwayland-server.so.0
   - libwebp.so.6:
       compare_by:
         - name
