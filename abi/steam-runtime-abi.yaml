@@ -608,6 +608,7 @@ shared_libraries:
         - '!'
         - '!*'
   - libwebpdemux.so.2
+  - libwebpmux.so.3
   - libX11.so.6:
       multiarch: true
   - libX11-xcb.so.1:
