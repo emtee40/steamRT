@@ -805,8 +805,22 @@ shared_libraries:
         - '!*'
       multiarch: true
   - libwebpdemux.so.2:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - 'WebP*'
+        - '!'
+        - '!*'
       multiarch: true
   - libwebpmux.so.3:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - 'WebP*'
+        - '!'
+        - '!*'
       multiarch: true
   - libwrap.so.0:
       multiarch: true
