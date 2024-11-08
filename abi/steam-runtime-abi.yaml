@@ -579,8 +579,22 @@ shared_libraries:
         - 'WebP*'
         - '!'
         - '!*'
-  - libwebpdemux.so.2
-  - libwebpmux.so.3
+  - libwebpdemux.so.2:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - 'WebP*'
+        - '!'
+        - '!*'
+  - libwebpmux.so.3:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - 'WebP*'
+        - '!'
+        - '!*'
   - libX11.so.6:
       multiarch: true
   - libX11-xcb.so.1:
