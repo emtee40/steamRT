@@ -591,8 +591,22 @@ shared_libraries:
         - 'WebP*'
         - '!'
         - '!*'
-  - libwebpdemux.so.2
-  - libwebpmux.so.3
+  - libwebpdemux.so.2:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - 'WebP*'
+        - '!'
+        - '!*'
+  - libwebpmux.so.3:
+      compare_by:
+        - name
+        - symbols
+      public_symbols:
+        - 'WebP*'
+        - '!'
+        - '!*'
   - libwrap.so.0
   - libX11.so.6
   - libX11-xcb.so.1
