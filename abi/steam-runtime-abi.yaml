@@ -354,6 +354,8 @@ shared_libraries:
   - libgudev-1.0.so.0
   - libharfbuzz.so.0:
       deb: libharfbuzz0b
+  - libharfbuzz-gobject.so.0
+  - libharfbuzz-icu.so.0
   - libhogweed.so.4
   - libibus-1.0.so.5
   - libicudata.so.63:
