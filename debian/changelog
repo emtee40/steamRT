@@ -1,3 +1,19 @@
+steamrt (3.20241108.0) UNRELEASED; urgency=medium
+
+  * ABI, SDK: Add most of the libxcb-* libraries
+    (steamrt/tasks#592, steam-runtime#701)
+  * ABI: Add additional integration libraries for libharfbuzz
+    (steamrt/tasks#589)
+  * ABI: Add libwayland-server.so.0 (steamrt/tasks#589)
+  * ABI: Add libxkbfile.so.1 (steamrt/tasks#592, steam-runtime#701)
+  * SDK: Add libxkbfile-dev
+  * ABI: Track symbols in libwayland-* more carefully
+  * ABI: Add libwebpmux.so.3 (steamrt/tasks#589)
+  * ABI: Compare libwebp{de,}mux symbols more carefully
+  * ABI: Update expectations
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 08 Nov 2024 19:25:58 +0000
+
 steamrt (3.20241107.0) sniper; urgency=medium
 
   * ABI: Add various libraries to the list that we guarantee to provide.
