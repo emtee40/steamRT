@@ -565,6 +565,7 @@ shared_libraries:
   - libwayland-cursor.so.0:
       multiarch: true
   - libwayland-egl.so.1
+  - libwayland-server.so.0
   - libwebp.so.7:
       compare_by:
         - name
