@@ -806,6 +806,8 @@ shared_libraries:
       multiarch: true
   - libwebpdemux.so.2:
       multiarch: true
+  - libwebpmux.so.3:
+      multiarch: true
   - libwrap.so.0:
       multiarch: true
   - libX11.so.6:
