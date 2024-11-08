@@ -844,6 +844,7 @@ shared_libraries:
   - libXft.so.2
   - libXi.so.6
   - libXinerama.so.1
+  - libxkbfile.so.1
   - libxml2.so.2:
       deb: libxml2
   - libXmu.so.6
