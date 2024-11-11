@@ -1,4 +1,4 @@
-steamrt (2.20241108.0) UNRELEASED; urgency=medium
+steamrt (2.20241111.0) soldier; urgency=medium
 
   * d/control: Add xrandr to the container (steam-runtime#702)
   * ABI, SDK: Add most of the libxcb-* libraries
@@ -13,7 +13,7 @@ steamrt (2.20241108.0) UNRELEASED; urgency=medium
   * ABI: Compare libwebp{de,}mux symbols more carefully
   * ABI: Update expectations
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 08 Nov 2024 19:26:57 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 11 Nov 2024 18:25:47 +0000
 
 steamrt (2.20241107.0) soldier; urgency=medium
 
