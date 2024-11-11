@@ -1,4 +1,4 @@
-steamrt (4.20241108.0) UNRELEASED; urgency=medium
+steamrt (4.20241111.0) medic; urgency=medium
 
   * ABI, SDK: Add most of the libxcb-* libraries
     (steamrt/tasks#592, steam-runtime#701)
@@ -12,7 +12,7 @@ steamrt (4.20241108.0) UNRELEASED; urgency=medium
   * ABI: Compare libwebp{de,}mux symbols more carefully
   * ABI: Update expectations
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 08 Nov 2024 19:25:00 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 11 Nov 2024 18:32:20 +0000
 
 steamrt (4.20241107.0) medic; urgency=medium
 
