@@ -1,4 +1,4 @@
-steamrt (3.20241108.0) UNRELEASED; urgency=medium
+steamrt (3.20241111.0) sniper; urgency=medium
 
   * ABI, SDK: Add most of the libxcb-* libraries
     (steamrt/tasks#592, steam-runtime#701)
@@ -11,8 +11,9 @@ steamrt (3.20241108.0) UNRELEASED; urgency=medium
   * ABI: Add libwebpmux.so.3 (steamrt/tasks#589)
   * ABI: Compare libwebp{de,}mux symbols more carefully
   * ABI: Update expectations
+  * d/control: Add xrandr to the container (steam-runtime#702)
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 08 Nov 2024 19:25:58 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 11 Nov 2024 18:31:18 +0000
 
 steamrt (3.20241107.0) sniper; urgency=medium
 
