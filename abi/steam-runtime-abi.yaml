@@ -499,9 +499,34 @@ shared_libraries:
       multiarch: true   # for steam-runtime-tools
   - libvdpau.so.1:
       multiarch: true   # for steam-runtime-tools
-  - libvkd3d-shader.so.1
-  - libvkd3d-utils.so.1
-  - libvkd3d.so.1
+  - libvkd3d-shader.so.1:
+      public_symbols:
+        - 'vkd3d_*'
+        - '!'
+        - '!*'
+      public_symbol_versions:
+        - 'VKD3D_*'
+        - '!'
+        - '!*'
+  - libvkd3d-utils.so.1:
+      public_symbols:
+        - 'vkd3d_*'
+        - 'D3D*'
+        - '!'
+        - '!*'
+      public_symbol_versions:
+        - 'VKD3D_*'
+        - '!'
+        - '!*'
+  - libvkd3d.so.1:
+      public_symbols:
+        - 'vkd3d_*'
+        - '!'
+        - '!*'
+      public_symbol_versions:
+        - 'VKD3D_*'
+        - '!'
+        - '!*'
   - libvorbis.so.0:
       deb: libvorbis0a
       multiarch: true
