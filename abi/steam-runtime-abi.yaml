@@ -161,11 +161,21 @@ shared_libraries:
         - 'radeon_*'
         - '!'
         - '*'
-  - libdxvk_dxgi.so.0
-  - libdxvk_d3d8.so.0
-  - libdxvk_d3d9.so.0
-  - libdxvk_d3d10core.so.0
-  - libdxvk_d3d11.so.0
+  - libdxvk_dxgi.so.0:
+      public_symbols:
+        - '*'   # explicit ABI control via *.sym
+  - libdxvk_d3d8.so.0:
+      public_symbols:
+        - '*'   # explicit ABI control via *.sym
+  - libdxvk_d3d9.so.0:
+      public_symbols:
+        - '*'   # explicit ABI control via *.sym
+  - libdxvk_d3d10core.so.0:
+      public_symbols:
+        - '*'   # explicit ABI control via *.sym
+  - libdxvk_d3d11.so.0:
+      public_symbols:
+        - '*'   # explicit ABI control via *.sym
   - libedit.so.2:
       check_loadable: false
       from_host_system: true
