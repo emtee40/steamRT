@@ -1,3 +1,10 @@
+steamrt (5.20241120.0) UNRELEASED; urgency=medium
+
+  * ABI: Track the public ABI of libvkd3d-* (steamrt/tasks#590)
+  * ABI: Track public ABI of DXVK Native (steamrt/tasks#591)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 20 Nov 2024 12:05:24 +0000
+
 steamrt (5.20241111.0) steamrt5; urgency=medium
 
   * ABI, SDK: Add most of the libxcb-* libraries
