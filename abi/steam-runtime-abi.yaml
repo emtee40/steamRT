@@ -720,10 +720,35 @@ shared_libraries:
       multiarch: true
   - libvkd3d-shader.so.1:
       multiarch: true
+      public_symbols:
+        - 'vkd3d_*'
+        - '!'
+        - '!*'
+      public_symbol_versions:
+        - 'VKD3D_*'
+        - '!'
+        - '!*'
   - libvkd3d-utils.so.1:
       multiarch: true
+      public_symbols:
+        - 'vkd3d_*'
+        - 'D3D*'
+        - '!'
+        - '!*'
+      public_symbol_versions:
+        - 'VKD3D_*'
+        - '!'
+        - '!*'
   - libvkd3d.so.1:
       multiarch: true
+      public_symbols:
+        - 'vkd3d_*'
+        - '!'
+        - '!*'
+      public_symbol_versions:
+        - 'VKD3D_*'
+        - '!'
+        - '!*'
   - libvorbis.so.0:
       deb: libvorbis0a
       multiarch: true
