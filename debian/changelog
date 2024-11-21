@@ -1,9 +1,9 @@
-steamrt (4.20241120.0) UNRELEASED; urgency=medium
+steamrt (4.20241121.0) medic; urgency=medium
 
   * ABI: Track the public ABI of libvkd3d-* (steamrt/tasks#590)
   * ABI: Track public ABI of DXVK Native (steamrt/tasks#591)
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 20 Nov 2024 12:07:08 +0000
+ -- Simon McVittie <smcv@collabora.com>  Thu, 21 Nov 2024 15:41:40 +0000
 
 steamrt (4.20241111.0) medic; urgency=medium
 
