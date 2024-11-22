@@ -260,12 +260,14 @@ Depends:
  libfontconfig-dev,
  libfreetype-dev,
  libgbm-dev,
+ libgcrypt20-dev,
  libgdk-pixbuf-2.0-dev [!i386],
  libgl-dev,
  libgles-dev,
  libglib2.0-dev,
  libgmp-dev,
  libgnutls28-dev,
+ libgpg-error-dev,
  libgtk-3-dev [!i386],
  libgudev-1.0-dev,
  libharfbuzz-dev [!i386],
@@ -398,8 +400,6 @@ Package: steamrt-libdevel-non-multiarch
 Architecture: any
 Depends:
  glslang-dev,
- libgcrypt20-dev [!i386],
- libgpg-error-dev [!i386],
  libnspr4-dev [!i386],
  libnss3-dev [!i386],
  ${misc:Depends},
