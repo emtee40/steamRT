@@ -1,11 +1,11 @@
-steamrt (5.20241122.0) UNRELEASED; urgency=medium
+steamrt (5.20241125.0) steamrt5; urgency=medium
 
   * SDK: Provide libgcrypt and libgpg-error development files for
     i386, too.
     Proton wants these available for both 64- and 32-bit code, and in
     testing/unstable it's easy to co-install them. (steamrt/tasks#604)
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 22 Nov 2024 19:01:32 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 25 Nov 2024 14:19:14 +0000
 
 steamrt (5.20241121.0) steamrt5; urgency=medium
 
