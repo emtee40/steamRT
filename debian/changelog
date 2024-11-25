@@ -1,4 +1,4 @@
-steamrt (3.20241125.0) UNRELEASED; urgency=medium
+steamrt (3.20241125.0) sniper; urgency=medium
 
   * ABI: Track the public ABI of libvkd3d-* (steamrt/tasks#590)
   * ABI: Track public ABI of DXVK Native (steamrt/tasks#591)
@@ -10,7 +10,7 @@ steamrt (3.20241125.0) UNRELEASED; urgency=medium
     had to split out SteamRT-specific minimal -dev packages.
     (steamrt/tasks#604)
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 25 Nov 2024 14:09:53 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 25 Nov 2024 15:35:08 +0000
 
 steamrt (3.20241111.0) sniper; urgency=medium
 
