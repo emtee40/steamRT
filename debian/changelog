@@ -1,3 +1,15 @@
+steamrt (4.20241125.0) UNRELEASED; urgency=medium
+
+  * SDK: Provide limited libgcrypt and libgpg-error development files
+    for i386, too.
+    Proton wants these available for both 64- and 32-bit code.
+    Their -dev packages were unfortunately not multiarch co-installable
+    on i386 as of Debian 12, so to avoid breaking compatibility we have
+    had to split out SteamRT-specific minimal -dev packages.
+    (steamrt/tasks#604)
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 25 Nov 2024 14:10:35 +0000
+
 steamrt (4.20241121.0) medic; urgency=medium
 
   * ABI: Track the public ABI of libvkd3d-* (steamrt/tasks#590)
