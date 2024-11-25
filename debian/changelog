@@ -1,9 +1,16 @@
-steamrt (3.20241120.0) UNRELEASED; urgency=medium
+steamrt (3.20241125.0) UNRELEASED; urgency=medium
 
   * ABI: Track the public ABI of libvkd3d-* (steamrt/tasks#590)
   * ABI: Track public ABI of DXVK Native (steamrt/tasks#591)
+  * SDK: Provide limited libgcrypt and libgpg-error development files
+    for i386, too.
+    Proton wants these available for both 64- and 32-bit code.
+    Their -dev packages were unfortunately not multiarch co-installable
+    on i386 as of Debian 11, so to avoid breaking compatibility we have
+    had to split out SteamRT-specific minimal -dev packages.
+    (steamrt/tasks#604)
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 20 Nov 2024 12:08:12 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 25 Nov 2024 14:09:53 +0000
 
 steamrt (3.20241111.0) sniper; urgency=medium
 
