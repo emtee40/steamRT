@@ -1,4 +1,4 @@
-steamrt (4.20241125.0) UNRELEASED; urgency=medium
+steamrt (4.20241125.0) medic; urgency=medium
 
   * SDK: Provide limited libgcrypt and libgpg-error development files
     for i386, too.
@@ -8,7 +8,7 @@ steamrt (4.20241125.0) UNRELEASED; urgency=medium
     had to split out SteamRT-specific minimal -dev packages.
     (steamrt/tasks#604)
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 25 Nov 2024 14:10:35 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 25 Nov 2024 15:36:03 +0000
 
 steamrt (4.20241121.0) medic; urgency=medium
 
