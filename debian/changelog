@@ -1,3 +1,10 @@
+steamrt (4.20241127.0) medic; urgency=medium
+
+  * ABI: Update to DXVK 2.5.1 (steamrt/tasks#591)
+  * ABI: Update to vkd3d 1.14 (steamrt/tasks#590)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 27 Nov 2024 19:22:33 +0000
+
 steamrt (4.20241125.0) medic; urgency=medium
 
   * SDK: Provide limited libgcrypt and libgpg-error development files
