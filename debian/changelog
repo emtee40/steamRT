@@ -1,3 +1,10 @@
+steamrt (3.20241127.0) sniper; urgency=medium
+
+  * ABI: Update to DXVK 2.5.1 (steamrt/tasks#591)
+  * ABI: Update to vkd3d 1.14 (steamrt/tasks#590)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 27 Nov 2024 19:23:23 +0000
+
 steamrt (3.20241125.0) sniper; urgency=medium
 
   * ABI: Track the public ABI of libvkd3d-* (steamrt/tasks#590)
