@@ -7,6 +7,7 @@ libvkd3d-utils.so.1 libvkd3d-utils1 #MINVER#
  D3D12SerializeRootSignature@VKD3D_1_0 0
  D3D12SerializeVersionedRootSignature@VKD3D_1_0 0
  D3DCompile2@VKD3D_1_0 0
+ D3DCompile2VKD3D@VKD3D_1_0 0
  D3DCompile@VKD3D_1_0 0
  D3DCreateBlob@VKD3D_1_0 0
  D3DDisassemble@VKD3D_1_0 0
