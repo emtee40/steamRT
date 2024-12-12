@@ -1,3 +1,15 @@
+steamrt (5.20241212.0) steamrt5; urgency=medium
+
+  * ABI: Expect libdbus 1.16rc1
+  * d/control: Update expected clang version to 19
+  * d/control: Don't put an upper limit on the clang, gcc versions.
+    In the branches that correspond to stable releases, we have usually
+    hard-coded a specific version each of clang and gcc, but in this
+    development branch's automated tests we accept whatever version
+    happens to be present.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 12 Dec 2024 18:42:27 +0000
+
 steamrt (5.20241127.0) steamrt5; urgency=medium
 
   * ABI: Update to DXVK 2.5.1 (steamrt/tasks#591)
