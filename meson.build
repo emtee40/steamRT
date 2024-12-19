@@ -21,7 +21,7 @@ data_config.set('major_version', major_version)
 python = find_program('python3', required : true)
 
 subdir('abi')
-subdir('apt')
+subdir('apt-prefs')
 subdir('data')
 subdir('fonts')
 subdir('meson')
