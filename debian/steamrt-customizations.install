@@ -1,1 +1,1 @@
-90steamrt etc/apt/preferences.d/
+apt-prefs/*.pref etc/apt/preferences.d/
