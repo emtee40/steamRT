@@ -29,7 +29,7 @@ data_config.set('clang_major', clang_major)
 python = find_program('python3', required : true)
 
 subdir('abi')
-subdir('apt')
+subdir('apt-prefs')
 subdir('data')
 subdir('dpkg')
 subdir('fonts')
