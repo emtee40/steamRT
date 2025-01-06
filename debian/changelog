@@ -1,3 +1,18 @@
+steamrt (2.20250106.0) soldier; urgency=medium
+
+  * Move apt preferences into a subdirectory
+  * apt-prefs: Don't install runtime-overlay packages by default.
+    We will sometimes want backported packages to be installed into
+    the Platform image and therefore the Steam Linux Runtime depot,
+    but not into the base tarball or the SDK image.
+    Pin them at a lower priority than Debian, so that by default we
+    will take the version from SteamRT if available, then the version
+    from Debian, and only use a version from the overlay if explicitly
+    requested (or if the pinning is deleted, which we will do for the
+    Platform). (steamrt/tasks#619)
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 06 Jan 2025 19:06:05 +0000
+
 steamrt (2.20241111.0) soldier; urgency=medium
 
   * d/control: Add xrandr to the container (steam-runtime#702)
