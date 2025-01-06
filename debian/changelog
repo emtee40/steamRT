@@ -1,4 +1,4 @@
-steamrt (5.20240106.0) steamrt5; urgency=medium
+steamrt (5.20250106.0) steamrt5; urgency=medium
 
   * Sync apt preferences location with soldier and sniper
   * apt-prefs: Don't install runtime-overlay packages by default.
@@ -8,7 +8,7 @@ steamrt (5.20240106.0) steamrt5; urgency=medium
     At the moment this is only relevant for soldier, but for symmetry,
     do the same in later suites. (steamrt/tasks#619)
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 06 Jan 2025 19:17:48 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 06 Jan 2025 19:18:06 +0000
 
 steamrt (5.20241212.0) steamrt5; urgency=medium
 
