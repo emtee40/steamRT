@@ -1,11 +1,11 @@
-steamrt (3.20250109.0) UNRELEASED; urgency=medium
+steamrt (3.20250109.0) sniper; urgency=medium
 
   * Platform: add libnm0, i386 only.
     This is needed for steamrt/tasks#90, at least temporarily. Unusually,
     I'm not adding it to our ABI tracking: this is not something that
     game authors should depend on or assume. (steamrt/tasks#630)
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 09 Jan 2025 20:22:27 +0000
+ -- Simon McVittie <smcv@collabora.com>  Thu, 09 Jan 2025 21:11:49 +0000
 
 steamrt (3.20250106.0) sniper; urgency=medium
 
