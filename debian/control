@@ -446,6 +446,7 @@ Depends:
  ${steamrt:Libs},
  qt5-gtk-platformtheme [!i386],
  qt5-image-formats-plugins [!i386],
+ libnm0 [i386],
  libsdl2-2.0-0 (>= 2.30.1~),
  libsteam-runtime-tools-0-0 (>= 0.20191112),
 Description: Library metapackage for Steam Runtime
