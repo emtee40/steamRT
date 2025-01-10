@@ -1,3 +1,12 @@
+steamrt (3.20250110.0) UNRELEASED; urgency=medium
+
+  * meson: Add pkg-config field next to deprecated pkgconfig.
+    Meson 1.3.0 deprecates pkgconfig, but does not issue a warning if
+    both fields are set to the same value, allowing compatibility with
+    both older and newer Meson.
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 10 Jan 2025 15:12:04 +0000
+
 steamrt (3.20250109.0) sniper; urgency=medium
 
   * Platform: add libnm0, i386 only.
