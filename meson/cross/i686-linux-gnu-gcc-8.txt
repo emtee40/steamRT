@@ -15,6 +15,7 @@ binutils_suffix = ''
 
 [binaries]
 pkgconfig = DEB_HOST_GNU_TYPE + '-pkg-config'
+pkg-config = DEB_HOST_GNU_TYPE + '-pkg-config'
 exe_wrapper = 'env'
 
 c = DEB_HOST_GNU_TYPE + '-gcc' + gcc_suffix
