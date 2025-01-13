@@ -1,5 +1,6 @@
-steamrt (3.20250110.0) UNRELEASED; urgency=medium
+steamrt (3.c.20250113.0) UNRELEASED; urgency=medium
 
+  * Branch for Steam Client runtime 3c (steamrt/tasks#620)
   * meson: Add pkg-config field next to deprecated pkgconfig.
     Meson 1.3.0 deprecates pkgconfig, but does not issue a warning if
     both fields are set to the same value, allowing compatibility with

@@ -1,31 +1,8 @@
-Steam Runtime 3 'sniper'
-========================
+Steam client runtime 3 'steamrt3c'
+==================================
 
-Steam Runtime 3 'sniper' is a new runtime environment for Steam.
-Instead of forming a `LD_LIBRARY_PATH` that merges the host OS's shared
-libraries with the shared libraries provided by Valve, it uses Linux
-namespace (container) technology to build a more predictable environment.
-
-This runtime is used for Proton 8.0 or newer, and for some native Linux
-games such as
-Battle for Wesnoth,
-Counter-Strike 2,
-Dota 2,
-Endless Sky and
-Retroarch.
-
-It's also used internally by Steam to run the `steamwebhelper` process
-that provides most of Steam's user interface.
-
-It is structurally the same as the [Steam Runtime 2 'soldier'][soldier]
-environment used by Proton 5.13, 6.3 and 7.0, but it is based on Debian 11
-instead of Debian 10, so most of the included libraries are approximately
-2 years newer.
-
-* [General information about the container runtimes][container runtimes]
-* [Release notes][]
-* [SDK][]
-* [Guide for game developers][]
+This is a variant of [Steam Runtime 3 'sniper'][sniper]
+to be used internally by the Steam client.
 
 Requirements
 ------------
@@ -57,36 +34,19 @@ How this fits into the overall Steam Runtime project
 Release notes
 -------------
 
-[Release notes for sniper updates are available][Release notes].
+Release notes are not currently published for this branch.
+
+<!-- Not currently true:
+[Release notes for steamrt3c updates are available][Release notes].
 The newest entries in these release notes will often describe beta
 releases that are not yet installed by default.
+-->
 
 Where can I get it?
 -------------------
 
-The "Steam Linux Runtime 3.0 (sniper)" compatibility tool (app ID 1628350)
-can be added to your Steam library in the same way as older container
-runtimes.
-It will install into `steamapps/common/SteamLinuxRuntime_sniper`.
-The third-party SteamDB site tracks it as
-<https://steamdb.info/app/1628350/>.
-
-Installing or upgrading a game that runs in the sniper environment will
-download this compatibility tool automatically.
-It can also be installed by running this command:
-
-    steam steam://install/1628350
-
-A public beta version is available.
-To activate this, locate "Steam Linux Runtime 3.0 (sniper)" in your Steam
-library, open the Properties dialog, and select a beta branch from the
-Betas tab.
-Please report any regressions as
-[Steam Runtime issues][]
-so that they can be fixed.
-
-<https://repo.steampowered.com/steamrt3/images/> contains
-several versions of sniper. Each version's subdirectory contains:
+<https://repo.steampowered.com/steamrt3c/images/> contains
+several versions of steamrt3c. Each version's subdirectory contains:
 
 * source code in the `sources` subdirectory
 * detached debug symbols in the `dbgsym` subdirectory
@@ -97,13 +57,13 @@ several versions of sniper. Each version's subdirectory contains:
   (`*.Sdk-*-runtime.tar.gz` and `*.Sdk-*-debug.tar.gz`,
   which can also be converted into Flatpak runtimes)
 * "Platform" container images for testing and QA
-  (`*.Platform-*-sysroot.tar.gz`, and `*.Platform-*-sysroot.Dockerfile`,
+  (`*.Platform-*-sysroot.tar.gz`, and `*.Platform-*-sysroot.Dockerfile` <!--,
   which are published as a Docker image via the
-  [steamrt/sniper/platform Gitlab project][Platform])
+  [steamrt/steamrt3c/platform Gitlab project][Platform]-->)
 * "SDK" container images for compiling your own software
-  (`*.Sdk-*-sysroot.tar.gz`, and `*.Sdk-*-sysroot.Dockerfile`,
+  (`*.Sdk-*-sysroot.tar.gz`, and `*.Sdk-*-sysroot.Dockerfile` <!--,
   which are published as a Docker image via the
-  [steamrt/sniper/sdk Gitlab project][SDK])
+  [steamrt/steamrt3c/sdk Gitlab project][SDK]-->)
 
 What's in this repository?
 --------------------------
@@ -116,7 +76,7 @@ In the Steam Runtime, we are only interested in `amd64` (Debian's name for
 64-bit PCs, also known as `x86_64`) and `i386` (Debian's name for 32-bit
 PCs, also known as `i586`, `i686` or IA-32).
 
-The Platform container that is used to run games consists of:
+The Platform container that is used on end-user systems consists of:
 
 * `steamrt-container`
 * `steamrt-container-host-compat` (both `amd64` and `i386`)
@@ -131,41 +91,20 @@ Platform, and adds:
 * `steamrt-libdebug` (both `amd64` and `i386`)
 * `steamrt-libdebug-non-multiarch`
 
-Developing software that runs in sniper
----------------------------------------
+Developing software that runs in steamrt3c
+------------------------------------------
 
 A SDK environment is available as an OCI image, suitable for use with
 OCI-compatible container tools such as Docker, Podman and Toolbx.
 Please see [the SDK project][SDK] for more details.
 
 A [guide for game developers][] provides more information on how to build
-and debug games in the sniper environment.
-
-Native Linux games that require sniper can be released on Steam.
-Since October 2024, this is available as a "self-service"
-feature via the Steamworks partner web interface, which can be used by
-any game that benefits from a newer library stack.
-To use this feature, your app must first set up a Launch Option that
-supports Linux.
-Once that is set up, you can use the Installation → Linux Runtime
-menu item to select a runtime.
-
-Early adopters of the sniper runtime include the Valve games
-Counter-Strike 2 and
-Dota 2,
-and the third-party games
-Battle for Wesnoth,
-Endless Sky and
-Retroarch.
-As of early 2024, all of these games use sniper for all branches.
-It is also possible to set up a game so that it will use sniper for a
-beta branch, but not for its default branch, to prepare for a graceful
-transition from scout to sniper.
+and debug games in the steamrt3c environment.
 
 Backporting policy
 ------------------
 
-### What we can backport into sniper
+### What we can backport into steamrt3c
 
 This is more liberal than [scout][], because we're using a container
 runtime.
@@ -212,7 +151,7 @@ bugfix updates.
 
 The most likely version to be able to backport is the version from the
 *next* stable release of Debian, for example backporting from Debian 12
-into sniper - this matches official Debian backports. We can use a
+into steamrt3c - this matches official Debian backports. We can use a
 version from bullseye-backports as-is, if it exists.
 
 If we need a version newer than what's in the current Debian stable release,
@@ -251,13 +190,13 @@ included in a formal release as well.
 <!-- References: -->
 
 [Guide for game developers]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/slr-for-game-developers.md
-[Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Sniper-release-notes
-[Platform]: https://gitlab.steamos.cloud/steamrt/sniper/platform
-[SDK]: https://gitlab.steamos.cloud/steamrt/sniper/sdk
+[Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Client-runtime-3c-release-notes
+[Platform]: https://gitlab.steamos.cloud/steamrt/steamrt3c/platform
+[SDK]: https://gitlab.steamos.cloud/steamrt/steamrt3c/sdk
 [Steam Runtime issues]: https://github.com/ValveSoftware/steam-runtime/issues
 [container runtimes]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/container-runtime.md
 [distro assumptions]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/distro-assumptions.md
 [flatdeb-steam]: https://gitlab.steamos.cloud/steamrt/flatdeb-steam
 [scout]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/scout/README.md
-[soldier]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/soldier/README.md
+[sniper]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/sniper/README.md
 [steam-runtime-tools]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools

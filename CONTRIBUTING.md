@@ -37,12 +37,12 @@ Adding a library to the SDK
 
 Suppose you want to add `libfoo-dev` to the SDK.
 
-Install `libfoo-dev` in a `sniper` container/chroot, and check what other
-packages it pulls in, and where they came from (`sniper` or `bullseye`).
+Install `libfoo-dev` in a `steamrt3c` container/chroot, and check what other
+packages it pulls in, and where they came from (`steamrt3c` or `bullseye`).
 Check that those packages have acceptable licensing terms.
 
 Check whether you can install `libfoo-dev:amd64` and `libfoo-dev:i386`
-in a `sniper` container/chroot without needing to remove anything else.
+in a `steamrt3c` container/chroot without needing to remove anything else.
 
 Edit `debian/control` and add `libfoo-dev` to an appropriate `Depends`
 list. If you can co-install the amd64 and i386 versions of it, add it
@@ -56,13 +56,13 @@ Adding a library to the Platform
 
 Suppose you want to add `libFoo.so.1` to the runtime.
 
-Install `libfoo1` (or whatever is the right package name) in a `sniper`
+Install `libfoo1` (or whatever is the right package name) in a `steamrt3c`
 container/chroot, and check what other packages it pulls in, and where
-they came from (`sniper` or `bullseye`).  Check that those packages have
+they came from (`steamrt3c` or `bullseye`).  Check that those packages have
 acceptable licensing terms.
 
 Check whether you can install `libfoo1:amd64` and `libfoo1:i386`
-in a `sniper` container/chroot without needing to remove anything else.
+in a `steamrt3c` container/chroot without needing to remove anything else.
 If you can't, improve the packaging until you can (install to Multi-Arch
 directories and set `Multi-Arch: same`). We don't support libraries that
 are not multi-arch co-installable.
@@ -75,94 +75,27 @@ to `libz.so.1` containing `deb: zlib1g`.
 
 After editing `abi/steam-runtime-abi.yaml`, regenerate
 the `abi/expectations` directory by running
-`abi/maintainer-generate-expectations.py` in a `sniper` chroot or container.
+`abi/maintainer-generate-expectations.py` in a `steamrt3c` chroot or container.
 
 If you want to be able to compile against this library without downloading
 extra packages, you'll need to provide the library in the SDK (see above).
 
-Testing a new sniper runtime
-----------------------------
-
-### Within Steam, for games
+Testing a new steamrt3c runtime
+-------------------------------
 
 Build the runtime using CI or `flatdeb-steam`.
 Various artifacts are produced, but the one we need here is
-either `SteamLinuxRuntime_sniper.tar.xz` or
-`com.valvesoftware.SteamRuntime.Platform-amd64,i386-sniper-runtime.tar.gz`.
+`com.valvesoftware.SteamRuntime.Platform-amd64,i386-steamrt3c-runtime.tar.gz`.
 
-If you have downloaded `SteamLinuxRuntime_sniper.tar.xz`, you can replace
-the entire `steamapps/common/SteamLinuxRuntime_sniper` directory:
-
-```
-$ common=/path/to/steamapps/common
-$ rm -fr "$common"/SteamLinuxRuntime_sniper
-$ tar -C "$common" -xf SteamLinuxRuntime_sniper.tar.xz
-```
-
-This will replace everything in the SLR directory, including pressure-vessel.
-
-Or if you only downloaded
-`com.valvesoftware.SteamRuntime.Platform-amd64,i386-sniper-runtime.tar.gz`,
-you can modify an existing copy of SLR to use it, keeping the existing
-pressure-vessel and helper scripts:
-
-```
-$ common=/path/to/steamapps/common
-$ rm -fr "$common"/SteamLinuxRuntime_sniper/sniper_test
-$ mkdir "$common"/SteamLinuxRuntime_sniper/sniper_test
-$ tar -C "$common"/SteamLinuxRuntime_sniper/sniper_test \
-    -xf com.valvesoftware.SteamRuntime.Platform-amd64,i386-sniper-runtime.tar.gz
-$ sed -i -e 's,^dir=,dir=sniper_test,' "$common"/SteamLinuxRuntime_sniper/run
-$ sed -i -e 's,^dir=,dir=sniper_test,' "$common"/SteamLinuxRuntime_sniper/run-in-sniper
-```
-
-You can use multiple subdirectories of `SteamLinuxRuntime_sniper`
-to keep different runtime versions available, but for compatibility
-with old versions of the runtime, their names cannot start with either
-`sniper_0.` or `sniper_before_`.  A name starting with `sniper_test`
-or `sniper_platform` is recommended.
-
-There are currently two interesting use-cases for sniper games:
-
-* Configure a Windows game to use the `Proton Experimental`
-    compatibility tool, or Proton version 8 or newer (or run a
-    Windows-only game that uses one of these Proton versions by default).
-    These Proton versions run in a `sniper` container.
-
-* Launch a game that was developed against sniper, such as
-    Counter-Strike 2, Dota 2 or Retroarch.
-
-In both cases, it can be useful to launch Steam with the environment
-variable `PRESSURE_VESSEL_SHELL=instead`, or set the game's launch options
-to `PRESSURE_VESSEL_SHELL=instead %command%`. This provides an easy way to
-confirm that you are using the runtime you think you are using: its version
-number appears in the shell prompt. Type `"$@"` to run the game.
-
-It is often also useful to set the game's Launch Options to:
-
-```
-steam-runtime-launch-options -- %command%
-```
-
-### Within Steam, for `steamwebhelper`
-
-This use-case is not yet documented here.
-
-### Outside Steam
-
-Build the runtime using CI or `flatdeb-steam`, as before.
-Various artifacts are produced, but the only one we need here is
-`com.valvesoftware.SteamRuntime.Platform-amd64,i386-sniper-runtime.tar.gz`.
-
-Unpack it into an empty directory, for example `~/tmp/sniper`, so that
-you have `~/tmp/sniper/metadata` and `~/tmp/sniper/files/bin/env`.
+Unpack it into an empty directory, for example `~/tmp/steamrt3c`, so that
+you have `~/tmp/steamrt3c/metadata` and `~/tmp/steamrt3c/files/bin/env`.
 Create a directory on the same filesystem that can be used for temporary
 copies and logs, for example `~/tmp/pressure-vessel-var`.
 
 Download a pressure-vessel relocatable release from
 <https://repo.steampowered.com/pressure-vessel/snapshots/> and unpack it
-into a directory, or use the one included in `SteamLinuxRuntime_sniper`,
-or build your own.
+into a directory, or use the one included in e.g.
+`SteamLinuxRuntime_sniper`, or build your own.
 
 Then run a command like:
 
@@ -170,29 +103,25 @@ Then run a command like:
 $ .../pressure-vessel/bin/pressure-vessel-wrap \
     --variable-dir ~/tmp/pressure-vessel-var \
     --copy-runtime \
-    --runtime ~/tmp/sniper \
+    --runtime ~/tmp/steamrt3c \
     -- \
     xterm
 ```
 
-Testing a new sniper SDK
-------------------------
+Testing a new steamrt3c SDK
+---------------------------
 
 Build the runtime using CI or `flatdeb-steam`. Various artifacts are
 produced, but the ones we'll need here are
-`com.valvesoftware.SteamRuntime.Sdk-amd64,i386-sniper-sysroot.tar.gz`
-and `com.valvesoftware.SteamRuntime.Sdk-amd64,i386-sniper-sysroot.Dockerfile`.
+`com.valvesoftware.SteamRuntime.Sdk-amd64,i386-steamrt3c-sysroot.tar.gz`
+and `com.valvesoftware.SteamRuntime.Sdk-amd64,i386-steamrt3c-sysroot.Dockerfile`.
 Download them into a new, empty directory and `cd` into that directory.
 
 For Docker users:
 
-    $ sudo docker build -t steamrt_sniper_amd64:latest -f *.Dockerfile .
+    $ sudo docker build -t steamrt_steamrt3c_amd64:latest -f *.Dockerfile .
 
-Then you can use the `steamrt_sniper_amd64` Docker image for builds.
+Then you can use the `steamrt_steamrt3c_amd64` Docker image for builds.
 
 For Podman users: it's the same as Docker, but use `podman build` instead
 of `sudo docker build`.
-
-For `schroot` users:
-
-    $ /path/to/steam-runtime/setup_chroot.sh --suite=sniper --amd64 --tarball *-sysroot.tar.gz
