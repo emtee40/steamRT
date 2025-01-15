@@ -23,7 +23,6 @@ Depends:
  libx11-data,
  locales,
  steam-runtime-tools-bin (>= 0.20210331.0),
- steam-runtime-tools-ui (>= 0.20240321.0),
  steamrt-container-host-compat,
  steamrt-customizations (>= ${source:Version}),
  steamrt-libs (= ${binary:Version}),
@@ -277,11 +276,6 @@ Depends:
  libpng-dev,
  libpulse-dev,
  libsamplerate0-dev,
- libsdl2-dev (>= 2.30.1~),
- libsdl2-image-dev,
- libsdl2-mixer-dev,
- libsdl2-net-dev,
- libsdl2-ttf-dev,
  libselinux1-dev,
  libsm-dev,
  libsndfile1-dev,
@@ -394,7 +388,6 @@ Section: libs
 Depends:
  ${steamrt:Libs},
  libnm0 [i386],
- libsdl2-2.0-0 (>= 2.30.1~),
  libsteam-runtime-tools-0-0 (>= 0.20191112),
 Description: Library metapackage for Steam Runtime
  This metapackage provides the libraries and plugins available to games
