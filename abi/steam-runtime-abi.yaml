@@ -548,14 +548,6 @@ shared_libraries:
       multiarch: true
   - libtasn1.so.6:
       multiarch: true
-  - libtbb.so.2:
-      multiarch: true
-  - libtbbmalloc.so.2:
-      deb: libtbb2
-      multiarch: true
-  - libtbbmalloc_proxy.so.2:
-      deb: libtbb2
-      multiarch: true
   - libthai.so.0:
       multiarch: true
   - libtiff.so.5:
