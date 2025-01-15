@@ -438,8 +438,6 @@ shared_libraries:
       multiarch: true
   - libnssutil3.so:
       deb: libnss3
-  - libogg.so.0:
-      multiarch: true
   - libopenal.so.1:
       multiarch: true
   - libp11-kit.so.0

@@ -263,7 +263,6 @@ Depends:
  liblzma-dev,
  libmount-dev,
  libnotify-dev,
- libogg-dev,
  libopenal-dev,
  libp11-kit-dev [!i386],
  libpango1.0-dev,
