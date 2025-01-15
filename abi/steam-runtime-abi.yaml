@@ -60,12 +60,6 @@ shared_libraries:
       multiarch: true
   - libcap.so.2:
       multiarch: true
-  - libCg.so:
-      multiarch: true
-  - libCgGL.so:
-      hidden_dependencies:
-        - libGL.so.1
-      multiarch: true
   - libc.so.6: &libc6
       deb: libc6
       from_host_system: true
