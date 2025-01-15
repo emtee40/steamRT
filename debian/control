@@ -35,7 +35,6 @@ Depends:
  vainfo,
  vulkan-tools,
  waffle-utils,
- xrandr,
  xterm,
  xz-utils,
  zenity,
