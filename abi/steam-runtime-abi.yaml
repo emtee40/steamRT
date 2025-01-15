@@ -344,10 +344,6 @@ shared_libraries:
       multiarch: true
   - libFLAC.so.8:
       multiarch: true
-  - libfl.so.2:
-      # Relies on host application providing yylex() symbol
-      check_loadable: false
-      multiarch: true
   - libfltk.so.1.1:
       multiarch: true
   - libfltk_forms.so.1.1:
