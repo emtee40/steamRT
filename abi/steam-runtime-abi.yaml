@@ -772,8 +772,6 @@ shared_libraries:
         - '!'
         - '!*'
       multiarch: true
-  - libwrap.so.0:
-      multiarch: true
   - libX11.so.6:
       multiarch: true
   - libX11-xcb.so.1:
