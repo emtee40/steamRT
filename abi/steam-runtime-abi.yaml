@@ -702,9 +702,6 @@ shared_libraries:
       multiarch: true
   - libuuid.so.1:
       multiarch: true
-  - libv4l2.so.0:
-      deb: libv4l-0
-      multiarch: true
   - libva-drm.so.2:
       multiarch: true
   - libva-glx.so.2:
