@@ -389,8 +389,6 @@ shared_libraries:
   - libgtk-x11-2.0.so.0:
       deb: libgtk2.0-0
       multiarch: true
-  - libgudev-1.0.so.0:
-      multiarch: true
   - libharfbuzz.so.0:
       deb: libharfbuzz0b
       multiarch: true
