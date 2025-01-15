@@ -305,7 +305,6 @@ Depends:
  libusb-1.0-0-dev,
  libva-dev,
  libvdpau-dev,
- libvorbis-dev,
  libvulkan-dev,
  libwaffle-dev,
  libwayland-dev,

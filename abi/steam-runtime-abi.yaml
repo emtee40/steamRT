@@ -676,13 +676,6 @@ shared_libraries:
       multiarch: true
   - libvdpau.so.1:
       multiarch: true
-  - libvorbis.so.0:
-      deb: libvorbis0a
-      multiarch: true
-  - libvorbisenc.so.2:
-      multiarch: true
-  - libvorbisfile.so.3:
-      multiarch: true
   - libvulkan.so.1:
       multiarch: true
   - libwaffle-1.so.0:
