@@ -442,13 +442,6 @@ shared_libraries:
       multiarch: true
   - libopenal.so.1:
       multiarch: true
-  - libopus.so.0:
-      multiarch: true
-  - libopusfile.so.0:
-      multiarch: true
-  - libopusurl.so.0:
-      deb: libopusfile0
-      multiarch: true
   - libp11-kit.so.0
   - libpango-1.0.so.0:
       multiarch: true
