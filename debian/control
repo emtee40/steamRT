@@ -302,7 +302,6 @@ Depends:
  libselinux1-dev,
  libsm-dev,
  libsndfile1-dev,
- libsoup2.4-dev,
  libspa-0.2-dev,
  libspeex-dev,
  libspeexdsp-dev,

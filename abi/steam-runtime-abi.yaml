@@ -646,9 +646,6 @@ shared_libraries:
       multiarch: true
   - libsndfile.so.1:
       multiarch: true
-  - libsoup-2.4.so.1:
-      deb: libsoup2.4-1
-      multiarch: true
   - libspeex.so.1:
       multiarch: true
   - libspeexdsp.so.1:
