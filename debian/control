@@ -299,7 +299,6 @@ Depends:
  libsystemd-dev,
  libtasn1-6-dev,
  libtbb-dev,
- libtheora-dev,
  libtiff-dev,
  libudev-dev,
  libusb-1.0-0-dev,

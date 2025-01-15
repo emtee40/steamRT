@@ -636,17 +636,6 @@ shared_libraries:
       multiarch: true
   - libthai.so.0:
       multiarch: true
-  - libtheora.so.0:
-      multiarch: true
-  - libtheoradec.so.1:
-      deb: libtheora0
-      multiarch: true
-  - libtheoraenc.so.1:
-      deb: libtheora0
-      # https://bugs.debian.org/923940
-      hidden_dependencies:
-        - libtheoradec.so.1
-      multiarch: true
   - libtiff.so.5:
       multiarch: true
   - libtinfo.so.6:
