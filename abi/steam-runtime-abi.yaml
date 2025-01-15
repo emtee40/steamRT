@@ -465,8 +465,6 @@ shared_libraries:
   - libpcreposix.so.3:
       deb: libpcre3
       multiarch: true
-  - libpcre2-8.so.0:
-      multiarch: true
   - libpipewire-0.3.so.0:
       multiarch: true
   - libpixman-1.so.0:
