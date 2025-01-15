@@ -17,8 +17,6 @@ shared_libraries:
       multiarch: true
   - libatk-1.0.so.0:
       deb: libatk1.0-0
-  - libatomic.so.1:
-      multiarch: true
   - libattr.so.1
   - libatk-bridge-2.0.so.0:
       deb: libatk-bridge2.0-0
@@ -383,8 +381,6 @@ shared_libraries:
       multiarch: true
   - libgnutls.so.30:
       multiarch: true
-  - libgomp.so.1:
-      multiarch: true
   - libgpg-error.so.0:
       multiarch: true
   - libgraphite2.so.3:
@@ -422,11 +418,6 @@ shared_libraries:
   - libicuuc.so.67:
       deb: libicu67
   - libidn2.so.0:
-      multiarch: true
-  - libitm.so.1:
-      hidden_dependencies:
-        # On at least some OSs, for example Arch, for __gxx_personality_v0
-        - libstdc++.so.6
       multiarch: true
   - libjack.so.0:
       deb: libjack-jackd2-0
@@ -511,8 +502,6 @@ shared_libraries:
       multiarch: true
   - libpulse-simple.so.0:
       deb: libpulse0
-      multiarch: true
-  - libquadmath.so.0:
       multiarch: true
   - libsamplerate.so.0:
       multiarch: true
