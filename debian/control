@@ -129,7 +129,6 @@ Depends:
  procps,
  psmisc,
  python3-debian,
- python3-pefile,
  python3-vdf,
  python3-yaml,
  rsync,
