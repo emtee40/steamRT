@@ -1116,8 +1116,6 @@ shared_libraries:
   - libz.so.1:
       deb: zlib1g
       multiarch: true
-  - libzstd.so.1:
-      multiarch: true
 
 extra_debs:
   libs:
