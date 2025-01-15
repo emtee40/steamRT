@@ -257,7 +257,7 @@ Depends:
  libharfbuzz-dev,
  libibus-1.0-dev,
  libice-dev,
- libicu-dev,
+ libicu-dev [!i386],
  libidn2-dev,
  libibus-1.0-dev,
  libjack-jackd2-dev,

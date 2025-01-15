@@ -407,30 +407,23 @@ shared_libraries:
       multiarch: true
   - libharfbuzz-gobject.so.0:
       multiarch: true
-  - libharfbuzz-icu.so.0:
-      multiarch: true
+  - libharfbuzz-icu.so.0
   - libibus-1.0.so.5:
       multiarch: true
   - libICE.so.6:
       multiarch: true
   - libicudata.so.67:
       deb: libicu67
-      multiarch: true
   - libicui18n.so.67:
       deb: libicu67
-      multiarch: true
   - libicuio.so.67:
       deb: libicu67
-      multiarch: true
   - libicutest.so.67:
       deb: libicu67
-      multiarch: true
   - libicutu.so.67:
       deb: libicu67
-      multiarch: true
   - libicuuc.so.67:
       deb: libicu67
-      multiarch: true
   - libidn2.so.0:
       multiarch: true
   - libitm.so.1:
