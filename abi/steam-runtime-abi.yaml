@@ -494,8 +494,6 @@ shared_libraries:
       multiarch: true
   - libkeyutils.so.1:
       multiarch: true
-  - liblcms2.so.2:
-      multiarch: true
   - libmpg123.so.0:
       multiarch: true
   - libncurses.so.6:
