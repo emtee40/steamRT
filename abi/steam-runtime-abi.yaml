@@ -477,8 +477,7 @@ shared_libraries:
       deb: libnss3
   - libsndfile.so.1:
       multiarch: true
-  - libsqlite3.so.0:
-      multiarch: true
+  - libsqlite3.so.0
   - libcrypto.so.1.1:
       deb: libssl1.1
       multiarch: true
