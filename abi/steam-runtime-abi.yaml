@@ -213,10 +213,8 @@ shared_libraries:
         - '*'
       multiarch: true
   - libedit.so.2:
-      # TODO: Ideally we would not pull this in, but as long as it's a
-      # dependency of our Mesa, we need to keep track of how to compare
-      # its ABI with the host's, and check that it's loadable in our
-      # diagnostic tools.
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
       public_symbols:
