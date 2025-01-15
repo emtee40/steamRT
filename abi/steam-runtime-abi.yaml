@@ -381,6 +381,9 @@ shared_libraries:
       multiarch: true
   - libgdk_pixbuf-2.0.so.0:
       multiarch: true
+  - libgdk-x11-2.0.so.0:
+      deb: libgtk2.0-0
+      multiarch: true
   - libGL.so.1:
       from_host_system: true
       multiarch: true
@@ -439,6 +442,9 @@ shared_libraries:
       deb: libgtk-3-0
       multiarch: true
   - libgtk-3.so.0:
+      multiarch: true
+  - libgtk-x11-2.0.so.0:
+      deb: libgtk2.0-0
       multiarch: true
   - libgudev-1.0.so.0:
       multiarch: true
@@ -1196,10 +1202,12 @@ shared_libraries:
 extra_debs:
   libs:
     - dconf-gsettings-backend
+    - gtk2-engines-pixbuf
     - libasound2-plugins
     - libcapsule-tools-relocatable
     - libdecor-0-plugin-1-cairo
     - libgl1-mesa-dri
+    - libgtk2.0-common
     - libnss-myhostname
     - libsteam-runtime-tools-0-helpers
     - pipewire
