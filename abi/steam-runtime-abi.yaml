@@ -229,26 +229,6 @@ shared_libraries:
         - '!'
         - '*'
       multiarch: true
-  - libdxvk_dxgi.so.0:
-      multiarch: true
-      public_symbols:
-        - '*'   # explicit ABI control via *.sym
-  - libdxvk_d3d8.so.0:
-      multiarch: true
-      public_symbols:
-        - '*'   # explicit ABI control via *.sym
-  - libdxvk_d3d9.so.0:
-      multiarch: true
-      public_symbols:
-        - '*'   # explicit ABI control via *.sym
-  - libdxvk_d3d10core.so.0:
-      multiarch: true
-      public_symbols:
-        - '*'   # explicit ABI control via *.sym
-  - libdxvk_d3d11.so.0:
-      multiarch: true
-      public_symbols:
-        - '*'   # explicit ABI control via *.sym
   - libedit.so.2:
       compare_by:
         - symbols
@@ -705,37 +685,6 @@ shared_libraries:
       multiarch: true
   - libvdpau.so.1:
       multiarch: true
-  - libvkd3d-shader.so.1:
-      multiarch: true
-      public_symbols:
-        - 'vkd3d_*'
-        - '!'
-        - '!*'
-      public_symbol_versions:
-        - 'VKD3D_*'
-        - '!'
-        - '!*'
-  - libvkd3d-utils.so.1:
-      multiarch: true
-      public_symbols:
-        - 'vkd3d_*'
-        - 'D3D*'
-        - '!'
-        - '!*'
-      public_symbol_versions:
-        - 'VKD3D_*'
-        - '!'
-        - '!*'
-  - libvkd3d.so.1:
-      multiarch: true
-      public_symbols:
-        - 'vkd3d_*'
-        - '!'
-        - '!*'
-      public_symbol_versions:
-        - 'VKD3D_*'
-        - '!'
-        - '!*'
   - libvorbis.so.0:
       deb: libvorbis0a
       multiarch: true
