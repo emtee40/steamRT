@@ -269,7 +269,6 @@ Depends:
  libopusfile-dev,
  libp11-kit-dev [!i386],
  libpango1.0-dev,
- libpci-dev,
  libpcre3-dev,
  libpipewire-0.3-dev,
  libpixman-1-dev,

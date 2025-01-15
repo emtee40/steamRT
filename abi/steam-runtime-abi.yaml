@@ -456,8 +456,6 @@ shared_libraries:
       multiarch: true
   - libpangoft2-1.0.so.0:
       multiarch: true
-  - libpci.so.3:
-      multiarch: true
   - libpciaccess.so.0:
       multiarch: true
   - libpcre.so.3:
