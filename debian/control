@@ -257,7 +257,6 @@ Depends:
  libice-dev,
  libicu-dev [!i386],
  libidn2-dev,
- libibus-1.0-dev,
  libjpeg62-turbo-dev,
  libjson-glib-dev,
  liblzma-dev,
