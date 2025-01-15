@@ -473,9 +473,6 @@ shared_libraries:
       deb: libnspr4
   - libpng16.so.16:
       multiarch: true
-  - libproxy.so.1:
-      deb: libproxy1v5
-      multiarch: true
   - libpulse.so.0:
       multiarch: true
   - libpulse-mainloop-glib.so.0:
