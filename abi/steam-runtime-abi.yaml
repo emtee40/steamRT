@@ -10,8 +10,7 @@ architectures:
     subset: true
 
 shared_libraries:
-  - libacl.so.1:
-      multiarch: true
+  - libacl.so.1
   - libasound.so.2:
       multiarch: true
   - libasyncns.so.0:
@@ -20,8 +19,7 @@ shared_libraries:
       deb: libatk1.0-0
   - libatomic.so.1:
       multiarch: true
-  - libattr.so.1:
-      multiarch: true
+  - libattr.so.1
   - libatk-bridge-2.0.so.0:
       deb: libatk-bridge2.0-0
   - libatspi.so.0:
