@@ -316,17 +316,6 @@ shared_libraries:
       multiarch: true
   - libFLAC.so.8:
       multiarch: true
-  - libfltk.so.1.1:
-      multiarch: true
-  - libfltk_forms.so.1.1:
-      deb: libfltk1.1
-      multiarch: true
-  - libfltk_gl.so.1.1:
-      deb: libfltk1.1
-      multiarch: true
-  - libfltk_images.so.1.1:
-      deb: libfltk1.1
-      multiarch: true
   - libfontconfig.so.1:
       multiarch: true
   - libfreetype.so.6:

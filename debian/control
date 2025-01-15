@@ -380,7 +380,6 @@ Package: steamrt-libdevel-non-multiarch
 Architecture: any
 Depends:
  glslang-dev,
- libfltk1.1-dev,
  libgcrypt20-dev,
  libgpg-error-dev,
  libnspr4-dev,
