@@ -889,17 +889,6 @@ shared_libraries:
         - 'xkb_x11_*'
         - '!'
         - '!*'
-  - libXNVCtrl.so.0:
-      compare_by:
-        - symbols
-      public_symbols:
-        - 'XNVCTRL*'
-        - 'XNVCtrl*'
-        - '!pNV_ID'
-        - '!NV_ID'
-        - '!'
-        - '!*'
-      multiarch: true
   - libXcomposite.so.1:
       multiarch: true
   - libXcursor.so.1:
