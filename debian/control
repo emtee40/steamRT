@@ -259,7 +259,7 @@ Depends:
  libjson-glib-dev,
  liblzma-dev,
  libmount-dev,
- libnotify-dev,
+ libnotify-dev [!i386],
  libopenal-dev,
  libp11-kit-dev [!i386],
  libpango1.0-dev,
