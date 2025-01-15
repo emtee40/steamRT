@@ -32,10 +32,8 @@ shared_libraries:
   - libatspi.so.0:
       deb: libatspi2.0-0
       multiarch: true
-  - libavahi-client.so.3:
-      multiarch: true
-  - libavahi-common.so.3:
-      multiarch: true
+  - libavahi-client.so.3
+  - libavahi-common.so.3
   - libblkid.so.1:
       multiarch: true
   - libbrotlicommon.so.1:
