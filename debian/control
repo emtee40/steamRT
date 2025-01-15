@@ -375,7 +375,6 @@ Depends:
  libxi-dev,
  libxinerama-dev,
  libxkbcommon-x11-dev,
- libxkbfile-dev,
  libxml2-dev,
  libxmu-dev,
  libxpm-dev,
