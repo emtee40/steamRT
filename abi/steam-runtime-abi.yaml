@@ -378,8 +378,7 @@ shared_libraries:
   - libGLU.so.1:
       deb: libglu1-mesa
       multiarch: true
-  - libgnutls.so.30:
-      multiarch: true
+  - libgnutls.so.30
   - libgpg-error.so.0:
       multiarch: true
   - libgraphite2.so.3:
@@ -450,8 +449,7 @@ shared_libraries:
   - libopusurl.so.0:
       deb: libopusfile0
       multiarch: true
-  - libp11-kit.so.0:
-      multiarch: true
+  - libp11-kit.so.0
   - libpango-1.0.so.0:
       multiarch: true
   - libpangocairo-1.0.so.0:
@@ -546,16 +544,14 @@ shared_libraries:
       multiarch: true
   - libsystemd.so.0:
       multiarch: true
-  - libtasn1.so.6:
-      multiarch: true
+  - libtasn1.so.6
   - libthai.so.0:
       multiarch: true
   - libtiff.so.5:
       multiarch: true
   - libudev.so.1:
       multiarch: true
-  - libunistring.so.2:
-      multiarch: true
+  - libunistring.so.2
   - libusb-1.0.so.0:
       multiarch: true
   - libuuid.so.1:
