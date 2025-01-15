@@ -18,14 +18,10 @@ Architecture: any
 Section: misc
 Depends:
  ca-certificates,
- curl,
- file,
  flatpak-xdg-utils,
  gdbserver,
- libnotify-bin,
  libx11-data,
  locales,
- pciutils,
  steam-runtime-tools-bin (>= 0.20210331.0),
  steam-runtime-tools-ui (>= 0.20240321.0),
  steamrt-container-host-compat,
