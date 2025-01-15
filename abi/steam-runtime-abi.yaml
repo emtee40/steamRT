@@ -427,8 +427,6 @@ shared_libraries:
   - libnss3.so
   - libkeyutils.so.1:
       multiarch: true
-  - libmpg123.so.0:
-      multiarch: true
   - libmd.so.0:
       multiarch: true
   - libnotify.so.4:

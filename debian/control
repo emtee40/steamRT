@@ -263,7 +263,6 @@ Depends:
  libjson-glib-dev,
  liblzma-dev,
  libmount-dev,
- libmpg123-dev,
  libnotify-dev,
  libogg-dev,
  libopenal-dev,
