@@ -908,8 +908,6 @@ shared_libraries:
   - libxml2.so.2:
       deb: libxml2
       multiarch: true
-  - libXpresent.so.1:
-      multiarch: true
   - libXrandr.so.2:
       multiarch: true
   - libXrender.so.1:
