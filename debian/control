@@ -266,7 +266,6 @@ Depends:
  liblzma-dev,
  libmount-dev,
  libmpg123-dev,
- libncurses-dev,
  libnotify-dev,
  libogg-dev,
  libopenal-dev,

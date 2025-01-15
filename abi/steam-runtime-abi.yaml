@@ -451,29 +451,7 @@ shared_libraries:
       multiarch: true
   - libmpg123.so.0:
       multiarch: true
-  - libncurses.so.6:
-      multiarch: true
-  - libform.so.6:
-      deb: libncurses6
-      multiarch: true
-  - libpanel.so.6:
-      deb: libncurses6
-      multiarch: true
-  - libmenu.so.6:
-      deb: libncurses6
-      multiarch: true
-  - libncursesw.so.6:
-      multiarch: true
-  - libformw.so.6:
-      deb: libncursesw6
-      multiarch: true
-  - libpanelw.so.6:
-      deb: libncursesw6
-      multiarch: true
   - libmd.so.0:
-      multiarch: true
-  - libmenuw.so.6:
-      deb: libncursesw6
       multiarch: true
   - libnotify.so.4:
       multiarch: true
@@ -607,13 +585,6 @@ shared_libraries:
   - libthai.so.0:
       multiarch: true
   - libtiff.so.5:
-      multiarch: true
-  - libtinfo.so.6:
-      compare_by:
-        - versions
-      multiarch: true
-  - libtic.so.6:
-      deb: libtinfo6
       multiarch: true
   - libudev.so.1:
       multiarch: true
