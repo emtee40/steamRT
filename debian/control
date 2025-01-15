@@ -235,7 +235,6 @@ Depends:
  libdbus-1-dev,
  libdecor-0-dev,
  libdrm-dev,
- libdxvk-native-dev,
  libear,
  libegl-dev,
  libegl1-mesa-dev,
