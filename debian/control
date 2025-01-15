@@ -324,7 +324,6 @@ Depends:
  libxinerama-dev,
  libxkbcommon-x11-dev,
  libxml2-dev,
- libxmu-dev,
  libxpm-dev,
  libxrandr-dev,
  libxrender-dev,
