@@ -231,7 +231,6 @@ Depends:
  libegl1-mesa-dev,
  libelf-dev,
  libepoxy-dev,
- libexif-dev,
  libexpat1-dev,
  libffi-dev,
  libflac-dev,

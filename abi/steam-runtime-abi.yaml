@@ -300,8 +300,6 @@ shared_libraries:
       multiarch: true
   - libepoxy.so.0:
       multiarch: true
-  - libexif.so.12:
-      multiarch: true
   - libexpat.so.1:
       multiarch: true
   - libexpatw.so.1:
