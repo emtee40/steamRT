@@ -280,8 +280,6 @@ Depends:
  libsm-dev,
  libsndfile1-dev,
  libspa-0.2-dev,
- libspeex-dev,
- libspeexdsp-dev,
  libsqlite3-dev,
  libssl-dev,
  libstdc++-${steamrt:gcc-major}-dev,

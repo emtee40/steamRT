@@ -499,10 +499,6 @@ shared_libraries:
       deb: libnss3
   - libsndfile.so.1:
       multiarch: true
-  - libspeex.so.1:
-      multiarch: true
-  - libspeexdsp.so.1:
-      multiarch: true
   - libsqlite3.so.0:
       multiarch: true
   - libcrypto.so.1.1:
