@@ -98,6 +98,8 @@ shared_libraries:
   - libutil.so.1: *libc6
   - libcom_err.so.2
   - libcrypt.so.1:
+      # TODO: Ideally we would not pull this in, but it's transitively
+      # Essential and closely related to glibc.
       deb: libcrypt1
       public_symbol_versions:
         - 'XCRYPT_*'
