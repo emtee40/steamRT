@@ -210,7 +210,6 @@ Architecture: any
 Depends:
  binutils-for-host (>= 2.35.2),
  binutils-for-host (<< 2.36~),
- freeglut3-dev,
  libacl1-dev,
  libasound2-dev,
  libatk-bridge2.0-dev [!i386],

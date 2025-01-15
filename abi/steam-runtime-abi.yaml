@@ -10,9 +10,6 @@ architectures:
     subset: true
 
 shared_libraries:
-  - libglut.so.3:
-      deb: freeglut3
-      multiarch: true
   - libacl.so.1:
       multiarch: true
   - libasound.so.2:
