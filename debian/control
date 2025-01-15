@@ -61,13 +61,9 @@ Depends:
  file,
  flatpak-xdg-utils,
  gdbserver,
- libcap2-bin,
  libnotify-bin,
  libx11-data,
  locales,
- mount,
- netbase,
- passwd,
  pciutils,
  python3,
  steam-runtime-tools-bin (>= 0.20210331.0),
@@ -75,7 +71,7 @@ Depends:
  steamrt-container-host-compat,
  steamrt-customizations (>= ${source:Version}),
  steamrt-libs (= ${binary:Version}),
- sudo,
+ steamrt-toolbx (>= ${source:Version}),
  vainfo,
  vulkan-tools,
  waffle-utils,
@@ -503,3 +499,18 @@ Depends:
 Description: Library metapackage for Steam Runtime
  This metapackage provides the libraries and plugins available to games
  in the Steam Runtime.
+
+Package: steamrt-toolbx
+Multi-Arch: foreign
+Architecture: all
+Depends:
+ libcap2-bin,
+ libnss-myhostname,
+ mount,
+ netbase,
+ passwd,
+ sudo,
+Description: Executables for Toolbx-compatible containers
+ This metapackage installs the necessary basic executables
+ (other than Essential packages such as coreutils)
+ to make a Steam Runtime container compatible with Toolbx.
