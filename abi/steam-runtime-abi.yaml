@@ -119,8 +119,7 @@ shared_libraries:
         - symbols
         - name
       multiarch: true
-  - libcups.so.2:
-      multiarch: true
+  - libcups.so.2
   - libcurl.so.4:
       public_symbol_versions:
         - 'CURL_OPENSSL_4'
