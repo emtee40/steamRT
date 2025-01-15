@@ -318,7 +318,6 @@ Depends:
  libva-dev,
  libvdpau-dev,
  libvorbis-dev,
- libvpx-dev,
  libvulkan-dev,
  libwaffle-dev,
  libwayland-dev,

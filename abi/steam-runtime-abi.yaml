@@ -754,8 +754,6 @@ shared_libraries:
       multiarch: true
   - libvorbisfile.so.3:
       multiarch: true
-  - libvpx.so.6:
-      multiarch: true
   - libvulkan.so.1:
       multiarch: true
   - libwaffle-1.so.0:
