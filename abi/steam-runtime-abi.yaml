@@ -907,7 +907,6 @@ shared_libraries:
       multiarch: true
   - libxml2.so.2:
       deb: libxml2
-      multiarch: true
   - libXrandr.so.2:
       multiarch: true
   - libXrender.so.1:
