@@ -418,15 +418,6 @@ shared_libraries:
       deb: libicu67
   - libidn2.so.0:
       multiarch: true
-  - libjack.so.0:
-      deb: libjack-jackd2-0
-      multiarch: true
-  - libjacknet.so.0:
-      deb: libjack-jackd2-0
-      multiarch: true
-  - libjackserver.so.0:
-      deb: libjack-jackd2-0
-      multiarch: true
   - libjpeg.so.62:
       deb: libjpeg62-turbo
       multiarch: true
