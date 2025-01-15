@@ -320,7 +320,6 @@ Depends:
  libxdmcp-dev,
  libxext-dev,
  libxfixes-dev,
- libxft-dev,
  libxi-dev,
  libxinerama-dev,
  libxkbcommon-x11-dev,
