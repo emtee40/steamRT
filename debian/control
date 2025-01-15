@@ -291,7 +291,6 @@ Depends:
  libx11-dev,
  libx11-xcb-dev,
  libxau-dev,
- libxaw7-dev,
  libxcb-composite0-dev,
  libxcb-damage0-dev,
  libxcb-dpms0-dev,

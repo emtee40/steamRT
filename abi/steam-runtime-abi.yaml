@@ -613,10 +613,6 @@ shared_libraries:
       multiarch: true
   - libXau.so.6:
       multiarch: true
-  - libXaw.so.7:
-      aliases:
-        - libXaw7.so.7
-      multiarch: true
   - libxcb-composite.so.0:
       compare_by:
         - symbols
