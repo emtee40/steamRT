@@ -611,6 +611,8 @@ shared_libraries:
   - libXau.so.6:
       multiarch: true
   - libxcb-composite.so.0:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
       public_symbols:
@@ -619,6 +621,8 @@ shared_libraries:
         - '!*'
       multiarch: true
   - libxcb-cursor.so.0:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
         - name
@@ -628,6 +632,8 @@ shared_libraries:
         - 'xcb_*'
         - '!*'
   - libxcb-damage.so.0:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
       public_symbols:
@@ -636,6 +642,8 @@ shared_libraries:
         - '!*'
       multiarch: true
   - libxcb-dpms.so.0:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
       public_symbols:
@@ -658,6 +666,8 @@ shared_libraries:
         - '*'
       multiarch: true
   - libxcb-ewmh.so.2:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
         - name
@@ -673,6 +683,8 @@ shared_libraries:
         - '*'
       multiarch: true
   - libxcb-icccm.so.4:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
         - name
@@ -682,6 +694,8 @@ shared_libraries:
         - 'xcb_*'
         - '!*'
   - libxcb-image.so.0:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
         - name
@@ -692,6 +706,8 @@ shared_libraries:
         - 'xcb_*'
         - '!*'
   - libxcb-keysyms.so.1:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
         - name
@@ -709,12 +725,16 @@ shared_libraries:
         - '*'
       multiarch: true
   - libxcb-randr.so.0:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
       public_symbols:
         - '*'
       multiarch: true
   - libxcb-record.so.0:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
       public_symbols:
@@ -729,6 +749,8 @@ shared_libraries:
         - '*'
       multiarch: true
   - libxcb-render-util.so.0:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
         - name
@@ -746,8 +768,12 @@ shared_libraries:
         - '!*'
       multiarch: true
   - libxcb-screensaver.so.0:
+      check_loadable: false
+      generate_dependency: false
       multiarch: true
   - libxcb-shape.so.0:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
       public_symbols:
@@ -768,6 +794,8 @@ shared_libraries:
         - '*'
       multiarch: true
   - libxcb-util.so.1:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
         - name
@@ -776,6 +804,8 @@ shared_libraries:
         - '!'
         - '!*'
   - libxcb-xf86dri.so.0:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
       public_symbols:
@@ -790,6 +820,8 @@ shared_libraries:
         - '*'
       multiarch: true
   - libxcb-xinerama.so.0:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
       public_symbols:
@@ -798,6 +830,8 @@ shared_libraries:
         - '!*'
       multiarch: true
   - libxcb-xinput.so.0:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
       public_symbols:
@@ -829,6 +863,8 @@ shared_libraries:
         - '!*'
       multiarch: true
   - libxcb-xtest.so.0:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
       public_symbols:
@@ -837,6 +873,8 @@ shared_libraries:
         - '!*'
       multiarch: true
   - libxcb-xv.so.0:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
       public_symbols:
@@ -845,6 +883,8 @@ shared_libraries:
         - '!*'
       multiarch: true
   - libxcb-xvmc.so.0:
+      check_loadable: false
+      generate_dependency: false
       compare_by:
         - symbols
       public_symbols:
