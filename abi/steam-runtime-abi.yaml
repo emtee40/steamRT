@@ -1126,7 +1126,6 @@ extra_debs:
     - dconf-gsettings-backend
     - gtk2-engines-pixbuf
     - libasound2-plugins
-    - libcapsule-tools-relocatable
     - libdecor-0-plugin-1-cairo
     - libgl1-mesa-dri
     - libgtk2.0-common

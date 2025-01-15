@@ -222,8 +222,6 @@ Depends:
  libbz2-dev,
  libcairo2-dev,
  libcap-dev,
- libcapsule-dev,
- libcapsule-tools-relocatable,
  libcups2-dev,
  libcupsimage2-dev,
  libcurl4-gnutls-dev,
