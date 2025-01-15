@@ -223,7 +223,6 @@ Depends:
  libbz2-dev,
  libcairo2-dev,
  libcap-dev,
- libcapstone-dev,
  libcapsule-dev,
  libcapsule-tools-relocatable,
  libcups2-dev,
