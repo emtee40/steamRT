@@ -21,17 +21,14 @@ shared_libraries:
       multiarch: true
   - libatk-1.0.so.0:
       deb: libatk1.0-0
-      multiarch: true
   - libatomic.so.1:
       multiarch: true
   - libattr.so.1:
       multiarch: true
   - libatk-bridge-2.0.so.0:
       deb: libatk-bridge2.0-0
-      multiarch: true
   - libatspi.so.0:
       deb: libatspi2.0-0
-      multiarch: true
   - libavahi-client.so.3
   - libavahi-common.so.3
   - libblkid.so.1:
