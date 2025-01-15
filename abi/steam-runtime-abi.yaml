@@ -1111,6 +1111,8 @@ shared_libraries:
       multiarch: true
   - libXtst.so.6:
       multiarch: true
+  - libXv.so.1:
+      multiarch: true
   - libXxf86vm.so.1:
       multiarch: true
   - libz.so.1:

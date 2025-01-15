@@ -359,6 +359,7 @@ Depends:
  libxt-dev,
  libxtst-dev,
  libxxf86vm-dev,
+ libxv-dev,
  spirv-headers,
  uuid-dev,
  x11proto-dev,
