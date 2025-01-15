@@ -374,10 +374,9 @@ shared_libraries:
         - '!'
         - '!*'
       multiarch: true
+  - libgmp.so.10
   - libGLU.so.1:
       deb: libglu1-mesa
-      multiarch: true
-  - libgmp.so.10:
       multiarch: true
   - libgnutls.so.30:
       multiarch: true
