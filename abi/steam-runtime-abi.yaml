@@ -463,6 +463,8 @@ shared_libraries:
       multiarch: true
   - libjson-glib-1.0.so.0:
       multiarch: true
+  - libnspr4.so
+  - libnss3.so
   - libkeyutils.so.1:
       multiarch: true
   - libmpg123.so.0:
@@ -493,10 +495,6 @@ shared_libraries:
       multiarch: true
   - libnotify.so.4:
       multiarch: true
-  - libnspr4.so:
-      multiarch: true
-  - libnss3.so:
-      multiarch: true
   - liblz4.so.1:
       multiarch: true
   - liblzma.so.5:
@@ -505,7 +503,6 @@ shared_libraries:
       multiarch: true
   - libnssutil3.so:
       deb: libnss3
-      multiarch: true
   - libogg.so.0:
       multiarch: true
   - libopenal.so.1:
@@ -544,10 +541,8 @@ shared_libraries:
       multiarch: true
   - libplc4.so:
       deb: libnspr4
-      multiarch: true
   - libplds4.so:
       deb: libnspr4
-      multiarch: true
   - libpng16.so.16:
       multiarch: true
   - libproxy.so.1:
@@ -592,7 +587,6 @@ shared_libraries:
       multiarch: true
   - libsmime3.so:
       deb: libnss3
-      multiarch: true
   - libsndfile.so.1:
       multiarch: true
   - libspeex.so.1:
@@ -610,7 +604,6 @@ shared_libraries:
       multiarch: true
   - libssl3.so:
       deb: libnss3
-      multiarch: true
   - libstdc++.so.6:
       compare_by:
         - versions
