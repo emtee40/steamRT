@@ -29,6 +29,9 @@ def main() -> None:
 
     for multiarch in multiarchs:
         for lib in abi.shared_libraries.values():
+            if not (lib.check_loadable or lib.generate_dependency):
+                continue
+
             if (
                 abi.architectures[multiarch].subset
                 and not lib.multiarch
