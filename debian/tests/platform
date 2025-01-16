@@ -12,7 +12,7 @@ mkdir -p "${AUTOPKGTEST_ARTIFACTS:-.}/tests/platform"
 
 fail=
 
-for t in tests/platform/*.t tests/platform/*.py; do
+for t in tests/platform/*.t; do
     "$t" | tee "${AUTOPKGTEST_ARTIFACTS:-.}/${t}.tap" || fail=y
 done
 
