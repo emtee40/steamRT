@@ -1,10 +1,13 @@
-steamrt (3.c.20250116.0) UNRELEASED; urgency=medium
+steamrt (3.c.20250116.0) steamrt3c; urgency=medium
 
   * tests: Don't assert that the Platform has python(3), only the SDK
   * d/control: Make /usr/bin/python point to python3, but only in the SDK
   * Reduce the number of extra -dev packages compared with sniper
+  * examples, tests: Don't assume SDL 2 is present in the SDK
+  * ABI: Don't tell steam-runtime-system-info to check libedit
+  * ABI: Don't insist that we have libraries we don't depend on or check for
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 16 Jan 2025 13:40:00 +0000
+ -- Simon McVittie <smcv@collabora.com>  Thu, 16 Jan 2025 18:08:53 +0000
 
 steamrt (3.c.20250115.0) steamrt3c; urgency=medium
 
