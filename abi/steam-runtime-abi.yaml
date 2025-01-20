@@ -484,6 +484,15 @@ shared_libraries:
         - 'SDL3_0.0.0'
         - '!'
         - '*'
+  - libSDL3_image.so.0:
+      public_symbols:
+        - 'IMG_*'
+        - '!'
+        - '!*'
+      public_symbol_versions:
+        - 'SDL3_image_0.0.0'
+        - '!'
+        - '*'
   - libselinux.so.1:
       multiarch: true   # for GLib
   - libSM.so.6
