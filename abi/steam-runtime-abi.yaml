@@ -425,6 +425,8 @@ shared_libraries:
       multiarch: true
   - libmount.so.1:
       multiarch: true
+  - libnm.so.0:
+      multiarch: true
   - libnotify.so.4
   - libnssutil3.so:
       deb: libnss3
