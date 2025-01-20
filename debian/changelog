@@ -1,3 +1,10 @@
+steamrt (3.c.20250120.0) UNRELEASED; urgency=medium
+
+  * ABI: Add libnm.so.0 for both word sizes (steamrt/tasks#640)
+  * SDK: Add libnm-dev
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 20 Jan 2025 14:40:55 +0000
+
 steamrt (3.c.20250116.0) steamrt3c; urgency=medium
 
   * tests: Don't assert that the Platform has python(3), only the SDK
