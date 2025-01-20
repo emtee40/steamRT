@@ -472,6 +472,15 @@ shared_libraries:
         - 'SDL_*'
         - '!'
         - '!*'
+  - libSDL3_image.so.0:
+      public_symbols:
+        - 'IMG_*'
+        - '!'
+        - '!*'
+      public_symbol_versions:
+        - 'SDL3_image_0.0.0'
+        - '!'
+        - '*'
   - libselinux.so.1
   - libSM.so.6
   - libsmime3.so:
