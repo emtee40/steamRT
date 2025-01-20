@@ -23,6 +23,9 @@ export LC_ALL=C.UTF-8
 meson setup "$tmpdir" "$(pwd)/examples/sdl3"
 ninja -v -C "$tmpdir"
 "$tmpdir/hello"
+# /usr/share/pixmaps/debian-logo.png is part of the debconf package,
+# which is installed by the SDK
+xvfb-run -a "$tmpdir/showimage" -save "$tmpdir/out.bmp" -quit /usr/share/pixmaps/debian-logo.png
 ninja -v -C "$tmpdir" clean
 
 echo "ok 1"

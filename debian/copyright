@@ -12,9 +12,10 @@ License: BSD-3-Clause and Expat
 
 Files:
  examples/sdl3/hello.c
+ examples/sdl3/showimage.c
 Copyright:
  2019-2024 Collabora Ltd.
- 2022-2024 Sam Lantinga
+ 1997-2024 Sam Lantinga
  2022-2024 SDL contributors
 License: Zlib
 
