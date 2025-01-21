@@ -20,6 +20,7 @@ Depends:
  ca-certificates,
  flatpak-xdg-utils,
  gdbserver,
+ gsettings-desktop-schemas,
  libx11-data,
  locales,
  steam-runtime-tools-bin (>= 0.20210331.0),
