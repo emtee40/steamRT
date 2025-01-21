@@ -313,6 +313,21 @@ shared_libraries:
       multiarch: true
   - libfribidi.so.0:
       multiarch: true
+  - libgbm.so.1:
+      compare_by:
+        - symbols
+      public_symbols:
+        - 'gbm_*'
+        - '!_gbm_*'
+        - '!devices'
+        - '!dri2_loader_extension'
+        - '!dri_fd_get_driver_name'
+        - '!gbm_bo_create_from_egl_image'
+        - '!gbm_bo_get_pitch'
+        - '!gbm_dri_backend'
+        - '!wl_drm_interface'
+        - '!'
+        - '!*'
   - libgcc_s.so.1:
       compare_by:
         - versions
