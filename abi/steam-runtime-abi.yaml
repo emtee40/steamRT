@@ -465,6 +465,20 @@ shared_libraries:
       multiarch: true
   - libsamplerate.so.0:
       multiarch: true
+  - libSDL2-2.0.so.0:
+      public_symbols:
+        - 'SDL_*'
+        # https://github.com/libsdl-org/SDL/issues/3984 aka
+        # https://bugzilla.libsdl.org/show_bug.cgi?id=5463
+        - '!org_kde_kwin_*'
+        - '!qt_*'
+        - '!wl_*'
+        - '!xdg_*'
+        - '!zwp_*'
+        - '!zxdg_*'
+        - '!'
+        - '!*'
+      multiarch: true
   - libselinux.so.1:
       multiarch: true
   - libSM.so.6:
