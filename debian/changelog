@@ -1,3 +1,11 @@
+steamrt (3.c.20250121.0) steamrt3c; urgency=medium
+
+  * ABI, SDK: Reinstate SDL 2, core library only (steamrt/tasks#648)
+  * tests: Test SDL 2 again (steamrt/tasks#648)
+  * Platform, SDK: Add gsettings-desktop-schemas (steamrt/tasks#644)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 21 Jan 2025 17:12:56 +0000
+
 steamrt (3.c.20250120.0) steamrt3c; urgency=medium
 
   * ABI: Add libnm.so.0 for both word sizes (steamrt/tasks#640)
