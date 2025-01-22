@@ -1,3 +1,13 @@
+steamrt (5.20250120.0) UNRELEASED; urgency=medium
+
+  * d/control: Add SDL 3 development files (primary architecture only)
+    (steamrt/tasks#217, steamrt/tasks#554)
+  * ABI: Add SDL 3.1.10 release candidate (primary architecture only)
+    (steamrt/tasks#217, steamrt/tasks#554)
+  * examples, tests: Exercise SDL 3
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 20 Jan 2025 14:58:57 +0000
+
 steamrt (5.20250116.0) steamrt5; urgency=medium
 
   * meson: Add pkg-config field next to deprecated pkgconfig
