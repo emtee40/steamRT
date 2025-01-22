@@ -8,6 +8,7 @@ Build-Depends:
  meson (>= 0.56),
  python3:native,
  python3-yaml:native,
+ libsteam-runtime-tools-0-dev (>= 0.20250122.0),
 Standards-Version: 3.9.2
 Homepage: https://repo.steampowered.com/
 Vcs-Git: https://gitlab.steamos.cloud/steamrt/steamrt.git
@@ -281,7 +282,7 @@ Depends:
  libsqlite3-dev [!i386],
  libssl-dev,
  libstdc++-${steamrt:gcc-major}-dev,
- libsteam-runtime-tools-0-dev,
+ libsteam-runtime-tools-0-dev (>= 0.20250122.0),
  libsystemd-dev,
  libtasn1-6-dev [!i386],
  libtiff-dev,
