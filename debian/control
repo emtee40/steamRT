@@ -24,6 +24,7 @@ Depends:
  gsettings-desktop-schemas,
  libx11-data,
  locales,
+ lsof,
  steam-runtime-tools-bin (>= 0.20210331.0),
  steam-runtime-tools-ui (>= 0.20240321.0),
  steamrt-container-host-compat,
