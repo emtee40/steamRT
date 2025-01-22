@@ -1,12 +1,9 @@
-steamrt (3.20250120.0) UNRELEASED; urgency=medium
+steamrt (3.20250122.0) sniper; urgency=medium
 
-  * d/control: Add SDL 3 development files
-    (steamrt/tasks#217, steamrt/tasks#554)
-  * ABI: Add SDL 3 prerelease 3.1.10
-    (steamrt/tasks#217, steamrt/tasks#554)
+  * ABI, SDK: Add SDL 3.2.0 (steamrt/tasks#217, steamrt/tasks#554)
   * examples, tests: Exercise SDL3
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 20 Jan 2025 14:32:25 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 22 Jan 2025 19:08:57 +0000
 
 steamrt (3.20250116.0) sniper; urgency=medium
 
