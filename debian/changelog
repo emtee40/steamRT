@@ -1,3 +1,12 @@
+steamrt (3.c.20250122.1) steamrt3c; urgency=medium
+
+  * Platform, SDK: Add usbutils, for lsusb(8)
+  * Platform, SDK: Add xdg-user-dirs, for xdg-user-dir(1)
+  * Platform: Don't include steam-runtime-tools-ui and therefore SDL2_ttf
+    (steamrt/tasks#648)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 22 Jan 2025 18:05:50 +0000
+
 steamrt (3.c.20250122.0) steamrt3c; urgency=medium
 
   * ABI: Ensure we include a fallback libgbm.so.1 (steamrt/tasks#647)
