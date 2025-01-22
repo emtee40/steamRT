@@ -1,3 +1,11 @@
+steamrt (3.c.20250122.0) steamrt3c; urgency=medium
+
+  * ABI: Ensure we include a fallback libgbm.so.1 (steamrt/tasks#647)
+  * Platform, SDK: Require lsof, which Steam uses internally
+    (steamrt/tasks#650)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 22 Jan 2025 16:20:41 +0000
+
 steamrt (3.c.20250121.0) steamrt3c; urgency=medium
 
   * ABI, SDK: Reinstate SDL 2, core library only (steamrt/tasks#648)
