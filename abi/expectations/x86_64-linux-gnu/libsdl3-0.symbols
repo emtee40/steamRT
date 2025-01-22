@@ -982,6 +982,7 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_UpdateNVTexture@SDL3_0.0.0 0
  SDL_UpdateSensors@SDL3_0.0.0 0
  SDL_UpdateTexture@SDL3_0.0.0 0
+ SDL_UpdateTrays@SDL3_0.0.0 0
  SDL_UpdateWindowSurface@SDL3_0.0.0 0
  SDL_UpdateWindowSurfaceRects@SDL3_0.0.0 0
  SDL_UpdateYUVTexture@SDL3_0.0.0 0
