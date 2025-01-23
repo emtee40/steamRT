@@ -6,6 +6,7 @@ install_data(
     'clang-14.txt',
     'gcc.txt',
     'gcc-12.txt',
+    'gcc-14.txt',
     install_dir : get_option('datadir') / 'meson' / 'native',
 )
 
