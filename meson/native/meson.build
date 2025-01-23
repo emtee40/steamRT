@@ -7,6 +7,7 @@ install_data(
     'gcc.txt',
     'gcc-12.txt',
     'gcc-14.txt',
+    'mold.txt',
     install_dir : get_option('datadir') / 'meson' / 'native',
 )
 
