@@ -4,6 +4,7 @@
 install_data(
     'clang.txt',
     'gcc.txt',
+    'mold.txt',
     install_dir : get_option('datadir') / 'meson' / 'native',
 )
 
