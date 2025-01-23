@@ -16,6 +16,7 @@ if host_machine.cpu_family() in ['x86_64', 'x86']
         'i686-linux-gnu-gcc.txt',
         'i686-linux-gnu-gcc-9.txt',
         'i686-linux-gnu-gcc-10.txt',
+        'mold.txt',
         install_dir : get_option('datadir') / 'meson' / 'cross',
     )
 endif
