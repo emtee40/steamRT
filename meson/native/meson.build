@@ -10,6 +10,7 @@ install_data(
     'gcc.txt',
     'gcc-9.txt',
     'gcc-10.txt',
+    'gcc-14.txt',
     install_dir : get_option('datadir') / 'meson' / 'native',
 )
 
