@@ -31,16 +31,30 @@ for compiler in \
     gcc \
     gcc-9 \
     gcc-10 \
+    gcc-14 \
+    gcc-14/mold \
 ; do
     n=$((n + 1))
+    linker=
 
     case "$compiler" in
         ('' | clang | clang-11 | gcc | gcc-10)
             # default version, guaranteed to be present in SDK
             ;;
 
+        (gcc-14)
+            # backport, explicitly included in SDK
+            ;;
+
+        (gcc-14/mold)
+            compiler=gcc-14
+            linker=mold
+            ;;
+
         (binutils-2.35)
             # explicitly included in SDK
+            compiler=
+            linker=binutils-2.35
             ;;
 
         (*)
@@ -54,11 +68,11 @@ for compiler in \
     if \
         meson setup \
             ${compiler:+--native-file "${compiler}.txt"} \
+            ${linker:+--native-file "${linker}.txt"} \
             "$tmpdir/b" \
             "$(pwd)/examples/meson-glib" \
         && ninja -v -C "$tmpdir/b" \
         && "$tmpdir/b/hello" \
-        && ninja -v -C "$tmpdir/b" clean \
     ; then
         echo "ok $n - ${compiler:-default}"
     else
@@ -66,6 +80,18 @@ for compiler in \
         failed=1
     fi
 
+    if [ "$linker" = "mold" ]; then
+        n=$((n + 1))
+
+        if strings "$tmpdir/b/hello" | grep '^mold [0-9]' >&2; then
+            echo "ok $n - $tmpdir/b/hello was linked with mold"
+        else
+            echo "not ok $n - $tmpdir/b/hello not linked with mold"
+            failed=1
+        fi
+    fi
+
+    ninja -v -C "$tmpdir/b" clean
     rm -fr "$tmpdir/b"
 done
 

@@ -34,16 +34,24 @@ for compiler in \
     gcc \
     gcc-9 \
     gcc-10 \
+    gcc-14 \
 ; do
     for aux in \
         '' \
         binutils-2.35.txt \
+        mold.txt \
     ; do
         n=$((n + 1))
+        can_use_mold=
 
         case "$compiler" in
             (gcc | gcc-10)
                 # default version, guaranteed to be present in SDK
+                ;;
+
+            (gcc-14)
+                # backport, explicitly included in SDK
+                can_use_mold=yes
                 ;;
 
             (*)
@@ -54,6 +62,11 @@ for compiler in \
                 ;;
         esac
 
+        if [ -z "$can_use_mold" ] && [ "$aux" = "mold.txt" ]; then
+            echo "ok $n # SKIP $compiler does not support mold linker"
+            continue
+        fi
+
         if \
             meson setup \
                 --cross-file "${compiler}-m32.txt" \
@@ -62,7 +75,6 @@ for compiler in \
                 "$(pwd)/examples/meson-glib" \
             && ninja -v -C "$tmpdir/b" \
             && "$tmpdir/b/hello" \
-            && ninja -v -C "$tmpdir/b" clean \
         ; then
             echo "ok $n - $compiler ${aux:-default}"
         else
@@ -70,6 +82,18 @@ for compiler in \
             failed=1
         fi
 
+        if [ "$aux" = "mold.txt" ]; then
+            n=$((n + 1))
+
+            if strings "$tmpdir/b/hello" | grep '^mold [0-9]' >&2; then
+                echo "ok $n - $tmpdir/b/hello was linked with mold"
+            else
+                echo "not ok $n - $tmpdir/b/hello not linked with mold"
+                failed=1
+            fi
+        fi
+
+        ninja -v -C "$tmpdir/b" clean
         rm -fr "$tmpdir/b"
     done
 done
