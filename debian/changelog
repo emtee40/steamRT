@@ -1,3 +1,28 @@
+steamrt (3.c.20250129.0) UNRELEASED; urgency=medium
+
+  * SDK: Preinstall gcc-14-monolithic.
+    Previously this was available via apt, but not preinstalled.
+    This makes the newer compiler more discoverable by making it available
+    for tab-completion, at the cost of making our SDK somewhat larger.
+  * SDK: Preinstall mold.
+    Previously this was available via apt, but not preinstalled.
+  * meson: Install machine files for convenient use of gcc-14 backport
+  * meson: Add convenience machine files for the mold linker
+  * Install sample toolchain files into /usr/share/steamrt/cmake
+    - gcc.cmake, clang.cmake, gcc-VERSION.cmake, clang-VERSION.cmake
+      for native compilation (including the gcc-14 backport)
+    - gcc-m32.cmake, clang-m32.cmake, gcc-VERSION-m32.cmake
+      for i386 on x86_64 (multilib; including the gcc-14 backport)
+    - i686-linux-gnu-{gcc,clang}{,-VERSION}.cmake
+      for i386 on x86_64 (multiarch/cross; the gcc-14 backport is not
+      available in this mode)
+  * tests: Assert that we can compile with gcc-14 and link with mold
+  * examples, tests: Combine all build systems for each example
+  * examples: Bump minimum cmake version to the oldest thing we ship.
+    This avoids deprecation warnings with newer versions of cmake.
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 29 Jan 2025 16:05:38 +0000
+
 steamrt (3.c.20250122.1) steamrt3c; urgency=medium
 
   * Platform, SDK: Add usbutils, for lsusb(8)
