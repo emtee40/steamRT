@@ -1,11 +1,11 @@
-steamrt (5.20250124.0) UNRELEASED; urgency=medium
+steamrt (5.20250124.0) steamrt5; urgency=medium
 
   * SDK: Preinstall mold.
     Previously this was available via apt, but not preinstalled.
   * meson: Add convenience machine files for the mold linker
   * tests: Assert that we can link with mold
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 24 Jan 2025 11:34:15 +0000
+ -- Simon McVittie <smcv@collabora.com>  Fri, 24 Jan 2025 14:38:24 +0000
 
 steamrt (5.20250122.0) steamrt5; urgency=medium
 
