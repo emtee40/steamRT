@@ -34,13 +34,21 @@ gcc_major=$(gcc -dumpversion)
 
 for compiler in \
     gcc \
+    gcc/mold \
     "gcc-${gcc_major}" \
+    "gcc-${gcc_major}/mold" \
 ; do
     n=$((n + 1))
+    linker=
 
     case "$compiler" in
         (gcc | "gcc-${gcc_major}")
             # default version, guaranteed to be present in SDK
+            ;;
+
+        (*/mold)
+            compiler="${compiler%/*}"
+            linker=mold
             ;;
 
         (*)
@@ -54,18 +62,30 @@ for compiler in \
     if \
         meson setup \
             --cross-file "${compiler}-m32.txt" \
+            ${linker:+--cross-file "${linker}.txt"} \
             "$tmpdir/b" \
             "$(pwd)/examples/meson-glib" \
         && ninja -v -C "$tmpdir/b" \
         && "$tmpdir/b/hello" \
-        && ninja -v -C "$tmpdir/b" clean \
     ; then
-        echo "ok $n - $compiler"
+        echo "ok $n - ${compiler:-default}${linker:+/"$linker"}"
     else
-        echo "not ok $n - $compiler"
+        echo "not ok $n - ${compiler:-default}${linker:+/"$linker"}"
         failed=1
     fi
 
+    if [ "$linker" = "mold" ]; then
+        n=$((n + 1))
+
+        if strings "$tmpdir/b/hello" | grep '^mold [0-9]' >&2; then
+            echo "ok $n - $tmpdir/b/hello was linked with mold"
+        else
+            echo "not ok $n - $tmpdir/b/hello not linked with mold"
+            failed=1
+        fi
+    fi
+
+    ninja -v -C "$tmpdir/b" clean
     rm -fr "$tmpdir/b"
 done
 

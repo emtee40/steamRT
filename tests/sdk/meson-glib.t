@@ -26,16 +26,27 @@ clang_major=$(clang -dumpversion | cut -d. -f1)
 
 for compiler in \
     '' \
+    /mold \
     clang \
+    clang/mold \
     "clang-${clang_major}" \
+    "clang-${clang_major}/mold" \
     gcc \
+    gcc/mold \
     "gcc-${gcc_major}" \
+    "gcc-${gcc_major}/mold" \
 ; do
     n=$((n + 1))
+    linker=
 
     case "$compiler" in
         ('' | clang | "clang-${clang_major}" | gcc | "gcc-${gcc_major}")
             # default version, guaranteed to be present in SDK
+            ;;
+
+        (*/mold)
+            compiler="${compiler%/*}"
+            linker=mold
             ;;
 
         (*)
@@ -49,18 +60,30 @@ for compiler in \
     if \
         meson setup \
             ${compiler:+--native-file "${compiler}.txt"} \
+            ${linker:+--native-file "${linker}.txt"} \
             "$tmpdir/b" \
             "$(pwd)/examples/meson-glib" \
         && ninja -v -C "$tmpdir/b" \
         && "$tmpdir/b/hello" \
-        && ninja -v -C "$tmpdir/b" clean \
     ; then
-        echo "ok $n - ${compiler:-default}"
+        echo "ok $n - ${compiler:-default}${linker:+/"$linker"}"
     else
-        echo "not ok $n - ${compiler:-default}"
+        echo "not ok $n - ${compiler:-default}${linker:+/"$linker"}"
         failed=1
     fi
 
+    if [ "$linker" = "mold" ]; then
+        n=$((n + 1))
+
+        if strings "$tmpdir/b/hello" | grep '^mold [0-9]' >&2; then
+            echo "ok $n - $tmpdir/b/hello was linked with mold"
+        else
+            echo "not ok $n - $tmpdir/b/hello not linked with mold"
+            failed=1
+        fi
+    fi
+
+    ninja -v -C "$tmpdir/b" clean
     rm -fr "$tmpdir/b"
 done
 
