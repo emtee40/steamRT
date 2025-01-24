@@ -1,3 +1,17 @@
+steamrt (3.20250124.0) UNRELEASED; urgency=medium
+
+  * SDK: Preinstall gcc-14-monolithic.
+    Previously this was available via apt, but not preinstalled.
+    This makes the newer compiler more discoverable by making it available
+    for tab-completion, at the cost of making our SDK somewhat larger.
+  * SDK: Preinstall mold.
+    Previously this was available via apt, but not preinstalled.
+  * meson: Install machine files for convenient use of gcc-14 backport
+  * meson: Add convenience machine files for the mold linker
+  * tests: Assert that we can compile with gcc-14 and link with mold
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 24 Jan 2025 11:34:15 +0000
+
 steamrt (3.20250122.0) sniper; urgency=medium
 
   * ABI, SDK: Add SDL 3.2.0 (steamrt/tasks#217, steamrt/tasks#554)
