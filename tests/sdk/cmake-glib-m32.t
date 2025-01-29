@@ -32,6 +32,7 @@ gcc_major=$(gcc -dumpversion)
 for cc in \
     gcc \
     "gcc-${gcc_major}" \
+    gcc-14 \
 ; do
     n=$((n + 1))
     cxx="g++${cc#gcc}"
@@ -39,6 +40,10 @@ for cc in \
     case "$cc" in
         (gcc | "gcc-${gcc_major}")
             # default version, guaranteed to be present in SDK
+            ;;
+
+        (gcc-14)
+            # backport, guaranteed to be present in SDK
             ;;
 
         (*)
