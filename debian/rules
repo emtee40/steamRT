@@ -29,10 +29,6 @@ else
 SUBST += -e '/^\[i386\]/d'
 endif
 
-ifneq ($(filter amd64 i386,$(DEB_HOST_ARCH)),)
-export PATH := $(CURDIR)/i386-cross:$(PATH)
-endif
-
 %:
 	dh $@
 
