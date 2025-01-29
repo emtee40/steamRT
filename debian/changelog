@@ -1,4 +1,4 @@
-steamrt (4.20250129.0) UNRELEASED; urgency=medium
+steamrt (4.20250129.0) medic; urgency=medium
 
   * Install sample toolchain files into /usr/share/steamrt/cmake
     - gcc.cmake, clang.cmake, gcc-VERSION.cmake, clang-VERSION.cmake
@@ -14,7 +14,7 @@ steamrt (4.20250129.0) UNRELEASED; urgency=medium
   * examples: Bump minimum cmake version to the oldest thing we ship.
     This avoids deprecation warnings with newer versions of cmake.
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 29 Jan 2025 16:05:38 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 29 Jan 2025 17:35:35 +0000
 
 steamrt (4.20250124.0) medic; urgency=medium
 
