@@ -11,7 +11,7 @@ Copyright:
 License: BSD-3-Clause and Expat
 
 Files:
- examples/meson-sdl3/hello.c
+ examples/sdl3/hello.c
 Copyright:
  2019-2024 Collabora Ltd.
  2022-2024 Sam Lantinga

@@ -19,7 +19,7 @@ trap cleanup 0 INT QUIT ABRT PIPE TERM
 
 srcdir="$(pwd)"
 cd "$tmpdir"
-cmake "$srcdir/examples/cmake-sdl"
+cmake "$srcdir/examples/sdl2"
 cd "$srcdir"
 make -C "$tmpdir" VERBOSE=1
 "$tmpdir/hello"
