@@ -30,6 +30,7 @@ python = find_program('python3', required : true)
 
 subdir('abi')
 subdir('apt-prefs')
+subdir('cmake')
 subdir('data')
 subdir('dpkg')
 subdir('fonts')
