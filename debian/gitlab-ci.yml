@@ -6,8 +6,7 @@ include:
       file: '/steam-gitlab-ci-pipeline.yml'
 
 variables:
-    # TODO: Still using the sniper SDK until steamrt3c is bootstrapped
-    BUILD_IMAGE: registry.gitlab.steamos.cloud/steamrt/sniper/sdk:beta
+    BUILD_IMAGE: docker.internal.steamos.cloud/steamrt/sdk:steamrt3c-latest
     STEAM_CI_USE_BINARIES_FROM: autopkgtest
 
 lint:
