@@ -61,7 +61,7 @@ for compiler in \
             ${compiler:+--native-file "${compiler}.txt"} \
             ${linker:+--native-file "${linker}.txt"} \
             "$tmpdir/b" \
-            "$(pwd)/examples/meson-glib" \
+            "$(pwd)/examples/glib" \
         && ninja -v -C "$tmpdir/b" \
         && "$tmpdir/b/hello" \
     ; then

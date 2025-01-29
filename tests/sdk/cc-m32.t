@@ -27,7 +27,7 @@ cleanup () {
 }
 trap cleanup 0 INT QUIT ABRT PIPE TERM
 
-cp -a examples/make-glib/* "$tmpdir"
+cp -a examples/glib/* "$tmpdir"
 
 gnu_tuple="$(dpkg-architecture -ai386 -qDEB_HOST_GNU_TYPE 2>/dev/null)"
 CC="cc -m32"
