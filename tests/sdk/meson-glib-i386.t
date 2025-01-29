@@ -64,7 +64,7 @@ for compiler in \
         meson setup \
             --cross-file "i686-linux-gnu-${compiler}.txt" \
             "$tmpdir/b" \
-            "$(pwd)/examples/meson-glib" \
+            "$(pwd)/examples/glib" \
         && ninja -v -C "$tmpdir/b" \
         && "$tmpdir/b/hello" \
         && ninja -v -C "$tmpdir/b" clean \

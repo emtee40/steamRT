@@ -20,7 +20,7 @@ trap cleanup 0 INT QUIT ABRT PIPE TERM
 # Meson wants a real locale
 export LC_ALL=C.UTF-8
 
-meson setup "$tmpdir" "$(pwd)/examples/meson-sdl"
+meson setup "$tmpdir" "$(pwd)/examples/sdl2"
 ninja -v -C "$tmpdir"
 "$tmpdir/hello"
 ninja -v -C "$tmpdir" clean
