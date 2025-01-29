@@ -20,7 +20,7 @@ trap cleanup 0 INT QUIT ABRT PIPE TERM
 export CCACHE_DIR="$tmpdir/ccache"
 ccache -s >&2
 
-cp -a examples/make-glib/* "$tmpdir"
+cp -a examples/glib/* "$tmpdir"
 
 make -C "$tmpdir" V=1 CC='ccache cc'
 "$tmpdir/hello"

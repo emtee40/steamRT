@@ -17,7 +17,7 @@ cleanup () {
 }
 trap cleanup 0 INT QUIT ABRT PIPE TERM
 
-cp -a examples/make-sdl/* "$tmpdir"
+cp -a examples/sdl2/* "$tmpdir"
 
 make -C "$tmpdir" V=1
 "$tmpdir/hello"
