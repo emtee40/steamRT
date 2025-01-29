@@ -23,6 +23,10 @@ lint:
         export DEBIAN_FRONTEND=noninteractive
         apt -y update
         apt -y install \
+            clang \
+            debhelper \
+            gcc \
+            libc6-dev \
             libglib2.0-dev \
             meson \
             mypy \
