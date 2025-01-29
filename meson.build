@@ -11,6 +11,18 @@ project(
     meson_version : '>=0.56.0',
 )
 
+major_version = '3'
+codename = 'sniper'
+
+gcc_major = '10'
+clang_major = '11'
+
+data_config = configuration_data()
+data_config.set('codename', codename)
+data_config.set('major_version', major_version)
+data_config.set('gcc_major', gcc_major)
+data_config.set('clang_major', clang_major)
+
 python = find_program('python3', required : true)
 
 subdir('abi')
