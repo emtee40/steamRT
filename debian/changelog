@@ -1,9 +1,19 @@
 steamrt (5.20250129.0) UNRELEASED; urgency=medium
 
+  * Install sample toolchain files into /usr/share/steamrt/cmake
+    - gcc.cmake, clang.cmake, gcc-VERSION.cmake, clang-VERSION.cmake
+      for native compilation
+    - gcc-m32.cmake, clang-m32.cmake, gcc-VERSION-m32.cmake
+      for i386 on x86_64 (multilib)
+    - i686-linux-gnu-{gcc,clang}{,-VERSION}.cmake
+      for i386 on x86_64 (multiarch/cross)
   * examples, tests: Add test coverage for libogg, libvorbis
     (steam-runtime#735)
+  * examples, tests: Combine all build systems for each example
+  * examples: Bump minimum cmake version to the oldest thing we ship.
+    This avoids deprecation warnings with newer versions of cmake.
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 29 Jan 2025 12:20:33 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 29 Jan 2025 16:05:38 +0000
 
 steamrt (5.20250124.0) steamrt5; urgency=medium
 
