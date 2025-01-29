@@ -26,6 +26,7 @@ data_config.set('clang_major', clang_major)
 python = find_program('python3', required : true)
 
 subdir('abi')
+subdir('cmake')
 subdir('data')
 subdir('fonts')
 subdir('meson')
