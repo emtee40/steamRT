@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: BSD-3-Clause
 # (See debian/copyright)
 
-cmake_minimum_required(VERSION 3.0)
+cmake_minimum_required(VERSION 3.18)
 project(Hello)
 include(FindPkgConfig)
 pkg_check_modules(GLIB2 REQUIRED glib-2.0)

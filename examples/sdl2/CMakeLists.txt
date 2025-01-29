@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: BSD-3-Clause
 # (See debian/copyright)
 
-cmake_minimum_required(VERSION 3.13)
+cmake_minimum_required(VERSION 3.18)
 project(Hello)
 find_package(SDL2 REQUIRED)
 include_directories(${SDL2_INCLUDE_DIRS})
