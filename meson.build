@@ -14,9 +14,14 @@ project(
 major_version = '4'
 codename = 'medic'
 
+gcc_major = '12'
+clang_major = '14'
+
 data_config = configuration_data()
 data_config.set('codename', codename)
 data_config.set('major_version', major_version)
+data_config.set('gcc_major', gcc_major)
+data_config.set('clang_major', clang_major)
 
 python = find_program('python3', required : true)
 

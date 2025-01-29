@@ -11,6 +11,8 @@
 
 gcc_major = 12
 gcc_major_plus_one = $(shell expr $(gcc_major) + 1)
+clang_major = 14
+clang_major_plus_one = $(shell expr $(clang_major) + 1)
 
 DESTDIR := $(CURDIR)/debian/tmp
 
@@ -58,4 +60,6 @@ override_dh_gencontrol:
 		-- \
 		-Vsteamrt:gcc-major=$(gcc_major) \
 		-Vsteamrt:gcc-major-plus-one=$(gcc_major_plus_one) \
+		-Vsteamrt:clang-major=$(clang_major) \
+		-Vsteamrt:clang-major-plus-one=$(clang_major_plus_one) \
 		${NULL}
