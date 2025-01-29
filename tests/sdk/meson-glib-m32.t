@@ -47,7 +47,6 @@ for compiler in \
 
         (gcc-14)
             # backport, explicitly included in SDK
-            can_use_mold=yes
             ;;
 
         (gcc-12/mold | gcc-14/mold)
