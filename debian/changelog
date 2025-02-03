@@ -1,11 +1,11 @@
 steamrt (2.20250203.0) UNRELEASED; urgency=medium
 
-  * d/control: Add SDL 3 development files
+  * d/control: Add SDL 3 and SDL3_image development files
     (steamrt/tasks#217, steamrt/tasks#573)
-  * ABI: Add SDL 3 prerelease
+  * ABI: Add SDL 3 and SDL3_image
     (steamrt/tasks#217, steamrt/tasks#573)
   * ABI: Track public symbols exposed by SDL 3
-  * examples, tests: Exercise SDL3
+  * examples, tests: Exercise SDL3 and SDL3_image
 
  -- Simon McVittie <smcv@collabora.com>  Mon, 03 Feb 2025 19:49:23 +0000
 
