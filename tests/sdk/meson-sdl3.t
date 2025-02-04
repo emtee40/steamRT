@@ -13,7 +13,9 @@ echo "1..1"
 
 tmpdir="$(mktemp -d)"
 cleanup () {
-    rm -fr "$tmpdir"
+    if [ -z "${TEST_KEEP_RESULTS-}" ]; then
+        rm -fr "$tmpdir"
+    fi
 }
 trap cleanup 0 INT QUIT ABRT PIPE TERM
 
@@ -22,10 +24,17 @@ export LC_ALL=C.UTF-8
 
 meson setup "$tmpdir" "$(pwd)/examples/sdl3"
 ninja -v -C "$tmpdir"
+
 "$tmpdir/hello"
+
 # /usr/share/pixmaps/debian-logo.png is part of the debconf package,
 # which is installed by the SDK
 xvfb-run -a "$tmpdir/showimage" -save "$tmpdir/out.bmp" -quit /usr/share/pixmaps/debian-logo.png
+
+# Part of fonts-dejavu-core. --dump outputs to the current working directory,
+# so cd into "$tmpdir" to run this.
+env --chdir="$tmpdir" xvfb-run -a "$tmpdir/showfont" --dump /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf
+
 ninja -v -C "$tmpdir" clean
 
 echo "ok 1"
