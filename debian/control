@@ -312,6 +312,7 @@ Depends:
  libsdl2-ttf-dev [!i386],
  libsdl3-dev [!i386],
  libsdl3-image-dev [!i386],
+ libsdl3-mixer-dev [!i386],
  libsdl3-ttf-dev [!i386],
  libselinux1-dev,
  libsm-dev [!i386],
