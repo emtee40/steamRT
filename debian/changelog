@@ -1,4 +1,4 @@
-steamrt (3.20250203.0) UNRELEASED; urgency=medium
+steamrt (3.20250204.0) sniper; urgency=medium
 
   * ABI: Add SDL3_image (steamrt/tasks#575)
   * SDK: Add libsdl3-image-dev (steamrt/tasks#575)
@@ -6,7 +6,7 @@ steamrt (3.20250203.0) UNRELEASED; urgency=medium
     This is a copy of the showimage example from SDL3_image.
     For simplicity, this is tested at the same time as SDL3 core.
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 03 Feb 2025 19:20:33 +0000
+ -- Simon McVittie <smcv@collabora.com>  Tue, 04 Feb 2025 15:40:40 +0000
 
 steamrt (3.20250129.0) sniper; urgency=medium
 
