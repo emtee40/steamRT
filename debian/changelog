@@ -1,4 +1,4 @@
-steamrt (4.20250203.0) UNRELEASED; urgency=medium
+steamrt (4.20250204.0) medic; urgency=medium
 
   * ABI: Add SDL3_image (primary architecture only)
     (steamrt/tasks#575)
@@ -7,8 +7,10 @@ steamrt (4.20250203.0) UNRELEASED; urgency=medium
   * examples: Add a smoke-test for SDL3_image.
     This is a copy of the showimage example from SDL3_image.
     For simplicity, this is tested at the same time as SDL3 core.
+  * tests: Remove an unused variable
+    In medic, all compilers are new enough for -fuse-ld=mold.
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 03 Feb 2025 19:22:07 +0000
+ -- Simon McVittie <smcv@collabora.com>  Tue, 04 Feb 2025 15:42:20 +0000
 
 steamrt (4.20250129.0) medic; urgency=medium
 
