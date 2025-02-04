@@ -1,3 +1,11 @@
+steamrt (5.20250204.0) UNRELEASED; urgency=medium
+
+  * Revert "Temporarily replace g++-i686-linux-gnu with a g++ -m32 wrapper"
+    The glibc 2.40 transition has finished and this cross-compiler is
+    installable again.
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 04 Feb 2025 15:45:07 +0000
+
 steamrt (5.20250129.0) steamrt5; urgency=medium
 
   * Install sample toolchain files into /usr/share/steamrt/cmake
