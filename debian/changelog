@@ -1,5 +1,12 @@
 steamrt (5.20250204.0) UNRELEASED; urgency=medium
 
+  * ABI: Add SDL3_image (primary architecture only)
+    (steamrt/tasks#575)
+  * SDK: Add libsdl3-image-dev (primary architecture only)
+    (steamrt/tasks#575)
+  * examples: Add a smoke-test for SDL3_image.
+    This is a copy of the showimage example from SDL3_image.
+    For simplicity, this is tested at the same time as SDL3 core.
   * Revert "Temporarily replace g++-i686-linux-gnu with a g++ -m32 wrapper"
     The glibc 2.40 transition has finished and this cross-compiler is
     installable again.
