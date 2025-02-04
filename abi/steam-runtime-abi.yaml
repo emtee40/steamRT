@@ -499,6 +499,15 @@ shared_libraries:
         - 'SDL3_image_0.0.0'
         - '!'
         - '*'
+  - libSDL3_ttf.so.0:
+      public_symbols:
+        - 'TTF_*'
+        - '!'
+        - '!*'
+      public_symbol_versions:
+        - 'SDL3_ttf_0.0.0'
+        - '!'
+        - '*'
   - libselinux.so.1:
       multiarch: true   # for GLib
   - libSM.so.6
