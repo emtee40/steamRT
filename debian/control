@@ -129,6 +129,7 @@ Depends:
  libsdl2-tests,
  libsdl3-image-tests,
  libsdl3-tests,
+ libsdl3-ttf-tests,
  libsteam-runtime-tools-0-tests,
  libtool,
  libtool-bin,
