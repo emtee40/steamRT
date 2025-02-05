@@ -11,9 +11,18 @@ Copyright:
 License: BSD-3-Clause and Expat
 
 Files:
+ examples/data/audio.oga
+Copyright:
+ The ALSA developers
+License: GPL-2+
+Comment:
+ Originally from alsa-utils, via sound-theme-freedesktop
+
+Files:
  examples/sdl3/editbox.c
  examples/sdl3/editbox.h
  examples/sdl3/hello.c
+ examples/sdl3/playwave.c
  examples/sdl3/showimage.c
  examples/sdl3/showfont.c
 Copyright:
