@@ -27,6 +27,9 @@ ninja -v -C "$tmpdir"
 
 "$tmpdir/hello"
 
+# This just checks that it doesn't crash
+env SDL_AUDIO_DRIVER=dummy "$tmpdir/playwave" examples/data/audio.oga
+
 # /usr/share/pixmaps/debian-logo.png is part of the debconf package,
 # which is installed by the SDK
 xvfb-run -a "$tmpdir/showimage" -save "$tmpdir/out.bmp" -quit /usr/share/pixmaps/debian-logo.png
