@@ -142,6 +142,7 @@ Depends:
  fish,
  flex,
  flip,
+ fonts-dejavu-core,
  g++,
  g++-5,
  g++-5-multilib,
