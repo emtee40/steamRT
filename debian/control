@@ -113,6 +113,7 @@ Depends:
  fish,
  flex,
  flip,
+ fonts-dejavu-core,
  g++,
  g++-${steamrt:gcc-major}-multilib [amd64 i386],
  g++-i686-linux-gnu [amd64],
