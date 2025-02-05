@@ -166,6 +166,8 @@ Depends:
  gperf,
  less,
  libcap2-bin,
+ libsdl2-tests,
+ libsdl3-tests,
  libsteam-runtime-tools-0-tests,
  libtool,
  libtool-bin,
