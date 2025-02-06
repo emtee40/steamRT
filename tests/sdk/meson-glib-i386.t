@@ -37,12 +37,17 @@ for compiler in \
     gcc \
     gcc-9 \
     gcc-10 \
+    gcc-14 \
 ; do
     n=$((n + 1))
 
     case "$compiler" in
         (clang | clang-11 | gcc | gcc-10)
             # default version, guaranteed to be present in SDK
+            ;;
+
+        (gcc-14)
+            # backport, guaranteed to be present in SDK
             ;;
 
         (gcc*)
