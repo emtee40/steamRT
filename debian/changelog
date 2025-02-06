@@ -1,3 +1,19 @@
+steamrt (3.c.20250206.0) steamrt3c; urgency=medium
+
+  * SDK: Generate -m32 wrappers for i686-linux-gnu-gcc-14, etc. on x86_64.
+    These provide a straightforward way to compile 32-bit x86 code without
+    needing to build a separate cross-compiler. (steamrt/tasks#662)
+  * cmake: Provide an i686-linux-gcc-14.cmake toolchain file
+    (use via cmake
+    -DCMAKE_TOOLCHAIN_FILE=/usr/share/steamrt/cmake/i686-linux-gnu-gcc-14.cmake)
+  * meson: Provide an i686-linux-gnu-gcc-14.txt cross-file
+    (use via meson setup --cross-file i686-linux-gnu-gcc-14.txt)
+  * tests: Systematically test all i686-linux-gnu C, C++ compilers in a loop
+  * tests: Systematically check all the names of the gcc-14 backport
+  * CI: Use an internal steamrt3c image
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 06 Feb 2025 14:59:53 +0000
+
 steamrt (3.c.20250129.0) steamrt3c; urgency=medium
 
   * SDK: Preinstall gcc-14-monolithic.
