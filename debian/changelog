@@ -1,17 +1,25 @@
-steamrt (5.20250204.0) UNRELEASED; urgency=medium
+steamrt (5.20250206.0) UNRELEASED; urgency=medium
 
   * ABI: Add SDL3_image (primary architecture only)
     (steamrt/tasks#575)
+  * ABI: Add libsdl2-compat.
+    This allows running SDL 2 games with SDL 3 on an opt-in basis, by
+    setting SDL_DYNAMIC_API to a suitable value. (steamrt/tasks#579)
   * SDK: Add libsdl3-image-dev (primary architecture only)
     (steamrt/tasks#575)
+  * SDK: Revert "Temporarily replace g++-i686-linux-gnu with a g++ -m32
+    wrapper".
+    The glibc 2.40 transition has finished and this cross-compiler is
+    installable again.
+  * SDK: Install SDL 2, SDL 3, SDL3_image and sdl2-compat automated and
+    manual tests.
+    These have no dependencies that aren't already in the SDK, and are
+    convenient for manual testing.
   * examples: Add a smoke-test for SDL3_image.
     This is a copy of the showimage example from SDL3_image.
     For simplicity, this is tested at the same time as SDL3 core.
-  * Revert "Temporarily replace g++-i686-linux-gnu with a g++ -m32 wrapper"
-    The glibc 2.40 transition has finished and this cross-compiler is
-    installable again.
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 04 Feb 2025 15:45:07 +0000
+ -- Simon McVittie <smcv@collabora.com>  Thu, 06 Feb 2025 15:12:08 +0000
 
 steamrt (5.20250129.0) steamrt5; urgency=medium
 
