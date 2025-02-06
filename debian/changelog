@@ -1,3 +1,20 @@
+steamrt (3.20250206.0) sniper; urgency=medium
+
+  * SDK: Install SDL 2, SDL 3 and SDL3_image automated and manual tests.
+    These have no dependencies that aren't already in the SDK, and are
+    convenient for manual testing.
+  * SDK: Generate -m32 wrappers for i686-linux-gnu-gcc-14, etc. on x86_64.
+    These provide a straightforward way to compile 32-bit x86 code without
+    needing to build a separate cross-compiler. (steamrt/tasks#662)
+  * cmake: Provide an i686-linux-gcc-14.cmake toolchain file
+    (cmake --toolchain=/usr/share/steamrt/cmake/i686-linux-gnu-gcc-14.cmake)
+  * meson: Provide an i686-linux-gnu-gcc-14.txt cross-file
+    (meson setup --cross-file=i686-linux-gnu-gcc-14.txt)
+  * tests: Systematically test all i686-linux-gnu C, C++ compilers in a loop
+  * tests: Systematically check all the names of the gcc-14 backport
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 06 Feb 2025 15:03:14 +0000
+
 steamrt (3.20250204.0) sniper; urgency=medium
 
   * ABI: Add SDL3_image (steamrt/tasks#575)
