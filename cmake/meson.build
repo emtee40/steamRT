@@ -34,7 +34,7 @@ if host_machine.cpu_family() in ['x86_64', 'x86']
 
     foreach compiler : [
         { 'prefix': 'gcc', 'suffix': '-m32', 'versions': [gcc_major, '14'], },
-        { 'prefix': 'i686-linux-gnu-gcc', 'versions': [gcc_major], },
+        { 'prefix': 'i686-linux-gnu-gcc', 'versions': [gcc_major, '14'], },
         { 'prefix': 'i686-linux-gnu-clang', 'versions': [clang_major], },
     ]
         prefix = compiler['prefix']

@@ -35,12 +35,17 @@ for cc in \
     "clang-${clang_major}" \
     gcc \
     "gcc-${gcc_major}" \
+    gcc-14 \
 ; do
     n=$((n + 1))
 
     case "$cc" in
         (clang | "clang-${clang_major}" | gcc | "gcc-${gcc_major}")
             # default version, guaranteed to be present in SDK
+            ;;
+
+        (gcc-14)
+            # backport, guaranteed to be present in SDK
             ;;
 
         (*)
