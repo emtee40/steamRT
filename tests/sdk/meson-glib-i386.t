@@ -34,12 +34,17 @@ for compiler in \
     clang-14 \
     gcc \
     gcc-12 \
+    gcc-14 \
 ; do
     n=$((n + 1))
 
     case "$compiler" in
         (clang | clang-14 | gcc | gcc-12)
             # default version, guaranteed to be present in SDK
+            ;;
+
+        (gcc-14)
+            # backport, guaranteed to be present in SDK
             ;;
 
         (gcc*)
