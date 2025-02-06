@@ -1,0 +1,4 @@
+[amd64] usr/lib/gcc-14/bin/i686-linux-gnu-*
+[amd64] usr/bin/i686-linux-gnu-*
+usr/share/meson
+usr/share/steamrt/cmake

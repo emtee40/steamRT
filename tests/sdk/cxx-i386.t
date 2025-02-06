@@ -40,6 +40,7 @@ for compiler in \
     "clang-${clang_major}" \
     gcc \
     "gcc-${gcc_major}" \
+    gcc-14 \
 ; do
     n=$((n + 1))
 
