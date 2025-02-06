@@ -130,6 +130,7 @@ Depends:
  gperf,
  less,
  libcap2-bin,
+ libsdl2-compat-tests,
  libsdl2-tests,
  libsdl3-image-tests,
  libsdl3-tests,
