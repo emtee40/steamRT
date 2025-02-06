@@ -1,4 +1,4 @@
-steamrt (5.20250206.0) UNRELEASED; urgency=medium
+steamrt (5.20250206.0) steamrt5; urgency=medium
 
   * ABI: Add SDL3_image (primary architecture only)
     (steamrt/tasks#575)
@@ -18,8 +18,9 @@ steamrt (5.20250206.0) UNRELEASED; urgency=medium
   * examples: Add a smoke-test for SDL3_image.
     This is a copy of the showimage example from SDL3_image.
     For simplicity, this is tested at the same time as SDL3 core.
+  * tests: Systematically test all i686-linux-gnu C, C++ compilers in a loop
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 06 Feb 2025 15:12:08 +0000
+ -- Simon McVittie <smcv@collabora.com>  Thu, 06 Feb 2025 15:31:06 +0000
 
 steamrt (5.20250129.0) steamrt5; urgency=medium
 
