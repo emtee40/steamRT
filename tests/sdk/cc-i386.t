@@ -19,8 +19,6 @@ case "$(dpkg --print-architecture)" in
         ;;
 esac
 
-echo "1..2"
-
 tmpdir="$(mktemp -d)"
 cleanup () {
     rm -fr "$tmpdir"
@@ -29,28 +27,51 @@ trap cleanup 0 INT QUIT ABRT PIPE TERM
 
 cp -a examples/glib/* "$tmpdir"
 
+n=0
+failed=
 gnu_tuple="$(dpkg-architecture -ai386 -qDEB_HOST_GNU_TYPE 2>/dev/null)"
-CC="${gnu_tuple}-gcc"
-CXX="${gnu_tuple}-g++"
+gcc_major=$(gcc -dumpversion)
+clang_major=$(clang -dumpversion | cut -d. -f1)
 PKG_CONFIG="${gnu_tuple}-pkg-config"
 
-make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG"
-file "$tmpdir/hello"
-grep -F /lib/ld-linux.so.2 "$tmpdir/hello"
-"$tmpdir/hello"
-make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG" clean
+for compiler in \
+    clang \
+    "clang-${clang_major}" \
+    gcc \
+    "gcc-${gcc_major}" \
+; do
+    n=$((n + 1))
 
-echo "ok 1 - gcc"
+    case "$compiler" in
+        (gcc | gcc-*)
+            CC="${gnu_tuple}-${compiler}"
+            CXX="${gnu_tuple}-g++${compiler#gcc}"
+            ;;
 
-CC="clang --target=${gnu_tuple}"
-CXX="clang++ --target=${gnu_tuple}"
+        (clang | clang-*)
+            CC="$compiler --target=${gnu_tuple}"
+            CXX="clang++${compiler#clang} --target=${gnu_tuple}"
+            ;;
 
-make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG"
-file "$tmpdir/hello"
-grep -F /lib/ld-linux.so.2 "$tmpdir/hello"
-"$tmpdir/hello"
-make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG" clean
+        (*)
+            echo "internal error: unrecognized compiler" >&2
+            exit 2
+            ;;
+    esac
 
-echo "ok 2 - clang"
+    make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG"
+    file "$tmpdir/hello"
+    grep -F /lib/ld-linux.so.2 "$tmpdir/hello"
+    "$tmpdir/hello"
+    make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG" clean
+
+    echo "ok $n - $CC"
+done
+
+echo "1..$n"
+
+if [ -n "$failed" ]; then
+    exit 1
+fi
 
 # vim:set sw=4 sts=4 et ft=sh:
