@@ -1,3 +1,18 @@
+steamrt (4.20250217.1) UNRELEASED; urgency=medium
+
+  * ABI: Add SDL3_ttf (primary architecture only) (steamrt/tasks#576)
+  * SDK: add libsdl3-ttf-dev (not for i386) (steamrt/tasks#576)
+  * SDK: add libsdl3-ttf-tests (steamrt/tasks#576)
+  * SDK: Specifically include fonts-dejavu-core.
+    In practice the SDK already includes this, as the most-preferred of
+    several alternative dependencies from fontconfig-config. If we fix
+    the dependency to be specifically this, then we can rely on it in
+    automated smoke-tests.
+  * examples, tests: Exercise compiling a demo program against SDL3_ttf.
+    This is the showfont example from SDL3_ttf.
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 17 Feb 2025 16:45:43 +0000
+
 steamrt (4.20250217.0) medic; urgency=medium
 
   * Experimental support for portability to non-x86 architectures
