@@ -1,3 +1,11 @@
+steamrt (3.c.20250217.1) steamrt3c; urgency=medium
+
+  * SDK: Treat ltrace as x86-specific.
+    It isn't available on all Debian architectures, and is non-essential.
+    (steamrt/tasks#675)
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 17 Feb 2025 20:03:19 +0000
+
 steamrt (3.c.20250217.0) steamrt3c; urgency=medium
 
   * Experimental support for portability to non-x86 architectures
