@@ -112,6 +112,18 @@ def main() -> None:
             ):
                 continue
 
+            if (
+                lib.only_architectures
+                and multiarch_tuple not in lib.only_architectures
+            ):
+                    continue
+
+            if (
+                lib.not_architectures
+                and multiarch_tuple in lib.not_architectures
+            ):
+                    continue
+
             for libdir in (
                 os.path.join('/lib', multiarch_tuple),
                 os.path.join('/usr/lib', multiarch_tuple),
