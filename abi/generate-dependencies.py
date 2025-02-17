@@ -19,7 +19,7 @@ from steamrt_abi import AbiData
 
 def main() -> None:
     multiarch_tuple = sys.argv[1]
-    abi = AbiData(sys.argv[2])
+    abi = AbiData(sys.argv[2], multiarch_tuple)
 
     debs = set()    # type: Set[str]
 
