@@ -1,3 +1,16 @@
+steamrt (4.20250217.0) UNRELEASED; urgency=medium
+
+  * Experimental support for portability to non-x86 architectures
+    (steamrt/tasks#675)
+    - ABI: Cope with being run on as-yet-unknown architectures
+    - SDK: Only install multilib gcc on x86
+    - SDK: Only install gcc-14-monolithic on amd64
+    - SDK: Only install libcapsule on x86
+    - ABI: Add basic support for architecture-specific libraries
+    - ABI: libdrm_intel.so.1 is x86-only
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 17 Feb 2025 14:57:00 +0000
+
 steamrt (4.20250206.0) medic; urgency=medium
 
   * ABI: Add libsdl2-compat.
