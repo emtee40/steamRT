@@ -1,3 +1,11 @@
+steamrt (3.20250217.1) sniper; urgency=medium
+
+  * SDK: Treat ltrace as x86-specific.
+    It isn't available on all Debian architectures, and is non-essential.
+    (steamrt/tasks#675)
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 17 Feb 2025 20:04:08 +0000
+
 steamrt (3.20250217.0) sniper; urgency=medium
 
   * ABI: Add libsdl2-compat.
