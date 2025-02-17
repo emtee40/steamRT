@@ -162,7 +162,11 @@ class AbiData:
     """
     The ABI of the Steam Runtime.
     """
-    def __init__(self, filename: str = '') -> None:
+    def __init__(
+        self,
+        filename: str = '',
+        native_architecture: str = ''
+    ) -> None:
         self.shared_libraries = {}      # type: Mapping[str, Library]
         self.architectures = {}         # type: Mapping[str, Architecture]
 
@@ -181,6 +185,15 @@ class AbiData:
 
         for arch, data in self.data['architectures'].items():
             self.architectures[arch] = Architecture(arch, data)
+
+        if (
+            native_architecture
+            and native_architecture not in self.architectures
+        ):
+            self.architectures[native_architecture] = Architecture(
+                native_architecture,
+                dict(multiarch_tuple=native_architecture),
+            )
 
         for item in self.data['shared_libraries']:
             lib = Library(item)
