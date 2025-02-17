@@ -1,5 +1,9 @@
-steamrt (3.20250217.0) UNRELEASED; urgency=medium
+steamrt (3.20250217.0) sniper; urgency=medium
 
+  * ABI: Add libsdl2-compat.
+    This allows running SDL 2 games with SDL 3 on an opt-in basis, by
+    setting SDL_DYNAMIC_API to a suitable value (steamrt/tasks#579)
+  * SDK: Add sdl2-compat automated and manual tests
   * Experimental support for portability to non-x86 architectures
     (steamrt/tasks#675)
     - ABI: Cope with being run on as-yet-unknown architectures
@@ -9,7 +13,7 @@ steamrt (3.20250217.0) UNRELEASED; urgency=medium
     - ABI: Add basic support for architecture-specific libraries
     - ABI: libdrm_intel.so.1 is x86-only
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 17 Feb 2025 15:00:18 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 17 Feb 2025 16:40:45 +0000
 
 steamrt (3.20250206.0) sniper; urgency=medium
 
