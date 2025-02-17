@@ -25,6 +25,18 @@ def main() -> None:
 
     for lib in abi.shared_libraries.values():
         if (
+            lib.only_architectures
+            and multiarch_tuple not in lib.only_architectures
+        ):
+                continue
+
+        if (
+            lib.not_architectures
+            and multiarch_tuple in lib.not_architectures
+        ):
+                continue
+
+        if (
             lib.generate_dependency
             and (
                 lib.multiarch
