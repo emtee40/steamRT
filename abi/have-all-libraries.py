@@ -15,17 +15,20 @@ logger = logging.getLogger('have-all-libraries')
 
 
 def main() -> None:
+    native_architecture = subprocess.check_output([
+        'dpkg-architecture', '-qDEB_HOST_MULTIARCH',
+    ], universal_newlines=True).strip('\n')
+
     abi = AbiData(
         os.path.join(
             os.path.dirname(__file__),
             'steam-runtime-abi.yaml',
-        )
+        ),
+        native_architecture,
     )
     failed = False
 
-    multiarchs = sys.argv[1:] or [subprocess.check_output([
-        'dpkg-architecture', '-qDEB_HOST_MULTIARCH',
-    ], universal_newlines=True).strip('\n')]
+    multiarchs = sys.argv[1:] or [native_architecture]
 
     for multiarch in multiarchs:
         for lib in abi.shared_libraries.values():
