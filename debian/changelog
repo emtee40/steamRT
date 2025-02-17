@@ -1,4 +1,4 @@
-steamrt (3.c.20250217.0) UNRELEASED; urgency=medium
+steamrt (3.c.20250217.0) steamrt3c; urgency=medium
 
   * Experimental support for portability to non-x86 architectures
     (steamrt/tasks#675)
@@ -9,7 +9,7 @@ steamrt (3.c.20250217.0) UNRELEASED; urgency=medium
     - ABI: Add basic support for architecture-specific libraries
     - ABI: libdrm_intel.so.1 is x86-only
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 17 Feb 2025 14:58:49 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 17 Feb 2025 16:39:14 +0000
 
 steamrt (3.c.20250206.0) steamrt3c; urgency=medium
 
