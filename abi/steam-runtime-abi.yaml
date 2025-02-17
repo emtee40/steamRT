@@ -148,6 +148,9 @@ shared_libraries:
         - '!'
         - '*'
   - libdrm_intel.so.1:
+      only_architectures:
+        - i386-linux-gnu
+        - x86_64-linux-gnu
       compare_by:
         - name
         - symbols
