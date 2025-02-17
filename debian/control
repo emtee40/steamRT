@@ -125,7 +125,7 @@ Depends:
  libtool,
  libtool-bin,
  lldb,
- ltrace,
+ ltrace [amd64 i386],
  make,
  meson,
  mold,
