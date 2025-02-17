@@ -70,6 +70,10 @@ class Library:
             self.multiarch = v.get(
                 'multiarch', False,
             )                                       # type: bool
+            self.not_architectures = v.get(
+                'not_architectures', [])            # type: List[str]
+            self.only_architectures = v.get(
+                'only_architectures', [])           # type: List[str]
             self.public_symbol_versions = v.get(
                 'public_symbol_versions', []
             )                                       # type: List[str]
