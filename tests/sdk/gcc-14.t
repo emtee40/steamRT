@@ -31,6 +31,14 @@ trap cleanup 0 INT QUIT ABRT PIPE TERM
 MAJOR_VERSION=14
 DEB_BUILD_GNU_TYPE="$(dpkg-architecture -qDEB_BUILD_GNU_TYPE)"
 i386_gnu_type="$(dpkg-architecture -ai386 -qDEB_HOST_GNU_TYPE 2>/dev/null)"
+arch="$(dpkg --print-architecture)"
+
+case "$arch" in
+    (i386)
+        echo "1..0 # SKIP - not supported on i386"
+        exit 0
+        ;;
+esac
 
 cat > "$tmpdir/t.c" <<EOF
 #include <stdio.h>
@@ -96,7 +104,7 @@ for prefix in "" "${DEB_BUILD_GNU_TYPE}-"; do
     ok "ran C++"
 done
 
-if [ "$(dpkg --print-architecture)" = amd64 ]; then
+if [ "$arch" = amd64 ]; then
     CC="gcc-$MAJOR_VERSION"
     CXX="g++-$MAJOR_VERSION"
 
@@ -179,7 +187,7 @@ for suffix in "" "-$MAJOR_VERSION"; do
         ok "ran C++"
     done
 
-    if [ "$(dpkg --print-architecture)" = amd64 ]; then
+    if [ "$arch" = amd64 ]; then
         CC="gcc${suffix}"
         CXX="g++${suffix}"
 

@@ -7,7 +7,9 @@ set -e
 set -u
 set -x
 
-case "$(dpkg --print-architecture)" in
+arch="$(dpkg --print-architecture)"
+
+case "$arch" in
     (amd64|i386)
         ;;
     (*)
@@ -39,6 +41,13 @@ for compiler in \
 ; do
     n=$((n + 1))
     linker=
+
+    case "$arch:$compiler" in
+        (i386:gcc-14*)
+            echo "ok $n - $compiler # SKIP not supported on i386"
+            continue
+            ;;
+    esac
 
     case "$compiler" in
         (gcc | gcc-12)
