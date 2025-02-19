@@ -120,7 +120,7 @@ Depends:
  gcc (>= 4:${steamrt:gcc-major}),
  gcc (<< 4:${steamrt:gcc-major-plus-one}),
  gcc-${steamrt:gcc-major}-multilib [amd64 i386],
- gcc-14-monolithic [amd64],
+ gcc-14-monolithic [!i386],
  gcc-i686-linux-gnu [amd64],
  gdb,
  gdb-multiarch,
