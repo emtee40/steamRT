@@ -8,7 +8,6 @@ if host_machine.cpu_family() in ['x86_64', 'x86']
         'gcc-m32.txt',
         'gcc-9-m32.txt',
         'gcc-10-m32.txt',
-        'gcc-14-m32.txt',
         'i686-linux-gnu-clang.txt',
         'i686-linux-gnu-clang-9.txt',
         'i686-linux-gnu-clang-11.txt',
@@ -16,8 +15,15 @@ if host_machine.cpu_family() in ['x86_64', 'x86']
         'i686-linux-gnu-gcc.txt',
         'i686-linux-gnu-gcc-9.txt',
         'i686-linux-gnu-gcc-10.txt',
-        'i686-linux-gnu-gcc-14.txt',
         'mold.txt',
+        install_dir : get_option('datadir') / 'meson' / 'cross',
+    )
+endif
+
+if host_machine.cpu_family() == 'x86_64'
+    install_data(
+        'gcc-14-m32.txt',
+        'i686-linux-gnu-gcc-14.txt',
         install_dir : get_option('datadir') / 'meson' / 'cross',
     )
 endif
