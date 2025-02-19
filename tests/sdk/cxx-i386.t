@@ -10,7 +10,9 @@ set -x
 # Test that we can compile a simple C++ project using make and a
 # compiler that targets i386.
 
-case "$(dpkg --print-architecture)" in
+arch="$(dpkg --print-architecture)"
+
+case "$arch" in
     (amd64|i386)
         ;;
     (*)
@@ -48,6 +50,11 @@ for compiler in \
         (gcc | gcc-*)
             CC="${gnu_tuple}-${compiler}"
             CXX="${gnu_tuple}-g++${compiler#gcc}"
+
+            if [ "${compiler}:${arch}" = "gcc-14:i386" ]; then
+                echo "ok $n - $CC # SKIP not supported on i386"
+                continue
+            fi
             ;;
 
         (clang | clang-*)

@@ -7,7 +7,9 @@ set -e
 set -u
 set -x
 
-case "$(dpkg --print-architecture)" in
+arch="$(dpkg --print-architecture)"
+
+case "$arch" in
     (amd64|i386)
         ;;
     (*)
@@ -43,7 +45,11 @@ for cc in \
             ;;
 
         (gcc-14)
-            # backport, guaranteed to be present in SDK
+            # backport, supported on all architectures except i386
+            if [ "$arch" = i386 ]; then
+                echo "ok $n - $cc # SKIP not supported on i386"
+                continue
+            fi
             ;;
 
         (*)
