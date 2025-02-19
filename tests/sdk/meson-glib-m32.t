@@ -7,7 +7,9 @@ set -e
 set -u
 set -x
 
-case "$(dpkg --print-architecture)" in
+arch="$(dpkg --print-architecture)"
+
+case "$arch" in
     (amd64|i386)
         ;;
     (*)
@@ -50,7 +52,12 @@ for compiler in \
                 ;;
 
             (gcc-14)
-                # backport, explicitly included in SDK
+                case "$arch" in
+                    (i386)
+                        echo "ok $n - $compiler # SKIP not supported on i386"
+                        continue
+                        ;;
+                esac
                 can_use_mold=yes
                 ;;
 

@@ -20,6 +20,7 @@ export LC_ALL=C.UTF-8
 
 n=0
 failed=
+arch="$(dpkg --print-architecture)"
 
 for compiler in \
     '' \
@@ -36,6 +37,13 @@ for compiler in \
 ; do
     n=$((n + 1))
     linker=
+
+    case "$arch:$compiler" in
+        (i386:gcc-14*)
+            echo "ok $n - $compiler # SKIP not supported on i386"
+            continue
+            ;;
+    esac
 
     case "$compiler" in
         ('' | clang | clang-11 | gcc | gcc-10)
