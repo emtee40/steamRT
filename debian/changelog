@@ -1,3 +1,13 @@
+steamrt (3.c.20250220.0) steamrt3c; urgency=medium
+
+  * SDK: Install gcc-14-monolithic on any architecture except i386
+  * SDK: Don't install gcc-14 native- and cross-files on i386
+  * SDK: Don't install toolchain files for gcc-14 on i386
+  * tests: Don't expect gcc-14 to be present on i386
+  * meson: Generate native and cross files from templates
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 20 Feb 2025 19:51:05 +0000
+
 steamrt (3.c.20250217.1) steamrt3c; urgency=medium
 
   * SDK: Treat ltrace as x86-specific.
