@@ -65,10 +65,16 @@ shared_libraries:
       multiarch: true
   - libCg.so:
       multiarch: true
+      only_architectures:
+        - i386-linux-gnu
+        - x86_64-linux-gnu
   - libCgGL.so:
       hidden_dependencies:
         - libGL.so.1
       multiarch: true
+      only_architectures:
+        - i386-linux-gnu
+        - x86_64-linux-gnu
   - libc.so.6: &libc6
       deb: libc6
       from_host_system: true
