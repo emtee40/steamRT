@@ -1,6 +1,0 @@
-[constants]
-clang_suffix = '-11'
-
-[binaries]
-c = 'clang' + clang_suffix
-cpp = 'clang++' + clang_suffix

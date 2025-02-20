@@ -1,6 +1,0 @@
-[constants]
-gcc_suffix = '-10'
-
-[binaries]
-c = 'gcc' + gcc_suffix
-cpp = 'g++' + gcc_suffix

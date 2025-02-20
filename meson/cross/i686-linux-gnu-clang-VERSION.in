@@ -1,3 +1,6 @@
+# Copyright © 2018-2025 Collabora Ltd.
+# SPDX-License-Identifier: MIT
+
 [constants]
 DEB_HOST_ARCH = 'i386'
 DEB_HOST_ARCH_ABI = 'base'
@@ -10,7 +13,7 @@ DEB_HOST_GNU_CPU = 'i686'
 DEB_HOST_GNU_SYSTEM = 'linux-gnu'
 DEB_HOST_GNU_TYPE = 'i686-linux-gnu'
 DEB_HOST_MULTIARCH = 'i386-linux-gnu'
-clang_suffix = '-11'
+clang_suffix = '-@VERSION@'
 binutils_suffix = ''
 
 [binaries]
