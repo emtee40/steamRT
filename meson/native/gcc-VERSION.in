@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: MIT
 
 [constants]
-gcc_suffix = '-14'
+gcc_suffix = '-@VERSION@'
 
 [binaries]
 c = 'gcc' + gcc_suffix
