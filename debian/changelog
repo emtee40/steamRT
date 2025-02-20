@@ -1,3 +1,19 @@
+steamrt (4.20250220.0) medic; urgency=medium
+
+  * ABI: Only expect to find libquadmath0 on x86
+  * SDK: Specifically include fonts-dejavu-core.
+    In practice the SDK already includes this, as the most-preferred of
+    several alternative dependencies from fontconfig-config. If we fix
+    the dependency to be specifically this, then we can rely on it in
+    automated smoke-tests.
+  * SDK: Install gcc-14-monolithic on any architecture except i386
+  * SDK: Don't install gcc-14 native- and cross-files on i386
+  * SDK: Don't install toolchain files for gcc-14 on i386
+  * tests: Don't expect gcc-14 to be present on i386
+  * SDK: Generate versioned native and cross files from templates
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 20 Feb 2025 19:48:39 +0000
+
 steamrt (4.20250217.1) medic; urgency=medium
 
   * SDK: Treat ltrace as x86-specific.
