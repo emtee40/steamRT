@@ -1,3 +1,14 @@
+steamrt (5.20250220.0) steamrt5; urgency=medium
+
+  * ABI: Only expect to find libquadmath0 on x86
+  * SDK: Specifically include fonts-dejavu-core.
+    In practice the SDK already includes this, as the most-preferred of
+    several alternative dependencies from fontconfig-config. If we fix
+    the dependency to be specifically this, then we can rely on it in
+    automated smoke-tests.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 20 Feb 2025 19:47:48 +0000
+
 steamrt (5.20250217.0) steamrt5; urgency=medium
 
   * Experimental support for portability to non-x86 architectures
