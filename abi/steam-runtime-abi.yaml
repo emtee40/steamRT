@@ -615,6 +615,9 @@ shared_libraries:
   - libQt5Widgets.so.5
   - libQt5X11Extras.so.5
   - libquadmath.so.0:
+      only_architectures:
+        - i386-linux-gnu
+        - x86_64-linux-gnu
       multiarch: true
   - libsamplerate.so.0:
       multiarch: true
