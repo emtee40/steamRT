@@ -1,3 +1,21 @@
+steamrt (2.20250225.0) UNRELEASED; urgency=medium
+
+  * d/control: Move Toolbx requirements to their own metapackage.
+    This makes it a bit more obvious where some of our requirements
+    came from. (steamrt/tasks#634)
+  * SDK: Install SDL 2, 3 and sdl2-compat automated and manual tests
+  * SDK: Specifically include fonts-dejavu-core
+  * ABI: Add SDL 3 runtime libraries, to support testing of sdl2-compat.
+    The corresponding development files are intentionally not included
+    in the SDK, and satellite libraries such as SDL_image are also
+    intentionally not included: early adopters of SDL 3 should build
+    games in Steam Runtime 3 'sniper' instead. (steamrt/tasks#573)
+  * ABI: Add libsdl2-compat.
+    This allows running SDL 2 games with SDL 3 on an opt-in basis,
+    by setting SDL_DYNAMIC_API to a suitable value (steamrt/tasks#573)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 25 Feb 2025 17:30:41 +0000
+
 steamrt (2.20250116.0) soldier; urgency=medium
 
   * meson: Add pkg-config field next to deprecated pkgconfig
