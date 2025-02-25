@@ -1,3 +1,9 @@
+steamrt (3.c.20250225.0) steamrt3c; urgency=medium
+
+  * tests: Don't assert that ltrace is available on non-x86
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 25 Feb 2025 12:17:39 +0000
+
 steamrt (3.c.20250220.0) steamrt3c; urgency=medium
 
   * SDK: Install gcc-14-monolithic on any architecture except i386
