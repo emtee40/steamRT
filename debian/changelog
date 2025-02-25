@@ -1,3 +1,12 @@
+steamrt (3.20250225.0) sniper; urgency=medium
+
+  * d/control: Move Toolbx requirements to their own metapackage.
+    This makes it a bit more obvious where some of our requirements
+    came from. (steamrt/tasks#634)
+  * tests: Don't assert that ltrace is available on non-x86
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 25 Feb 2025 12:16:41 +0000
+
 steamrt (3.20250220.0) sniper; urgency=medium
 
   * ABI: Only expect to find libquadmath0 on x86
