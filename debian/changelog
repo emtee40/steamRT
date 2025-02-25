@@ -1,4 +1,4 @@
-steamrt (2.20250225.0) UNRELEASED; urgency=medium
+steamrt (2.20250225.0) soldier; urgency=medium
 
   * d/control: Move Toolbx requirements to their own metapackage.
     This makes it a bit more obvious where some of our requirements
@@ -14,7 +14,7 @@ steamrt (2.20250225.0) UNRELEASED; urgency=medium
     This allows running SDL 2 games with SDL 3 on an opt-in basis,
     by setting SDL_DYNAMIC_API to a suitable value (steamrt/tasks#573)
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 25 Feb 2025 17:30:41 +0000
+ -- Simon McVittie <smcv@collabora.com>  Tue, 25 Feb 2025 17:35:21 +0000
 
 steamrt (2.20250116.0) soldier; urgency=medium
 
