@@ -9,6 +9,16 @@ set -x
 
 # Test that ltrace works.
 
+case "$(dpkg --print-architecture)" in
+    (amd64|i386)
+        ;;
+    (*)
+        # ltrace is not available on several non-x86 architectures
+        echo "1..0 # SKIP - not x86"
+        exit 0
+        ;;
+esac
+
 echo "1..2"
 
 ltrace="$(command -v ltrace)"
