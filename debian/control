@@ -237,8 +237,6 @@ Depends:
  libcairo2-dev [!i386],
  libcap-dev [!i386],
  libcapstone-dev,
- libcapsule-dev [amd64 i386],
- libcapsule-tools-relocatable [amd64 i386],
  libcups2-dev [!i386],
  libcupsimage2-dev [!i386],
  libcurl4-openssl-dev (>= 7.86.0) [!i386],
