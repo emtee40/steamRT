@@ -1,3 +1,11 @@
+steamrt (4.20250227.1) medic; urgency=medium
+
+  * d/control: Drop libcapsule entirely.
+    We don't actually need this: pressure-vessel has its own copy of
+    the subset that it needs.
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 27 Feb 2025 19:01:08 +0000
+
 steamrt (4.20250227.0) medic; urgency=medium
 
   * Platform: libcapsule-tools-relocatable is x86-only
