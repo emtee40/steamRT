@@ -270,8 +270,7 @@ shared_libraries:
       deb: libexpat1
   - libffi.so.8:
       multiarch: true   # for GLib
-  - libFLAC.so.12:
-      deb: libflac12t64
+  - libFLAC.so.14
   - libfl.so.2:
       # Relies on host application providing yylex() symbol
       check_loadable: false
