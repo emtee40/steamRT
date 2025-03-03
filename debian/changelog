@@ -1,3 +1,11 @@
+steamrt (5.20250303.0) UNRELEASED; urgency=medium
+
+  * ABI: Replace libFLAC.so.12 with libFLAC.so.14
+  * ABI: Regenerate expectations
+  * Fix lint warnings in maintenance scripts
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 03 Mar 2025 14:20:12 +0000
+
 steamrt (5.20250225.0) steamrt5; urgency=medium
 
   * d/control: Move Toolbx requirements to their own metapackage.
