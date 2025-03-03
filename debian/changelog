@@ -1,3 +1,9 @@
+steamrt (3.c.20250303.0) steamrt3c; urgency=medium
+
+  * abi: Fix lint warnings in maintenance scripts
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 03 Mar 2025 20:44:55 +0000
+
 steamrt (3.c.20250225.0) steamrt3c; urgency=medium
 
   * tests: Don't assert that ltrace is available on non-x86
