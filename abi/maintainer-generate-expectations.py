@@ -116,13 +116,13 @@ def main() -> None:
                 lib.only_architectures
                 and multiarch_tuple not in lib.only_architectures
             ):
-                    continue
+                continue
 
             if (
                 lib.not_architectures
                 and multiarch_tuple in lib.not_architectures
             ):
-                    continue
+                continue
 
             for libdir in (
                 os.path.join('/lib', multiarch_tuple),
