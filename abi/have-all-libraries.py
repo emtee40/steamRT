@@ -39,13 +39,13 @@ def main() -> None:
                 lib.only_architectures
                 and multiarch not in lib.only_architectures
             ):
-                    continue
+                continue
 
             if (
                 lib.not_architectures
                 and multiarch in lib.not_architectures
             ):
-                    continue
+                continue
 
             if (
                 abi.architectures[multiarch].subset
