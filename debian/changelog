@@ -1,4 +1,4 @@
-steamrt (3.20250225.1) UNRELEASED; urgency=medium
+steamrt (3.20250303.0) sniper; urgency=medium
 
   * ABI: Add SDL3_ttf (steamrt/tasks#576)
   * SDK: add libsdl3-ttf-dev and -tests (steamrt/tasks#576)
@@ -9,8 +9,9 @@ steamrt (3.20250225.1) UNRELEASED; urgency=medium
     automated smoke-tests.
   * examples, tests: Exercise compiling a demo program against SDL3_ttf.
     This is the showfont example from SDL3_ttf.
+  * abi: Fix lint warnings in maintenance scripts
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 25 Feb 2025 15:32:10 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 03 Mar 2025 20:44:10 +0000
 
 steamrt (3.20250225.0) sniper; urgency=medium
 
