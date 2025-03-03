@@ -1055,6 +1055,7 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_ref_count_inc@Base 0
  g_ref_count_init@Base 0
  g_ref_string_acquire@Base 0
+ g_ref_string_equal@Base 0
  g_ref_string_length@Base 0
  g_ref_string_new@Base 0
  g_ref_string_new_intern@Base 0
@@ -1454,6 +1455,7 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_thread_foreach@Base 0
  g_thread_functions_for_glib_use@Base 0
  g_thread_get_initialized@Base 0
+ g_thread_get_name@Base 0
  g_thread_gettime@Base 0
  g_thread_init_glib@Base 0
  g_thread_join@Base 0
@@ -1689,6 +1691,7 @@ libglib-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_variant_builder_close@Base 0
  g_variant_builder_end@Base 0
  g_variant_builder_init@Base 0
+ g_variant_builder_init_static@Base 0
  g_variant_builder_new@Base 0
  g_variant_builder_open@Base 0
  g_variant_builder_ref@Base 0
@@ -2204,6 +2207,7 @@ libgobject-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_type_children@Base 0
  g_type_class_add_private@Base 0
  g_type_class_adjust_private_offset@Base 0
+ g_type_class_get@Base 0
  g_type_class_get_instance_private_offset@Base 0
  g_type_class_get_private@Base 0
  g_type_class_peek@Base 0
@@ -2213,6 +2217,7 @@ libgobject-2.0.so.0 libglib2.0-0t64 #MINVER#
  g_type_class_unref@Base 0
  g_type_class_unref_uncached@Base 0
  g_type_create_instance@Base 0
+ g_type_default_interface_get@Base 0
  g_type_default_interface_peek@Base 0
  g_type_default_interface_ref@Base 0
  g_type_default_interface_unref@Base 0
