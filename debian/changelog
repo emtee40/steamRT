@@ -1,4 +1,4 @@
-steamrt (5.20250303.0) UNRELEASED; urgency=medium
+steamrt (5.20250303.0) steamrt5; urgency=medium
 
   * ABI: Replace libFLAC.so.12 with libFLAC.so.14
   * ABI: Regenerate expectations
@@ -9,7 +9,7 @@ steamrt (5.20250303.0) UNRELEASED; urgency=medium
     This is the showfont example from SDL3_ttf.
   * Fix lint warnings in maintenance scripts
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 03 Mar 2025 14:20:12 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 03 Mar 2025 20:41:54 +0000
 
 steamrt (5.20250225.0) steamrt5; urgency=medium
 
