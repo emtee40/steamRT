@@ -1,12 +1,13 @@
-steamrt (4.20250303.0) UNRELEASED; urgency=medium
+steamrt (4.20250303.0) medic; urgency=medium
 
   * ABI: Add SDL3_ttf (primary architecture only) (steamrt/tasks#576)
   * SDK: add libsdl3-ttf-dev (not for i386) (steamrt/tasks#576)
   * SDK: add libsdl3-ttf-tests (steamrt/tasks#576)
   * examples, tests: Exercise compiling a demo program against SDL3_ttf.
     This is the showfont example from SDL3_ttf.
+  * abi: Fix lint warnings in maintenance scripts
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 03 Mar 2025 12:39:58 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 03 Mar 2025 20:43:29 +0000
 
 steamrt (4.20250227.1) medic; urgency=medium
 
