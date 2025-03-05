@@ -472,6 +472,15 @@ shared_libraries:
         - 'SDL3_image_0.0.0'
         - '!'
         - '*'
+  - libSDL3_mixer.so.0:
+      public_symbols:
+        - 'Mix_*'
+        - '!'
+        - '!*'
+      public_symbol_versions:
+        - 'SDL3_mixer_0.0.0'
+        - '!'
+        - '*'
   - libSDL3_ttf.so.0:
       public_symbols:
         - 'TTF_*'
