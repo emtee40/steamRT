@@ -1,3 +1,13 @@
+steamrt (3.20250303.1) UNRELEASED; urgency=medium
+
+  * ABI: Add SDL3_mixer (steamrt/tasks#577)
+  * SDK: Add libsdl3-mixer-dev and -tests (steamrt/tasks#577)
+  * examples, tests: Exercise compiling a demo program against SDL3_mixer.
+    This is the playwave example from SDL3_mixer, playing an Ogg Vorbis
+    audio file from sound-theme-freedesktop.
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 04 Mar 2025 17:19:57 +0000
+
 steamrt (3.20250303.0) sniper; urgency=medium
 
   * ABI: Add SDL3_ttf (steamrt/tasks#576)
