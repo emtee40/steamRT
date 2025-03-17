@@ -32,14 +32,6 @@ endif
 %:
 	dh $@
 
-override_dh_install:
-	set -e; for p in \
-		steamrt-dev \
-	; do \
-		$(SUBST) < debian/$$p.install.in > debian/$$p.install; \
-	done
-	dh_install
-
 override_dh_installdirs:
 	set -e; for p in \
 		steamrt-container-host-compat \

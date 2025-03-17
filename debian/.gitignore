@@ -1,14 +1,13 @@
+/debhelper-build-stamp
 /*.debhelper.log
 /*.substvars
 /.debhelper/
-/debhelper-build-stamp
 /files
 /steamrt-container-host-compat.dirs
 /steamrt-container-host-compat.links
 /steamrt-container-host-compat/
 /steamrt-container/
 /steamrt-customizations/
-/steamrt-dev.install
 /steamrt-dev.links
 /steamrt-dev/
 /steamrt-legacy/
