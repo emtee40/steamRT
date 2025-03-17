@@ -1,3 +1,12 @@
+steamrt (3.20250317.0) UNRELEASED; urgency=medium
+
+  * d/control: Install individual gcc-14 packages instead of
+    gcc-14-monolithic (steamrt/tasks#672)
+  * Stop generating i686-linux-gnu-gcc-14, etc. as wrapper scripts since
+    we can now use cross-compilers instead (steamrt/tasks#672)
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 17 Mar 2025 14:19:27 +0000
+
 steamrt (3.20250303.0) sniper; urgency=medium
 
   * ABI: Add SDL3_ttf (steamrt/tasks#576)
