@@ -1,3 +1,2 @@
 debian/steamrt-container-host-compat.dirs
 debian/steamrt-container-host-compat.links
-debian/steamrt-dev.install
