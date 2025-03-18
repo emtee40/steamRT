@@ -1,9 +1,9 @@
-steamrt (3.c.20250318.0) UNRELEASED; urgency=medium
+steamrt (3.c.20250318.0) steamrt3c; urgency=medium
 
   * ABI: Add various small libraries required by Qt 5 (steamrt/tasks#689)
   * ABI: Add libEGL.so.1 (steamrt/tasks#645, steamrt/tasks#689)
 
- -- Simon McVittie <smcv@collabora.com>  Tue, 18 Mar 2025 14:56:44 +0000
+ -- Simon McVittie <smcv@collabora.com>  Tue, 18 Mar 2025 16:01:25 +0000
 
 steamrt (3.c.20250303.0) steamrt3c; urgency=medium
 
