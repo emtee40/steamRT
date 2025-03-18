@@ -261,6 +261,8 @@ shared_libraries:
         - 'write_history'
         - '!'
         - '!*'
+  - libEGL.so.1:
+      multiarch: true   # for Proton
   - libelf.so.1:
       deb: libelf1t64
       multiarch: true   # for steam-runtime-tools
