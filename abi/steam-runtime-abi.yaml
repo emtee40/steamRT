@@ -160,6 +160,7 @@ shared_libraries:
       multiarch: true
   - libdeflate.so.0:
       multiarch: true
+  - libdouble-conversion.so.3
   - libdrm.so.2:
       compare_by:
         - symbols
@@ -301,6 +302,7 @@ shared_libraries:
       multiarch: true
   - libepoxy.so.0:
       multiarch: true
+  - libevdev.so.2
   - libexpat.so.1:
       multiarch: true
   - libexpatw.so.1:
@@ -402,6 +404,7 @@ shared_libraries:
   - libgtk-x11-2.0.so.0:
       deb: libgtk2.0-0
       multiarch: true
+  - libgudev-1.0.so.0
   - libharfbuzz.so.0:
       deb: libharfbuzz0b
       multiarch: true
@@ -426,6 +429,7 @@ shared_libraries:
       deb: libicu67
   - libidn2.so.0:
       multiarch: true
+  - libinput.so.10
   - libjpeg.so.62:
       deb: libjpeg62-turbo
       multiarch: true
@@ -437,6 +441,8 @@ shared_libraries:
       multiarch: true
   - libmd.so.0:
       multiarch: true
+  - libmd4c.so.0
+  - libmtdev.so.1
   - liblz4.so.1:
       multiarch: true
   - liblzma.so.5:
@@ -464,6 +470,7 @@ shared_libraries:
   - libpcreposix.so.3:
       deb: libpcre3
       multiarch: true
+  - libpcre2-16.so.0
   - libpipewire-0.3.so.0:
       multiarch: true
   - libpixman-1.so.0:
@@ -549,6 +556,7 @@ shared_libraries:
       multiarch: true
   - libvulkan.so.1:
       multiarch: true
+  - libwacom.so.2
   - libwaffle-1.so.0:
       multiarch: true
   - libwayland-client.so.0:
