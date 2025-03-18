@@ -298,6 +298,7 @@ shared_libraries:
         - '!'
         - '!*'
       multiarch: true
+  - libEGL.so.1
   - libelf.so.1:
       multiarch: true
   - libepoxy.so.0:
