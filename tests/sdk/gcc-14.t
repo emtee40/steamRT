@@ -42,6 +42,10 @@ case "$arch" in
 esac
 
 cat > "$tmpdir/t.c" <<EOF
+/* provided by the compiler */
+#include <stddef.h>
+
+/* provided by glibc */
 #include <stdio.h>
 
 int main(void)
