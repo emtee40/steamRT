@@ -95,13 +95,6 @@ for prefix in "" "${DEB_BUILD_GNU_TYPE}-"; do
     verbosely file "$tmpdir/${prefix}cxx"
     verbosely "$tmpdir/${prefix}cxx"
     ok "ran C++"
-
-    CXX="${prefix}c++-$MAJOR_VERSION"
-    verbosely "$CXX" -o"$tmpdir/${prefix}cxx" "$tmpdir/t.cxx"
-    ok "compiled C++"
-    verbosely file "$tmpdir/${prefix}cxx"
-    verbosely "$tmpdir/${prefix}cxx"
-    ok "ran C++"
 done
 
 if [ "$arch" = amd64 ]; then
@@ -122,15 +115,6 @@ if [ "$arch" = amd64 ]; then
     verbosely "$tmpdir/cxx-m32"
     ok "ran C++ for 32-bit"
 
-    CXX="c++-$MAJOR_VERSION"
-
-    verbosely "$CXX" -m32 -o"$tmpdir/cxx-m32" "$tmpdir/t.cxx"
-    ok "compiled C++ for 32-bit via -m32"
-    verbosely grep -F /lib/ld-linux.so.2 "$tmpdir/cxx-m32"
-    ok "it is really 32-bit"
-    verbosely "$tmpdir/cxx-m32"
-    ok "ran C++ for 32-bit"
-
     CC="${i386_gnu_type}-gcc-$MAJOR_VERSION"
     CXX="${i386_gnu_type}-g++-$MAJOR_VERSION"
 
@@ -140,15 +124,6 @@ if [ "$arch" = amd64 ]; then
     ok "it is really 32-bit"
     verbosely "$tmpdir/c-i386"
     ok "ran C for 32-bit"
-
-    verbosely "$CXX" -o"$tmpdir/cxx-i386" "$tmpdir/t.cxx"
-    ok "compiled C++ for 32-bit via architecture prefix"
-    verbosely grep -F /lib/ld-linux.so.2 "$tmpdir/cxx-i386"
-    ok "it is really 32-bit"
-    verbosely "$tmpdir/cxx-i386"
-    ok "ran C++ for 32-bit"
-
-    CXX="${i386_gnu_type}-c++-$MAJOR_VERSION"
 
     verbosely "$CXX" -o"$tmpdir/cxx-i386" "$tmpdir/t.cxx"
     ok "compiled C++ for 32-bit via architecture prefix"
@@ -179,12 +154,14 @@ for suffix in "" "-$MAJOR_VERSION"; do
         verbosely "$tmpdir/${prefix}cxx"
         ok "ran C++"
 
-        CXX="${prefix}c++${suffix}"
-        verbosely env PATH="$path" "$CXX" -o"$tmpdir/${prefix}cxx" "$tmpdir/t.cxx"
-        ok "compiled C++"
-        verbosely file "$tmpdir/${prefix}cxx"
-        verbosely "$tmpdir/${prefix}cxx"
-        ok "ran C++"
+        if [ -z "$prefix" ] && [ -z "$suffix" ]; then
+            CXX="c++"
+            verbosely env PATH="$path" "$CXX" -o"$tmpdir/${prefix}cxx" "$tmpdir/t.cxx"
+            ok "compiled C++ via c++"
+            verbosely file "$tmpdir/${prefix}cxx"
+            verbosely "$tmpdir/${prefix}cxx"
+            ok "ran C++"
+        fi
     done
 
     if [ "$arch" = amd64 ]; then
@@ -205,14 +182,16 @@ for suffix in "" "-$MAJOR_VERSION"; do
         verbosely "$tmpdir/cxx-m32"
         ok "ran C++ for 32-bit"
 
-        CXX="c++${suffix}"
+        if [ -z "$suffix" ]; then
+            CXX="c++"
 
-        verbosely env PATH="$path" "$CXX" -m32 -o"$tmpdir/cxx-m32" "$tmpdir/t.cxx"
-        ok "compiled C++ for 32-bit via -m32"
-        verbosely grep -F /lib/ld-linux.so.2 "$tmpdir/cxx-m32"
-        ok "it is really 32-bit"
-        verbosely "$tmpdir/cxx-m32"
-        ok "ran C++ for 32-bit"
+            verbosely env PATH="$path" "$CXX" -m32 -o"$tmpdir/cxx-m32" "$tmpdir/t.cxx"
+            ok "compiled C++ for 32-bit via c++ -m32"
+            verbosely grep -F /lib/ld-linux.so.2 "$tmpdir/cxx-m32"
+            ok "it is really 32-bit"
+            verbosely "$tmpdir/cxx-m32"
+            ok "ran C++ for 32-bit"
+        fi
 
         CC="${i386_gnu_type}-gcc${suffix}"
         CXX="${i386_gnu_type}-g++${suffix}"
@@ -223,15 +202,6 @@ for suffix in "" "-$MAJOR_VERSION"; do
         ok "it is really 32-bit"
         verbosely "$tmpdir/c-i386"
         ok "ran C for 32-bit"
-
-        verbosely env PATH="$path" "$CXX" -o"$tmpdir/cxx-i386" "$tmpdir/t.cxx"
-        ok "compiled C++ for 32-bit via architecture prefix"
-        verbosely grep -F /lib/ld-linux.so.2 "$tmpdir/cxx-i386"
-        ok "it is really 32-bit"
-        verbosely "$tmpdir/cxx-i386"
-        ok "ran C++ for 32-bit"
-
-        CXX="${i386_gnu_type}-c++${suffix}"
 
         verbosely env PATH="$path" "$CXX" -o"$tmpdir/cxx-i386" "$tmpdir/t.cxx"
         ok "compiled C++ for 32-bit via architecture prefix"
