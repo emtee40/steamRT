@@ -1,11 +1,16 @@
-steamrt (4.20250317.0) UNRELEASED; urgency=medium
+steamrt (4.20250324.0) medic; urgency=medium
 
   * d/control: Install individual gcc-14 packages instead of
     gcc-14-monolithic (steamrt/tasks#672)
   * Stop generating i686-linux-gnu-gcc-14, etc. as wrapper scripts since
     we can now use cross-compilers instead (steamrt/tasks#672)
+  * tests: Don't expect [${CROSS_COMPILE}]c++-${GCC_VERSION} to work.
+    These existed in gcc-14-monolithic, but are not available in "real"
+    Debian packages. To make medic legacy-free and command-line-compatible
+    with steamrt5, we no longer create them: the only versionless symlinks
+    in /usr/lib/gcc-14/bin should be cc and c++.
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 17 Mar 2025 14:19:27 +0000
+ -- Simon McVittie <smcv@collabora.com>  Mon, 24 Mar 2025 14:13:41 +0000
 
 steamrt (4.20250303.0) medic; urgency=medium
 
