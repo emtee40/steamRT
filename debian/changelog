@@ -1,3 +1,9 @@
+steamrt (4.20250324.1) medic; urgency=medium
+
+  * tests: Improve coverage for gcc-14, g++-14
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 24 Mar 2025 19:40:16 +0000
+
 steamrt (4.20250324.0) medic; urgency=medium
 
   * d/control: Install individual gcc-14 packages instead of
