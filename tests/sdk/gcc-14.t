@@ -29,6 +29,7 @@ cleanup () {
 trap cleanup 0 INT QUIT ABRT PIPE TERM
 
 MAJOR_VERSION=14
+LIBSTDCXX_VERSION=20250212
 DEB_BUILD_GNU_TYPE="$(dpkg-architecture -qDEB_BUILD_GNU_TYPE)"
 i386_gnu_type="$(dpkg-architecture -ai386 -qDEB_HOST_GNU_TYPE 2>/dev/null)"
 arch="$(dpkg --print-architecture)"
@@ -73,6 +74,10 @@ int main(void)
 
 #if __GNUC__ < $MAJOR_VERSION
 #error gcc too old
+#endif
+
+#if __GLIBCXX__ < $LIBSTDCXX_VERSION
+#error libstdc++ too old
 #endif
 
   ::puts ("# OK");
