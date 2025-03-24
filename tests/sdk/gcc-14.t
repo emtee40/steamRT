@@ -64,6 +64,9 @@ int main(void)
 EOF
 
 cat > "$tmpdir/t.cxx" <<EOF
+// Provided by libstdc++ in a non-architecture-specific location,
+// and includes bits/c++config.h which is architecture-specific,
+// confirming that both kinds of header work
 #include <cstdio>
 
 int main(void)
