@@ -1,11 +1,15 @@
-steamrt (3.20250317.0) UNRELEASED; urgency=medium
+steamrt (3.20250325.0) sniper; urgency=medium
 
   * d/control: Install individual gcc-14 packages instead of
     gcc-14-monolithic (steamrt/tasks#672)
   * Stop generating i686-linux-gnu-gcc-14, etc. as wrapper scripts since
     we can now use cross-compilers instead (steamrt/tasks#672)
+  * Depend and build-depend on a matching gcc-14 version
+  * tests: Assert that libstdc++ 14 has the expected version
+  * tests: Check that we can include C headers provided by gcc-14
+  * tests: Justify how we check we can install arch-specific g++-14 headers
 
- -- Simon McVittie <smcv@collabora.com>  Mon, 17 Mar 2025 14:19:27 +0000
+ -- Simon McVittie <smcv@collabora.com>  Tue, 25 Mar 2025 17:47:23 +0000
 
 steamrt (3.20250303.0) sniper; urgency=medium
 
