@@ -418,9 +418,6 @@ shared_libraries:
         - '!zxdg_*'
         - '!'
         - '!*'
-  - libSDL2_image-2.0.so.0
-  - libSDL2_mixer-2.0.so.0
-  - libSDL2_ttf-2.0.so.0
   - libSDL3.so.0:
       public_symbols:
         - 'SDL_*'
