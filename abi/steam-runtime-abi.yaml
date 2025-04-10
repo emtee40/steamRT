@@ -335,10 +335,6 @@ shared_libraries:
       multiarch: true
   - libgomp.so.1
   - libgpg-error.so.0
-  - libgdk-3.so.0:
-      deb: libgtk-3-0t64
-  - libgtk-3.so.0:
-      deb: libgtk-3-0t64
   - libgudev-1.0.so.0:
       multiarch: true
   - libharfbuzz.so.0:
