@@ -47,6 +47,7 @@ libc.so.6 libc6 #MINVER#
  GLIBC_2.38@GLIBC_2.38 0
  GLIBC_2.39@GLIBC_2.39 0
  GLIBC_2.3@GLIBC_2.3 0
+ GLIBC_2.41@GLIBC_2.41 0
  GLIBC_2.4@GLIBC_2.4 0
  GLIBC_2.5@GLIBC_2.5 0
  GLIBC_2.6@GLIBC_2.6 0
@@ -2422,12 +2423,14 @@ libc.so.6 libc6 #MINVER#
  sched_get_priority_min@GLIBC_2.0 0
  sched_getaffinity@GLIBC_2.3.3 0
  sched_getaffinity@GLIBC_2.3.4 0
+ sched_getattr@GLIBC_2.41 0
  sched_getcpu@GLIBC_2.6 0
  sched_getparam@GLIBC_2.0 0
  sched_getscheduler@GLIBC_2.0 0
  sched_rr_get_interval@GLIBC_2.0 0
  sched_setaffinity@GLIBC_2.3.3 0
  sched_setaffinity@GLIBC_2.3.4 0
+ sched_setattr@GLIBC_2.41 0
  sched_setparam@GLIBC_2.0 0
  sched_setscheduler@GLIBC_2.0 0
  sched_yield@GLIBC_2.0 0
@@ -3157,6 +3160,7 @@ libm.so.6 libc6 #MINVER#
  GLIBC_2.38@GLIBC_2.38 0
  GLIBC_2.39@GLIBC_2.39 0
  GLIBC_2.40@GLIBC_2.40 0
+ GLIBC_2.41@GLIBC_2.41 0
  GLIBC_2.4@GLIBC_2.4 0
  _LIB_VERSION@GLIBC_2.0 0
  __acos_finite@GLIBC_2.15 0
@@ -3310,6 +3314,14 @@ libm.so.6 libc6 #MINVER#
  acoshf@GLIBC_2.0 0
  acoshl@GLIBC_2.0 0
  acosl@GLIBC_2.0 0
+ acospi@GLIBC_2.41 0
+ acospif128@GLIBC_2.41 0
+ acospif32@GLIBC_2.41 0
+ acospif32x@GLIBC_2.41 0
+ acospif64@GLIBC_2.41 0
+ acospif64x@GLIBC_2.41 0
+ acospif@GLIBC_2.41 0
+ acospil@GLIBC_2.41 0
  asin@GLIBC_2.0 0
  asinf128@GLIBC_2.26 0
  asinf32@GLIBC_2.27 0
@@ -3326,6 +3338,14 @@ libm.so.6 libc6 #MINVER#
  asinhf@GLIBC_2.0 0
  asinhl@GLIBC_2.0 0
  asinl@GLIBC_2.0 0
+ asinpi@GLIBC_2.41 0
+ asinpif128@GLIBC_2.41 0
+ asinpif32@GLIBC_2.41 0
+ asinpif32x@GLIBC_2.41 0
+ asinpif64@GLIBC_2.41 0
+ asinpif64x@GLIBC_2.41 0
+ asinpif@GLIBC_2.41 0
+ asinpil@GLIBC_2.41 0
  atan2@GLIBC_2.0 0
  atan2f128@GLIBC_2.26 0
  atan2f32@GLIBC_2.27 0
@@ -3334,6 +3354,14 @@ libm.so.6 libc6 #MINVER#
  atan2f64x@GLIBC_2.27 0
  atan2f@GLIBC_2.0 0
  atan2l@GLIBC_2.0 0
+ atan2pi@GLIBC_2.41 0
+ atan2pif128@GLIBC_2.41 0
+ atan2pif32@GLIBC_2.41 0
+ atan2pif32x@GLIBC_2.41 0
+ atan2pif64@GLIBC_2.41 0
+ atan2pif64x@GLIBC_2.41 0
+ atan2pif@GLIBC_2.41 0
+ atan2pil@GLIBC_2.41 0
  atan@GLIBC_2.0 0
  atanf128@GLIBC_2.26 0
  atanf32@GLIBC_2.27 0
@@ -3350,6 +3378,14 @@ libm.so.6 libc6 #MINVER#
  atanhf@GLIBC_2.0 0
  atanhl@GLIBC_2.0 0
  atanl@GLIBC_2.0 0
+ atanpi@GLIBC_2.41 0
+ atanpif128@GLIBC_2.41 0
+ atanpif32@GLIBC_2.41 0
+ atanpif32x@GLIBC_2.41 0
+ atanpif64@GLIBC_2.41 0
+ atanpif64x@GLIBC_2.41 0
+ atanpif@GLIBC_2.41 0
+ atanpil@GLIBC_2.41 0
  cabs@GLIBC_2.1 0
  cabsf128@GLIBC_2.26 0
  cabsf32@GLIBC_2.27 0
@@ -3518,6 +3554,14 @@ libm.so.6 libc6 #MINVER#
  coshf@GLIBC_2.0 0
  coshl@GLIBC_2.0 0
  cosl@GLIBC_2.0 0
+ cospi@GLIBC_2.41 0
+ cospif128@GLIBC_2.41 0
+ cospif32@GLIBC_2.41 0
+ cospif32x@GLIBC_2.41 0
+ cospif64@GLIBC_2.41 0
+ cospif64x@GLIBC_2.41 0
+ cospif@GLIBC_2.41 0
+ cospil@GLIBC_2.41 0
  cpow@GLIBC_2.1 0
  cpowf128@GLIBC_2.26 0
  cpowf32@GLIBC_2.27 0
@@ -4276,6 +4320,14 @@ libm.so.6 libc6 #MINVER#
  sinhf@GLIBC_2.0 0
  sinhl@GLIBC_2.0 0
  sinl@GLIBC_2.0 0
+ sinpi@GLIBC_2.41 0
+ sinpif128@GLIBC_2.41 0
+ sinpif32@GLIBC_2.41 0
+ sinpif32x@GLIBC_2.41 0
+ sinpif64@GLIBC_2.41 0
+ sinpif64x@GLIBC_2.41 0
+ sinpif@GLIBC_2.41 0
+ sinpil@GLIBC_2.41 0
  sqrt@GLIBC_2.0 0
  sqrtf128@GLIBC_2.26 0
  sqrtf32@GLIBC_2.27 0
@@ -4300,6 +4352,14 @@ libm.so.6 libc6 #MINVER#
  tanhf@GLIBC_2.0 0
  tanhl@GLIBC_2.0 0
  tanl@GLIBC_2.0 0
+ tanpi@GLIBC_2.41 0
+ tanpif128@GLIBC_2.41 0
+ tanpif32@GLIBC_2.41 0
+ tanpif32x@GLIBC_2.41 0
+ tanpif64@GLIBC_2.41 0
+ tanpif64x@GLIBC_2.41 0
+ tanpif@GLIBC_2.41 0
+ tanpil@GLIBC_2.41 0
  tgamma@GLIBC_2.1 0
  tgammaf128@GLIBC_2.26 0
  tgammaf32@GLIBC_2.27 0
