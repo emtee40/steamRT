@@ -431,7 +431,6 @@ shared_libraries:
   - libQt5Svg.so.5
   - libQt5Widgets.so.5:
       deb: libqt5widgets5t64
-  - libQt5X11Extras.so.5
   - libquadmath.so.0:
       only_architectures:
         - i386-linux-gnu
