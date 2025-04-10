@@ -264,7 +264,6 @@ shared_libraries:
   - libelf.so.1:
       deb: libelf1t64
       multiarch: true   # for steam-runtime-tools
-  - libexif.so.12
   - libexpat.so.1
   - libexpatw.so.1:
       deb: libexpat1
