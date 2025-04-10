@@ -405,7 +405,7 @@ shared_libraries:
         - x86_64-linux-gnu
   - libsamplerate.so.0
   - libSDL2-2.0.so.0:
-      multiarch: true
+      deb: libsdl2-compat-shim
       public_symbols:
         - 'SDL_*'
         # https://github.com/libsdl-org/SDL/issues/3984 aka
