@@ -245,7 +245,6 @@ Depends:
  libc6-dev (>= 2.36),
  libcairo2-dev [!i386],
  libcap-dev [!i386],
- libcapstone-dev,
  libcups2-dev [!i386],
  libcupsimage2-dev [!i386],
  libcurl4-openssl-dev (>= 7.86.0) [!i386],
