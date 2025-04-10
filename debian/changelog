@@ -1,3 +1,27 @@
+steamrt (5.20250410.0) UNRELEASED; urgency=medium
+
+  * ABI: Update expectations
+  * ABI: Remove libtic.so.6 from the ABI we guarantee
+    (steamrt/tasks#341, steamrt/tasks#703)
+  * ABI, SDK: Remove larger libraries until we know whether we actually
+    need them:
+    - GTK 3 (legacy version)
+    - GTK 4
+    - Qt 5 (legacy version)
+    - SDL 2 satellite libraries (legacy version)
+    - libexif
+    - ncurses TUI widget set
+    (steamrt/tasks#371)
+  * Platform: Remove zenity until we know whether we need it
+    (steamrt/tasks#371)
+  * Replace SDL2 with sdl2-compat, and only on the primary architecture.
+    For the older runtimes we are sticking with classic SDL2 until
+    sdl2-compat is more mature, but for steamrt5 we have no particular
+    requirement to support legacy games, so let's try using sdl2-compat
+    only. (steamrt/tasks#371)
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 10 Apr 2025 11:52:37 +0100
+
 steamrt (5.20250303.0) steamrt5; urgency=medium
 
   * ABI: Replace libFLAC.so.12 with libFLAC.so.14
