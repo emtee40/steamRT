@@ -517,8 +517,6 @@ shared_libraries:
   - libtinfo.so.6:
       compare_by:
         - versions
-  - libtic.so.6:
-      deb: libtinfo6
   - libudev.so.1:
       multiarch: true
   - libusb-1.0.so.0:
