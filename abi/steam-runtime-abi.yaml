@@ -358,20 +358,6 @@ shared_libraries:
   - libmpg123.so.0:
       deb: libmpg123-0t64
       multiarch: true
-  - libncurses.so.6
-  - libform.so.6:
-      deb: libncurses6
-  - libpanel.so.6:
-      deb: libncurses6
-  - libmenu.so.6:
-      deb: libncurses6
-  - libncursesw.so.6
-  - libformw.so.6:
-      deb: libncursesw6
-  - libpanelw.so.6:
-      deb: libncursesw6
-  - libmenuw.so.6:
-      deb: libncursesw6
   - libnotify.so.4
   - libnspr4.so
   - libnss3.so
