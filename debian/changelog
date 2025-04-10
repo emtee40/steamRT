@@ -1,4 +1,4 @@
-steamrt (5.20250410.0) UNRELEASED; urgency=medium
+steamrt (5.20250410.0) steamrt5; urgency=medium
 
   * ABI: Update expectations
   * ABI: Remove libtic.so.6 from the ABI we guarantee
@@ -20,7 +20,7 @@ steamrt (5.20250410.0) UNRELEASED; urgency=medium
     requirement to support legacy games, so let's try using sdl2-compat
     only. (steamrt/tasks#371)
 
- -- Simon McVittie <smcv@collabora.com>  Thu, 10 Apr 2025 11:52:37 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 10 Apr 2025 18:19:03 +0100
 
 steamrt (5.20250303.0) steamrt5; urgency=medium
 
