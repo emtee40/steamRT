@@ -59,6 +59,7 @@ libSDL3_ttf.so.0 libsdl3-ttf0 #MINVER#
  TTF_GetTextEngine@SDL3_ttf_0.0.0 0
  TTF_GetTextFont@SDL3_ttf_0.0.0 0
  TTF_GetTextPosition@SDL3_ttf_0.0.0 0
+ TTF_GetTextProperties@SDL3_ttf_0.0.0 0
  TTF_GetTextScript@SDL3_ttf_0.0.0 0
  TTF_GetTextSize@SDL3_ttf_0.0.0 0
  TTF_GetTextSubString@SDL3_ttf_0.0.0 0
@@ -109,6 +110,8 @@ libSDL3_ttf.so.0 libsdl3-ttf0 #MINVER#
  TTF_SetTextString@SDL3_ttf_0.0.0 0
  TTF_SetTextWrapWhitespaceVisible@SDL3_ttf_0.0.0 0
  TTF_SetTextWrapWidth@SDL3_ttf_0.0.0 0
+ TTF_StringToTag@SDL3_ttf_0.0.0 0
+ TTF_TagToString@SDL3_ttf_0.0.0 0
  TTF_TextWrapWhitespaceVisible@SDL3_ttf_0.0.0 0
  TTF_UpdateText@SDL3_ttf_0.0.0 0
  TTF_Version@SDL3_ttf_0.0.0 0
