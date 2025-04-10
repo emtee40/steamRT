@@ -292,7 +292,6 @@ Depends:
  libmpc-dev,
  libmpfr-dev,
  libmpg123-dev,
- libncurses-dev [!i386],
  libnotify-dev [!i386],
  libogg-dev,
  libopenal-dev [!i386],
