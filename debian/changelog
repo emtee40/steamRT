@@ -1,3 +1,10 @@
+steamrt (5.20250411.0) steamrt5; urgency=medium
+
+  * steamrt-container-host-compat: Use dpkg-divert for all executables.
+    This allows the Conflicts with xdg-utils, etc. to be dropped.
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 11 Apr 2025 14:31:52 +0100
+
 steamrt (5.20250410.0) steamrt5; urgency=medium
 
   * ABI: Update expectations
