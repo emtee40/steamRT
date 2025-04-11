@@ -1,3 +1,31 @@
+steamrt (4.20250411.0) medic; urgency=medium
+
+  * ABI: Update expectations
+  * ABI: Remove libtic.so.6 from the ABI we guarantee.
+    This is installed in the runtime because ncurses-bin is Essential,
+    but none of its functionality is likely to be necessary for games
+    (it's a compiler for terminfo(5) files), and there's a tendency for
+    it to stop working as a result of ABI skew between libtinfo on the
+    host and in the container. (steamrt/tasks#341, steamrt/tasks#703)
+  * ABI, SDK: Remove various larger libraries until we know whether we
+    really need them:
+    - GTK 3, libepoxy and zenity
+    - Qt 5
+    - libcapstone
+    - libexif
+    - ncurses
+    - SDL 2 satellite libraries and steam-runtime-tools-ui
+    (steamrt/tasks#371)
+  * Replace SDL2 with sdl2-compat, and only on the primary architecture
+    For the older runtimes we are sticking with classic SDL2 until
+    sdl2-compat is more mature, but for medic we have no particular
+    requirement to support legacy games, so let's try using sdl2-compat
+    only. (steamrt/tasks#371)
+  * steamrt-container-host-compat: Use dpkg-divert for all executables.
+    This allows the Conflicts with xdg-utils, etc. to be dropped.
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 11 Apr 2025 16:19:37 +0100
+
 steamrt (4.20250324.1) medic; urgency=medium
 
   * tests: Improve coverage for gcc-14, g++-14
