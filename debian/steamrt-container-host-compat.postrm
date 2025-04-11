@@ -3,8 +3,10 @@ set -e
 
 case "$1" in
     (remove)
-        dpkg-divert --remove --package steamrt-container-host-compat \
-            --rename --divert /usr/bin/xdg-open.real /usr/bin/xdg-open
+        for exe in pulseaudio steam xdg-email xdg-open; do
+            dpkg-divert --remove --package steamrt-container-host-compat \
+                --rename --divert "/usr/bin/${exe}.real" "/usr/bin/${exe}"
+        done
         ;;
 esac
 
