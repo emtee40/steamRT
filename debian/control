@@ -255,7 +255,6 @@ Depends:
  libear,
  libegl-dev,
  libelf-dev,
- libepoxy-dev [!i386],
  libexpat1-dev [!i386],
  libffi-dev (>= 3.4.4),
  libfl-dev,

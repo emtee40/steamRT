@@ -278,7 +278,6 @@ shared_libraries:
         - '!*'
   - libelf.so.1:
       multiarch: true   # for steam-runtime-tools
-  - libepoxy.so.0
   - libexpat.so.1
   - libexpatw.so.1:
       deb: libexpat1
