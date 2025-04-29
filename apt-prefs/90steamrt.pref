@@ -3,11 +3,6 @@ Package: *
 Pin: release o=Valve Software LLC,n=steamrt3c
 Pin-Priority: 900
 
-Explanation: Prefer packages that are distributed from a Valve repository
-Package: *
-Pin: release o=Valve Software LLC
-Pin-Priority: 800
-
 Explanation: Don't let packages from Debian unstable override the
 Explanation: version from testing
 Package: *
@@ -15,10 +10,21 @@ Pin: release o=Debian,n=sid
 Pin-Priority: 90
 
 Explanation: Don't let packages from Debian overrides the version that has
-Explanation: gone through QA in SteamRT, unless specifically requested;
+Explanation: gone through QA in SteamRT, unless specifically requested
 Package: *
 Pin: release o=Debian
 Pin-Priority: 100
+
+Explanation: De-prioritize packages from internal archival copies of Debian
+Explanation: This should be the same priority as for o=Debian, above
+Package: *
+Pin: release o=Valve Software LLC,n=bullseye*
+Pin-Priority: 100
+
+Explanation: Otherwise prefer packages that are distributed from a Valve repository
+Package: *
+Pin: release o=Valve Software LLC
+Pin-Priority: 800
 
 Explanation: Eventual user defined repositories will have the same priority
 Explanation: as the default steamrt3c release
