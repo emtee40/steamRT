@@ -38,6 +38,7 @@ libSDL3_ttf.so.0 libsdl3-ttf0 #MINVER#
  TTF_GetFontSize@SDL3_ttf_0.0.0 0
  TTF_GetFontStyle@SDL3_ttf_0.0.0 0
  TTF_GetFontStyleName@SDL3_ttf_0.0.0 0
+ TTF_GetFontWeight@SDL3_ttf_0.0.0 0
  TTF_GetFontWrapAlignment@SDL3_ttf_0.0.0 0
  TTF_GetFreeTypeVersion@SDL3_ttf_0.0.0 0
  TTF_GetGPUTextDrawData@SDL3_ttf_0.0.0 0
