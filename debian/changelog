@@ -1,3 +1,12 @@
+steamrt (3.c.20250429.0) steamrt3c; urgency=medium
+
+  * 90steamrt.pref: Treat internal archival copy of Debian the same
+    as Debian itself (steamrt/tasks#725)
+  * steamrt-container-host-compat: Use dpkg-divert for all executables,
+    allowing the Conflicts with xdg-utils, etc. to be dropped
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 29 Apr 2025 22:00:04 +0100
+
 steamrt (3.c.20250325.0) steamrt3c; urgency=medium
 
   * d/control: Install individual gcc-14 packages instead of
