@@ -333,7 +333,7 @@ Depends:
  libsdl2-mixer-dev,
  libsdl2-net-dev,
  libsdl2-ttf-dev,
- libsdl3-dev,
+ libsdl3-dev (>= 3.2.10),
  libsdl3-image-dev,
  libsdl3-ttf-dev,
  libselinux1-dev,
