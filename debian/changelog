@@ -1,3 +1,11 @@
+steamrt (5.20250429.0) steamrt5; urgency=medium
+
+  * 90steamrt.pref: Treat internal archival copy of Debian the same
+    as Debian itself (steamrt/tasks#725)
+  * ABI: Update symbols for SDL_ttf 3.2.2
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 29 Apr 2025 22:02:55 +0100
+
 steamrt (5.20250411.0) steamrt5; urgency=medium
 
   * steamrt-container-host-compat: Use dpkg-divert for all executables.
