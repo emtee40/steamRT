@@ -12,8 +12,10 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_AddTimer@SDL3_0.0.0 0
  SDL_AddTimerNS@SDL3_0.0.0 0
  SDL_AddVulkanRenderSemaphores@SDL3_0.0.0 0
+ SDL_AsyncIOFromFile@SDL3_0.0.0 0
  SDL_AttachVirtualJoystick@SDL3_0.0.0 0
  SDL_AudioDevicePaused@SDL3_0.0.0 0
+ SDL_AudioStreamDevicePaused@SDL3_0.0.0 0
  SDL_BeginGPUComputePass@SDL3_0.0.0 0
  SDL_BeginGPUCopyPass@SDL3_0.0.0 0
  SDL_BeginGPURenderPass@SDL3_0.0.0 0
@@ -41,6 +43,8 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_BlitSurfaceUnchecked@SDL3_0.0.0 0
  SDL_BlitSurfaceUncheckedScaled@SDL3_0.0.0 0
  SDL_BroadcastCondition@SDL3_0.0.0 0
+ SDL_CalculateGPUTextureFormatSize@SDL3_0.0.0 0
+ SDL_CancelGPUCommandBuffer@SDL3_0.0.0 0
  SDL_CaptureMouse@SDL3_0.0.0 0
  SDL_ClaimWindowForGPUDevice@SDL3_0.0.0 0
  SDL_CleanupTLS@SDL3_0.0.0 0
@@ -50,6 +54,8 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_ClearError@SDL3_0.0.0 0
  SDL_ClearProperty@SDL3_0.0.0 0
  SDL_ClearSurface@SDL3_0.0.0 0
+ SDL_ClickTrayEntry@SDL3_0.0.0 0
+ SDL_CloseAsyncIO@SDL3_0.0.0 0
  SDL_CloseAudioDevice@SDL3_0.0.0 0
  SDL_CloseCamera@SDL3_0.0.0 0
  SDL_CloseGamepad@SDL3_0.0.0 0
@@ -73,6 +79,7 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_CopyGPUTextureToTexture@SDL3_0.0.0 0
  SDL_CopyProperties@SDL3_0.0.0 0
  SDL_CopyStorageFile@SDL3_0.0.0 0
+ SDL_CreateAsyncIOQueue@SDL3_0.0.0 0
  SDL_CreateAudioStream@SDL3_0.0.0 0
  SDL_CreateColorCursor@SDL3_0.0.0 0
  SDL_CreateCondition@SDL3_0.0.0 0
@@ -110,6 +117,9 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_CreateTextureWithProperties@SDL3_0.0.0 0
  SDL_CreateThreadRuntime@SDL3_0.0.0 0
  SDL_CreateThreadWithPropertiesRuntime@SDL3_0.0.0 0
+ SDL_CreateTray@SDL3_0.0.0 0
+ SDL_CreateTrayMenu@SDL3_0.0.0 0
+ SDL_CreateTraySubmenu@SDL3_0.0.0 0
  SDL_CreateWindow@SDL3_0.0.0 0
  SDL_CreateWindowAndRenderer@SDL3_0.0.0 0
  SDL_CreateWindowWithProperties@SDL3_0.0.0 0
@@ -118,6 +128,8 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_DateTimeToTime@SDL3_0.0.0 0
  SDL_Delay@SDL3_0.0.0 0
  SDL_DelayNS@SDL3_0.0.0 0
+ SDL_DelayPrecise@SDL3_0.0.0 0
+ SDL_DestroyAsyncIOQueue@SDL3_0.0.0 0
  SDL_DestroyAudioStream@SDL3_0.0.0 0
  SDL_DestroyCondition@SDL3_0.0.0 0
  SDL_DestroyCursor@SDL3_0.0.0 0
@@ -133,6 +145,7 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_DestroySemaphore@SDL3_0.0.0 0
  SDL_DestroySurface@SDL3_0.0.0 0
  SDL_DestroyTexture@SDL3_0.0.0 0
+ SDL_DestroyTray@SDL3_0.0.0 0
  SDL_DestroyWindow@SDL3_0.0.0 0
  SDL_DestroyWindowSurface@SDL3_0.0.0 0
  SDL_DetachThread@SDL3_0.0.0 0
@@ -171,6 +184,7 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_FlushEvents@SDL3_0.0.0 0
  SDL_FlushIO@SDL3_0.0.0 0
  SDL_FlushRenderer@SDL3_0.0.0 0
+ SDL_GDKSuspendComplete@SDL3_0.0.0 0
  SDL_GL_CreateContext@SDL3_0.0.0 0
  SDL_GL_DestroyContext@SDL3_0.0.0 0
  SDL_GL_ExtensionSupported@SDL3_0.0.0 0
@@ -202,6 +216,8 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_GetAppMetadataProperty@SDL3_0.0.0 0
  SDL_GetAssertionHandler@SDL3_0.0.0 0
  SDL_GetAssertionReport@SDL3_0.0.0 0
+ SDL_GetAsyncIOResult@SDL3_0.0.0 0
+ SDL_GetAsyncIOSize@SDL3_0.0.0 0
  SDL_GetAtomicInt@SDL3_0.0.0 0
  SDL_GetAtomicPointer@SDL3_0.0.0 0
  SDL_GetAtomicU32@SDL3_0.0.0 0
@@ -241,6 +257,7 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_GetClosestFullscreenDisplayMode@SDL3_0.0.0 0
  SDL_GetCurrentAudioDriver@SDL3_0.0.0 0
  SDL_GetCurrentCameraDriver@SDL3_0.0.0 0
+ SDL_GetCurrentDirectory@SDL3_0.0.0 0
  SDL_GetCurrentDisplayMode@SDL3_0.0.0 0
  SDL_GetCurrentDisplayOrientation@SDL3_0.0.0 0
  SDL_GetCurrentRenderOutputSize@SDL3_0.0.0 0
@@ -254,6 +271,7 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_GetDaysInMonth@SDL3_0.0.0 0
  SDL_GetDefaultAssertionHandler@SDL3_0.0.0 0
  SDL_GetDefaultCursor@SDL3_0.0.0 0
+ SDL_GetDefaultLogOutputFunction@SDL3_0.0.0 0
  SDL_GetDesktopDisplayMode@SDL3_0.0.0 0
  SDL_GetDisplayBounds@SDL3_0.0.0 0
  SDL_GetDisplayContentScale@SDL3_0.0.0 0
@@ -455,6 +473,7 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_GetRendererProperties@SDL3_0.0.0 0
  SDL_GetRevision@SDL3_0.0.0 0
  SDL_GetSIMDAlignment@SDL3_0.0.0 0
+ SDL_GetSandbox@SDL3_0.0.0 0
  SDL_GetScancodeFromKey@SDL3_0.0.0 0
  SDL_GetScancodeFromName@SDL3_0.0.0 0
  SDL_GetScancodeName@SDL3_0.0.0 0
@@ -498,12 +517,22 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_GetTextureSize@SDL3_0.0.0 0
  SDL_GetThreadID@SDL3_0.0.0 0
  SDL_GetThreadName@SDL3_0.0.0 0
+ SDL_GetThreadState@SDL3_0.0.0 0
  SDL_GetTicks@SDL3_0.0.0 0
  SDL_GetTicksNS@SDL3_0.0.0 0
  SDL_GetTouchDeviceName@SDL3_0.0.0 0
  SDL_GetTouchDeviceType@SDL3_0.0.0 0
  SDL_GetTouchDevices@SDL3_0.0.0 0
  SDL_GetTouchFingers@SDL3_0.0.0 0
+ SDL_GetTrayEntries@SDL3_0.0.0 0
+ SDL_GetTrayEntryChecked@SDL3_0.0.0 0
+ SDL_GetTrayEntryEnabled@SDL3_0.0.0 0
+ SDL_GetTrayEntryLabel@SDL3_0.0.0 0
+ SDL_GetTrayEntryParent@SDL3_0.0.0 0
+ SDL_GetTrayMenu@SDL3_0.0.0 0
+ SDL_GetTrayMenuParentEntry@SDL3_0.0.0 0
+ SDL_GetTrayMenuParentTray@SDL3_0.0.0 0
+ SDL_GetTraySubmenu@SDL3_0.0.0 0
  SDL_GetUserFolder@SDL3_0.0.0 0
  SDL_GetVersion@SDL3_0.0.0 0
  SDL_GetVideoDriver@SDL3_0.0.0 0
@@ -578,9 +607,13 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_InitHapticRumble@SDL3_0.0.0 0
  SDL_InitSubSystem@SDL3_0.0.0 0
  SDL_InsertGPUDebugLabel@SDL3_0.0.0 0
+ SDL_InsertTrayEntryAt@SDL3_0.0.0 0
+ SDL_IsAudioDevicePhysical@SDL3_0.0.0 0
+ SDL_IsAudioDevicePlayback@SDL3_0.0.0 0
  SDL_IsGamepad@SDL3_0.0.0 0
  SDL_IsJoystickHaptic@SDL3_0.0.0 0
  SDL_IsJoystickVirtual@SDL3_0.0.0 0
+ SDL_IsMainThread@SDL3_0.0.0 0
  SDL_IsMouseHaptic@SDL3_0.0.0 0
  SDL_IsTV@SDL3_0.0.0 0
  SDL_IsTablet@SDL3_0.0.0 0
@@ -590,6 +623,7 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_LoadBMP@SDL3_0.0.0 0
  SDL_LoadBMP_IO@SDL3_0.0.0 0
  SDL_LoadFile@SDL3_0.0.0 0
+ SDL_LoadFileAsync@SDL3_0.0.0 0
  SDL_LoadFile_IO@SDL3_0.0.0 0
  SDL_LoadFunction@SDL3_0.0.0 0
  SDL_LoadObject@SDL3_0.0.0 0
@@ -670,6 +704,7 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_Quit@SDL3_0.0.0 0
  SDL_QuitSubSystem@SDL3_0.0.0 0
  SDL_RaiseWindow@SDL3_0.0.0 0
+ SDL_ReadAsyncIO@SDL3_0.0.0 0
  SDL_ReadIO@SDL3_0.0.0 0
  SDL_ReadProcess@SDL3_0.0.0 0
  SDL_ReadS16BE@SDL3_0.0.0 0
@@ -707,12 +742,15 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_RemoveStoragePath@SDL3_0.0.0 0
  SDL_RemoveSurfaceAlternateImages@SDL3_0.0.0 0
  SDL_RemoveTimer@SDL3_0.0.0 0
+ SDL_RemoveTrayEntry@SDL3_0.0.0 0
  SDL_RenamePath@SDL3_0.0.0 0
  SDL_RenameStoragePath@SDL3_0.0.0 0
  SDL_RenderClear@SDL3_0.0.0 0
  SDL_RenderClipEnabled@SDL3_0.0.0 0
  SDL_RenderCoordinatesFromWindow@SDL3_0.0.0 0
  SDL_RenderCoordinatesToWindow@SDL3_0.0.0 0
+ SDL_RenderDebugText@SDL3_0.0.0 0
+ SDL_RenderDebugTextFormat@SDL3_0.0.0 0
  SDL_RenderFillRect@SDL3_0.0.0 0
  SDL_RenderFillRects@SDL3_0.0.0 0
  SDL_RenderGeometry@SDL3_0.0.0 0
@@ -727,6 +765,7 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_RenderRects@SDL3_0.0.0 0
  SDL_RenderTexture9Grid@SDL3_0.0.0 0
  SDL_RenderTexture@SDL3_0.0.0 0
+ SDL_RenderTextureAffine@SDL3_0.0.0 0
  SDL_RenderTextureRotated@SDL3_0.0.0 0
  SDL_RenderTextureTiled@SDL3_0.0.0 0
  SDL_RenderViewportSet@SDL3_0.0.0 0
@@ -746,8 +785,11 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_RumbleJoystickTriggers@SDL3_0.0.0 0
  SDL_RunApp@SDL3_0.0.0 0
  SDL_RunHapticEffect@SDL3_0.0.0 0
+ SDL_RunOnMainThread@SDL3_0.0.0 0
  SDL_SaveBMP@SDL3_0.0.0 0
  SDL_SaveBMP_IO@SDL3_0.0.0 0
+ SDL_SaveFile@SDL3_0.0.0 0
+ SDL_SaveFile_IO@SDL3_0.0.0 0
  SDL_ScaleSurface@SDL3_0.0.0 0
  SDL_ScreenKeyboardShown@SDL3_0.0.0 0
  SDL_ScreenSaverEnabled@SDL3_0.0.0 0
@@ -777,9 +819,11 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_SetCursor@SDL3_0.0.0 0
  SDL_SetEnvironmentVariable@SDL3_0.0.0 0
  SDL_SetError@SDL3_0.0.0 0
+ SDL_SetErrorV@SDL3_0.0.0 0
  SDL_SetEventEnabled@SDL3_0.0.0 0
  SDL_SetEventFilter@SDL3_0.0.0 0
  SDL_SetFloatProperty@SDL3_0.0.0 0
+ SDL_SetGPUAllowedFramesInFlight@SDL3_0.0.0 0
  SDL_SetGPUBlendConstants@SDL3_0.0.0 0
  SDL_SetGPUBufferName@SDL3_0.0.0 0
  SDL_SetGPUScissor@SDL3_0.0.0 0
@@ -847,6 +891,12 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_SetTextureColorMod@SDL3_0.0.0 0
  SDL_SetTextureColorModFloat@SDL3_0.0.0 0
  SDL_SetTextureScaleMode@SDL3_0.0.0 0
+ SDL_SetTrayEntryCallback@SDL3_0.0.0 0
+ SDL_SetTrayEntryChecked@SDL3_0.0.0 0
+ SDL_SetTrayEntryEnabled@SDL3_0.0.0 0
+ SDL_SetTrayEntryLabel@SDL3_0.0.0 0
+ SDL_SetTrayIcon@SDL3_0.0.0 0
+ SDL_SetTrayTooltip@SDL3_0.0.0 0
  SDL_SetWindowAlwaysOnTop@SDL3_0.0.0 0
  SDL_SetWindowAspectRatio@SDL3_0.0.0 0
  SDL_SetWindowBordered@SDL3_0.0.0 0
@@ -874,6 +924,7 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_ShouldInit@SDL3_0.0.0 0
  SDL_ShouldQuit@SDL3_0.0.0 0
  SDL_ShowCursor@SDL3_0.0.0 0
+ SDL_ShowFileDialogWithProperties@SDL3_0.0.0 0
  SDL_ShowMessageBox@SDL3_0.0.0 0
  SDL_ShowOpenFileDialog@SDL3_0.0.0 0
  SDL_ShowOpenFolderDialog@SDL3_0.0.0 0
@@ -881,16 +932,19 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_ShowSimpleMessageBox@SDL3_0.0.0 0
  SDL_ShowWindow@SDL3_0.0.0 0
  SDL_ShowWindowSystemMenu@SDL3_0.0.0 0
+ SDL_SignalAsyncIOQueue@SDL3_0.0.0 0
  SDL_SignalCondition@SDL3_0.0.0 0
  SDL_SignalSemaphore@SDL3_0.0.0 0
  SDL_StartTextInput@SDL3_0.0.0 0
  SDL_StartTextInputWithProperties@SDL3_0.0.0 0
+ SDL_StepBackUTF8@SDL3_0.0.0 0
  SDL_StepUTF8@SDL3_0.0.0 0
  SDL_StopHapticEffect@SDL3_0.0.0 0
  SDL_StopHapticEffects@SDL3_0.0.0 0
  SDL_StopHapticRumble@SDL3_0.0.0 0
  SDL_StopTextInput@SDL3_0.0.0 0
  SDL_StorageReady@SDL3_0.0.0 0
+ SDL_StretchSurface@SDL3_0.0.0 0
  SDL_StringToGUID@SDL3_0.0.0 0
  SDL_SubmitGPUCommandBuffer@SDL3_0.0.0 0
  SDL_SubmitGPUCommandBufferAndAcquireFence@SDL3_0.0.0 0
@@ -928,6 +982,7 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_UpdateNVTexture@SDL3_0.0.0 0
  SDL_UpdateSensors@SDL3_0.0.0 0
  SDL_UpdateTexture@SDL3_0.0.0 0
+ SDL_UpdateTrays@SDL3_0.0.0 0
  SDL_UpdateWindowSurface@SDL3_0.0.0 0
  SDL_UpdateWindowSurfaceRects@SDL3_0.0.0 0
  SDL_UpdateYUVTexture@SDL3_0.0.0 0
@@ -940,12 +995,15 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_Vulkan_GetVkGetInstanceProcAddr@SDL3_0.0.0 0
  SDL_Vulkan_LoadLibrary@SDL3_0.0.0 0
  SDL_Vulkan_UnloadLibrary@SDL3_0.0.0 0
+ SDL_WaitAndAcquireGPUSwapchainTexture@SDL3_0.0.0 0
+ SDL_WaitAsyncIOResult@SDL3_0.0.0 0
  SDL_WaitCondition@SDL3_0.0.0 0
  SDL_WaitConditionTimeout@SDL3_0.0.0 0
  SDL_WaitEvent@SDL3_0.0.0 0
  SDL_WaitEventTimeout@SDL3_0.0.0 0
  SDL_WaitForGPUFences@SDL3_0.0.0 0
  SDL_WaitForGPUIdle@SDL3_0.0.0 0
+ SDL_WaitForGPUSwapchain@SDL3_0.0.0 0
  SDL_WaitProcess@SDL3_0.0.0 0
  SDL_WaitSemaphore@SDL3_0.0.0 0
  SDL_WaitSemaphoreTimeout@SDL3_0.0.0 0
@@ -956,6 +1014,7 @@ libSDL3.so.0 libsdl3-0 #MINVER#
  SDL_WindowHasSurface@SDL3_0.0.0 0
  SDL_WindowSupportsGPUPresentMode@SDL3_0.0.0 0
  SDL_WindowSupportsGPUSwapchainComposition@SDL3_0.0.0 0
+ SDL_WriteAsyncIO@SDL3_0.0.0 0
  SDL_WriteIO@SDL3_0.0.0 0
  SDL_WriteS16BE@SDL3_0.0.0 0
  SDL_WriteS16LE@SDL3_0.0.0 0
