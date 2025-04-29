@@ -1,3 +1,13 @@
+steamrt (2.20250429.0) soldier; urgency=medium
+
+  * 90steamrt.pref: Treat internal archival copy of Debian the same
+    as Debian itself (steamrt/tasks#725)
+  * steamrt-container-host-compat: Use dpkg-divert for all executables,
+    allowing the Conflicts with xdg-utils, etc. to be dropped
+  * ABI: Update symbols for SDL 3.2.10
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 29 Apr 2025 22:00:51 +0100
+
 steamrt (2.20250225.0) soldier; urgency=medium
 
   * d/control: Move Toolbx requirements to their own metapackage.
