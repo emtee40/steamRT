@@ -1,3 +1,10 @@
+steamrt (4.20250429.0) medic; urgency=medium
+
+  * 90steamrt.pref: Treat internal archival copy of Debian the same
+    as Debian itself (steamrt/tasks#725)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 29 Apr 2025 22:02:00 +0100
+
 steamrt (4.20250411.0) medic; urgency=medium
 
   * ABI: Update expectations
