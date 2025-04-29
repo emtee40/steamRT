@@ -56,11 +56,6 @@ Pre-Depends:
 Conflicts:
  ibus-anthy,
  ibus-hangul,
- pulseaudio,
- steam,
- steam-installer,
- steam-launcher,
- xdg-utils,
 Depends:
  flatpak-xdg-utils,
  steam-runtime-tools-bin (>= 0.20210331.0),
