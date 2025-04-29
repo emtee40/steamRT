@@ -13,6 +13,7 @@ project(
 
 major_version = '5'
 codename = 'steamrt' + major_version
+debian_codename = 'trixie'
 
 gcc_major = run_command('gcc', '-dumpversion', check: true).stdout().strip()
 clang_major = run_command(
@@ -22,6 +23,7 @@ clang_major = run_command(
 
 data_config = configuration_data()
 data_config.set('codename', codename)
+data_config.set('debian_codename', debian_codename)
 data_config.set('major_version', major_version)
 data_config.set('gcc_major', gcc_major)
 data_config.set('clang_major', clang_major)
