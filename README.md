@@ -79,7 +79,9 @@ The Platform container that is used to run games consists of:
 
 * `steamrt-container` (primary architecture only)
 * `steamrt-container-host-compat` (the x86 runtime has both `amd64` and `i386`)
+* `steamrt-customizations` (primary architecture only)
 * `steamrt-libs` (the x86 runtime has both `amd64` and `i386`)
+* `steamrt-toolbx` (primary architecture only)
 
 The SDK container used for debugging and compilation is based on the
 Platform, and adds:
