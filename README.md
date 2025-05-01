@@ -112,24 +112,31 @@ This repository mostly provides "metapackages". This is Debian jargon for
 a package that is (almost) empty, and pulls in desired packages by having
 dependencies on them.
 
-In the Steam Runtime, we are only interested in `amd64` (Debian's name for
-64-bit PCs, also known as `x86_64`) and `i386` (Debian's name for 32-bit
-PCs, also known as `i586`, `i686` or IA-32).
+In the Steam Runtime, we are mainly interested in x86 PCs.
+Our containers require a 64-bit x86 PC and use the `amd64` architecture
+(Debian's name for 64-bit PCs, also known as `x86_64`).
+For compatibility with older software, they also provide `i386` libraries
+(Debian's name for 32-bit PCs, also known as `i586`, `i686` or IA-32).
+
+There is also an experimental version of the runtime for `arm64`
+(64-bit ARM, also known as `aarch64`).
+This does not provide a secondary architecture,
+which means that 32-bit ARM binaries are not supported.
 
 The Platform container that is used to run games consists of:
 
-* `steamrt-container`
-* `steamrt-container-host-compat` (both `amd64` and `i386`)
-* `steamrt-libs` (both `amd64` and `i386`)
+* `steamrt-container` (primary architecture only)
+* `steamrt-container-host-compat` (the x86 runtime has both `amd64` and `i386`)
+* `steamrt-libs` (the x86 runtime has both `amd64` and `i386`)
 
 The SDK container used for debugging and compilation is based on the
 Platform, and adds:
 
-* `steamrt-dev`
-* `steamrt-libdevel` (both `amd64` and `i386`)
-* `steamrt-libdevel-non-multiarch`
-* `steamrt-libdebug` (both `amd64` and `i386`)
-* `steamrt-libdebug-non-multiarch`
+* `steamrt-dev` (primary architecture only)
+* `steamrt-libdevel` (the x86 runtime has both `amd64` and `i386`)
+* `steamrt-libdevel-non-multiarch` (primary architecture only)
+* `steamrt-libdebug` (the x86 runtime has both `amd64` and `i386`)
+* `steamrt-libdebug-non-multiarch` (primary architecture only)
 
 Developing software that runs in sniper
 ---------------------------------------
