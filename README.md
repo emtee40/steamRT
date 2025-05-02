@@ -34,16 +34,14 @@ How this fits into the overall Steam Runtime project
 Release notes
 -------------
 
-Release notes are not currently published for this branch.
-
-<!-- Not currently true:
 [Release notes for steamrt3c updates are available][Release notes].
 The newest entries in these release notes will often describe beta
 releases that are not yet installed by default.
--->
 
 Where can I get it?
 -------------------
+
+steamrt3c is intended to be used internally by the Steam client.
 
 <https://repo.steampowered.com/steamrt3c/images/> contains
 several versions of steamrt3c. Each version's subdirectory contains:
@@ -94,12 +92,17 @@ Platform, and adds:
 Developing software that runs in steamrt3c
 ------------------------------------------
 
+steamrt3c is intended to be used internally by the Steam client.
+Game developers should use [sniper][] instead (its content is very similar).
+
+<!--
 A SDK environment is available as an OCI image, suitable for use with
 OCI-compatible container tools such as Docker, Podman and Toolbx.
 Please see [the SDK project][SDK] for more details.
 
 A [guide for game developers][] provides more information on how to build
 and debug games in the steamrt3c environment.
+-->
 
 Backporting policy
 ------------------
