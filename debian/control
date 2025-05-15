@@ -27,6 +27,7 @@ Depends:
  flatpak-xdg-utils,
  gdbserver,
  libnotify-bin,
+ libopenxr-utils,
  libx11-data,
  locales,
  pciutils,
