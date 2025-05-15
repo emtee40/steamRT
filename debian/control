@@ -311,6 +311,7 @@ Depends:
  libopenal-dev,
  libopenblas-dev,
  libopenblas-pthread-dev,
+ libopenxr-dev [!i386],
  libopus-dev,
  libopusfile-dev,
  libosmesa6-dev,
