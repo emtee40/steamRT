@@ -1,4 +1,4 @@
-steamrt (4.20250527.0) UNRELEASED; urgency=medium
+steamrt (4.20250527.0) steamrt4; urgency=medium
 
   * Switch branch from steamrt5 to steamrt4.
     We've decided not to release a Debian-12-based runtime, which means
@@ -8,7 +8,7 @@ steamrt (4.20250527.0) UNRELEASED; urgency=medium
     (steamrt/tasks#741)
   * Documentation updates
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 02 May 2025 12:34:34 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 27 May 2025 13:40:34 +0100
 
 steamrt (5.20250429.0) steamrt5; urgency=medium
 
