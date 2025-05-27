@@ -60,7 +60,7 @@ Depends:
  flatpak-xdg-utils,
  steam-runtime-tools-bin (>= 0.20210331.0),
 Provides:
- dconf-service,
+ dconf-service (= 0.40.0+steamrt${source:Version}),
  dbus-session-bus,
  dbus-system-bus,
 Description: Host system compatibility for Steam Runtime containers
