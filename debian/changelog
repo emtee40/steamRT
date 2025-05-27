@@ -1,3 +1,11 @@
+steamrt (4.20250527.1) UNRELEASED; urgency=medium
+
+  * d/control: Add a versioned Provides on dconf-service.
+    This should hopefully avoid the actual dconf-service package being
+    pulled in, without needing to patch dconf. (steamrt/tasks#741)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 27 May 2025 14:32:01 +0100
+
 steamrt (4.20250527.0) steamrt4; urgency=medium
 
   * Switch branch from steamrt5 to steamrt4.
