@@ -1,5 +1,11 @@
-steamrt (5.20250502.0) UNRELEASED; urgency=medium
+steamrt (4.20250527.0) UNRELEASED; urgency=medium
 
+  * Switch branch from steamrt5 to steamrt4.
+    We've decided not to release a Debian-12-based runtime, which means
+    that medic will be discontinued, and instead the next runtime after
+    Steam Runtime 3 'sniper' will be based on Debian 13.
+    To minimize confusion, label it as Steam Runtime 4 'steamrt4'.
+    (steamrt/tasks#741)
   * Documentation updates
 
  -- Simon McVittie <smcv@collabora.com>  Fri, 02 May 2025 12:34:34 +0100
