@@ -373,6 +373,9 @@ shared_libraries:
   - libmpg123.so.0:
       deb: libmpg123-0t64
       multiarch: true   # for Proton
+  - libnettle.so.8:
+      deb: libnettle8t64
+      multiarch: true   # for Proton
   - libnotify.so.4
   - libnspr4.so
   - libnss3.so
