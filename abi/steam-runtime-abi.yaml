@@ -23,6 +23,7 @@ shared_libraries:
       deb: libopenblas0-pthread
   - libbz2.so.1.0:
       deb: libbz2-1.0
+      multiarch: true   # for freetype
       aliases:
         - libbz2.so.1
   - libcairo.so.2
@@ -86,6 +87,7 @@ shared_libraries:
         - name
   - libcups.so.2:
       deb: libcups2t64
+      multiarch: true   # dlopen'd by Proton
   - libcurl.so.4:
       deb: libcurl4t64
       public_symbol_versions:
@@ -125,6 +127,7 @@ shared_libraries:
         - '!'
         - '*'
   - libdrm_amdgpu.so.1:
+      multiarch: true   # for Proton
       compare_by:
         - name
         - symbols
@@ -266,12 +269,15 @@ shared_libraries:
   - libelf.so.1:
       deb: libelf1t64
       multiarch: true   # for libsteam-runtime-tools-0-helpers
-  - libexpat.so.1
+  - libexpat.so.1:
+      multiarch: true   # for fontconfig
   - libexpatw.so.1:
       deb: libexpat1
+      multiarch: true   # for fontconfig
   - libffi.so.8:
       multiarch: true   # for GLib
-  - libFLAC.so.14
+  - libFLAC.so.14:
+      multiarch: true   # for libsndfile
   - libfl.so.2:
       # Relies on host application providing yylex() symbol
       check_loadable: false
@@ -288,7 +294,8 @@ shared_libraries:
         - '*'
       public_symbol_versions:
         - '*'
-  - libgcrypt.so.20
+  - libgcrypt.so.20:
+      multiarch: true   # dlopen'd by Proton and libsystemd
   - libgdk_pixbuf-2.0.so.0
   - libGL.so.1:
       from_host_system: true
@@ -335,7 +342,8 @@ shared_libraries:
       deb: libgnutls30t64
       multiarch: true   # dlopen'd by Proton
   - libgomp.so.1
-  - libgpg-error.so.0
+  - libgpg-error.so.0:
+      multiarch: true   # for libgcrypt
   - libgudev-1.0.so.0:
       multiarch: true   # for Proton
   - libharfbuzz.so.0:
@@ -379,7 +387,8 @@ shared_libraries:
   - libopusfile.so.0
   - libopusurl.so.0:
       deb: libopusfile0
-  - libp11-kit.so.0
+  - libp11-kit.so.0:
+      multiarch: true   # for GNUTLS
   - libpango-1.0.so.0
   - libpangocairo-1.0.so.0
   - libpangoft2-1.0.so.0
@@ -394,6 +403,7 @@ shared_libraries:
       deb: libnspr4
   - libpng16.so.16:
       deb: libpng16-16t64
+      multiarch: true   # for freetype
   - libpulse.so.0:
       multiarch: true   # for Proton
   - libpulse-mainloop-glib.so.0:
@@ -452,7 +462,8 @@ shared_libraries:
   - libSM.so.6
   - libsmime3.so:
       deb: libnss3
-  - libsndfile.so.1
+  - libsndfile.so.1:
+      multiarch: true   # for libpulse
   - libspeex.so.1
   - libspeexdsp.so.1
   - libsqlite3.so.0
@@ -465,6 +476,7 @@ shared_libraries:
   - libstdc++.so.6:
       compare_by:
         - versions
+      multiarch: true   # core toolchain, and in particular for Proton
   - libsteam-runtime-tools-0.so.0:
       multiarch: true
   - libsystemd.so.0
@@ -491,11 +503,14 @@ shared_libraries:
   - libv4l2.so.0:
       deb: libv4l-0t64
       multiarch: true   # dlopen'd by Proton
-  - libva-drm.so.2
-  - libva-glx.so.2
+  - libva-drm.so.2:
+      multiarch: true   # for Proton
+  - libva-glx.so.2:
+      multiarch: true   # goes with libva.so.2
   - libva-x11.so.2:
       multiarch: true   # for libsteam-runtime-tools-0-helpers
-  - libva-wayland.so.2
+  - libva-wayland.so.2:
+      multiarch: true   # goes with libva.so.2
   - libva.so.2:
       multiarch: true   # for libsteam-runtime-tools-0-helpers and Proton
   - libvdpau.so.1:
@@ -577,6 +592,7 @@ shared_libraries:
         - 'wl_egl_*'
         - '!'
         - '!*'
+      multiarch: true   # for Proton
   - libwayland-server.so.0:
       compare_by:
         - name
@@ -596,6 +612,7 @@ shared_libraries:
         - 'wl_*'
         - '!'
         - '!*'
+      multiarch: true   # goes with libwayland-client.so.0
   - libwebp.so.7:
       compare_by:
         - name
