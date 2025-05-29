@@ -357,7 +357,7 @@ Depends:
  libxpresent-dev [!i386],
  libxrandr-dev,
  libxrender-dev,
- libxss-dev,
+ libxss-dev [!i386],
  libxt-dev [!i386],
  libxtst-dev [!i386],
  libxxf86vm-dev,

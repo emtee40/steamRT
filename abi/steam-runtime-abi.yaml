@@ -931,8 +931,7 @@ shared_libraries:
       multiarch: true   # dlopen'd by Proton
   - libXrender.so.1:
       multiarch: true   # dlopen'd by Proton
-  - libXss.so.1:
-      multiarch: true
+  - libXss.so.1
   - libXt.so.6:
       deb: libxt6t64
   - libXtst.so.6
