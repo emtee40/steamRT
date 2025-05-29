@@ -30,6 +30,8 @@ SUBST += -e '/^\[i386\]/d'
 endif
 
 %:
+	echo "The medic runtime is no longer being developed"
+	exit 1
 	dh $@
 
 override_dh_installdirs:
