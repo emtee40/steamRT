@@ -477,8 +477,7 @@ shared_libraries:
       compare_by:
         - versions
       multiarch: true   # core toolchain, and in particular for Proton
-  - libsteam-runtime-tools-0.so.0:
-      multiarch: true
+  - libsteam-runtime-tools-0.so.0
   - libsystemd.so.0
   - libtasn1.so.6
   - libtbb.so.12
