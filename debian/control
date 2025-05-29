@@ -394,7 +394,8 @@ Section: libs
 Depends:
  ${steamrt:Libs},
  libdrm2 (>= 2.4.114~),
- libsdl2-2.0-0 (>= 2.30.1~),
+ libsdl2-2.0-0 (>= 2.30.1~) [!i386],
+ libsdl2-compat [!i386],
  libsteam-runtime-tools-0-0 (>= 0.20191112) [!i386],
 Description: Library metapackage for Steam Runtime
  This metapackage provides the libraries and plugins available to games
