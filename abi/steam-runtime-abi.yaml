@@ -360,7 +360,6 @@ shared_libraries:
       deb: libharfbuzz0b
   - libharfbuzz-gobject.so.0
   - libharfbuzz-icu.so.0
-  - libibus-1.0.so.5
   - libICE.so.6
   - libidn2.so.0
   - libitm.so.1:
