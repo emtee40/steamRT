@@ -350,6 +350,8 @@ shared_libraries:
   - libgomp.so.1
   - libgpg-error.so.0:
       multiarch: true   # for libgcrypt
+  - libgraphene-1.0.so.0:
+      multiarch: true   # for Proton
   - libgudev-1.0.so.0:
       multiarch: true   # for Proton
   - libharfbuzz.so.0:
