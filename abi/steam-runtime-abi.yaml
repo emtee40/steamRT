@@ -385,7 +385,6 @@ shared_libraries:
       multiarch: true   # for libsteam-runtime-tools-0-helpers
   - liblapack.so.3:
       deb: libopenblas0-pthread
-  - liblcms2.so.2
   - liblz4.so.1         # for apt
   - liblzma.so.5        # for libtiff
   - libmd.so.0          # for dpkg and libbsd
