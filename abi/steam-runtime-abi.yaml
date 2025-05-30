@@ -101,6 +101,8 @@ shared_libraries:
         - '!Curl_*'
         - '!'
         - '!*'
+  - libdav1d.so.7:
+      multiarch: true   # for Proton
   - libdbus-1.so.3:
       multiarch: true   # dlopen'd by Proton
       public_symbol_versions:
