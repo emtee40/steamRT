@@ -1,4 +1,4 @@
-steamrt (5.20250502.0) UNRELEASED; urgency=medium
+steamrt (5.20250530.0) steamrt5; urgency=medium
 
   * ABI:
     - Add libEGL.so.1.
@@ -56,7 +56,7 @@ steamrt (5.20250502.0) UNRELEASED; urgency=medium
     - Don't include i386 libsteam-runtime-tools-0-dev (steamrt/tasks#371)
     - Don't include liblcms2-dev (steamrt/tasks#371)
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 02 May 2025 12:34:34 +0100
+ -- Simon McVittie <smcv@collabora.com>  Fri, 30 May 2025 16:37:44 +0100
 
 steamrt (5.20250429.0) steamrt5; urgency=medium
 
