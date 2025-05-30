@@ -1,4 +1,4 @@
-steamrt (4.20250530.0) UNRELEASED; urgency=medium
+steamrt (4.20250530.0) steamrt4; urgency=medium
 
   * ABI:
     - Add libEGL.so.1.
@@ -64,9 +64,10 @@ steamrt (4.20250530.0) UNRELEASED; urgency=medium
     - Add libdav1d-dev (steamrt/tasks#738)
     - Don't include i386 libXss (steamrt/tasks#371)
     - Don't include i386 libdecor (steamrt/tasks#371)
+    - Don't include i386 libsteam-runtime-tools-0-dev (steamrt/tasks#371)
     - Don't include liblcms2-dev (steamrt/tasks#371)
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 30 May 2025 16:16:22 +0100
+ -- Simon McVittie <smcv@collabora.com>  Fri, 30 May 2025 16:26:47 +0100
 
 steamrt (4.20250527.0) steamrt4; urgency=medium
 
