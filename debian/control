@@ -226,6 +226,7 @@ Depends:
  libcap-dev [!i386],
  libcups2-dev [!i386],
  libcurl4-openssl-dev (>= 7.86.0) [!i386],
+ libdav1d-dev,
  libdbus-1-dev,
  libdecor-0-dev [!i386],
  libdrm-dev,
