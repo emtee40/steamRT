@@ -374,7 +374,6 @@ shared_libraries:
   - libhogweed.so.6:
       deb: libhogweed6t64
       multiarch: true   # for GNUTLS
-  - libibus-1.0.so.5
   - libICE.so.6
   - libidn2.so.0
   - libitm.so.1:
