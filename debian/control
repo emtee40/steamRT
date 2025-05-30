@@ -258,7 +258,6 @@ Depends:
  libisl-dev,
  libjpeg62-turbo-dev [!i386],
  libjson-glib-dev,
- liblcms2-dev [!i386],
  libmpc-dev,
  libmpfr-dev,
  libmpg123-dev,
