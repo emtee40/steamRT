@@ -1,3 +1,73 @@
+steamrt (4.20250530.0) UNRELEASED; urgency=medium
+
+  * ABI:
+    - Add libEGL.so.1.
+      This won't usually be used in practice, because pressure-vessel
+      will typically take it from the host system instead, but it provides
+      a guarantee of a fallback if the host system doesn't have it.
+      (steamrt/tasks#645, steamrt/tasks#689, steamrt/tasks#738)
+    - Upgrade some primary-architecture libraries to multiarch.
+      Most of these are because they're dlopen'd by Proton. A few are
+      because they are from the same family as a library that we need,
+      and it's more predictable to deal with whole families of libraries.
+      (steamrt/tasks#738)
+    - Only install libsteam-runtime-tools-0.so.0 for primary architecture
+      (steamrt/tasks#738)
+    - Don't include i386 libXss.
+      We only have this for SDL, which we only install for the primary
+      architecture now. (steamrt/tasks#738)
+    - Check for libGLX.so.0, libgbm.so.1 in diagnostic tools
+      (steamrt/tasks#738)
+    - Explicitly depend on libnettle.so.8, for Proton (steamrt/tasks#738)
+    - Add libopenxr_loader.so.1 (primary architecture only)
+      (steamrt/tasks#607, steamrt/tasks#735, steamrt/tasks#738)
+    - Add libgraphene-1.0.so.0, for Proton's GStreamer (steamrt/tasks#738)
+    - Add libdav1d.so.7, for Proton (steamrt/tasks#738)
+    - Add compression/utility libraries that get pulled in anyway.
+      Now that Debian 13 is frozen, library dependencies like these are
+      unlikely to change. (steamrt/tasks#371)
+      + libbrotli{common,dec,enc}.so.1 (compression)
+      + libbsd.so.0 (utility)
+      + libdeflate.so.0 (compression)
+      + liblz4.so.1 (compression)
+      + liblzma.so.5 (compression)
+      + libmd.so.0 (hashing)
+      + libmount.so.1 (mount point discovery)
+    - Similarly add libhogweed, required by GNUTLS (steamrt/tasks#371)
+    - Don't include libibus.
+      We included this because SDL mentions it, but SDL actually talks to
+      the ibus service via D-Bus rather than dynamically loading libibus.
+      (steamrt/tasks#371)
+    - Don't pull in ICU.
+      We might need this later for Electron apps, but it's rather large,
+      so let's not commit to including it at this stage. (steamrt/tasks#371)
+    - Drop liblcms2.so.2.
+      We previously had this for Proton's benefit, but it doesn't seem
+      to be referenced any more. (steamrt/tasks#371)
+    - Annotate some multiarch libraries with why we want them.
+      In this branch we are trying to minimize the overhead of
+      i386 support, so we only want i386 libraries if they are
+      actively necessary for either Proton or our diagnostic
+      tools. (steamrt/tasks#371)
+    - Annotate why we have some libraries at all (steamrt/tasks#371)
+    - Update expectations
+  * Platform:
+    - Really restrict SDL to primary architecture only
+      (steamrt/tasks#738)
+    - Add libopenxr-utils.
+      It isn't clear whether we will want this in the longer term or not,
+      but it's quite small, and adding it temporarily makes a useful
+      smoke-test for steamrt/tasks#607.
+  * SDK:
+    - Add libopenxr-dev (not on i386) (steamrt/tasks#738)
+    - Add libgraphene-1.0-dev (steamrt/tasks#738)
+    - Add libdav1d-dev (steamrt/tasks#738)
+    - Don't include i386 libXss (steamrt/tasks#371)
+    - Don't include i386 libdecor (steamrt/tasks#371)
+    - Don't include liblcms2-dev (steamrt/tasks#371)
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 30 May 2025 16:16:22 +0100
+
 steamrt (4.20250527.0) steamrt4; urgency=medium
 
   * Switch branch from steamrt5 to steamrt4.
