@@ -21,6 +21,16 @@ shared_libraries:
   - libattr.so.1
   - libblas.so.3:
       deb: libopenblas0-pthread
+  - libbrotlicommon.so.1:
+      deb: libbrotli1
+      multiarch: true   # for freetype
+  - libbrotlidec.so.1:
+      deb: libbrotli1
+      multiarch: true   # for freetype
+  - libbrotlienc.so.1:
+      deb: libbrotli1
+      multiarch: true   # for freetype
+  - libbsd.so.0
   - libbz2.so.1.0:
       deb: libbz2-1.0
       multiarch: true   # for freetype
@@ -117,6 +127,7 @@ shared_libraries:
         - '!'
         - '!*'
   - libdecor-0.so.0
+  - libdeflate.so.0
   - libdrm.so.2:
       compare_by:
         - symbols
@@ -374,6 +385,11 @@ shared_libraries:
   - liblapack.so.3:
       deb: libopenblas0-pthread
   - liblcms2.so.2
+  - liblz4.so.1         # for apt
+  - liblzma.so.5        # for libtiff
+  - libmd.so.0          # for dpkg and libbsd
+  - libmount.so.1:
+      multiarch: true   # for GLib
   - libmpg123.so.0:
       deb: libmpg123-0t64
       multiarch: true   # for Proton
