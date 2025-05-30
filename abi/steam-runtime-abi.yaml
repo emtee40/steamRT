@@ -954,7 +954,6 @@ extra_debs:
   libs:
     - dconf-gsettings-backend
     - libasound2-plugins
-    - libdecor-0-plugin-1-cairo
     - libgl1-mesa-dri
     - libnss-myhostname
     - libsteam-runtime-tools-0-helpers
