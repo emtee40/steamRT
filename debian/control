@@ -248,6 +248,7 @@ Depends:
  libgmp-dev,
  libgnutls28-dev,
  libgpg-error-dev,
+ libgraphene-1.0-dev,
  libgudev-1.0-dev,
  libharfbuzz-dev [!i386],
  libibus-1.0-dev [!i386],
