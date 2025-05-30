@@ -371,7 +371,6 @@ shared_libraries:
       multiarch: true   # for libsteam-runtime-tools-0-helpers
   - liblapack.so.3:
       deb: libopenblas0-pthread
-  - liblcms2.so.2
   - libmpg123.so.0:
       deb: libmpg123-0t64
       multiarch: true   # for Proton
