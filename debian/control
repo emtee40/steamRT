@@ -291,7 +291,7 @@ Depends:
  libsqlite3-dev [!i386],
  libssl-dev [!i386],
  libstdc++-${steamrt:gcc-major}-dev,
- libsteam-runtime-tools-0-dev,
+ libsteam-runtime-tools-0-dev [!i386],
  libsystemd-dev,
  libtasn1-6-dev [!i386],
  libtbb-dev [!i386],
