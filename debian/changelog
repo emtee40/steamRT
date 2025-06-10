@@ -1,3 +1,9 @@
+steamrt (4.20250610.0) steamrt4; urgency=medium
+
+  * SDK: Install a specific implementation of sopv (Debian#1107155)
+
+ -- Simon McVittie <smcv@collabora.com>  Tue, 10 Jun 2025 20:24:31 +0100
+
 steamrt (4.20250530.0) steamrt4; urgency=medium
 
   * ABI:
