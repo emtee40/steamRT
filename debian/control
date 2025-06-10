@@ -146,6 +146,7 @@ Depends:
  rsync,
  scons,
  spirv-tools,
+ sqopv,
  steamrt-container (= ${binary:Version}),
  steamrt-libdevel (= ${binary:Version}),
  steamrt-libdevel-non-multiarch (= ${binary:Version}),
