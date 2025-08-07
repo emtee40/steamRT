@@ -1,4 +1,4 @@
-libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
+libSDL2-2.0.so.0 libsdl2-compat-shim #MINVER#
  SDL_AddEventWatch@Base 0
  SDL_AddHintCallback@Base 0
  SDL_AddTimer@Base 0
