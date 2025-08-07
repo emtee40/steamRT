@@ -1,8 +1,11 @@
-steamrt (3.c.20250502.0) UNRELEASED; urgency=medium
+steamrt (3.c.20250807.0) UNRELEASED; urgency=medium
 
+  * ABI, SDK: Add SDL 3 (steamrt/tasks#774)
+  * ABI, SDK: Replace classic SDL 2 with libsdl2-compat (steamrt/tasks#774)
+  * SDK: Install sdl2-compat and SDL 3 automated and manual tests
   * Documentation updates
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 02 May 2025 12:35:26 +0100
+ -- Simon McVittie <smcv@collabora.com>  Thu, 07 Aug 2025 19:42:57 +0100
 
 steamrt (3.c.20250429.0) steamrt3c; urgency=medium
 

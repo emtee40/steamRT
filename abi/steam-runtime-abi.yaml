@@ -492,6 +492,7 @@ shared_libraries:
   - libsamplerate.so.0:
       multiarch: true
   - libSDL2-2.0.so.0:
+      deb: libsdl2-compat-shim
       public_symbols:
         - 'SDL_*'
         # https://github.com/libsdl-org/SDL/issues/3984 aka
@@ -502,6 +503,12 @@ shared_libraries:
         - '!xdg_*'
         - '!zwp_*'
         - '!zxdg_*'
+        - '!'
+        - '!*'
+      multiarch: true
+  - libSDL3.so.0:
+      public_symbols:
+        - 'SDL_*'
         - '!'
         - '!*'
       multiarch: true
@@ -992,6 +999,7 @@ extra_debs:
     - libgl1-mesa-dri
     - libgtk2.0-common
     - libnss-myhostname
+    - libsdl2-compat
     - libsteam-runtime-tools-0-helpers
     - pipewire
 
