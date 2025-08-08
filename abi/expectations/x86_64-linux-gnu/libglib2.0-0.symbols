@@ -25,6 +25,8 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_ascii_formatd@Base 0
  g_ascii_strcasecmp@Base 0
  g_ascii_strdown@Base 0
+ g_ascii_string_to_signed@Base 0
+ g_ascii_string_to_unsigned@Base 0
  g_ascii_strncasecmp@Base 0
  g_ascii_strtod@Base 0
  g_ascii_strtoll@Base 0
@@ -48,11 +50,15 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_async_queue_pop@Base 0
  g_async_queue_pop_unlocked@Base 0
  g_async_queue_push@Base 0
+ g_async_queue_push_front@Base 0
+ g_async_queue_push_front_unlocked@Base 0
  g_async_queue_push_sorted@Base 0
  g_async_queue_push_sorted_unlocked@Base 0
  g_async_queue_push_unlocked@Base 0
  g_async_queue_ref@Base 0
  g_async_queue_ref_unlocked@Base 0
+ g_async_queue_remove@Base 0
+ g_async_queue_remove_unlocked@Base 0
  g_async_queue_sort@Base 0
  g_async_queue_sort_unlocked@Base 0
  g_async_queue_timed_pop@Base 0
@@ -82,6 +88,17 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_atomic_pointer_or@Base 0
  g_atomic_pointer_set@Base 0
  g_atomic_pointer_xor@Base 0
+ g_atomic_rc_box_acquire@Base 0
+ g_atomic_rc_box_alloc0@Base 0
+ g_atomic_rc_box_alloc@Base 0
+ g_atomic_rc_box_dup@Base 0
+ g_atomic_rc_box_get_size@Base 0
+ g_atomic_rc_box_release@Base 0
+ g_atomic_rc_box_release_full@Base 0
+ g_atomic_ref_count_compare@Base 0
+ g_atomic_ref_count_dec@Base 0
+ g_atomic_ref_count_inc@Base 0
+ g_atomic_ref_count_init@Base 0
  g_base64_decode@Base 0
  g_base64_decode_inplace@Base 0
  g_base64_decode_step@Base 0
@@ -137,6 +154,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_bookmark_file_to_data@Base 0
  g_bookmark_file_to_file@Base 0
  g_build_filename@Base 0
+ g_build_filename_valist@Base 0
  g_build_filenamev@Base 0
  g_build_path@Base 0
  g_build_pathv@Base 0
@@ -175,6 +193,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_cache_new@Base 0
  g_cache_remove@Base 0
  g_cache_value_foreach@Base 0
+ g_canonicalize_filename@Base 0
  g_chdir@Base 0
  g_checksum_copy@Base 0
  g_checksum_free@Base 0
@@ -190,6 +209,9 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_child_watch_source_new@Base 0
  g_chmod@Base 0
  g_clear_error@Base 0
+ g_clear_handle_id@Base 0
+ g_clear_pointer@Base 0
+ g_close@Base 0
  g_completion_add_items@Base 0
  g_completion_clear_items@Base 0
  g_completion_complete@Base 0
@@ -198,8 +220,10 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_completion_new@Base 0
  g_completion_remove_items@Base 0
  g_completion_set_compare@Base 0
+ g_compute_checksum_for_bytes@Base 0
  g_compute_checksum_for_data@Base 0
  g_compute_checksum_for_string@Base 0
+ g_compute_hmac_for_bytes@Base 0
  g_compute_hmac_for_data@Base 0
  g_compute_hmac_for_string@Base 0
  g_cond_broadcast@Base 0
@@ -220,8 +244,10 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_datalist_foreach@Base 0
  g_datalist_get_data@Base 0
  g_datalist_get_flags@Base 0
+ g_datalist_id_dup_data@Base 0
  g_datalist_id_get_data@Base 0
  g_datalist_id_remove_no_notify@Base 0
+ g_datalist_id_replace_data@Base 0
  g_datalist_id_set_data_full@Base 0
  g_datalist_init@Base 0
  g_datalist_set_flags@Base 0
@@ -237,6 +263,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_date_clamp@Base 0
  g_date_clear@Base 0
  g_date_compare@Base 0
+ g_date_copy@Base 0
  g_date_days_between@Base 0
  g_date_free@Base 0
  g_date_get_day@Base 0
@@ -293,6 +320,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_date_time_get_month@Base 0
  g_date_time_get_second@Base 0
  g_date_time_get_seconds@Base 0
+ g_date_time_get_timezone@Base 0
  g_date_time_get_timezone_abbreviation@Base 0
  g_date_time_get_utc_offset@Base 0
  g_date_time_get_week_numbering_year@Base 0
@@ -302,6 +330,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_date_time_hash@Base 0
  g_date_time_is_daylight_savings@Base 0
  g_date_time_new@Base 0
+ g_date_time_new_from_iso8601@Base 0
  g_date_time_new_from_timeval_local@Base 0
  g_date_time_new_from_timeval_utc@Base 0
  g_date_time_new_from_unix_local@Base 0
@@ -380,8 +409,10 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_get_home_dir@Base 0
  g_get_host_name@Base 0
  g_get_language_names@Base 0
+ g_get_language_names_with_category@Base 0
  g_get_locale_variants@Base 0
  g_get_monotonic_time@Base 0
+ g_get_num_processors@Base 0
  g_get_prgname@Base 0
  g_get_real_name@Base 0
  g_get_real_time@Base 0
@@ -403,6 +434,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_hash_table_foreach_remove@Base 0
  g_hash_table_foreach_steal@Base 0
  g_hash_table_get_keys@Base 0
+ g_hash_table_get_keys_as_array@Base 0
  g_hash_table_get_values@Base 0
  g_hash_table_insert@Base 0
  g_hash_table_iter_get_hash_table@Base 0
@@ -422,6 +454,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_hash_table_size@Base 0
  g_hash_table_steal@Base 0
  g_hash_table_steal_all@Base 0
+ g_hash_table_steal_extended@Base 0
  g_hash_table_unref@Base 0
  g_hmac_copy@Base 0
  g_hmac_get_digest@Base 0
@@ -523,6 +556,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_key_file_get_integer@Base 0
  g_key_file_get_integer_list@Base 0
  g_key_file_get_keys@Base 0
+ g_key_file_get_locale_for_key@Base 0
  g_key_file_get_locale_string@Base 0
  g_key_file_get_locale_string_list@Base 0
  g_key_file_get_start_group@Base 0
@@ -532,6 +566,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_key_file_get_value@Base 0
  g_key_file_has_group@Base 0
  g_key_file_has_key@Base 0
+ g_key_file_load_from_bytes@Base 0
  g_key_file_load_from_data@Base 0
  g_key_file_load_from_data_dirs@Base 0
  g_key_file_load_from_dirs@Base 0
@@ -541,6 +576,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_key_file_remove_comment@Base 0
  g_key_file_remove_group@Base 0
  g_key_file_remove_key@Base 0
+ g_key_file_save_to_file@Base 0
  g_key_file_set_boolean@Base 0
  g_key_file_set_boolean_list@Base 0
  g_key_file_set_comment@Base 0
@@ -562,6 +598,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_list_append@Base 0
  g_list_concat@Base 0
  g_list_copy@Base 0
+ g_list_copy_deep@Base 0
  g_list_delete_link@Base 0
  g_list_find@Base 0
  g_list_find_custom@Base 0
@@ -600,6 +637,18 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_log_set_default_handler@Base 0
  g_log_set_fatal_mask@Base 0
  g_log_set_handler@Base 0
+ g_log_set_handler_full@Base 0
+ g_log_set_writer_func@Base 0
+ g_log_structured@Base 0
+ g_log_structured_array@Base 0
+ g_log_structured_standard@Base 0
+ g_log_variant@Base 0
+ g_log_writer_default@Base 0
+ g_log_writer_format_fields@Base 0
+ g_log_writer_is_journald@Base 0
+ g_log_writer_journald@Base 0
+ g_log_writer_standard_streams@Base 0
+ g_log_writer_supports_color@Base 0
  g_logv@Base 0
  g_lstat@Base 0
  g_main_context_acquire@Base 0
@@ -644,6 +693,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_malloc@Base 0
  g_malloc_n@Base 0
  g_mapped_file_free@Base 0
+ g_mapped_file_get_bytes@Base 0
  g_mapped_file_get_contents@Base 0
  g_mapped_file_get_length@Base 0
  g_mapped_file_new@Base 0
@@ -663,6 +713,8 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_markup_parse_context_parse@Base 0
  g_markup_parse_context_pop@Base 0
  g_markup_parse_context_push@Base 0
+ g_markup_parse_context_ref@Base 0
+ g_markup_parse_context_unref@Base 0
  g_markup_printf_escaped@Base 0
  g_markup_vprintf_escaped@Base 0
  g_match_info_expand_references@Base 0
@@ -736,6 +788,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_node_traverse@Base 0
  g_node_unlink@Base 0
  g_nullify_pointer@Base 0
+ g_number_parser_error_quark@Base 0
  g_on_error_query@Base 0
  g_on_error_stack_trace@Base 0
  g_once_impl@Base 0
@@ -751,13 +804,16 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_option_context_get_help_enabled@Base 0
  g_option_context_get_ignore_unknown_options@Base 0
  g_option_context_get_main_group@Base 0
+ g_option_context_get_strict_posix@Base 0
  g_option_context_get_summary@Base 0
  g_option_context_new@Base 0
  g_option_context_parse@Base 0
+ g_option_context_parse_strv@Base 0
  g_option_context_set_description@Base 0
  g_option_context_set_help_enabled@Base 0
  g_option_context_set_ignore_unknown_options@Base 0
  g_option_context_set_main_group@Base 0
+ g_option_context_set_strict_posix@Base 0
  g_option_context_set_summary@Base 0
  g_option_context_set_translate_func@Base 0
  g_option_context_set_translation_domain@Base 0
@@ -765,10 +821,12 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_option_group_add_entries@Base 0
  g_option_group_free@Base 0
  g_option_group_new@Base 0
+ g_option_group_ref@Base 0
  g_option_group_set_error_hook@Base 0
  g_option_group_set_parse_hooks@Base 0
  g_option_group_set_translate_func@Base 0
  g_option_group_set_translation_domain@Base 0
+ g_option_group_unref@Base 0
  g_parse_debug_string@Base 0
  g_path_get_basename@Base 0
  g_path_get_dirname@Base 0
@@ -796,8 +854,11 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_propagate_error@Base 0
  g_propagate_prefixed_error@Base 0
  g_ptr_array_add@Base 0
+ g_ptr_array_find@Base 0
+ g_ptr_array_find_with_equal_func@Base 0
  g_ptr_array_foreach@Base 0
  g_ptr_array_free@Base 0
+ g_ptr_array_insert@Base 0
  g_ptr_array_new@Base 0
  g_ptr_array_new_full@Base 0
  g_ptr_array_new_with_free_func@Base 0
@@ -812,6 +873,8 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_ptr_array_sized_new@Base 0
  g_ptr_array_sort@Base 0
  g_ptr_array_sort_with_data@Base 0
+ g_ptr_array_steal_index@Base 0
+ g_ptr_array_steal_index_fast@Base 0
  g_ptr_array_unref@Base 0
  g_qsort_with_data@Base 0
  g_quark_from_static_string@Base 0
@@ -874,6 +937,13 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_random_int@Base 0
  g_random_int_range@Base 0
  g_random_set_seed@Base 0
+ g_rc_box_acquire@Base 0
+ g_rc_box_alloc0@Base 0
+ g_rc_box_alloc@Base 0
+ g_rc_box_dup@Base 0
+ g_rc_box_get_size@Base 0
+ g_rc_box_release@Base 0
+ g_rc_box_release_full@Base 0
  g_realloc@Base 0
  g_realloc_n@Base 0
  g_rec_mutex_clear@Base 0
@@ -881,14 +951,26 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_rec_mutex_lock@Base 0
  g_rec_mutex_trylock@Base 0
  g_rec_mutex_unlock@Base 0
+ g_ref_count_compare@Base 0
+ g_ref_count_dec@Base 0
+ g_ref_count_inc@Base 0
+ g_ref_count_init@Base 0
+ g_ref_string_acquire@Base 0
+ g_ref_string_length@Base 0
+ g_ref_string_new@Base 0
+ g_ref_string_new_intern@Base 0
+ g_ref_string_new_len@Base 0
+ g_ref_string_release@Base 0
  g_regex_check_replacement@Base 0
  g_regex_error_quark@Base 0
  g_regex_escape_nul@Base 0
  g_regex_escape_string@Base 0
  g_regex_get_capture_count@Base 0
  g_regex_get_compile_flags@Base 0
+ g_regex_get_has_cr_or_lf@Base 0
  g_regex_get_match_flags@Base 0
  g_regex_get_max_backref@Base 0
+ g_regex_get_max_lookbehind@Base 0
  g_regex_get_pattern@Base 0
  g_regex_get_string_number@Base 0
  g_regex_match@Base 0
@@ -960,6 +1042,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_sequence_insert_before@Base 0
  g_sequence_insert_sorted@Base 0
  g_sequence_insert_sorted_iter@Base 0
+ g_sequence_is_empty@Base 0
  g_sequence_iter_compare@Base 0
  g_sequence_iter_get_position@Base 0
  g_sequence_iter_get_sequence@Base 0
@@ -1008,6 +1091,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_slist_append@Base 0
  g_slist_concat@Base 0
  g_slist_copy@Base 0
+ g_slist_copy_deep@Base 0
  g_slist_delete_link@Base 0
  g_slist_find@Base 0
  g_slist_find_custom@Base 0
@@ -1037,6 +1121,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_snprintf@Base 0
  g_source_add_child_source@Base 0
  g_source_add_poll@Base 0
+ g_source_add_unix_fd@Base 0
  g_source_attach@Base 0
  g_source_destroy@Base 0
  g_source_get_can_recurse@Base 0
@@ -1045,15 +1130,19 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_source_get_id@Base 0
  g_source_get_name@Base 0
  g_source_get_priority@Base 0
+ g_source_get_ready_time@Base 0
  g_source_get_time@Base 0
  g_source_is_destroyed@Base 0
+ g_source_modify_unix_fd@Base 0
  g_source_new@Base 0
+ g_source_query_unix_fd@Base 0
  g_source_ref@Base 0
  g_source_remove@Base 0
  g_source_remove_by_funcs_user_data@Base 0
  g_source_remove_by_user_data@Base 0
  g_source_remove_child_source@Base 0
  g_source_remove_poll@Base 0
+ g_source_remove_unix_fd@Base 0
  g_source_set_callback@Base 0
  g_source_set_callback_indirect@Base 0
  g_source_set_can_recurse@Base 0
@@ -1061,14 +1150,18 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_source_set_name@Base 0
  g_source_set_name_by_id@Base 0
  g_source_set_priority@Base 0
+ g_source_set_ready_time@Base 0
  g_source_unref@Base 0
  g_spaced_primes_closest@Base 0
  g_spawn_async@Base 0
+ g_spawn_async_with_fds@Base 0
  g_spawn_async_with_pipes@Base 0
+ g_spawn_check_exit_status@Base 0
  g_spawn_close_pid@Base 0
  g_spawn_command_line_async@Base 0
  g_spawn_command_line_sync@Base 0
  g_spawn_error_quark@Base 0
+ g_spawn_exit_error_quark@Base 0
  g_spawn_sync@Base 0
  g_sprintf@Base 0
  g_stat@Base 0
@@ -1099,6 +1192,10 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_str_has_prefix@Base 0
  g_str_has_suffix@Base 0
  g_str_hash@Base 0
+ g_str_is_ascii@Base 0
+ g_str_match_string@Base 0
+ g_str_to_ascii@Base 0
+ g_str_tokenize_and_fold@Base 0
  g_strcanon@Base 0
  g_strcasecmp@Base 0
  g_strchomp@Base 0
@@ -1135,6 +1232,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_string_equal@Base 0
  g_string_erase@Base 0
  g_string_free@Base 0
+ g_string_free_to_bytes@Base 0
  g_string_hash@Base 0
  g_string_insert@Base 0
  g_string_insert_c@Base 0
@@ -1171,17 +1269,26 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_strstr_len@Base 0
  g_strtod@Base 0
  g_strup@Base 0
+ g_strv_contains@Base 0
  g_strv_length@Base 0
  g_test_add_data_func@Base 0
+ g_test_add_data_func_full@Base 0
  g_test_add_func@Base 0
  g_test_add_vtable@Base 0
+ g_test_assert_expected_messages_internal@Base 0
  g_test_bug@Base 0
  g_test_bug_base@Base 0
+ g_test_build_filename@Base 0
  g_test_config_vars@Base 0
  g_test_create_case@Base 0
  g_test_create_suite@Base 0
+ g_test_expect_message@Base 0
  g_test_fail@Base 0
+ g_test_failed@Base 0
+ g_test_get_dir@Base 0
+ g_test_get_filename@Base 0
  g_test_get_root@Base 0
+ g_test_incomplete@Base 0
  g_test_init@Base 0
  g_test_log_buffer_free@Base 0
  g_test_log_buffer_new@Base 0
@@ -1201,6 +1308,9 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_test_rand_int_range@Base 0
  g_test_run@Base 0
  g_test_run_suite@Base 0
+ g_test_set_nonfatal_assertions@Base 0
+ g_test_skip@Base 0
+ g_test_subprocess@Base 0
  g_test_suite_add@Base 0
  g_test_suite_add_suite@Base 0
  g_test_timer_elapsed@Base 0
@@ -1210,6 +1320,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_test_trap_fork@Base 0
  g_test_trap_has_passed@Base 0
  g_test_trap_reached_timeout@Base 0
+ g_test_trap_subprocess@Base 0
  g_thread_create@Base 0
  g_thread_create_full@Base 0
  g_thread_error_quark@Base 0
@@ -1227,6 +1338,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_thread_pool_get_max_unused_threads@Base 0
  g_thread_pool_get_num_threads@Base 0
  g_thread_pool_get_num_unused_threads@Base 0
+ g_thread_pool_move_to_front@Base 0
  g_thread_pool_new@Base 0
  g_thread_pool_push@Base 0
  g_thread_pool_set_max_idle_time@Base 0
@@ -1249,10 +1361,12 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_time_zone_adjust_time@Base 0
  g_time_zone_find_interval@Base 0
  g_time_zone_get_abbreviation@Base 0
+ g_time_zone_get_identifier@Base 0
  g_time_zone_get_offset@Base 0
  g_time_zone_is_dst@Base 0
  g_time_zone_new@Base 0
  g_time_zone_new_local@Base 0
+ g_time_zone_new_offset@Base 0
  g_time_zone_new_utc@Base 0
  g_time_zone_ref@Base 0
  g_time_zone_unref@Base 0
@@ -1338,10 +1452,15 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_unicode_script_from_iso15924@Base 0
  g_unicode_script_to_iso15924@Base 0
  g_unix_error_quark@Base 0
+ g_unix_fd_add@Base 0
+ g_unix_fd_add_full@Base 0
+ g_unix_fd_source_funcs@Base 0
+ g_unix_fd_source_new@Base 0
  g_unix_open_pipe@Base 0
  g_unix_set_fd_nonblocking@Base 0
  g_unix_signal_add@Base 0
  g_unix_signal_add_full@Base 0
+ g_unix_signal_funcs@Base 0
  g_unix_signal_source_new@Base 0
  g_unlink@Base 0
  g_unsetenv@Base 0
@@ -1361,6 +1480,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_utf8_find_prev_char@Base 0
  g_utf8_get_char@Base 0
  g_utf8_get_char_validated@Base 0
+ g_utf8_make_valid@Base 0
  g_utf8_normalize@Base 0
  g_utf8_offset_to_pointer@Base 0
  g_utf8_pointer_to_offset@Base 0
@@ -1379,6 +1499,8 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_utf8_to_utf16@Base 0
  g_utf8_validate@Base 0
  g_utime@Base 0
+ g_uuid_string_is_valid@Base 0
+ g_uuid_string_random@Base 0
  g_variant_builder_add@Base 0
  g_variant_builder_add_parsed@Base 0
  g_variant_builder_add_value@Base 0
@@ -1391,8 +1513,21 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_variant_builder_ref@Base 0
  g_variant_builder_unref@Base 0
  g_variant_byteswap@Base 0
+ g_variant_check_format_string@Base 0
  g_variant_classify@Base 0
  g_variant_compare@Base 0
+ g_variant_dict_clear@Base 0
+ g_variant_dict_contains@Base 0
+ g_variant_dict_end@Base 0
+ g_variant_dict_init@Base 0
+ g_variant_dict_insert@Base 0
+ g_variant_dict_insert_value@Base 0
+ g_variant_dict_lookup@Base 0
+ g_variant_dict_lookup_value@Base 0
+ g_variant_dict_new@Base 0
+ g_variant_dict_ref@Base 0
+ g_variant_dict_remove@Base 0
+ g_variant_dict_unref@Base 0
  g_variant_dup_bytestring@Base 0
  g_variant_dup_bytestring_array@Base 0
  g_variant_dup_objv@Base 0
@@ -1409,6 +1544,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_variant_get_child@Base 0
  g_variant_get_child_value@Base 0
  g_variant_get_data@Base 0
+ g_variant_get_data_as_bytes@Base 0
  g_variant_get_double@Base 0
  g_variant_get_fixed_array@Base 0
  g_variant_get_handle@Base 0
@@ -1455,6 +1591,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_variant_new_dict_entry@Base 0
  g_variant_new_double@Base 0
  g_variant_new_fixed_array@Base 0
+ g_variant_new_from_bytes@Base 0
  g_variant_new_from_data@Base 0
  g_variant_new_handle@Base 0
  g_variant_new_int16@Base 0
@@ -1465,9 +1602,11 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_variant_new_objv@Base 0
  g_variant_new_parsed@Base 0
  g_variant_new_parsed_va@Base 0
+ g_variant_new_printf@Base 0
  g_variant_new_signature@Base 0
  g_variant_new_string@Base 0
  g_variant_new_strv@Base 0
+ g_variant_new_take_string@Base 0
  g_variant_new_tuple@Base 0
  g_variant_new_uint16@Base 0
  g_variant_new_uint32@Base 0
@@ -1475,6 +1614,8 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_variant_new_va@Base 0
  g_variant_new_variant@Base 0
  g_variant_parse@Base 0
+ g_variant_parse_error_print_context@Base 0
+ g_variant_parse_error_quark@Base 0
  g_variant_parser_get_error_quark@Base 0
  g_variant_print@Base 0
  g_variant_print_string@Base 0
@@ -1507,6 +1648,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_variant_type_info_member_info@Base 0
  g_variant_type_info_n_members@Base 0
  g_variant_type_info_query@Base 0
+ g_variant_type_info_query_depth@Base 0
  g_variant_type_info_query_element@Base 0
  g_variant_type_info_ref@Base 0
  g_variant_type_info_unref@Base 0
@@ -1528,6 +1670,7 @@ libglib-2.0.so.0 libglib2.0-0 #MINVER#
  g_variant_type_new_tuple@Base 0
  g_variant_type_next@Base 0
  g_variant_type_peek_string@Base 0
+ g_variant_type_string_get_depth_@Base 0
  g_variant_type_string_is_valid@Base 0
  g_variant_type_string_scan@Base 0
  g_variant_type_value@Base 0
@@ -1565,6 +1708,7 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_binding_get_target@Base 0
  g_binding_get_target_property@Base 0
  g_binding_get_type@Base 0
+ g_binding_unbind@Base 0
  g_boxed_copy@Base 0
  g_boxed_free@Base 0
  g_boxed_type_register_static@Base 0
@@ -1620,6 +1764,7 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_cclosure_new_object@Base 0
  g_cclosure_new_object_swap@Base 0
  g_cclosure_new_swap@Base 0
+ g_checksum_get_type@Base 0
  g_clear_object@Base 0
  g_closure_add_finalize_notifier@Base 0
  g_closure_add_invalidate_notifier@Base 0
@@ -1643,12 +1788,14 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_enum_get_value_by_name@Base 0
  g_enum_get_value_by_nick@Base 0
  g_enum_register_static@Base 0
+ g_enum_to_string@Base 0
  g_error_get_type@Base 0
  g_flags_complete_type_info@Base 0
  g_flags_get_first_value@Base 0
  g_flags_get_value_by_name@Base 0
  g_flags_get_value_by_nick@Base 0
  g_flags_register_static@Base 0
+ g_flags_to_string@Base 0
  g_gstring_get_type@Base 0
  g_gtype_get_type@Base 0
  g_hash_table_get_type@Base 0
@@ -1658,6 +1805,8 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_key_file_get_type@Base 0
  g_main_context_get_type@Base 0
  g_main_loop_get_type@Base 0
+ g_mapped_file_get_type@Base 0
+ g_markup_parse_context_get_type@Base 0
  g_match_info_get_type@Base 0
  g_object_add_toggle_ref@Base 0
  g_object_add_weak_pointer@Base 0
@@ -1672,6 +1821,8 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_object_compat_control@Base 0
  g_object_connect@Base 0
  g_object_disconnect@Base 0
+ g_object_dup_data@Base 0
+ g_object_dup_qdata@Base 0
  g_object_force_floating@Base 0
  g_object_freeze_notify@Base 0
  g_object_get@Base 0
@@ -1680,12 +1831,14 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_object_get_qdata@Base 0
  g_object_get_type@Base 0
  g_object_get_valist@Base 0
+ g_object_getv@Base 0
  g_object_interface_find_property@Base 0
  g_object_interface_install_property@Base 0
  g_object_interface_list_properties@Base 0
  g_object_is_floating@Base 0
  g_object_new@Base 0
  g_object_new_valist@Base 0
+ g_object_new_with_properties@Base 0
  g_object_newv@Base 0
  g_object_notify@Base 0
  g_object_notify_by_pspec@Base 0
@@ -1693,6 +1846,8 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_object_ref_sink@Base 0
  g_object_remove_toggle_ref@Base 0
  g_object_remove_weak_pointer@Base 0
+ g_object_replace_data@Base 0
+ g_object_replace_qdata@Base 0
  g_object_run_dispose@Base 0
  g_object_set@Base 0
  g_object_set_data@Base 0
@@ -1701,6 +1856,7 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_object_set_qdata@Base 0
  g_object_set_qdata_full@Base 0
  g_object_set_valist@Base 0
+ g_object_setv@Base 0
  g_object_steal_data@Base 0
  g_object_steal_qdata@Base 0
  g_object_thaw_notify@Base 0
@@ -1708,6 +1864,7 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_object_watch_closure@Base 0
  g_object_weak_ref@Base 0
  g_object_weak_unref@Base 0
+ g_option_group_get_type@Base 0
  g_param_spec_boolean@Base 0
  g_param_spec_boxed@Base 0
  g_param_spec_char@Base 0
@@ -1716,7 +1873,9 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_param_spec_flags@Base 0
  g_param_spec_float@Base 0
  g_param_spec_get_blurb@Base 0
+ g_param_spec_get_default_value@Base 0
  g_param_spec_get_name@Base 0
+ g_param_spec_get_name_quark@Base 0
  g_param_spec_get_nick@Base 0
  g_param_spec_get_qdata@Base 0
  g_param_spec_get_redirect_target@Base 0
@@ -1758,6 +1917,7 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_param_value_validate@Base 0
  g_param_values_cmp@Base 0
  g_pointer_type_register_static@Base 0
+ g_pollfd_get_type@Base 0
  g_ptr_array_get_type@Base 0
  g_regex_get_type@Base 0
  g_signal_accumulator_first_wins@Base 0
@@ -1805,8 +1965,11 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_source_set_dummy_callback@Base 0
  g_strdup_value_contents@Base 0
  g_strv_get_type@Base 0
+ g_thread_get_type@Base 0
+ g_time_zone_get_type@Base 0
  g_type_add_class_cache_func@Base 0
  g_type_add_class_private@Base 0
+ g_type_add_instance_private@Base 0
  g_type_add_interface_check@Base 0
  g_type_add_interface_dynamic@Base 0
  g_type_add_interface_static@Base 0
@@ -1821,6 +1984,8 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_type_check_value_holds@Base 0
  g_type_children@Base 0
  g_type_class_add_private@Base 0
+ g_type_class_adjust_private_offset@Base 0
+ g_type_class_get_instance_private_offset@Base 0
  g_type_class_get_private@Base 0
  g_type_class_peek@Base 0
  g_type_class_peek_parent@Base 0
@@ -1833,12 +1998,15 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_type_default_interface_ref@Base 0
  g_type_default_interface_unref@Base 0
  g_type_depth@Base 0
+ g_type_ensure@Base 0
  g_type_free_instance@Base 0
  g_type_from_name@Base 0
  g_type_fundamental@Base 0
  g_type_fundamental_next@Base 0
+ g_type_get_instance_count@Base 0
  g_type_get_plugin@Base 0
  g_type_get_qdata@Base 0
+ g_type_get_type_registration_serial@Base 0
  g_type_init@Base 0
  g_type_init_with_debug_flags@Base 0
  g_type_instance_get_private@Base 0
@@ -1919,6 +2087,7 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_value_get_ulong@Base 0
  g_value_get_variant@Base 0
  g_value_init@Base 0
+ g_value_init_from_instance@Base 0
  g_value_peek_pointer@Base 0
  g_value_register_transform_func@Base 0
  g_value_reset@Base 0
@@ -1960,6 +2129,7 @@ libgobject-2.0.so.0 libglib2.0-0 #MINVER#
  g_value_type_transformable@Base 0
  g_value_unset@Base 0
  g_variant_builder_get_type@Base 0
+ g_variant_dict_get_type@Base 0
  g_variant_get_gtype@Base 0
  g_variant_type_get_gtype@Base 0
  g_weak_ref_clear@Base 0
