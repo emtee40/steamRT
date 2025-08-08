@@ -139,6 +139,7 @@ libSDL2-2.0.so.0 libsdl2-2.0-0 #MINVER#
  SDL_GameControllerGetSensorDataRate@Base 0
  SDL_GameControllerGetSensorDataWithTimestamp@Base 0
  SDL_GameControllerGetSerial@Base 0
+ SDL_GameControllerGetSteamHandle@Base 0
  SDL_GameControllerGetStringForAxis@Base 0
  SDL_GameControllerGetStringForButton@Base 0
  SDL_GameControllerGetTouchpadFinger@Base 0
