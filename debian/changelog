@@ -1,4 +1,4 @@
-steamrt (1.20250808.0) UNRELEASED; urgency=medium
+steamrt (1.20250808.0) scout; urgency=medium
 
   * ABI: Update expectations for GLib 2.58 backport (steamrt/tasks#112)
   * ABI: Update expectations for SDL (steamrt/tasks#707)
@@ -7,7 +7,7 @@ steamrt (1.20250808.0) UNRELEASED; urgency=medium
     both fields are set to the same value, allowing compatibility with
     both older and newer Meson.
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 08 Aug 2025 14:42:13 +0100
+ -- Simon McVittie <smcv@collabora.com>  Fri, 08 Aug 2025 18:15:37 +0100
 
 steamrt (1.20241105.0) scout; urgency=medium
 
