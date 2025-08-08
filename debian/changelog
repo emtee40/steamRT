@@ -1,11 +1,13 @@
-steamrt (1.20250110.0) UNRELEASED; urgency=medium
+steamrt (1.20250808.0) UNRELEASED; urgency=medium
 
+  * ABI: Update expectations for GLib 2.58 backport (steamrt/tasks#112)
+  * ABI: Update expectations for SDL (steamrt/tasks#707)
   * meson: Add pkg-config field next to deprecated pkgconfig.
     Meson 1.3.0 deprecates pkgconfig, but does not issue a warning if
     both fields are set to the same value, allowing compatibility with
     both older and newer Meson.
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 10 Jan 2025 15:08:53 +0000
+ -- Simon McVittie <smcv@collabora.com>  Fri, 08 Aug 2025 14:42:13 +0100
 
 steamrt (1.20241105.0) scout; urgency=medium
 
