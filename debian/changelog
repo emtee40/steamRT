@@ -1,8 +1,12 @@
-steamrt (3.20250502.0) UNRELEASED; urgency=medium
+steamrt (3.20250812.0) UNRELEASED; urgency=medium
 
+  * Platform: Add libnm0 on arm64 as well as i386.
+    This is needed at least temporarily. Unusually, I'm not adding it
+    to our ABI tracking: this is not something that game authors should
+    depend on or assume. (steamrt/tasks#779)
   * Documentation updates
 
- -- Simon McVittie <smcv@collabora.com>  Fri, 02 May 2025 12:35:46 +0100
+ -- Simon McVittie <smcv@collabora.com>  Tue, 12 Aug 2025 17:22:01 +0100
 
 steamrt (3.20250429.0) sniper; urgency=medium
 
