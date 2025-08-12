@@ -1,4 +1,4 @@
-steamrt (3.20250812.0) UNRELEASED; urgency=medium
+steamrt (3.20250812.0) sniper; urgency=medium
 
   * Platform: Add libnm0 on arm64 as well as i386.
     This is needed at least temporarily. Unusually, I'm not adding it
