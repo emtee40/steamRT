@@ -414,6 +414,7 @@ Depends:
  libnss-myhostname,
  mount,
  netbase,
+ p11-kit-modules,
  passwd,
  sudo,
 Description: Executables for Toolbx-compatible containers
