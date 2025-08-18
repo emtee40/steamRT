@@ -1,3 +1,22 @@
+steamrt (1.20250818.0) scout; urgency=medium
+
+  * steamrt-container: Add steamrt-archive-keyring.
+    This will allow us to do a graceful rollover of the archive signing
+    key, by setting a new key as trusted during upgrades.
+    (steamrt/tasks#751)
+  * d/control: Move Toolbx requirements to their own metapackage.
+    This makes it a bit more obvious where some of our requirements
+    came from. (steamrt/tasks#634)
+  * steamrt-container-host-compat: Create a symlink for flatpak-spawn.
+    Toolbx wants to have `flatpak-spawn --host` available.
+  * Move creation of /etc/krb5.conf.d from steamrt-dev to steamrt-toolbx.
+    The original justification for adding this was because Toolbx wants it.
+  * d/steamrt-toolbx.dirs, .postinst: Create some empty directories.
+    We create /home programmatically rather than by registering it with
+    dpkg, since it is outside the package manager's "owned" directories.
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 18 Aug 2025 19:49:43 +0100
+
 steamrt (1.20250808.0) scout; urgency=medium
 
   * ABI: Update expectations for GLib 2.58 backport (steamrt/tasks#112)
