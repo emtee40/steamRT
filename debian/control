@@ -525,7 +525,6 @@ Architecture: all
 Depends:
  libcap2-bin,
  mount,
- p11-kit-modules,
  passwd,
  sudo,
 Description: Executables for Toolbx-compatible containers
