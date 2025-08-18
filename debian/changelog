@@ -1,3 +1,22 @@
+steamrt (3.20250818.0) sniper; urgency=medium
+
+  * steamrt-container: Add steamrt-archive-keyring.
+    This will allow us to do a graceful rollover of the archive signing
+    key, by setting a new key as trusted during upgrades.
+    (steamrt/tasks#751)
+  * steamrt-container-host-compat: Create a symlink for flatpak-spawn.
+    Toolbx wants to have `flatpak-spawn --host` available.
+  * Move netbase dependency from steamrt-toolbx back to steamrt-container.
+    Toolbx doesn't actually document a need for this. The justification
+    for adding it to the runtime was ValveSoftware/steam-runtime#515.
+  * Move creation of /etc/krb5.conf.d from steamrt-dev to steamrt-toolbx.
+    The original justification for adding this was because Toolbx wants it.
+  * d/steamrt-toolbx.dirs, .postinst: Create some empty directories.
+    We create /home programmatically rather than by registering it with
+    dpkg, since it is outside the package manager's "owned" directories.
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 18 Aug 2025 19:47:37 +0100
+
 steamrt (3.20250812.0) sniper; urgency=medium
 
   * Platform: Add libnm0 on arm64 as well as i386.
