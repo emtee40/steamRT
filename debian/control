@@ -69,6 +69,7 @@ Depends:
  python3,
  steam-runtime-tools-bin (>= 0.20210331.0),
  steam-runtime-tools-ui (>= 0.20240321.0),
+ steamrt-archive-keyring,
  steamrt-container-host-compat,
  steamrt-customizations (>= ${source:Version}),
  steamrt-libs (= ${binary:Version}),
