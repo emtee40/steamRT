@@ -400,7 +400,6 @@ Depends:
  libcap2-bin,
  libnss-myhostname,
  mount,
- p11-kit-modules,
  passwd,
  sudo,
 Description: Executables for Toolbx-compatible containers
