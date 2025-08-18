@@ -30,6 +30,7 @@ Depends:
  locales,
  lsof,
  steam-runtime-tools-bin (>= 0.20210331.0),
+ steamrt-archive-keyring,
  steamrt-container-host-compat,
  steamrt-customizations (>= ${source:Version}),
  steamrt-libs (= ${binary:Version}),
