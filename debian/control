@@ -43,7 +43,6 @@ Depends:
  libx11-data,
  locales,
  lsof,
- netbase,
  pciutils,
  python3.5,
  realpath,
