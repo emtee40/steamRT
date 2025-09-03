@@ -180,6 +180,7 @@ Depends:
  python,
  python3-debian,
  python3-pefile,
+ python3-requests,
  python3-vdf,
  python3-yaml,
  rsync,
