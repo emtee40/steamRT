@@ -1,3 +1,9 @@
+steamrt (4.20250904.0) steamrt4; urgency=medium
+
+  * SDK: Add python3-requests (steamrt/tasks#799)
+
+ -- Simon McVittie <smcv@collabora.com>  Thu, 04 Sep 2025 18:19:30 +0100
+
 steamrt (4.20250818.0) steamrt4; urgency=medium
 
   * steamrt-container: Add steamrt-archive-keyring.
