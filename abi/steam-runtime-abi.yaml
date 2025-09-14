@@ -561,6 +561,11 @@ shared_libraries:
   - libopenblas.so.0:
       deb: libopenblas0-pthread
       multiarch: true
+  - libopenxr_loader.so.1:
+      public_symbols:
+        - 'xr*'
+        - '!'
+        - '!*'
   - libopus.so.0:
       multiarch: true
   - libopusfile.so.0:
