@@ -5,7 +5,7 @@ Maintainer: Scott Ludwig <scottlu@valvesoftware.com>
 Build-Depends:
  clang (>= 1:19),
  debhelper-compat (= 13),
- gcc (>= 4:14),
+ gcc (>= 4:15),
  libc6-dev (>= 2.36),
  libglib2.0-dev,
  meson (>= 0.56),
