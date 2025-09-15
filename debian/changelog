@@ -1,3 +1,13 @@
+steamrt (5.20250915.0) steamrt5; urgency=medium
+
+  * SDK: Update for gcc-15 transition
+  * ABI: Update expected symbols
+    - libdrm-amdgpu
+    - libwayland-client
+    - libwayland-server
+
+ -- Simon McVittie <smcv@collabora.com>  Mon, 15 Sep 2025 16:14:09 +0100
+
 steamrt (5.20250904.0) steamrt5; urgency=medium
 
   * SDK: Add python3-requests (steamrt/tasks#799)
