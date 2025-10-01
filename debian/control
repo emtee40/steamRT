@@ -352,6 +352,7 @@ Depends:
  libtiff-dev,
  libudev-dev,
  libusb-1.0-0-dev,
+ libutfcpp-dev,
  libv4l-dev,
  libva-dev,
  libvdpau-dev,
