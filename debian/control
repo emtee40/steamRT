@@ -121,6 +121,8 @@ Depends:
  gperf,
  less,
  libcap2-bin,
+ libjson-perl,
+ libjson-xs-perl,
  libsdl2-compat-tests,
  libsdl3-image-tests,
  libsdl3-tests,
