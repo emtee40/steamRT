@@ -1,3 +1,10 @@
+steamrt (5.20251001.0) steamrt5; urgency=medium
+
+  * SDK: Add libjson-perl, libjson-xs-perl, libutfcpp-dev
+    (steamrt/tasks#812)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 01 Oct 2025 18:50:01 +0100
+
 steamrt (5.20250915.1) steamrt5; urgency=medium
 
   * ABI, SDK: Remove libOSMesa.so.8.
