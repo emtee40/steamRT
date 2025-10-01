@@ -1,3 +1,10 @@
+steamrt (4.20251001.0) steamrt4; urgency=medium
+
+  * SDK: Add libjson-perl, libjson-xs-perl, libutfcpp-dev
+    (steamrt/tasks#812)
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 01 Oct 2025 18:48:04 +0100
+
 steamrt (4.20250904.0) steamrt4; urgency=medium
 
   * SDK: Add python3-requests (steamrt/tasks#799)
