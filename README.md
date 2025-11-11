@@ -1,16 +1,15 @@
-Steam Runtime 4 prototype
-=========================
+Steam Runtime 4
+===============
 
-Steam Runtime 4 is a possible future runtime environment for
-Steam. It's essentially the same as [Steam Runtime 2 'soldier'][soldier]
+Steam Runtime 4 is a container runtime environment for Steam.
+It's essentially the same as [Steam Runtime 2 'soldier'][soldier]
 and [Steam Runtime 3 'sniper'][sniper], but based
-on a newer version of Debian (currently Debian 13 'trixie', which is
-under development and is predicted to be released in mid 2025).
+on a newer Debian release: Debian 13 'trixie',
+which was released in 2025.
 
 Instead of forming a `LD_LIBRARY_PATH` that merges the host OS's shared
 libraries with the shared libraries provided by Valve, it uses Linux
 namespace (container) technology to build a more predictable environment.
-Steam Runtime 2 'soldier' works the same way.
 
 At the time of writing, no versions of steamrt4 have been released:
 it's a development codename for a possible future runtime.
@@ -52,10 +51,61 @@ How this fits into the overall Steam Runtime project
     to ensure that it can be run on any system that is able to run the
     Steam client.
 
+Release notes
+-------------
+
+[Release notes for steamrt4 updates are available][Release notes].
+The newest entries in these release notes will often describe beta
+releases that are not yet installed by default.
+
 Where can I get it?
 -------------------
 
-Builds from this branch are not yet available.
+A compatibility tool similar to the older `SteamLinuxRuntime_sniper`
+should become available soon.
+<!-- TODO: Replace with:
+The "Steam Linux Runtime 4.0" compatibility tool (app ID xxx)
+can be added to your Steam library in the same way as older container
+runtimes.
+It will install into `steamapps/common/SteamLinuxRuntime_4`.
+The third-party SteamDB site tracks it as
+<https://steamdb.info/app/xxx/>.
+
+Installing or upgrading a game that runs in the steamrt4 environment will
+download this compatibility tool automatically.
+It can also be installed by running this command:
+
+    steam steam://install/xxx
+
+A public beta version is available.
+To activate this, locate "Steam Linux Runtime 4.0" in your Steam
+library, open the Properties dialog, and select a beta branch from the
+Betas tab.
+Please report any regressions as
+[Steam Runtime issues][]
+so that they can be fixed.
+-->
+
+<https://repo.steampowered.com/steamrt4/images/> contains
+several versions of steamrt4.
+Each version's subdirectory contains:
+
+* source code in the `sources` subdirectory
+* detached debug symbols in the `dbgsym` subdirectory
+* "Platform" container images that can run games
+  (`*.Platform-*-runtime.tar.gz`)
+* "SDK" container images that can run games with debugging tools available
+  (`*.Sdk-*-runtime.tar.gz` and `*.Sdk-*-debug.tar.gz`)
+* "Platform" container images for testing and QA
+  (`*.Platform-*-sysroot.tar.gz`, and `*.Platform-*-sysroot.Dockerfile`)
+  <!-- ,
+  which are published as a Docker image via the
+  [steamrt/steamrt4/platform Gitlab project][Platform])-->
+* "SDK" container images for compiling your own software
+  (`*.Sdk-*-sysroot.tar.gz`, and `*.Sdk-*-sysroot.Dockerfile`)
+  <!-- ,
+  which are published as a Docker image via the
+  [steamrt/steamrt4/sdk Gitlab project][SDK]) -->
 
 What's in this repository?
 --------------------------
@@ -67,7 +117,8 @@ dependencies on them.
 In the Steam Runtime, we are mainly interested in x86 PCs.
 Our containers require a 64-bit x86 PC and use the `amd64` architecture
 (Debian's name for 64-bit PCs, also known as `x86_64`).
-For compatibility with older software, they also provide `i386` libraries
+For compatibility with older software, they also provide a limited subset
+of `i386` libraries
 (Debian's name for 32-bit PCs, also known as `i586`, `i686` or IA-32).
 
 There is also an experimental version of the runtime for `arm64`
@@ -97,8 +148,31 @@ Developing software that runs in this container runtime
 
 Games that require this branch of the Steam Runtime cannot yet be
 released on Steam.
+We expect that the procedure will be similar to targeting
+Steam Linux Runtime 3.0 (sniper).
 
 A SDK environment is not yet available to the public.
+
+<!-- TODO: Replace with:
+A SDK environment is available as an OCI image, suitable for use with
+OCI-compatible container tools such as Docker, Podman and Toolbx.
+Please see [the SDK project][SDK] for more details.
+
+A [guide for game developers][] provides more information on how to build
+and debug games in the steamrt4 environment.
+
+Native Linux games that require steamrt4 can be released on Steam
+by selecting it via the Steamworks partner web interface.
+To use this feature, your app must first set up a Launch Option that
+supports Linux.
+Once that is set up, you can use the Installation → Linux Runtime
+menu item to select a runtime.
+
+Early adopters of the steamrt4 runtime include [TODO].
+It is also possible to set up a game so that it will use a different
+runtime on its beta branch and its default branch,
+to prepare for a graceful transition from scout or sniper to steamrt4.
+-->
 
 Known issues
 ------------
@@ -157,9 +231,10 @@ using an intermediate version. This gives us a source for security and
 bugfix updates.
 
 The most likely version to be able to backport is the version from the
-*next* stable release of Debian, for example backporting from Debian 12
-into sniper - this matches official Debian backports. We can use a
-version from buster-backports as-is, if it exists.
+*next* stable release of Debian,
+for example backporting from Debian 13 into steamrt4 -
+this matches official Debian backports.
+We can use a version from trixie-backports as-is, if it exists.
 
 If we need a version newer than what's in the current Debian stable release,
 we prefer to use the version from Debian testing or unstable, but in this
@@ -197,7 +272,8 @@ included in a formal release as well.
 <!-- References: -->
 
 [Guide for game developers]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/slr-for-game-developers.md
-[Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/SteamRT-4-release-notes
+[Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/steamrt4-release-notes
+[Platform]: https://gitlab.steamos.cloud/steamrt/steamrt4/platform
 [SDK]: https://gitlab.steamos.cloud/steamrt/steamrt4/sdk
 [container runtimes]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/container-runtime.md
 [distro assumptions]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/distro-assumptions.md
