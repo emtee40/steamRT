@@ -15,7 +15,7 @@ lint:
         - docker
         - linux
         - x86_64
-    image: ${CI_DEPENDENCY_PROXY_GROUP_IMAGE_PREFIX}/debian:bookworm-slim
+    image: ${CI_DEPENDENCY_PROXY_GROUP_IMAGE_PREFIX}/debian:trixie-slim
     script: |
         set -eux
 
