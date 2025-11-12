@@ -1,3 +1,12 @@
+steamrt (5.20251112.0) UNRELEASED; urgency=medium
+
+  * ABI: Update expectations for GLib 2.86
+  * ABI: Update expectations for libcurl 8.17.0~rc3
+  * ABI: Update expectations for libxkbcommon 1.12.3
+  * CI: Use Debian stable to run lint checks
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 12 Nov 2025 12:15:38 +0000
+
 steamrt (5.20251001.0) steamrt5; urgency=medium
 
   * SDK: Add libjson-perl, libjson-xs-perl, libutfcpp-dev
