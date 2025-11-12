@@ -1,3 +1,9 @@
+steamrt (3.20251112.0) UNRELEASED; urgency=medium
+
+  * CI: Use Debian stable to run lint checks
+
+ -- Simon McVittie <smcv@collabora.com>  Wed, 12 Nov 2025 12:18:21 +0000
+
 steamrt (3.20251001.0) sniper; urgency=medium
 
   * SDK: Add libjson-perl, libjson-xs-perl, libutfcpp-dev
