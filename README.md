@@ -11,18 +11,10 @@ Instead of forming a `LD_LIBRARY_PATH` that merges the host OS's shared
 libraries with the shared libraries provided by Valve, it uses Linux
 namespace (container) technology to build a more predictable environment.
 
-At the time of writing, no versions of steamrt4 have been released:
-it's a development codename for a possible future runtime.
-Depending what happens during development,
-it might be released at some point in the future, or it might be rebased
-on a newer version of Debian, or Steam Runtime 4 might be something
-completely different.
-
 * [General information about the container runtimes][container runtimes]
 * [Guide for game developers][]
-
-<!-- Not available yet: * [Release notes][] -->
-<!-- Not available yet: * [SDK][] -->
+* [Release notes][]
+* [SDK][]
 
 Requirements
 ------------
@@ -63,6 +55,7 @@ Where can I get it?
 
 A compatibility tool similar to the older `SteamLinuxRuntime_sniper`
 should become available soon.
+
 <!-- TODO: Replace with:
 The "Steam Linux Runtime 4.0" compatibility tool (app ID xxx)
 can be added to your Steam library in the same way as older container
@@ -97,15 +90,13 @@ Each version's subdirectory contains:
 * "SDK" container images that can run games with debugging tools available
   (`*.Sdk-*-runtime.tar.gz` and `*.Sdk-*-debug.tar.gz`)
 * "Platform" container images for testing and QA
-  (`*.Platform-*-sysroot.tar.gz`, and `*.Platform-*-sysroot.Dockerfile`)
-  <!-- ,
+  (`*.Platform-*-sysroot.tar.gz`, and `*.Platform-*-sysroot.Dockerfile`,
   which are published as a Docker image via the
-  [steamrt/steamrt4/platform Gitlab project][Platform])-->
+  [steamrt/steamrt4/platform Gitlab project][Platform])
 * "SDK" container images for compiling your own software
-  (`*.Sdk-*-sysroot.tar.gz`, and `*.Sdk-*-sysroot.Dockerfile`)
-  <!-- ,
+  (`*.Sdk-*-sysroot.tar.gz`, and `*.Sdk-*-sysroot.Dockerfile`,
   which are published as a Docker image via the
-  [steamrt/steamrt4/sdk Gitlab project][SDK]) -->
+  [steamrt/steamrt4/sdk Gitlab project][SDK])
 
 What's in this repository?
 --------------------------
@@ -151,9 +142,6 @@ released on Steam.
 We expect that the procedure will be similar to targeting
 Steam Linux Runtime 3.0 (sniper).
 
-A SDK environment is not yet available to the public.
-
-<!-- TODO: Replace with:
 A SDK environment is available as an OCI image, suitable for use with
 OCI-compatible container tools such as Docker, Podman and Toolbx.
 Please see [the SDK project][SDK] for more details.
@@ -161,6 +149,7 @@ Please see [the SDK project][SDK] for more details.
 A [guide for game developers][] provides more information on how to build
 and debug games in the steamrt4 environment.
 
+<!-- TODO: When true, add:
 Native Linux games that require steamrt4 can be released on Steam
 by selecting it via the Steamworks partner web interface.
 To use this feature, your app must first set up a Launch Option that
