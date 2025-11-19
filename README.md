@@ -53,22 +53,18 @@ releases that are not yet installed by default.
 Where can I get it?
 -------------------
 
-A compatibility tool similar to the older `SteamLinuxRuntime_sniper`
-should become available soon.
-
-<!-- TODO: Replace with:
-The "Steam Linux Runtime 4.0" compatibility tool (app ID xxx)
+The "Steam Linux Runtime 4.0" compatibility tool (app ID 4183110)
 can be added to your Steam library in the same way as older container
 runtimes.
 It will install into `steamapps/common/SteamLinuxRuntime_4`.
 The third-party SteamDB site tracks it as
-<https://steamdb.info/app/xxx/>.
+<https://steamdb.info/app/4183110/>.
 
 Installing or upgrading a game that runs in the steamrt4 environment will
 download this compatibility tool automatically.
 It can also be installed by running this command:
 
-    steam steam://install/xxx
+    steam steam://install/4183110
 
 A public beta version is available.
 To activate this, locate "Steam Linux Runtime 4.0" in your Steam
@@ -77,7 +73,6 @@ Betas tab.
 Please report any regressions as
 [Steam Runtime issues][]
 so that they can be fixed.
--->
 
 <https://repo.steampowered.com/steamrt4/images/> contains
 several versions of steamrt4.
