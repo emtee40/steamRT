@@ -259,6 +259,7 @@ included in a formal release as well.
 [Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/steamrt4-release-notes
 [Platform]: https://gitlab.steamos.cloud/steamrt/steamrt4/platform
 [SDK]: https://gitlab.steamos.cloud/steamrt/steamrt4/sdk
+[Steam Runtime issues]: https://github.com/ValveSoftware/steam-runtime/issues
 [container runtimes]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/container-runtime.md
 [distro assumptions]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/distro-assumptions.md
 [flatdeb-steam]: https://gitlab.steamos.cloud/steamrt/flatdeb-steam
