@@ -216,7 +216,7 @@ bugfix updates.
 
 The most likely version to be able to backport is the version from the
 *next* stable release of Debian,
-for example backporting from Debian 13 into steamrt4 -
+for example backporting from Debian 14 into steamrt4 -
 this matches official Debian backports.
 We can use a version from trixie-backports as-is, if it exists.
 
