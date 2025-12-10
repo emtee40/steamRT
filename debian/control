@@ -32,6 +32,16 @@ Description: Compatibility with older Debian's libfreetype6-dev package
  This compatibility metapackage provides a -dev package name used in
  newer Debian suites.
 
+Package: libgl-dev
+Architecture: any
+Multi-Arch: same
+Depends:
+ libgl1-mesa-dev,
+ ${misc:Depends},
+Description: Compatibility with older Debian's libgl1-mesa-dev package
+ This compatibility metapackage provides a -dev package name used in
+ newer Debian suites.
+
 Package: steamrt-container
 Architecture: any
 Section: misc

@@ -101,6 +101,11 @@ override_dh_gencontrol:
 		-v2.4.8-0steamrt$(DEB_VERSION_UPSTREAM) \
 		${NULL}
 	dh_gencontrol \
+		-plibgl-dev \
+		-- \
+		-v0-0steamrt$(DEB_VERSION_UPSTREAM) \
+		${NULL}
+	dh_gencontrol \
 		-pautoconf2.69 \
 		-- \
 		-v2.69-0steamrt$(DEB_VERSION_UPSTREAM) \
