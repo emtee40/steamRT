@@ -1,4 +1,4 @@
-# Copyright 2021-2023 Collabora Ltd.
+# Copyright 2021-2025 Collabora Ltd.
 # SPDX-License-Identifier: BSD-3-Clause
 
 install_data(
@@ -9,8 +9,8 @@ install_data(
 )
 
 foreach compiler : [
-    { 'prefix': 'gcc', 'versions': [gcc_major], },
-    { 'prefix': 'clang', 'versions': [clang_major], },
+    { 'prefix': 'gcc', 'versions': gcc_versions, },
+    { 'prefix': 'clang', 'versions': clang_versions, },
 ]
     prefix = compiler['prefix']
     suffix = compiler.get('suffix', '')
