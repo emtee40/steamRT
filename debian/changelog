@@ -1,3 +1,9 @@
+steamrt (5.20251212.0) UNRELEASED; urgency=medium
+
+  * Documentation updates
+
+ -- Simon McVittie <smcv@collabora.com>  Fri, 12 Dec 2025 19:07:57 +0000
+
 steamrt (5.20251117.0) steamrt5; urgency=medium
 
   * ABI: Update expectations for GLib 2.86
