@@ -4,8 +4,6 @@
 install_data(
     'clang.cmake',
     'gcc.cmake',
-    'i686-linux-gnu-clang.cmake',
-    'i686-linux-gnu-gcc.cmake',
     install_dir : get_option('datadir') / 'steamrt' / 'cmake',
 )
 
@@ -32,7 +30,40 @@ foreach compiler : [
     endforeach
 endforeach
 
-# Minimal support for cross-compiling i386 binaries on x86_64
+# Multiarch cross-compiling
+foreach architecture : steamrt_cross_architectures
+    prefix = architecture['DEB_HOST_GNU_TYPE'] + '-'
+
+    foreach compiler : [
+        { 'name': 'gcc', 'versions': [''] + gcc_versions, },
+        { 'name': 'clang', 'versions': [''] + clang_versions, },
+    ]
+        name = compiler['name']
+
+        foreach version : compiler['versions']
+            if version == ''
+                suffix = ''
+            else
+                suffix = '-' + version
+            endif
+
+            configure_file(
+                configuration: {
+                    'CMAKE_SYSTEM_NAME': architecture.get('CMAKE_SYSTEM_NAME', 'Linux'),
+                    'CMAKE_SYSTEM_PROCESSOR': architecture['CMAKE_SYSTEM_PROCESSOR'],
+                    'DEB_HOST_GNU_TYPE': architecture['DEB_HOST_GNU_TYPE'],
+                    'DEB_HOST_MULTIARCH': architecture['DEB_HOST_MULTIARCH'],
+                    'SUFFIX': suffix,
+                },
+                input: '@0@.cmake.in'.format(name),
+                output: '@0@@1@@2@.cmake'.format(prefix, name, suffix),
+                install_dir : get_option('datadir') / 'steamrt' / 'cmake',
+            )
+        endforeach
+    endforeach
+endforeach
+
+# Multilib cross-compiling for i386 on amd64
 if host_machine.cpu_family() in ['x86_64', 'x86']
     install_data(
         'gcc-m32.cmake',
@@ -41,8 +72,6 @@ if host_machine.cpu_family() in ['x86_64', 'x86']
 
     foreach compiler : [
         { 'prefix': 'gcc', 'suffix': '-m32', 'versions': gcc_versions, },
-        { 'prefix': 'i686-linux-gnu-gcc', 'versions': gcc_versions, },
-        { 'prefix': 'i686-linux-gnu-clang', 'versions': clang_versions, },
     ]
         prefix = compiler['prefix']
         suffix = compiler.get('suffix', '')

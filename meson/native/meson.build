@@ -9,8 +9,8 @@ install_data(
     install_dir : get_option('datadir') / 'meson' / 'native',
 )
 
-gcc_versions = [9, gcc_major]
-clang_versions = [9, clang_major, 13]
+gcc_versions = ['9', gcc_major]
+clang_versions = ['9', clang_major, '13']
 
 if host_machine.cpu_family() != 'x86'
     gcc_versions += '14'

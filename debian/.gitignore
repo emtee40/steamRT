@@ -7,6 +7,7 @@
 /steamrt-container-host-compat.links
 /steamrt-container-host-compat/
 /steamrt-container/
+/steamrt-crossbuild-*/
 /steamrt-customizations/
 /steamrt-dev/
 /steamrt-legacy/
@@ -15,4 +16,5 @@
 /steamrt-libdevel-non-multiarch/
 /steamrt-libdevel/
 /steamrt-libs/
+/steamrt-toolbx/
 /tmp/
