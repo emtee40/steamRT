@@ -6,7 +6,7 @@ include:
       file: '/steam-gitlab-ci-pipeline.yml'
 
 variables:
-    BUILD_IMAGE: docker.internal.steamos.cloud/steamrt/sdk:steamrt3c-latest
+    BUILD_IMAGE: registry.gitlab.steamos.cloud/steamrt/steamrt3c/sdk:beta
     STEAM_CI_USE_BINARIES_FROM: autopkgtest
 
 lint:
