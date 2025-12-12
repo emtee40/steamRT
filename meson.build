@@ -11,7 +11,7 @@ project(
     meson_version : '>=0.56.0',
 )
 
-major_version = '5'
+major_version = '4'
 codename = 'steamrt' + major_version
 debian_codename = 'trixie'
 
