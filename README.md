@@ -202,7 +202,7 @@ included in a formal release as well.
 <!-- References: -->
 
 [Guide for game developers]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/slr-for-game-developers.md
-[Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/Client-runtime-3c-release-notes
+[Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/steamrt3c-release-notes
 [Platform]: https://gitlab.steamos.cloud/steamrt/steamrt3c/platform
 [SDK]: https://gitlab.steamos.cloud/steamrt/steamrt3c/sdk
 [Steam Runtime issues]: https://github.com/ValveSoftware/steam-runtime/issues
