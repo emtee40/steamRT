@@ -2,27 +2,29 @@
 # SPDX-License-Identifier: MIT
 
 [constants]
-DEB_HOST_ARCH = 'i386'
-DEB_HOST_ARCH_ABI = 'base'
-DEB_HOST_ARCH_BITS = '32'
-DEB_HOST_ARCH_CPU = 'i386'
-DEB_HOST_ARCH_ENDIAN = 'little'
-DEB_HOST_ARCH_LIBC = 'gnu'
-DEB_HOST_ARCH_OS = 'linux'
-DEB_HOST_GNU_CPU = 'i686'
-DEB_HOST_GNU_SYSTEM = 'linux-gnu'
-DEB_HOST_GNU_TYPE = 'i686-linux-gnu'
-DEB_HOST_MULTIARCH = 'i386-linux-gnu'
-clang_suffix = '-@VERSION@'
+DEB_HOST_ARCH = '@DEB_HOST_ARCH@'
+DEB_HOST_ARCH_ABI = '@DEB_HOST_ARCH_ABI@'
+DEB_HOST_ARCH_BITS = '@DEB_HOST_ARCH_BITS@'
+DEB_HOST_ARCH_CPU = '@DEB_HOST_ARCH_CPU@'
+DEB_HOST_ARCH_ENDIAN = '@DEB_HOST_ARCH_ENDIAN@'
+DEB_HOST_ARCH_LIBC = '@DEB_HOST_ARCH_LIBC@'
+DEB_HOST_ARCH_OS = '@DEB_HOST_ARCH_OS@'
+DEB_HOST_GNU_CPU = '@DEB_HOST_GNU_CPU@'
+DEB_HOST_GNU_SYSTEM = '@DEB_HOST_GNU_SYSTEM@'
+DEB_HOST_GNU_TYPE = '@DEB_HOST_GNU_TYPE@'
+DEB_HOST_MULTIARCH = '@DEB_HOST_MULTIARCH@'
+gcc_suffix = '@SUFFIX@'
 binutils_suffix = ''
 
 [binaries]
+cmake = '/usr/bin/cmake'
+cups-config = '/usr/bin/cups-config'
 pkgconfig = DEB_HOST_GNU_TYPE + '-pkg-config'
 pkg-config = DEB_HOST_GNU_TYPE + '-pkg-config'
-exe_wrapper = 'env'
+@MAYBE_SET_EXE_WRAPPER@
 
-c = 'clang' + clang_suffix
-cpp = 'clang++' + clang_suffix
+c = DEB_HOST_GNU_TYPE + '-gcc' + gcc_suffix
+cpp = DEB_HOST_GNU_TYPE + '-g++' + gcc_suffix
 
 addr2line = DEB_HOST_GNU_TYPE + '-addr2line' + binutils_suffix
 ar = DEB_HOST_GNU_TYPE + '-ar' + binutils_suffix
@@ -41,15 +43,16 @@ strings = DEB_HOST_GNU_TYPE + '-strings' + binutils_suffix
 strip = DEB_HOST_GNU_TYPE + '-strip' + binutils_suffix
 
 [built-in options]
-c_args = ['--target=' + DEB_HOST_GNU_TYPE]
-cpp_args = ['--target=' + DEB_HOST_GNU_TYPE]
-c_link_args = ['--target=' + DEB_HOST_GNU_TYPE]
-cpp_link_args = ['--target=' + DEB_HOST_GNU_TYPE]
 libdir = 'lib/' + DEB_HOST_MULTIARCH
 
 [host_machine]
 system = DEB_HOST_ARCH_OS
-cpu_family = 'x86'
+cpu_family = '@MESON_CPU_FAMILY@'
 cpu = DEB_HOST_GNU_CPU
 endian = DEB_HOST_ARCH_ENDIAN
 
+[cmake]
+CMAKE_C_COMPILER = [DEB_HOST_GNU_TYPE + '-gcc' + gcc_suffix]
+CMAKE_CXX_COMPILER = [DEB_HOST_GNU_TYPE + '-g++' + gcc_suffix]
+CMAKE_SYSTEM_NAME = '@CMAKE_SYSTEM_NAME@'
+CMAKE_SYSTEM_PROCESSOR = '@CMAKE_SYSTEM_PROCESSOR@'

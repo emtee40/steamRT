@@ -70,6 +70,55 @@ Description: Host system compatibility for Steam Runtime containers
  Steam Runtime more compatible with having parts of the library stack
  come from the host system.
 
+Package: steamrt-crossbuild-amd64
+Architecture: any
+Section: devel
+Depends:
+ binutils-x86-64-linux-gnu,
+ cpp-14-x86-64-linux-gnu,
+ cpp-x86-64-linux-gnu,
+ crossbuild-essential-amd64,
+ g++-14-x86-64-linux-gnu,
+ g++-x86-64-linux-gnu,
+ gcc-14-x86-64-linux-gnu,
+ gcc-x86-64-linux-gnu,
+Description: Cross development metapackage for steam-runtime - amd64
+ This meta-package provides development tools for cross-building against
+ the Steam Runtime, including cross-compiler-style toolchain files.
+
+Package: steamrt-crossbuild-arm64
+Architecture: any
+Section: devel
+Depends:
+ binutils-aarch64-linux-gnu,
+ cpp-14-aarch64-linux-gnu,
+ cpp-aarch64-linux-gnu,
+ crossbuild-essential-arm64,
+ g++-14-aarch64-linux-gnu,
+ g++-aarch64-linux-gnu,
+ gcc-14-aarch64-linux-gnu,
+ gcc-aarch64-linux-gnu,
+Description: Cross development metapackage for steam-runtime - arm64
+ This meta-package provides development tools for cross-building against
+ the Steam Runtime, including cross-compiler-style toolchain files.
+
+Package: steamrt-crossbuild-i386
+Architecture: any
+Section: devel
+Depends:
+ binutils-i686-linux-gnu,
+ cpp-14-i686-linux-gnu,
+ crossbuild-essential-i386,
+ g++-14-i686-linux-gnu,
+ gcc-14-i686-linux-gnu,
+Breaks:
+ steamrt-dev (<< 3.c.20251212.0~),
+Replaces:
+ steamrt-dev (<< 3.c.20251212.0~),
+Description: Cross development metapackage for steam-runtime - i386
+ This meta-package provides development tools for cross-building against
+ the Steam Runtime, including cross-compiler-style toolchain files.
+
 Package: steamrt-dev
 Architecture: any
 Depends:
@@ -95,7 +144,6 @@ Depends:
  cmake,
  cpio,
  cpp-14 [!i386],
- cpp-14-i686-linux-gnu [amd64],
  curl,
  deb-build-snapshot,
  debhelper,
@@ -108,16 +156,12 @@ Depends:
  g++,
  g++-${steamrt:gcc-major}-multilib [amd64 i386],
  g++-14 [!i386],
- g++-14-i686-linux-gnu [amd64],
  g++-14-multilib [amd64],
- g++-i686-linux-gnu [amd64],
  gcc,
  gcc-${steamrt:gcc-major}-multilib [amd64 i386],
  gcc-14 (>= 14.2.0-19~) [!i386],
- gcc-14-i686-linux-gnu [amd64],
  gcc-14-multilib [amd64],
  gcc-14-plugin-dev [!i386],
- gcc-i686-linux-gnu [amd64],
  gdb,
  gdb-multiarch,
  gdbserver,
@@ -156,6 +200,7 @@ Depends:
  scons,
  spirv-tools,
  steamrt-container (= ${binary:Version}),
+ steamrt-crossbuild-i386 (= ${binary:Version}) [amd64],
  steamrt-libdevel (= ${binary:Version}),
  steamrt-libdevel-non-multiarch (= ${binary:Version}),
  steamrt-libs (= ${binary:Version}),
