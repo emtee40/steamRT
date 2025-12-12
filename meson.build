@@ -13,7 +13,7 @@ project(
 
 major_version = '5'
 codename = 'steamrt' + major_version
-debian_codename = 'trixie'
+debian_codename = 'forky'
 
 gcc_major = run_command('gcc', '-dumpversion', check: true).stdout().strip()
 clang_major = run_command(

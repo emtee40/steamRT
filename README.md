@@ -2,15 +2,16 @@ Steam Runtime 5 prototype
 =========================
 
 Steam Runtime 5 is a possible future runtime environment for
-Steam. It's essentially the same as [Steam Runtime 2 'soldier'][soldier]
-and [Steam Runtime 3 'sniper'][sniper], but based
-on a newer version of Debian (currently Debian 13 'trixie', which is
-under development and is predicted to be released in mid 2025).
+Steam. It's essentially the same as [Steam Runtime 2 'soldier'][soldier],
+[Steam Runtime 3 'sniper'][sniper]
+and [Steam Runtime 4 'steamrt4'][steamrt4],
+but based on a newer version of Debian
+(currently Debian 14 'forky',
+which is under development and is predicted to be released in mid 2027).
 
 Instead of forming a `LD_LIBRARY_PATH` that merges the host OS's shared
 libraries with the shared libraries provided by Valve, it uses Linux
 namespace (container) technology to build a more predictable environment.
-Steam Runtime 2 'soldier' works the same way.
 
 At the time of writing, no versions of steamrt5 have been released:
 it's a development codename for a possible future runtime.
@@ -157,9 +158,9 @@ using an intermediate version. This gives us a source for security and
 bugfix updates.
 
 The most likely version to be able to backport is the version from the
-*next* stable release of Debian, for example backporting from Debian 12
-into sniper - this matches official Debian backports. We can use a
-version from buster-backports as-is, if it exists.
+*next* stable release of Debian, for example backporting from Debian 15
+into steamrt5 - this matches official Debian backports. We can use a
+version from forky-backports as-is, if it exists.
 
 If we need a version newer than what's in the current Debian stable release,
 we prefer to use the version from Debian testing or unstable, but in this
@@ -197,12 +198,13 @@ included in a formal release as well.
 <!-- References: -->
 
 [Guide for game developers]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/slr-for-game-developers.md
-[Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/SteamRT-5-release-notes
+[Release notes]: https://gitlab.steamos.cloud/steamrt/steamrt/-/wikis/steamrt5-release-notes
 [SDK]: https://gitlab.steamos.cloud/steamrt/steamrt5/sdk
 [container runtimes]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/container-runtime.md
 [distro assumptions]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/distro-assumptions.md
 [flatdeb-steam]: https://gitlab.steamos.cloud/steamrt/flatdeb-steam
 [scout]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/scout/README.md
+[steamrt4]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/steamrt4/README.md
 [sniper]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/sniper/README.md
 [soldier]: https://gitlab.steamos.cloud/steamrt/steamrt/-/blob/steamrt/soldier/README.md
 [steam-runtime-tools]: https://gitlab.steamos.cloud/steamrt/steam-runtime-tools

@@ -45,7 +45,7 @@ Adding a library to the SDK
 Suppose you want to add `libfoo-dev` to the SDK.
 
 Install `libfoo-dev` in a container/chroot for this branch, and check what
-other packages it pulls in, and where they came from (`steamrt5` or `trixie`).
+other packages it pulls in, and where they came from (`steamrt5` or `forky`).
 Check that those packages have acceptable licensing terms.
 
 Check whether you can install `libfoo-dev:amd64` and `libfoo-dev:i386`
@@ -66,7 +66,7 @@ Suppose you want to add `libFoo.so.1` to the runtime.
 
 Install `libfoo1` (or whatever is the right package name) in this branch's
 container/chroot, and check what other packages it pulls in, and where
-they came from (`steamrt5` or `trixie`).  Check that those packages have
+they came from (`steamrt5` or `forky`).  Check that those packages have
 acceptable licensing terms.
 
 Edit `abi/steam-runtime-abi.yaml` and add the new library and each of its
@@ -111,7 +111,7 @@ copies and logs, for example `~/tmp/pressure-vessel-var`.
 
 Download a pressure-vessel relocatable release from
 <https://repo.steampowered.com/pressure-vessel/snapshots/> and unpack it
-into a directory, or use the one included in `SteamLinuxRuntime_steamrt5`,
+into a directory, or use the one included in `SteamLinuxRuntime_5`,
 or build your own.
 
 Then run a command like:
