@@ -9,8 +9,8 @@ install_data(
 )
 
 foreach compiler : [
-    { 'prefix': 'gcc', 'versions': [gcc_major], },
-    { 'prefix': 'clang', 'versions': [clang_major], },
+    { 'prefix': 'gcc', 'versions': gcc_versions, },
+    { 'prefix': 'clang', 'versions': clang_versions, },
 ]
     prefix = compiler['prefix']
     suffix = compiler.get('suffix', '')

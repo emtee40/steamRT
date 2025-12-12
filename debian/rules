@@ -32,6 +32,12 @@ endif
 %:
 	dh $@
 
+override_dh_install:
+	dh_install
+ifneq ($(filter amd64 i386,$(DEB_HOST_ARCH)),)
+	dh_install -psteamrt-dev 'usr/share/meson/cross/gcc*.txt'
+endif
+
 override_dh_installdirs:
 	set -e; for p in \
 		steamrt-container-host-compat \
