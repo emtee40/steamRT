@@ -56,7 +56,7 @@ for cc in \
             CXXFLAGS=-m32 \
             CC="${cc}" \
             CXX="${cxx}" \
-            PKG_CONFIG="i686-linux-gnu-pkg-config" \
+            PKG_CONFIG="i686-linux-gnu-pkgconf" \
             cmake -S "$(pwd)/examples/glib" -B "$tmpdir/b" \
         && make -C "$tmpdir/b" \
         && grep -F /lib/ld-linux.so.2 "$tmpdir/b/hello" \

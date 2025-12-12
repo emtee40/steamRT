@@ -32,7 +32,7 @@ cp -a examples/glib/* "$tmpdir"
 gnu_tuple="$(dpkg-architecture -ai386 -qDEB_HOST_GNU_TYPE 2>/dev/null)"
 CC="cc -m32"
 CXX="c++ -m32"
-PKG_CONFIG="${gnu_tuple}-pkg-config"
+PKG_CONFIG="${gnu_tuple}-pkgconf"
 
 make -C "$tmpdir" V=1 CC="$CC" CXX="$CXX" PKG_CONFIG="$PKG_CONFIG"
 file "$tmpdir/hello"

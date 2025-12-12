@@ -17,8 +17,8 @@ gcc_suffix = '-@VERSION@'
 binutils_suffix = ''
 
 [binaries]
-pkgconfig = DEB_HOST_GNU_TYPE + '-pkg-config'
-pkg-config = DEB_HOST_GNU_TYPE + '-pkg-config'
+pkgconfig = DEB_HOST_GNU_TYPE + '-pkgconf'
+pkg-config = DEB_HOST_GNU_TYPE + '-pkgconf'
 exe_wrapper = 'env'
 
 c = 'gcc' + gcc_suffix
