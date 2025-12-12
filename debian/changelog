@@ -1,4 +1,4 @@
-steamrt (3.c.20251112.0) UNRELEASED; urgency=medium
+steamrt (3.c.20251212.0) UNRELEASED; urgency=medium
 
   * CI: Use Debian stable to run lint checks
 
