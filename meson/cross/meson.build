@@ -1,13 +1,6 @@
 # Copyright 2021-2025 Collabora Ltd.
 # SPDX-License-Identifier: BSD-3-Clause
 
-gcc_versions = ['9', gcc_major]
-clang_versions = ['9', clang_major, '13']
-
-if host_machine.cpu_family() != 'x86'
-    gcc_versions += '14'
-endif
-
 # Multiarch cross-compiling
 foreach architecture : steamrt_cross_architectures
     prefix = architecture['DEB_HOST_GNU_TYPE'] + '-'

@@ -17,6 +17,13 @@ codename = 'sniper'
 gcc_major = '10'
 clang_major = '11'
 
+gcc_versions = ['9', gcc_major]
+clang_versions = ['9', clang_major, '13', '16']
+
+if host_machine.cpu_family() != 'x86'
+    gcc_versions += '14'
+endif
+
 # https://wiki.debian.org/ArchitectureSpecificsMemo#Summary
 steamrt_cross_architectures = [
     {
