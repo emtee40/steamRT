@@ -7,13 +7,6 @@ install_data(
     install_dir : get_option('datadir') / 'steamrt' / 'cmake',
 )
 
-gcc_versions = [gcc_major]
-clang_versions = [clang_major]
-
-if host_machine.cpu_family() != 'x86'
-    gcc_versions += '14'
-endif
-
 foreach compiler : [
     { 'prefix': 'gcc', 'versions': gcc_versions, },
     { 'prefix': 'clang', 'versions': clang_versions, },
