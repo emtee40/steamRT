@@ -19,8 +19,8 @@ binutils_suffix = ''
 [binaries]
 cmake = '/usr/bin/cmake'
 cups-config = '/usr/bin/cups-config'
-pkgconfig = DEB_HOST_GNU_TYPE + '-pkg-config'
-pkg-config = DEB_HOST_GNU_TYPE + '-pkg-config'
+pkgconfig = DEB_HOST_GNU_TYPE + '-pkgconf'
+pkg-config = DEB_HOST_GNU_TYPE + '-pkgconf'
 @MAYBE_SET_EXE_WRAPPER@
 
 c = 'clang' + clang_suffix

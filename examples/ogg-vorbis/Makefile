@@ -4,7 +4,7 @@
 tests = hello-ogg hello-vorbis hello-vorbisenc hello-vorbisfile
 all: $(tests)
 
-PKG_CONFIG = $(CROSS_COMPILE)pkg-config
+PKG_CONFIG = $(CROSS_COMPILE)pkgconf
 OGG_CFLAGS = $(shell $(PKG_CONFIG) --cflags ogg)
 OGG_LIBS = $(shell $(PKG_CONFIG) --libs ogg)
 VORBIS_CFLAGS = $(shell $(PKG_CONFIG) --cflags vorbis)

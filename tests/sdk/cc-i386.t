@@ -32,7 +32,7 @@ failed=
 gnu_tuple="$(dpkg-architecture -ai386 -qDEB_HOST_GNU_TYPE 2>/dev/null)"
 gcc_major=$(gcc -dumpversion)
 clang_major=$(clang -dumpversion | cut -d. -f1)
-PKG_CONFIG="${gnu_tuple}-pkg-config"
+PKG_CONFIG="${gnu_tuple}-pkgconf"
 
 for compiler in \
     clang \
