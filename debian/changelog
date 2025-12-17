@@ -1,14 +1,17 @@
-steamrt (5.20251217.0) UNRELEASED; urgency=medium
+steamrt (5.20251217.0) steamrt5; urgency=medium
 
-  * Generalize cross-compiling support.
+  * ABI: Update expectations for glibc 2.42 in forky
+  * SDK: Rebuild with clang-21 as default (steamrt/tasks#876)
+  * SDK: Replace libselinux1-dev with libselinux-dev
+  * SDK: Generalize cross-compiling support.
     Instead of hard-coding amd64's ability to cross-compile for i386,
     we now generate cross-toolchain files for amd64, arm64 and i386 on
     any architecture (steamrt/tasks#856)
-  * meson: Resync with sniper
-  * Prefer to run pkgconf rather than pkg-config
+  * SDK: Resync meson machine files with sniper
+  * SDK: Prefer to run pkgconf rather than pkg-config
   * Documentation updates
 
- -- Simon McVittie <smcv@collabora.com>  Wed, 17 Dec 2025 14:00:19 +0000
+ -- Simon McVittie <smcv@collabora.com>  Wed, 17 Dec 2025 17:02:19 +0000
 
 steamrt (5.20251117.0) steamrt5; urgency=medium
 
