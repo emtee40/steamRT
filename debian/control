@@ -325,7 +325,7 @@ Depends:
  libsdl3-dev [!i386],
  libsdl3-image-dev [!i386],
  libsdl3-ttf-dev (>= 3.2.2) [!i386],
- libselinux1-dev,
+ libselinux-dev,
  libsm-dev [!i386],
  libsndfile1-dev [!i386],
  libspa-0.2-dev,
