@@ -38,6 +38,7 @@ libc.so.6 libc6 #MINVER#
  GLIBC_2.39@GLIBC_2.39 0
  GLIBC_2.3@GLIBC_2.3 0
  GLIBC_2.41@GLIBC_2.41 0
+ GLIBC_2.42@GLIBC_2.42 0
  GLIBC_2.4@GLIBC_2.4 0
  GLIBC_2.5@GLIBC_2.5 0
  GLIBC_2.6@GLIBC_2.6 0
@@ -45,6 +46,8 @@ libc.so.6 libc6 #MINVER#
  GLIBC_2.8@GLIBC_2.8 0
  GLIBC_2.9@GLIBC_2.9 0
  GLIBC_ABI_DT_RELR@GLIBC_ABI_DT_RELR 0
+ GLIBC_ABI_DT_X86_64_PLT@GLIBC_ABI_DT_X86_64_PLT 0
+ GLIBC_ABI_GNU2_TLS@GLIBC_ABI_GNU2_TLS 0
  _Exit@GLIBC_2.2.5 0
  _Fork@GLIBC_2.34 0
  _IO_2_1_stderr_@GLIBC_2.2.5 0
@@ -280,6 +283,8 @@ libc.so.6 libc6 #MINVER#
  __getwd_chk@GLIBC_2.4 0
  __gmtime_r@GLIBC_2.2.5 0
  __h_errno_location@GLIBC_2.2.5 0
+ __inet_ntop_chk@GLIBC_2.42 0
+ __inet_pton_chk@GLIBC_2.42 0
  __isalnum_l@GLIBC_2.2.5 0
  __isalpha_l@GLIBC_2.2.5 0
  __isascii_l@GLIBC_2.2.5 0
@@ -833,13 +838,23 @@ libc.so.6 libc6 #MINVER#
  catgets@GLIBC_2.2.5 0
  catopen@GLIBC_2.2.5 0
  cbc_crypt@GLIBC_2.2.5 0
+ cfgetibaud@GLIBC_2.42 0
  cfgetispeed@GLIBC_2.2.5 0
+ cfgetispeed@GLIBC_2.42 0
+ cfgetobaud@GLIBC_2.42 0
  cfgetospeed@GLIBC_2.2.5 0
+ cfgetospeed@GLIBC_2.42 0
  cfmakeraw@GLIBC_2.2.5 0
  cfree@GLIBC_2.2.5 0
+ cfsetbaud@GLIBC_2.42 0
+ cfsetibaud@GLIBC_2.42 0
  cfsetispeed@GLIBC_2.2.5 0
+ cfsetispeed@GLIBC_2.42 0
+ cfsetobaud@GLIBC_2.42 0
  cfsetospeed@GLIBC_2.2.5 0
+ cfsetospeed@GLIBC_2.42 0
  cfsetspeed@GLIBC_2.2.5 0
+ cfsetspeed@GLIBC_2.42 0
  chdir@GLIBC_2.2.5 0
  chflags@GLIBC_2.2.5 0
  chmod@GLIBC_2.2.5 0
@@ -1902,6 +1917,7 @@ libc.so.6 libc6 #MINVER#
  pthread_getschedparam@GLIBC_2.2.5 0
  pthread_getspecific@GLIBC_2.2.5 0
  pthread_getspecific@GLIBC_2.34 0
+ pthread_gettid_np@GLIBC_2.42 0
  pthread_join@GLIBC_2.2.5 0
  pthread_join@GLIBC_2.34 0
  pthread_key_create@GLIBC_2.2.5 0
@@ -2647,9 +2663,13 @@ libc.so.6 libc6 #MINVER#
  twalk_r@GLIBC_2.30 0
  tzname@GLIBC_2.2.5 0
  tzset@GLIBC_2.2.5 0
+ uabs@GLIBC_2.42 0
  ualarm@GLIBC_2.2.5 0
+ uimaxabs@GLIBC_2.42 0
+ ulabs@GLIBC_2.42 0
  ulckpwdf@GLIBC_2.2.5 0
  ulimit@GLIBC_2.2.5 0
+ ullabs@GLIBC_2.42 0
  umask@GLIBC_2.2.5 0
  umount2@GLIBC_2.2.5 0
  umount@GLIBC_2.2.5 0
@@ -2890,6 +2910,7 @@ libm.so.6 libc6 #MINVER#
  GLIBC_2.39@GLIBC_2.39 0
  GLIBC_2.40@GLIBC_2.40 0
  GLIBC_2.41@GLIBC_2.41 0
+ GLIBC_2.42@GLIBC_2.42 0
  GLIBC_2.4@GLIBC_2.4 0
  _LIB_VERSION@GLIBC_2.2.5 0
  __acos_finite@GLIBC_2.15 0
@@ -3249,6 +3270,14 @@ libm.so.6 libc6 #MINVER#
  clogf64x@GLIBC_2.27 0
  clogf@GLIBC_2.2.5 0
  clogl@GLIBC_2.2.5 0
+ compoundn@GLIBC_2.42 0
+ compoundnf128@GLIBC_2.42 0
+ compoundnf32@GLIBC_2.42 0
+ compoundnf32x@GLIBC_2.42 0
+ compoundnf64@GLIBC_2.42 0
+ compoundnf64x@GLIBC_2.42 0
+ compoundnf@GLIBC_2.42 0
+ compoundnl@GLIBC_2.42 0
  conj@GLIBC_2.2.5 0
  conjf128@GLIBC_2.26 0
  conjf32@GLIBC_2.27 0
@@ -3940,6 +3969,22 @@ libm.so.6 libc6 #MINVER#
  powf@GLIBC_2.2.5 0
  powf@GLIBC_2.27 0
  powl@GLIBC_2.2.5 0
+ pown@GLIBC_2.42 0
+ pownf128@GLIBC_2.42 0
+ pownf32@GLIBC_2.42 0
+ pownf32x@GLIBC_2.42 0
+ pownf64@GLIBC_2.42 0
+ pownf64x@GLIBC_2.42 0
+ pownf@GLIBC_2.42 0
+ pownl@GLIBC_2.42 0
+ powr@GLIBC_2.42 0
+ powrf128@GLIBC_2.42 0
+ powrf32@GLIBC_2.42 0
+ powrf32x@GLIBC_2.42 0
+ powrf64@GLIBC_2.42 0
+ powrf64x@GLIBC_2.42 0
+ powrf@GLIBC_2.42 0
+ powrl@GLIBC_2.42 0
  remainder@GLIBC_2.2.5 0
  remainderf128@GLIBC_2.26 0
  remainderf32@GLIBC_2.27 0
@@ -3964,6 +4009,14 @@ libm.so.6 libc6 #MINVER#
  rintf64x@GLIBC_2.27 0
  rintf@GLIBC_2.2.5 0
  rintl@GLIBC_2.2.5 0
+ rootn@GLIBC_2.42 0
+ rootnf128@GLIBC_2.42 0
+ rootnf32@GLIBC_2.42 0
+ rootnf32x@GLIBC_2.42 0
+ rootnf64@GLIBC_2.42 0
+ rootnf64x@GLIBC_2.42 0
+ rootnf@GLIBC_2.42 0
+ rootnl@GLIBC_2.42 0
  round@GLIBC_2.2.5 0
  roundeven@GLIBC_2.25 0
  roundevenf128@GLIBC_2.26 0
@@ -3980,6 +4033,14 @@ libm.so.6 libc6 #MINVER#
  roundf64x@GLIBC_2.27 0
  roundf@GLIBC_2.2.5 0
  roundl@GLIBC_2.2.5 0
+ rsqrt@GLIBC_2.42 0
+ rsqrtf128@GLIBC_2.42 0
+ rsqrtf32@GLIBC_2.42 0
+ rsqrtf32x@GLIBC_2.42 0
+ rsqrtf64@GLIBC_2.42 0
+ rsqrtf64x@GLIBC_2.42 0
+ rsqrtf@GLIBC_2.42 0
+ rsqrtl@GLIBC_2.42 0
  scalb@GLIBC_2.2.5 0
  scalbf@GLIBC_2.2.5 0
  scalbl@GLIBC_2.2.5 0
